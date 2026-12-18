@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:52:35.805227+00:00",
+  "generated_at": "2026-12-18T21:48:40.890708+00:00",
   "competition": {
     "name": "Libertadores 2027",
     "slug": "libertadores-2027",
@@ -12,8 +12,8 @@
   },
   "phase": "Primeira fase",
   "counts": {
-    "teams": 2,
-    "matches": 2,
+    "teams": 16,
+    "matches": 16,
     "standings": 0
   },
   "captured_endpoints": [],
@@ -24,7 +24,7 @@
       "name": "Real Potosí",
       "short_name": "POT",
       "abbreviation": "POT",
-      "crest_url": "https://s.sde.globo.com/media/teams/logo_default.svg"
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/18/Real_Potosi-BOL.svg"
     },
     {
       "source_id": "ge-team-2420",
@@ -33,6 +33,118 @@
       "short_name": "MEL",
       "abbreviation": "MEL",
       "crest_url": "https://s.sde.globo.com/media/organizations/2019/02/20/melgar-svg-13096.svg"
+    },
+    {
+      "source_id": "ge-team-4013",
+      "slug": "la-guaira-4013",
+      "name": "La Guaira",
+      "short_name": "LAG",
+      "abbreviation": "LAG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/23/la-guaira-svg-80300.svg"
+    },
+    {
+      "source_id": "ge-team-2400",
+      "slug": "nacional-uru-2400",
+      "name": "Nacional-URU",
+      "short_name": "NAC",
+      "abbreviation": "NAC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/26/NACIONAL-01.svg"
+    },
+    {
+      "source_id": "ge-team-9522",
+      "slug": "deportivo-recoleta-9522",
+      "name": "Deportivo Recoleta",
+      "short_name": "CDR",
+      "abbreviation": "CDR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/23/recoleta-svg-79502.svg"
+    },
+    {
+      "source_id": "ge-team-2550",
+      "slug": "universidad-de-quito-2550",
+      "name": "Universidad de Quito",
+      "short_name": "UCA",
+      "abbreviation": "UCA",
+      "crest_url": "https://s.sde.globo.com/media/teams/2024/03/29/Universidad_Quito.svg"
+    },
+    {
+      "source_id": "ge-team-2500",
+      "slug": "everton-chi-2500",
+      "name": "Everton-CHI",
+      "short_name": "EVE",
+      "abbreviation": "EVE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/18/Everton-CHI.svg"
+    },
+    {
+      "source_id": "ge-team-277",
+      "slug": "santos-277",
+      "name": "Santos",
+      "short_name": "SAN",
+      "abbreviation": "SAN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
+    },
+    {
+      "source_id": "ge-team-2543",
+      "slug": "coquimbo-unido-2543",
+      "name": "Coquimbo Unido",
+      "short_name": "COQ",
+      "abbreviation": "COQ",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/29/Coquimbo_Unido.svg"
+    },
+    {
+      "source_id": "ge-team-2438",
+      "slug": "america-de-cali-2438",
+      "name": "América de Cali",
+      "short_name": "AME",
+      "abbreviation": "AME",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2020/03/10/America_de_Cali.svg"
+    },
+    {
+      "source_id": "ge-team-2805",
+      "slug": "sport-huancayo-2805",
+      "name": "Sport Huancayo",
+      "short_name": "SHU",
+      "abbreviation": "SHU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/18/Sport_Huancayo.svg"
+    },
+    {
+      "source_id": "ge-team-2435",
+      "slug": "atletico-nacional-2435",
+      "name": "Atlético Nacional",
+      "short_name": "ATN",
+      "abbreviation": "ATN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/02/19/atletico-nacional-svg-13082.svg"
+    },
+    {
+      "source_id": "ge-team-9518",
+      "slug": "independiente-rivadavia-9518",
+      "name": "Independiente Rivadavia",
+      "short_name": "CIR",
+      "abbreviation": "CIR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/18/club-sportivo-independiente-rivadavia-svg-79360.svg"
+    },
+    {
+      "source_id": "ge-team-2440",
+      "slug": "the-strongest-2440",
+      "name": "The Strongest",
+      "short_name": "STR",
+      "abbreviation": "STR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/24/the-strongest-svg.svg"
+    },
+    {
+      "source_id": "ge-team-4351",
+      "slug": "aucas-4351",
+      "name": "Aucas",
+      "short_name": "AUC",
+      "abbreviation": "AUC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Aucas.svg"
+    },
+    {
+      "source_id": "ge-team-5415",
+      "slug": "montevideo-city-torque-5415",
+      "name": "Montevideo City Torque",
+      "short_name": "MCT",
+      "abbreviation": "MCT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/02/Montevideo_City_Torque_SVG.svg"
     }
   ],
   "matches": [
@@ -43,7 +155,7 @@
         "name": "Real Potosí",
         "short_name": "POT",
         "abbreviation": "POT",
-        "crest_url": "https://s.sde.globo.com/media/teams/logo_default.svg"
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/18/Real_Potosi-BOL.svg"
       },
       "away_team": {
         "source_id": "ge-team-2420",
@@ -55,7 +167,7 @@
       },
       "match": {
         "source_id": "ge-match-360929",
-        "date": "",
+        "date": "2027-02-02T21:30:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -92,14 +204,588 @@
         "name": "Real Potosí",
         "short_name": "POT",
         "abbreviation": "POT",
-        "crest_url": "https://s.sde.globo.com/media/teams/logo_default.svg"
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/18/Real_Potosi-BOL.svg"
       },
       "match": {
         "source_id": "ge-match-360930",
-        "date": "",
+        "date": "2027-02-09T21:00:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Libertadores 2027",
+        "slug": "libertadores-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4013",
+        "slug": "la-guaira-4013",
+        "name": "La Guaira",
+        "short_name": "LAG",
+        "abbreviation": "LAG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/23/la-guaira-svg-80300.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2400",
+        "slug": "nacional-uru-2400",
+        "name": "Nacional-URU",
+        "short_name": "NAC",
+        "abbreviation": "NAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/26/NACIONAL-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360933",
+        "date": "2027-02-04T21:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Libertadores 2027",
+        "slug": "libertadores-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2400",
+        "slug": "nacional-uru-2400",
+        "name": "Nacional-URU",
+        "short_name": "NAC",
+        "abbreviation": "NAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/26/NACIONAL-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4013",
+        "slug": "la-guaira-4013",
+        "name": "La Guaira",
+        "short_name": "LAG",
+        "abbreviation": "LAG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/23/la-guaira-svg-80300.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360934",
+        "date": "2027-02-11T21:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Libertadores 2027",
+        "slug": "libertadores-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9522",
+        "slug": "deportivo-recoleta-9522",
+        "name": "Deportivo Recoleta",
+        "short_name": "CDR",
+        "abbreviation": "CDR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/23/recoleta-svg-79502.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2550",
+        "slug": "universidad-de-quito-2550",
+        "name": "Universidad de Quito",
+        "short_name": "UCA",
+        "abbreviation": "UCA",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/03/29/Universidad_Quito.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360931",
+        "date": "2027-02-03T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Libertadores 2027",
+        "slug": "libertadores-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2550",
+        "slug": "universidad-de-quito-2550",
+        "name": "Universidad de Quito",
+        "short_name": "UCA",
+        "abbreviation": "UCA",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/03/29/Universidad_Quito.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9522",
+        "slug": "deportivo-recoleta-9522",
+        "name": "Deportivo Recoleta",
+        "short_name": "CDR",
+        "abbreviation": "CDR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/23/recoleta-svg-79502.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360932",
+        "date": "2027-02-10T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Libertadores 2027",
+        "slug": "libertadores-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2500",
+        "slug": "everton-chi-2500",
+        "name": "Everton-CHI",
+        "short_name": "EVE",
+        "abbreviation": "EVE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/18/Everton-CHI.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-277",
+        "slug": "santos-277",
+        "name": "Santos",
+        "short_name": "SAN",
+        "abbreviation": "SAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360937",
+        "date": "2027-02-16T21:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Libertadores 2027",
+        "slug": "libertadores-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-277",
+        "slug": "santos-277",
+        "name": "Santos",
+        "short_name": "SAN",
+        "abbreviation": "SAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2500",
+        "slug": "everton-chi-2500",
+        "name": "Everton-CHI",
+        "short_name": "EVE",
+        "abbreviation": "EVE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/18/Everton-CHI.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360938",
+        "date": "2027-02-23T21:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Libertadores 2027",
+        "slug": "libertadores-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2543",
+        "slug": "coquimbo-unido-2543",
+        "name": "Coquimbo Unido",
+        "short_name": "COQ",
+        "abbreviation": "COQ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/29/Coquimbo_Unido.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2438",
+        "slug": "america-de-cali-2438",
+        "name": "América de Cali",
+        "short_name": "AME",
+        "abbreviation": "AME",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/03/10/America_de_Cali.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360939",
+        "date": "2027-02-17T21:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Libertadores 2027",
+        "slug": "libertadores-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2438",
+        "slug": "america-de-cali-2438",
+        "name": "América de Cali",
+        "short_name": "AME",
+        "abbreviation": "AME",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/03/10/America_de_Cali.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2543",
+        "slug": "coquimbo-unido-2543",
+        "name": "Coquimbo Unido",
+        "short_name": "COQ",
+        "abbreviation": "COQ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/29/Coquimbo_Unido.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360940",
+        "date": "2027-02-24T21:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Libertadores 2027",
+        "slug": "libertadores-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2805",
+        "slug": "sport-huancayo-2805",
+        "name": "Sport Huancayo",
+        "short_name": "SHU",
+        "abbreviation": "SHU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/18/Sport_Huancayo.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2435",
+        "slug": "atletico-nacional-2435",
+        "name": "Atlético Nacional",
+        "short_name": "ATN",
+        "abbreviation": "ATN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/02/19/atletico-nacional-svg-13082.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360943",
+        "date": "2026-02-18T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Libertadores 2027",
+        "slug": "libertadores-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2435",
+        "slug": "atletico-nacional-2435",
+        "name": "Atlético Nacional",
+        "short_name": "ATN",
+        "abbreviation": "ATN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/02/19/atletico-nacional-svg-13082.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2805",
+        "slug": "sport-huancayo-2805",
+        "name": "Sport Huancayo",
+        "short_name": "SHU",
+        "abbreviation": "SHU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/18/Sport_Huancayo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360944",
+        "date": "2026-02-25T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Libertadores 2027",
+        "slug": "libertadores-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9518",
+        "slug": "independiente-rivadavia-9518",
+        "name": "Independiente Rivadavia",
+        "short_name": "CIR",
+        "abbreviation": "CIR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/18/club-sportivo-independiente-rivadavia-svg-79360.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2440",
+        "slug": "the-strongest-2440",
+        "name": "The Strongest",
+        "short_name": "STR",
+        "abbreviation": "STR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/24/the-strongest-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360935",
+        "date": "2027-02-16T21:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Libertadores 2027",
+        "slug": "libertadores-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2440",
+        "slug": "the-strongest-2440",
+        "name": "The Strongest",
+        "short_name": "STR",
+        "abbreviation": "STR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/24/the-strongest-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9518",
+        "slug": "independiente-rivadavia-9518",
+        "name": "Independiente Rivadavia",
+        "short_name": "CIR",
+        "abbreviation": "CIR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/18/club-sportivo-independiente-rivadavia-svg-79360.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360936",
+        "date": "2027-02-23T21:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Libertadores 2027",
+        "slug": "libertadores-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4351",
+        "slug": "aucas-4351",
+        "name": "Aucas",
+        "short_name": "AUC",
+        "abbreviation": "AUC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Aucas.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5415",
+        "slug": "montevideo-city-torque-5415",
+        "name": "Montevideo City Torque",
+        "short_name": "MCT",
+        "abbreviation": "MCT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/02/Montevideo_City_Torque_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360941",
+        "date": "2027-02-18T19:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Libertadores 2027",
+        "slug": "libertadores-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5415",
+        "slug": "montevideo-city-torque-5415",
+        "name": "Montevideo City Torque",
+        "short_name": "MCT",
+        "abbreviation": "MCT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/02/Montevideo_City_Torque_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4351",
+        "slug": "aucas-4351",
+        "name": "Aucas",
+        "short_name": "AUC",
+        "abbreviation": "AUC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Aucas.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360942",
+        "date": "2027-02-25T19:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Segunda fase",
         "round": "",
         "home_score": null,
         "away_score": null,

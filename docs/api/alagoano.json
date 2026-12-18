@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:52:35.805227+00:00",
+  "generated_at": "2026-12-18T21:48:40.890708+00:00",
   "competition": {
     "name": "alagoano 2027",
     "slug": "alagoano-2027",
@@ -1306,44 +1306,44 @@
           "position": 1,
           "team": "ASA",
           "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "vitorias": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "CRB",
-          "values": {
-            "gols-contra": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "jogos": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-pro": 0
           }
         },
         {
           "position": 1,
-          "team": "CSA",
+          "team": "CRB",
           "values": {
-            "empates": 0,
-            "gols-pro": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "jogos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "pontos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "CSA",
+          "values": {
             "gols-contra": 0,
+            "gols-pro": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
             "jogos": 0,
             "pontos": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0
           }
         },
@@ -1352,27 +1352,27 @@
           "team": "Coruripe",
           "values": {
             "derrotas": 0,
+            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
-            "empates": 0,
             "gols-contra": 0,
-            "pontos": 0
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Cruzeiro-AL",
           "values": {
-            "aproveitamento": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
+            "empates": 0,
+            "saldo-de-gols": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0
           }
@@ -1381,14 +1381,14 @@
           "position": 1,
           "team": "Murici",
           "values": {
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
             "vitorias": 0,
-            "derrotas": 0,
+            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
-            "aproveitamento": 0,
+            "jogos": 0,
+            "derrotas": 0,
+            "gols-pro": 0,
+            "pontos": 0,
             "saldo-de-gols": 0
           }
         },
@@ -1396,30 +1396,30 @@
           "position": 1,
           "team": "Penedense",
           "values": {
+            "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
+            "gols-pro": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "gols-contra": 0
+            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Sporting-AL",
           "values": {
-            "derrotas": 0,
-            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
+            "jogos": 0,
             "pontos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
             "saldo-de-gols": 0,
-            "jogos": 0
+            "vitorias": 0
           }
         }
       ]

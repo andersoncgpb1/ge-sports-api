@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:52:35.805227+00:00",
+  "generated_at": "2026-12-18T21:48:40.890708+00:00",
   "competition": {
     "name": "Campeonato Italiano 2026",
     "slug": "campeonato-italiano-2026",
@@ -200,12 +200,12 @@
       "match": {
         "source_id": "ge-match-355432",
         "date": "2026-12-18T14:30",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Benito Stirpe",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 6,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -598,7 +598,7 @@
       "name": "",
       "rows": [
         {
-          "aproveitamento": 86,
+          "aproveitamento": 87,
           "derrotas": 0,
           "empates": 3,
           "equipe_id": 2625,
@@ -607,23 +607,23 @@
             "cor": "#0000ff"
           },
           "faixa_classificacao_cor": "#0000ff",
-          "gols_contra": 13,
-          "gols_pro": 34,
-          "jogos": 15,
+          "gols_contra": 15,
+          "gols_pro": 40,
+          "jogos": 16,
           "nome_popular": "Lazio",
           "ordem": 1,
-          "pontos": 39,
-          "saldo_gols": 21,
+          "pontos": 42,
+          "saldo_gols": 25,
           "sigla": "LAZ",
           "ultimos_jogos": [
-            "e",
             "v",
             "v",
             "e",
+            "v",
             "v"
           ],
           "variacao": 0,
-          "vitorias": 12
+          "vitorias": 13
         },
         {
           "aproveitamento": 75,
@@ -650,7 +650,7 @@
             "e",
             "e"
           ],
-          "variacao": 1,
+          "variacao": 0,
           "vitorias": 10
         },
         {
@@ -678,7 +678,7 @@
             "v",
             "e"
           ],
-          "variacao": 1,
+          "variacao": 0,
           "vitorias": 10
         },
         {
@@ -706,7 +706,7 @@
             "d",
             "d"
           ],
-          "variacao": -2,
+          "variacao": 0,
           "vitorias": 10
         },
         {
@@ -738,8 +738,8 @@
           "vitorias": 10
         },
         {
-          "aproveitamento": 60,
-          "derrotas": 4,
+          "aproveitamento": 56,
+          "derrotas": 5,
           "empates": 3,
           "equipe_id": 4235,
           "escudo": "https://s.sde.globo.com/media/organizations/2026/08/21/frosinone-svg.svg",
@@ -747,20 +747,20 @@
             "cor": "#008000"
           },
           "faixa_classificacao_cor": "#008000",
-          "gols_contra": 26,
-          "gols_pro": 35,
-          "jogos": 15,
+          "gols_contra": 32,
+          "gols_pro": 37,
+          "jogos": 16,
           "nome_popular": "Frosinone",
           "ordem": 6,
           "pontos": 27,
-          "saldo_gols": 9,
+          "saldo_gols": 5,
           "sigla": "FRO",
           "ultimos_jogos": [
             "d",
-            "d",
             "v",
             "e",
-            "v"
+            "v",
+            "d"
           ],
           "variacao": 0,
           "vitorias": 8
@@ -846,7 +846,7 @@
             "e",
             "v"
           ],
-          "variacao": 1,
+          "variacao": 0,
           "vitorias": 6
         },
         {
@@ -874,7 +874,7 @@
             "d",
             "e"
           ],
-          "variacao": -1,
+          "variacao": 0,
           "vitorias": 5
         },
         {
@@ -1070,7 +1070,7 @@
             "d",
             "v"
           ],
-          "variacao": 1,
+          "variacao": 0,
           "vitorias": 3
         },
         {
@@ -1098,7 +1098,7 @@
             "d",
             "v"
           ],
-          "variacao": 2,
+          "variacao": 0,
           "vitorias": 3
         },
         {
@@ -1126,7 +1126,7 @@
             "v",
             "e"
           ],
-          "variacao": -2,
+          "variacao": 0,
           "vitorias": 3
         },
         {
@@ -1154,7 +1154,7 @@
             "d",
             "d"
           ],
-          "variacao": -1,
+          "variacao": 0,
           "vitorias": 2
         }
       ]

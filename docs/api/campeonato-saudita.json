@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:52:35.805227+00:00",
+  "generated_at": "2026-12-18T21:48:40.890708+00:00",
   "competition": {
     "name": "Campeonato Saudita 2026",
     "slug": "campeonato-saudita-2026",
@@ -512,12 +512,12 @@
       "match": {
         "source_id": "ge-match-355959",
         "date": "2026-12-18T14:30",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Wolves Park",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -877,8 +877,8 @@
           "vitorias": 3
         },
         {
-          "aproveitamento": 31,
-          "derrotas": 7,
+          "aproveitamento": 29,
+          "derrotas": 8,
           "empates": 5,
           "equipe_id": 4749,
           "escudo": "https://s.sde.globo.com/media/organizations/2026/08/11/Al-Faisaly_FC_SVG.cc.svg",
@@ -886,20 +886,20 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 29,
+          "gols_contra": 31,
           "gols_pro": 19,
-          "jogos": 15,
+          "jogos": 16,
           "nome_popular": "Al-Faisaly FC",
           "ordem": 13,
           "pontos": 14,
-          "saldo_gols": -10,
+          "saldo_gols": -12,
           "sigla": "AFY",
           "ultimos_jogos": [
             "d",
-            "d",
             "e",
             "d",
-            "v"
+            "v",
+            "d"
           ],
           "variacao": 0,
           "vitorias": 3
@@ -961,7 +961,7 @@
           "vitorias": 3
         },
         {
-          "aproveitamento": 20,
+          "aproveitamento": 25,
           "derrotas": 8,
           "empates": 6,
           "equipe_id": 6461,
@@ -971,22 +971,22 @@
           },
           "faixa_classificacao_cor": "#ff0000",
           "gols_contra": 24,
-          "gols_pro": 9,
-          "jogos": 15,
+          "gols_pro": 11,
+          "jogos": 16,
           "nome_popular": "Al-Taawoun",
           "ordem": 16,
-          "pontos": 9,
-          "saldo_gols": -15,
+          "pontos": 12,
+          "saldo_gols": -13,
           "sigla": "TAA",
           "ultimos_jogos": [
-            "d",
             "e",
             "d",
             "v",
-            "e"
+            "e",
+            "v"
           ],
           "variacao": 0,
-          "vitorias": 1
+          "vitorias": 2
         },
         {
           "aproveitamento": 18,

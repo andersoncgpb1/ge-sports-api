@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:52:35.805227+00:00",
+  "generated_at": "2026-12-18T21:48:40.890708+00:00",
   "competition": {
     "name": "champions league das américas 2026",
     "slug": "champions-league-das-americas-2026",
@@ -1539,19 +1539,33 @@
           "position": 1,
           "team": "Astros de Jalisco",
           "values": {
+            "vitorias": 0,
+            "aproveitamento": 0,
             "cestas-contra": 0,
             "cestas-pro": 0,
             "derrotas": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-cestas": 0,
-            "vitorias": 0,
-            "aproveitamento": 0
+            "saldo-cestas": 0
           }
         },
         {
           "position": 1,
           "team": "Guaiqueríes",
+          "values": {
+            "saldo-cestas": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "cestas-contra": 0,
+            "cestas-pro": 0,
+            "derrotas": 0,
+            "jogos": 0,
+            "pontos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Real Estelí",
           "values": {
             "cestas-pro": 0,
             "derrotas": 0,
@@ -1561,20 +1575,6 @@
             "vitorias": 0,
             "aproveitamento": 0,
             "cestas-contra": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Real Estelí",
-          "values": {
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "cestas-contra": 0,
-            "cestas-pro": 0,
-            "derrotas": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-cestas": 0
           }
         }
       ]
@@ -1638,42 +1638,42 @@
           "position": 1,
           "team": "Peñarol",
           "values": {
+            "pontos": 4,
+            "saldo-cestas": 20,
             "vitorias": 2,
             "aproveitamento": 100,
             "cestas-contra": 151,
             "cestas-pro": 171,
             "derrotas": 0,
-            "jogos": 2,
-            "pontos": 4,
-            "saldo-cestas": 20
+            "jogos": 2
           }
         },
         {
           "position": 2,
           "team": "Minas",
           "values": {
-            "aproveitamento": 75,
-            "cestas-contra": 165,
             "cestas-pro": 154,
             "derrotas": 1,
             "jogos": 2,
             "pontos": 3,
             "saldo-cestas": -11,
-            "vitorias": 1
+            "vitorias": 1,
+            "aproveitamento": 75,
+            "cestas-contra": 165
           }
         },
         {
           "position": 3,
           "team": "Ferro Carril",
           "values": {
+            "vitorias": 0,
             "aproveitamento": 50,
             "cestas-contra": 157,
             "cestas-pro": 148,
             "derrotas": 2,
             "jogos": 2,
             "pontos": 2,
-            "saldo-cestas": -9,
-            "vitorias": 0
+            "saldo-cestas": -9
           }
         }
       ]
@@ -1737,42 +1737,42 @@
           "position": 1,
           "team": "Gimnasia de Comodoro",
           "values": {
-            "aproveitamento": 100,
-            "cestas-contra": 128,
             "cestas-pro": 156,
             "derrotas": 0,
             "jogos": 2,
             "pontos": 4,
             "saldo-cestas": 28,
-            "vitorias": 2
+            "vitorias": 2,
+            "aproveitamento": 100,
+            "cestas-contra": 128
           }
         },
         {
           "position": 2,
           "team": "Pinheiros",
           "values": {
+            "pontos": 3,
+            "saldo-cestas": -12,
             "vitorias": 1,
             "aproveitamento": 75,
             "cestas-contra": 168,
             "cestas-pro": 156,
             "derrotas": 1,
-            "jogos": 2,
-            "pontos": 3,
-            "saldo-cestas": -12
+            "jogos": 2
           }
         },
         {
           "position": 3,
           "team": "Biguá",
           "values": {
+            "jogos": 2,
+            "pontos": 2,
+            "saldo-cestas": -16,
             "vitorias": 0,
             "aproveitamento": 50,
             "cestas-contra": 171,
             "cestas-pro": 155,
-            "derrotas": 2,
-            "jogos": 2,
-            "pontos": 2,
-            "saldo-cestas": -16
+            "derrotas": 2
           }
         }
       ]
@@ -1836,42 +1836,42 @@
           "position": 1,
           "team": "Quimsa",
           "values": {
+            "vitorias": 2,
+            "aproveitamento": 100,
             "cestas-contra": 128,
             "cestas-pro": 171,
             "derrotas": 0,
             "jogos": 2,
             "pontos": 4,
-            "saldo-cestas": 43,
-            "vitorias": 2,
-            "aproveitamento": 100
+            "saldo-cestas": 43
           }
         },
         {
           "position": 2,
           "team": "Franca",
           "values": {
+            "aproveitamento": 75,
+            "cestas-contra": 149,
             "cestas-pro": 150,
             "derrotas": 1,
             "jogos": 2,
             "pontos": 3,
             "saldo-cestas": 1,
-            "vitorias": 1,
-            "aproveitamento": 75,
-            "cestas-contra": 149
+            "vitorias": 1
           }
         },
         {
           "position": 3,
           "team": "Aguada",
           "values": {
-            "saldo-cestas": -44,
-            "vitorias": 0,
-            "aproveitamento": 50,
             "cestas-contra": 183,
             "cestas-pro": 139,
             "derrotas": 2,
             "jogos": 2,
-            "pontos": 2
+            "pontos": 2,
+            "saldo-cestas": -44,
+            "vitorias": 0,
+            "aproveitamento": 50
           }
         }
       ]

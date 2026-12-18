@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:52:35.805227+00:00",
+  "generated_at": "2026-12-18T21:48:40.890708+00:00",
   "competition": {
     "name": "NFL 2026/27",
     "slug": "nfl-2026-27-2026",
@@ -8981,6 +8981,88 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-6925",
+        "slug": "indianapolis-colts-6925",
+        "name": "Indianapolis Colts",
+        "short_name": "IND",
+        "abbreviation": "IND",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/IND.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6921",
+        "slug": "cincinnati-bengals-6921",
+        "name": "Cincinnati Bengals",
+        "short_name": "CIN",
+        "abbreviation": "CIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CIN.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356151",
+        "date": "2026-12-26T18:30:00",
+        "status": "scheduled",
+        "venue": "The Luke",
+        "phase": "Temporada regular",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6911",
+        "slug": "minnesota-vikings-6911",
+        "name": "Minnesota Vikings",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/MIN.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6918",
+        "slug": "washington-commanders-6918",
+        "name": "Washington Commanders",
+        "short_name": "WAS",
+        "abbreviation": "WAS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/WAS.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356152",
+        "date": "2026-12-26T22:00:00",
+        "status": "scheduled",
+        "venue": "US Bank Stadium",
+        "phase": "Temporada regular",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-6930",
         "slug": "miami-dolphins-6930",
         "name": "Miami Dolphins",
@@ -9001,6 +9083,88 @@
         "date": "2026-12-27T15:00:00",
         "status": "scheduled",
         "venue": "Miami",
+        "phase": "Temporada regular",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6933",
+        "slug": "pittsburgh-steelers-6933",
+        "name": "Pittsburgh Steelers",
+        "short_name": "PIT",
+        "abbreviation": "PIT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/PIT.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6905",
+        "slug": "carolina-panthers-6905",
+        "name": "Carolina Panthers",
+        "short_name": "CAR",
+        "abbreviation": "CAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CAR.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356153",
+        "date": "2026-12-27T15:00:00",
+        "status": "scheduled",
+        "venue": "Acrisure Stadium",
+        "phase": "Temporada regular",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6904",
+        "slug": "atlanta-falcons-6904",
+        "name": "Atlanta Falcons",
+        "short_name": "ATL",
+        "abbreviation": "ATL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/ATL.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6917",
+        "slug": "tampa-bay-buccaneers-6917",
+        "name": "Tampa Bay Buccaneers",
+        "short_name": "TBB",
+        "abbreviation": "TBB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/TB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356150",
+        "date": "2026-12-27T15:00:00",
+        "status": "scheduled",
+        "venue": "Atlanta",
         "phase": "Temporada regular",
         "round": "16ª rodada",
         "home_score": null,
@@ -9288,170 +9452,6 @@
         "date": "2026-12-28T22:15:00",
         "status": "scheduled",
         "venue": "Detroit Field",
-        "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6925",
-        "slug": "indianapolis-colts-6925",
-        "name": "Indianapolis Colts",
-        "short_name": "IND",
-        "abbreviation": "IND",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/IND.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6921",
-        "slug": "cincinnati-bengals-6921",
-        "name": "Cincinnati Bengals",
-        "short_name": "CIN",
-        "abbreviation": "CIN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CIN.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356151",
-        "date": "",
-        "status": "scheduled",
-        "venue": "The Luke",
-        "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6911",
-        "slug": "minnesota-vikings-6911",
-        "name": "Minnesota Vikings",
-        "short_name": "MIN",
-        "abbreviation": "MIN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/MIN.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6918",
-        "slug": "washington-commanders-6918",
-        "name": "Washington Commanders",
-        "short_name": "WAS",
-        "abbreviation": "WAS",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/WAS.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356152",
-        "date": "",
-        "status": "scheduled",
-        "venue": "US Bank Stadium",
-        "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6933",
-        "slug": "pittsburgh-steelers-6933",
-        "name": "Pittsburgh Steelers",
-        "short_name": "PIT",
-        "abbreviation": "PIT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/PIT.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6905",
-        "slug": "carolina-panthers-6905",
-        "name": "Carolina Panthers",
-        "short_name": "CAR",
-        "abbreviation": "CAR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CAR.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356153",
-        "date": "",
-        "status": "scheduled",
-        "venue": "Acrisure Stadium",
-        "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6904",
-        "slug": "atlanta-falcons-6904",
-        "name": "Atlanta Falcons",
-        "short_name": "ATL",
-        "abbreviation": "ATL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/ATL.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6917",
-        "slug": "tampa-bay-buccaneers-6917",
-        "name": "Tampa Bay Buccaneers",
-        "short_name": "TBB",
-        "abbreviation": "TBB",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/TB.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356150",
-        "date": "",
-        "status": "scheduled",
-        "venue": "Atlanta",
         "phase": "Temporada regular",
         "round": "16ª rodada",
         "home_score": null,
@@ -10838,39 +10838,39 @@
           "position": 1,
           "team": "Buffalo Bills",
           "values": {
-            "pontos-contra": 281,
-            "vitorias": 11,
             "derrotas": 2,
             "diferenca": 109,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 390
+            "pontos-a-favor": 390,
+            "pontos-contra": 281,
+            "vitorias": 11
           }
         },
         {
           "position": 2,
           "team": "New England Patriots",
           "values": {
-            "vitorias": 7,
-            "derrotas": 6,
             "diferenca": 5,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 291,
-            "pontos-contra": 286
+            "pontos-contra": 286,
+            "vitorias": 7,
+            "derrotas": 6
           }
         },
         {
           "position": 3,
           "team": "New York Jets",
           "values": {
+            "pontos-contra": 314,
             "vitorias": 4,
             "derrotas": 9,
             "diferenca": -48,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 266,
-            "pontos-contra": 314
+            "pontos-a-favor": 266
           }
         },
         {
@@ -10941,13 +10941,13 @@
           "position": 1,
           "team": "Denver Broncos",
           "values": {
-            "empates": 0,
-            "jogos": 13,
-            "pontos-a-favor": 306,
             "pontos-contra": 269,
             "vitorias": 10,
             "derrotas": 3,
-            "diferenca": 37
+            "diferenca": 37,
+            "empates": 0,
+            "jogos": 13,
+            "pontos-a-favor": 306
           }
         },
         {
@@ -10967,26 +10967,26 @@
           "position": 3,
           "team": "Las Vegas Raiders",
           "values": {
-            "pontos-contra": 381,
-            "vitorias": 5,
-            "derrotas": 8,
             "diferenca": -72,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 309
+            "pontos-a-favor": 309,
+            "pontos-contra": 381,
+            "vitorias": 5,
+            "derrotas": 8
           }
         },
         {
           "position": 4,
           "team": "Los Angeles Chargers",
           "values": {
+            "derrotas": 12,
+            "diferenca": -118,
+            "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 252,
             "pontos-contra": 370,
-            "vitorias": 2,
-            "derrotas": 12,
-            "diferenca": -118,
-            "empates": 0
+            "vitorias": 2
           }
         }
       ]
@@ -11057,39 +11057,39 @@
           "position": 2,
           "team": "Cleveland Browns",
           "values": {
+            "vitorias": 8,
+            "derrotas": 5,
             "diferenca": -4,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 255,
-            "pontos-contra": 259,
-            "vitorias": 8,
-            "derrotas": 5
+            "pontos-contra": 259
           }
         },
         {
           "position": 3,
           "team": "Pittsburgh Steelers",
           "values": {
+            "vitorias": 8,
             "derrotas": 5,
             "diferenca": 20,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 263,
-            "pontos-contra": 243,
-            "vitorias": 8
+            "pontos-contra": 243
           }
         },
         {
           "position": 4,
           "team": "Baltimore Ravens",
           "values": {
-            "vitorias": 4,
-            "derrotas": 9,
-            "diferenca": -56,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 297,
-            "pontos-contra": 353
+            "pontos-contra": 353,
+            "vitorias": 4,
+            "derrotas": 9,
+            "diferenca": -56
           }
         }
       ]
@@ -11160,39 +11160,39 @@
           "position": 2,
           "team": "Houston Texans",
           "values": {
-            "pontos-contra": 280,
-            "vitorias": 5,
-            "derrotas": 8,
             "diferenca": 34,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 314
+            "pontos-a-favor": 314,
+            "pontos-contra": 280,
+            "vitorias": 5,
+            "derrotas": 8
           }
         },
         {
           "position": 3,
           "team": "Indianapolis Colts",
           "values": {
-            "derrotas": 9,
-            "diferenca": -63,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 268,
             "pontos-contra": 331,
-            "vitorias": 4
+            "vitorias": 4,
+            "derrotas": 9,
+            "diferenca": -63
           }
         },
         {
           "position": 4,
           "team": "Tennessee Titans",
           "values": {
+            "vitorias": 2,
             "derrotas": 11,
             "diferenca": -110,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 268,
-            "pontos-contra": 378,
-            "vitorias": 2
+            "pontos-contra": 378
           }
         }
       ]
@@ -11250,13 +11250,13 @@
           "position": 1,
           "team": "New York Giants",
           "values": {
+            "pontos-a-favor": 293,
+            "pontos-contra": 315,
             "vitorias": 7,
             "derrotas": 5,
             "diferenca": -22,
             "empates": 1,
-            "jogos": 13,
-            "pontos-a-favor": 293,
-            "pontos-contra": 315
+            "jogos": 13
           }
         },
         {
@@ -11276,26 +11276,26 @@
           "position": 3,
           "team": "Dallas Cowboys",
           "values": {
-            "diferenca": -2,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 385,
             "pontos-contra": 387,
             "vitorias": 5,
-            "derrotas": 8
+            "derrotas": 8,
+            "diferenca": -2
           }
         },
         {
           "position": 4,
           "team": "Philadelphia Eagles",
           "values": {
+            "pontos-contra": 341,
             "vitorias": 4,
             "derrotas": 9,
             "diferenca": -97,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 244,
-            "pontos-contra": 341
+            "pontos-a-favor": 244
           }
         }
       ]
@@ -11353,13 +11353,13 @@
           "position": 1,
           "team": "San Francisco 49ers",
           "values": {
+            "derrotas": 1,
+            "diferenca": 148,
+            "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 427,
             "pontos-contra": 279,
-            "vitorias": 13,
-            "derrotas": 1,
-            "diferenca": 148,
-            "empates": 0
+            "vitorias": 13
           }
         },
         {
@@ -11379,26 +11379,26 @@
           "position": 3,
           "team": "Los Angeles Rams",
           "values": {
-            "jogos": 13,
-            "pontos-a-favor": 296,
             "pontos-contra": 244,
             "vitorias": 7,
             "derrotas": 6,
             "diferenca": 52,
-            "empates": 0
+            "empates": 0,
+            "jogos": 13,
+            "pontos-a-favor": 296
           }
         },
         {
           "position": 4,
           "team": "Arizona Cardinals",
           "values": {
+            "jogos": 13,
+            "pontos-a-favor": 247,
+            "pontos-contra": 388,
             "vitorias": 4,
             "derrotas": 9,
             "diferenca": -141,
-            "empates": 0,
-            "jogos": 13,
-            "pontos-a-favor": 247,
-            "pontos-contra": 388
+            "empates": 0
           }
         }
       ]
@@ -11456,52 +11456,52 @@
           "position": 1,
           "team": "Chicago Bears",
           "values": {
-            "vitorias": 11,
-            "derrotas": 2,
-            "diferenca": 93,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 357,
-            "pontos-contra": 264
+            "pontos-contra": 264,
+            "vitorias": 11,
+            "derrotas": 2,
+            "diferenca": 93
           }
         },
         {
           "position": 2,
           "team": "Detroit Lions",
           "values": {
-            "pontos-contra": 295,
             "vitorias": 10,
             "derrotas": 3,
             "diferenca": 79,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 374
+            "pontos-a-favor": 374,
+            "pontos-contra": 295
           }
         },
         {
           "position": 3,
           "team": "Minnesota Vikings",
           "values": {
+            "vitorias": 10,
             "derrotas": 3,
             "diferenca": 53,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 254,
-            "pontos-contra": 201,
-            "vitorias": 10
+            "pontos-contra": 201
           }
         },
         {
           "position": 4,
           "team": "Green Bay Packers",
           "values": {
-            "derrotas": 6,
-            "diferenca": 2,
-            "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 309,
             "pontos-contra": 307,
-            "vitorias": 7
+            "vitorias": 7,
+            "derrotas": 6,
+            "diferenca": 2,
+            "empates": 0
           }
         }
       ]
@@ -11559,39 +11559,39 @@
           "position": 1,
           "team": "Carolina Panthers",
           "values": {
-            "derrotas": 6,
-            "diferenca": 7,
-            "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 361,
             "pontos-contra": 354,
-            "vitorias": 7
+            "vitorias": 7,
+            "derrotas": 6,
+            "diferenca": 7,
+            "empates": 0
           }
         },
         {
           "position": 2,
           "team": "Tampa Bay Buccaneers",
           "values": {
+            "pontos-contra": 291,
+            "vitorias": 5,
             "derrotas": 8,
             "diferenca": 5,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 296,
-            "pontos-contra": 291,
-            "vitorias": 5
+            "pontos-a-favor": 296
           }
         },
         {
           "position": 3,
           "team": "Atlanta Falcons",
           "values": {
+            "pontos-a-favor": 240,
+            "pontos-contra": 333,
+            "vitorias": 3,
             "derrotas": 10,
             "diferenca": -93,
             "empates": 0,
-            "jogos": 13,
-            "pontos-a-favor": 240,
-            "pontos-contra": 333,
-            "vitorias": 3
+            "jogos": 13
           }
         },
         {

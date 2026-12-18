@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:52:35.805227+00:00",
+  "generated_at": "2026-12-18T21:48:40.890708+00:00",
   "competition": {
     "name": "Bundesliga 2026",
     "slug": "bundesliga-2026",
@@ -184,12 +184,12 @@
       "match": {
         "source_id": "ge-match-354187",
         "date": "2026-12-18T16:30",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Arena de Munique",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -569,6 +569,34 @@
           "vitorias": 9
         },
         {
+          "aproveitamento": 69,
+          "derrotas": 1,
+          "empates": 5,
+          "equipe_id": 2607,
+          "escudo": "https://s.sde.globo.com/media/organizations/2018/03/11/bayern-de-munique.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 13,
+          "gols_pro": 34,
+          "jogos": 14,
+          "nome_popular": "Bayern de Munique",
+          "ordem": 2,
+          "pontos": 29,
+          "saldo_gols": 21,
+          "sigla": "BAY",
+          "ultimos_jogos": [
+            "e",
+            "e",
+            "v",
+            "d",
+            "v"
+          ],
+          "variacao": 2,
+          "vitorias": 8
+        },
+        {
           "aproveitamento": 71,
           "derrotas": 3,
           "empates": 1,
@@ -582,7 +610,7 @@
           "gols_pro": 32,
           "jogos": 13,
           "nome_popular": "Bayer Leverkusen",
-          "ordem": 2,
+          "ordem": 3,
           "pontos": 28,
           "saldo_gols": 13,
           "sigla": "BYL",
@@ -593,7 +621,7 @@
             "v",
             "v"
           ],
-          "variacao": 1,
+          "variacao": -1,
           "vitorias": 9
         },
         {
@@ -610,7 +638,7 @@
           "gols_pro": 28,
           "jogos": 13,
           "nome_popular": "Freiburg",
-          "ordem": 3,
+          "ordem": 4,
           "pontos": 27,
           "saldo_gols": 14,
           "sigla": "FRB",
@@ -621,36 +649,8 @@
             "e",
             "v"
           ],
-          "variacao": 1,
+          "variacao": -1,
           "vitorias": 8
-        },
-        {
-          "aproveitamento": 66,
-          "derrotas": 1,
-          "empates": 5,
-          "equipe_id": 2607,
-          "escudo": "https://s.sde.globo.com/media/organizations/2018/03/11/bayern-de-munique.svg",
-          "faixa_classificacao": {
-            "cor": "#0000ff"
-          },
-          "faixa_classificacao_cor": "#0000ff",
-          "gols_contra": 13,
-          "gols_pro": 32,
-          "jogos": 13,
-          "nome_popular": "Bayern de Munique",
-          "ordem": 4,
-          "pontos": 26,
-          "saldo_gols": 19,
-          "sigla": "BAY",
-          "ultimos_jogos": [
-            "v",
-            "e",
-            "e",
-            "v",
-            "d"
-          ],
-          "variacao": -2,
-          "vitorias": 7
         },
         {
           "aproveitamento": 56,
@@ -705,12 +705,12 @@
             "v",
             "e"
           ],
-          "variacao": 1,
+          "variacao": 0,
           "vitorias": 5
         },
         {
-          "aproveitamento": 48,
-          "derrotas": 4,
+          "aproveitamento": 45,
+          "derrotas": 5,
           "empates": 4,
           "equipe_id": 2685,
           "escudo": "https://s.sde.globo.com/media/organizations/2023/08/18/werdersvg.svg",
@@ -718,22 +718,22 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 23,
+          "gols_contra": 25,
           "gols_pro": 25,
-          "jogos": 13,
+          "jogos": 14,
           "nome_popular": "Werder Bremen",
           "ordem": 7,
           "pontos": 19,
-          "saldo_gols": 2,
+          "saldo_gols": 0,
           "sigla": "WDB",
           "ultimos_jogos": [
-            "d",
             "v",
             "e",
             "d",
+            "d",
             "d"
           ],
-          "variacao": -1,
+          "variacao": 0,
           "vitorias": 5
         },
         {
@@ -761,7 +761,7 @@
             "v",
             "v"
           ],
-          "variacao": 2,
+          "variacao": 0,
           "vitorias": 6
         },
         {
@@ -789,7 +789,7 @@
             "v",
             "d"
           ],
-          "variacao": -1,
+          "variacao": 0,
           "vitorias": 5
         },
         {
@@ -817,7 +817,7 @@
             "d",
             "v"
           ],
-          "variacao": 2,
+          "variacao": 0,
           "vitorias": 5
         },
         {
@@ -845,7 +845,7 @@
             "d",
             "v"
           ],
-          "variacao": 2,
+          "variacao": 0,
           "vitorias": 4
         },
         {
@@ -873,7 +873,7 @@
             "v",
             "d"
           ],
-          "variacao": -3,
+          "variacao": 0,
           "vitorias": 5
         },
         {
@@ -901,7 +901,7 @@
             "e",
             "v"
           ],
-          "variacao": 2,
+          "variacao": 0,
           "vitorias": 5
         },
         {
@@ -929,7 +929,7 @@
             "v",
             "d"
           ],
-          "variacao": -3,
+          "variacao": 0,
           "vitorias": 5
         },
         {
@@ -957,7 +957,7 @@
             "d",
             "d"
           ],
-          "variacao": -2,
+          "variacao": 0,
           "vitorias": 3
         },
         {
