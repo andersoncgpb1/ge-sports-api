@@ -1,34 +1,1046 @@
 [
   {
-    "key": "paraibano",
-    "name": "Campeonato Paraibano",
-    "season": "2027",
-    "url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/",
+    "key": "brasileirao-serie-a",
+    "name": "Brasileirão",
+    "season": "2026",
+    "group": "Principais competições 2026",
     "sport": "football",
+    "url": "https://ge.globo.com/futebol/brasileirao-serie-a/",
+    "enabled": true
+  },
+  {
+    "key": "libertadores",
+    "name": "Libertadores",
+    "season": "2026",
+    "group": "Principais competições 2026",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/libertadores/",
     "enabled": true
   },
   {
     "key": "copa-do-brasil",
     "name": "Copa do Brasil",
-    "season": "2027",
-    "url": "https://ge.globo.com/futebol/copa-do-brasil/",
+    "season": "2026",
+    "group": "Principais competições 2026",
     "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-do-brasil/",
     "enabled": true
   },
   {
-    "key": "brasileirao-serie-a",
-    "name": "Campeonato Brasileiro Série A",
+    "key": "copa-sul-americana",
+    "name": "Copa Sul-Americana",
     "season": "2026",
-    "url": "https://ge.globo.com/futebol/brasileirao-serie-a/",
+    "group": "Principais competições 2026",
     "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-sul-americana/",
+    "enabled": true
+  },
+  {
+    "key": "copa-do-brasil-feminina",
+    "name": "Copa do Brasil Feminina",
+    "season": "2026",
+    "group": "Principais competições 2026",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-feminino/copa-do-brasil-feminina/",
     "enabled": true
   },
   {
     "key": "brasileirao-serie-b",
-    "name": "Campeonato Brasileiro Série B",
+    "name": "Brasileirão Série B",
     "season": "2026",
-    "url": "https://ge.globo.com/futebol/brasileirao-serie-b/",
+    "group": "Principais competições 2026",
     "sport": "football",
+    "url": "https://ge.globo.com/futebol/brasileirao-serie-b/",
+    "enabled": true
+  },
+  {
+    "key": "copa-do-brasil-sub-20",
+    "name": "Copa do Brasil Sub-20",
+    "season": "2026",
+    "group": "Principais competições 2026",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-do-brasil-sub-20/",
+    "enabled": true
+  },
+  {
+    "key": "liga-das-nacoes",
+    "name": "Liga das Nações",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/liga-das-nacoes/",
+    "enabled": true
+  },
+  {
+    "key": "champions-league",
+    "name": "Champions League",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/liga-dos-campeoes/",
+    "enabled": true
+  },
+  {
+    "key": "premier-league",
+    "name": "Premier League",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/",
+    "enabled": true
+  },
+  {
+    "key": "copa-da-liga-inglesa",
+    "name": "Copa da Liga Inglesa",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-liga-inglesa/",
+    "enabled": true
+  },
+  {
+    "key": "la-liga",
+    "name": "La Liga",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/",
+    "enabled": true
+  },
+  {
+    "key": "bundesliga",
+    "name": "Bundesliga",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/",
+    "enabled": true
+  },
+  {
+    "key": "campeonato-italiano",
+    "name": "Campeonato Italiano",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/",
+    "enabled": true
+  },
+  {
+    "key": "campeonato-frances",
+    "name": "Campeonato Francês",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/",
+    "enabled": true
+  },
+  {
+    "key": "liga-europa",
+    "name": "Liga Europa",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/",
+    "enabled": true
+  },
+  {
+    "key": "liga-conferencia",
+    "name": "Liga Conferência",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/",
+    "enabled": true
+  },
+  {
+    "key": "campeonato-saudita",
+    "name": "Campeonato Saudita",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/",
+    "enabled": true
+  },
+  {
+    "key": "mundial-sub-17",
+    "name": "Mundial Sub-17",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/mundial-sub-17/",
+    "enabled": true
+  },
+  {
+    "key": "copa-intercontinental",
+    "name": "Copa Intercontinental",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/copa-intercontinental/",
+    "enabled": true
+  },
+  {
+    "key": "copa-do-mundo-feminina-2027",
+    "name": "Copa do Mundo Feminina 2027",
+    "season": "2027",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-do-mundo-feminina/",
+    "enabled": true
+  },
+  {
+    "key": "nfl-2026-27",
+    "name": "NFL 2026/27",
+    "season": "2026",
+    "group": "Outros esportes",
+    "sport": "american-football",
+    "url": "https://ge.globo.com/futebol-americano/nfl/classificacao/",
+    "enabled": true
+  },
+  {
+    "key": "superliga-feminina-de-volei",
+    "name": "Superliga Feminina de Vôlei",
+    "season": "2026",
+    "group": "Outros esportes",
+    "sport": "volleyball",
+    "url": "https://ge.globo.com/volei/superliga-feminina/",
+    "enabled": true
+  },
+  {
+    "key": "superliga-masculina-de-volei",
+    "name": "Superliga Masculina de Vôlei",
+    "season": "2026",
+    "group": "Outros esportes",
+    "sport": "volleyball",
+    "url": "https://ge.globo.com/volei/superliga-masculina/",
+    "enabled": true
+  },
+  {
+    "key": "nbb-2026-27",
+    "name": "NBB 2026/27",
+    "season": "2026",
+    "group": "Outros esportes",
+    "sport": "basketball",
+    "url": "https://ge.globo.com/basquete/nbb/",
+    "enabled": true
+  },
+  {
+    "key": "nba-2026-27",
+    "name": "NBA 2026/27",
+    "season": "2026",
+    "group": "Outros esportes",
+    "sport": "basketball",
+    "url": "https://ge.globo.com/basquete/nba/classificacao/",
+    "enabled": true
+  },
+  {
+    "key": "paulistao-feminino",
+    "name": "Paulistão Feminino",
+    "season": "2026",
+    "group": "Campeonatos estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/sp/futebol/paulista-feminino/",
+    "enabled": true
+  },
+  {
+    "key": "mineiro-segunda-divisao",
+    "name": "Mineiro Segunda Divisão",
+    "season": "2026",
+    "group": "Campeonatos estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/mg/futebol/mineiro-segunda-divisao/",
+    "enabled": true
+  },
+  {
+    "key": "copa-parana",
+    "name": "Copa Paraná",
+    "season": "2026",
+    "group": "Campeonatos estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/pr/futebol/taca-fpf/",
+    "enabled": true
+  },
+  {
+    "key": "copa-santa-catarina",
+    "name": "Copa Santa Catarina",
+    "season": "2026",
+    "group": "Campeonatos estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/sc/futebol/copa-santa-catarina/",
+    "enabled": true
+  },
+  {
+    "key": "pernambucano",
+    "name": "Pernambucano",
+    "season": "2026",
+    "group": "Campeonatos estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/pe/futebol/campeonato-pernambucano/",
+    "enabled": true
+  },
+  {
+    "key": "copa-paraiba",
+    "name": "Copa Paraíba",
+    "season": "2026",
+    "group": "Campeonatos estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/pb/futebol/copa-paraiba/",
+    "enabled": true
+  },
+  {
+    "key": "copa-mato-grosso-do-sul",
+    "name": "Copa Mato Grosso do Sul",
+    "season": "2026",
+    "group": "Campeonatos estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/ms/futebol/copa-ms/",
+    "enabled": true
+  },
+  {
+    "key": "copa-do-mundo-2026",
+    "name": "Copa do Mundo 2026",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-do-mundo/",
+    "enabled": true
+  },
+  {
+    "key": "recopa-sul-americana",
+    "name": "Recopa Sul-Americana",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/recopa-sul-americana/",
+    "enabled": true
+  },
+  {
+    "key": "supercopa-rei-do-brasil",
+    "name": "Supercopa Rei do Brasil",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/supercopa-do-brasil/",
+    "enabled": true
+  },
+  {
+    "key": "brasileirao-serie-c",
+    "name": "Brasileirão Série C",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/brasileirao-serie-c/",
+    "enabled": true
+  },
+  {
+    "key": "brasileirao-serie-d",
+    "name": "Brasileirão Série D",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/brasileirao-serie-d/",
+    "enabled": true
+  },
+  {
+    "key": "libertadores-feminina",
+    "name": "Libertadores Feminina",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/libertadores-feminina/",
+    "enabled": true
+  },
+  {
+    "key": "brasileirao-feminino",
+    "name": "Brasileirão Feminino",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-feminino/brasileiro-feminino/",
+    "enabled": true
+  },
+  {
+    "key": "supercopa-do-brasil-feminina",
+    "name": "Supercopa do Brasil Feminina",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-feminino/supercopa-do-brasil-feminina/",
+    "enabled": true
+  },
+  {
+    "key": "brasileirao-feminino-serie-a2",
+    "name": "Brasileirão Feminino Série A2",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-feminino/brasileiro-feminino-serie-a2/",
+    "enabled": true
+  },
+  {
+    "key": "brasileirao-feminino-serie-a3",
+    "name": "Brasileirão Feminino Série A3",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-feminino/brasileiro-feminino-serie-a3/",
+    "enabled": true
+  },
+  {
+    "key": "libertadores-sub-20",
+    "name": "Libertadores Sub-20",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/libertadores-sub-20/",
+    "enabled": true
+  },
+  {
+    "key": "brasileirao-sub-20",
+    "name": "Brasileirão Sub-20",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/brasileirao-sub-20/",
+    "enabled": true
+  },
+  {
+    "key": "brasileirao-serie-b-sub-20",
+    "name": "Brasileirão Série B Sub-20",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/brasileirao-serie-b-sub-20/",
+    "enabled": true
+  },
+  {
+    "key": "copa-sp-de-futebol-junior",
+    "name": "Copa SP de Futebol Júnior",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-sp-de-futebol-junior/",
+    "enabled": true
+  },
+  {
+    "key": "brasileirao-sub-17",
+    "name": "Brasileirão Sub-17",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/brasileirao-sub-17/",
+    "enabled": true
+  },
+  {
+    "key": "copa-do-brasil-sub-17",
+    "name": "Copa do Brasil Sub-17",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-do-brasil-sub-17/",
+    "enabled": true
+  },
+  {
+    "key": "sul-americano-sub-17",
+    "name": "Sul-Americano Sub-17",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/sul-americano-sub-17/",
+    "enabled": true
+  },
+  {
+    "key": "copa-do-mundo-feminina-sub-20",
+    "name": "Copa do Mundo Feminina Sub-20",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/copa-do-mundo-feminina-sub-20/",
+    "enabled": true
+  },
+  {
+    "key": "sul-americano-feminino-sub-20",
+    "name": "Sul-Americano Feminino Sub-20",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-feminino/sul-americano-feminino-sub-20/",
+    "enabled": true
+  },
+  {
+    "key": "copa-do-mundo-feminina-sub-17",
+    "name": "Copa do Mundo Feminina Sub-17",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/copa-do-mundo-feminina-sub-17/",
+    "enabled": true
+  },
+  {
+    "key": "sul-americano-feminino-sub-17",
+    "name": "Sul-Americano Feminino Sub-17",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-feminino/sul-americano-feminino-sub-17/",
+    "enabled": true
+  },
+  {
+    "key": "copa-do-nordeste",
+    "name": "Copa do Nordeste",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-do-nordeste/",
+    "enabled": true
+  },
+  {
+    "key": "copa-do-nordeste-sub-20",
+    "name": "Copa do Nordeste Sub-20",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-do-nordeste-sub-20/",
+    "enabled": true
+  },
+  {
+    "key": "copa-verde",
+    "name": "Copa Verde",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-verde/",
+    "enabled": true
+  },
+  {
+    "key": "copa-sul-sudeste",
+    "name": "Copa Sul-Sudeste",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-sul-sudeste/",
+    "enabled": true
+  },
+  {
+    "key": "paulistao",
+    "name": "Paulistão",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/sp/futebol/campeonato-paulista/",
+    "enabled": true
+  },
+  {
+    "key": "carioca",
+    "name": "Carioca",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/rj/futebol/campeonato-carioca/",
+    "enabled": true
+  },
+  {
+    "key": "mineiro",
+    "name": "Mineiro",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/",
+    "enabled": true
+  },
+  {
+    "key": "gaucho",
+    "name": "Gaúcho",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "url": "https://ge.globo.com/rs/futebol/campeonato-gaucho/",
+    "enabled": true
+  },
+  {
+    "key": "copa-da-inglaterra",
+    "name": "copa da inglaterra",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/",
+    "enabled": true
+  },
+  {
+    "key": "copa-do-rei",
+    "name": "copa do rei",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/copa-do-rei-da-espanha/",
+    "enabled": true
+  },
+  {
+    "key": "eliminatorias-america-do-sul",
+    "name": "eliminatórias - américa do sul",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-america-do-sul/",
+    "enabled": true
+  },
+  {
+    "key": "eliminatorias-europa",
+    "name": "eliminatórias - europa",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-europa/",
+    "enabled": true
+  },
+  {
+    "key": "eliminatorias-africa",
+    "name": "eliminatórias - áfrica",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-africa/",
+    "enabled": true
+  },
+  {
+    "key": "eliminatorias-asia",
+    "name": "eliminatórias - ásia",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-asia/",
+    "enabled": true
+  },
+  {
+    "key": "eliminatorias-concacaf",
+    "name": "eliminatórias - concacaf",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-america-do-norte-e-central/",
+    "enabled": true
+  },
+  {
+    "key": "eliminatorias-oceania",
+    "name": "eliminatórias - oceania",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-oceania/",
+    "enabled": true
+  },
+  {
+    "key": "eliminatorias-repescagem-mundial",
+    "name": "eliminatórias - repescagem mundial",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-repescagem-mundial/",
+    "enabled": true
+  },
+  {
+    "key": "copa-do-mundo-de-clubes",
+    "name": "copa do mundo de clubes",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/mundial-de-clubes/",
+    "enabled": true
+  },
+  {
+    "key": "copa-africana-de-nacoes",
+    "name": "copa africana de nações",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/copa-africana-de-nacoes/",
+    "enabled": true
+  },
+  {
+    "key": "mundial-sub-20",
+    "name": "mundial sub-20",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/mundial-sub-20/",
+    "enabled": true
+  },
+  {
+    "key": "sul-americano-sub-20",
+    "name": "sul-americano sub-20",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/sul-americano-sub-20/",
+    "enabled": true
+  },
+  {
+    "key": "copa-america-feminina",
+    "name": "copa américa feminina",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-feminino/copa-america-feminina/",
+    "enabled": true
+  },
+  {
+    "key": "copa-ouro-feminina",
+    "name": "copa ouro feminina",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/copa-ouro-feminina/",
+    "enabled": true
+  },
+  {
+    "key": "copa-america",
+    "name": "copa américa",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/copa-america/",
+    "enabled": true
+  },
+  {
+    "key": "eurocopa",
+    "name": "eurocopa",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/eurocopa/",
+    "enabled": true
+  },
+  {
+    "key": "eliminatorias-euro",
+    "name": "eliminatórias euro",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/eliminatorias-da-eurocopa/",
+    "enabled": true
+  },
+  {
+    "key": "copa-da-asia",
+    "name": "copa da ásia",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-internacional/copa-da-asia/",
+    "enabled": true
+  },
+  {
+    "key": "copa-maria-bonita",
+    "name": "copa maria bonita",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/futebol/futebol-feminino/copa-maria-bonita/",
+    "enabled": true
+  },
+  {
+    "key": "acreano",
+    "name": "acreano",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/ac/futebol/campeonato-acreano/",
+    "enabled": true
+  },
+  {
+    "key": "alagoano",
+    "name": "alagoano",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/al/futebol/campeonato-alagoano/",
+    "enabled": true
+  },
+  {
+    "key": "copa-alagoas",
+    "name": "copa alagoas",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/al/futebol/copa-alagoas/",
+    "enabled": true
+  },
+  {
+    "key": "amapaense",
+    "name": "amapaense",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/ap/futebol/campeonato-amapaense/",
+    "enabled": true
+  },
+  {
+    "key": "amazonense",
+    "name": "amazonense",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/am/futebol/campeonato-amazonense/",
+    "enabled": true
+  },
+  {
+    "key": "baiano",
+    "name": "baiano",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/ba/futebol/campeonato-baiano/",
+    "enabled": true
+  },
+  {
+    "key": "brasiliense",
+    "name": "brasiliense",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/",
+    "enabled": true
+  },
+  {
+    "key": "capixaba",
+    "name": "capixaba",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/es/futebol/campeonato-capixaba/",
+    "enabled": true
+  },
+  {
+    "key": "carioca-a2",
+    "name": "carioca a2",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/rj/futebol/carioca-serie-a2/",
+    "enabled": true
+  },
+  {
+    "key": "copa-rio",
+    "name": "copa rio",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/rj/futebol/copa-rio/",
+    "enabled": true
+  },
+  {
+    "key": "catarinense",
+    "name": "catarinense",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/",
+    "enabled": true
+  },
+  {
+    "key": "catarinense-2a-divisao",
+    "name": "catarinense 2ª divisão",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/sc/futebol/catarinense-segunda-divisao/",
+    "enabled": true
+  },
+  {
+    "key": "cearense",
+    "name": "cearense",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/ce/futebol/campeonato-cearense/",
+    "enabled": true
+  },
+  {
+    "key": "goiano",
+    "name": "goiano",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/go/futebol/campeonato-goiano/",
+    "enabled": true
+  },
+  {
+    "key": "goiano-2a-divisao",
+    "name": "goiano 2ª divisão",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/",
+    "enabled": true
+  },
+  {
+    "key": "maranhense",
+    "name": "maranhense",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/ma/futebol/campeonato-maranhense/",
+    "enabled": true
+  },
+  {
+    "key": "mato-grossense",
+    "name": "mato-grossense",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/mt/futebol/campeonato-mato-grossense/",
+    "enabled": true
+  },
+  {
+    "key": "mineiro-modulo-2",
+    "name": "mineiro módulo 2",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/mg/futebol/mineiro-modulo-2/",
+    "enabled": true
+  },
+  {
+    "key": "paraense",
+    "name": "paraense",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/pa/futebol/campeonato-paraense/",
+    "enabled": true
+  },
+  {
+    "key": "paraibano",
+    "name": "paraibano",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/",
+    "enabled": true
+  },
+  {
+    "key": "paranaense",
+    "name": "paranaense",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/pr/futebol/campeonato-paranaense/",
+    "enabled": true
+  },
+  {
+    "key": "paranaense-2a-divisao",
+    "name": "paranaense 2ª divisão",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/pr/futebol/paranaense-serie-b/",
+    "enabled": true
+  },
+  {
+    "key": "paulista-a2",
+    "name": "paulista a2",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/sp/futebol/paulista-serie-a2/",
+    "enabled": true
+  },
+  {
+    "key": "paulista-a3",
+    "name": "paulista a3",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/sp/futebol/paulista-serie-a3/",
+    "enabled": true
+  },
+  {
+    "key": "paulista-a4",
+    "name": "paulista a4",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/sp/futebol/paulista-serie-a4/",
+    "enabled": true
+  },
+  {
+    "key": "paulista-2a-divisao",
+    "name": "paulista 2ª divisão",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/sp/futebol/paulista-segunda-divisao/",
+    "enabled": true
+  },
+  {
+    "key": "copa-paulista",
+    "name": "copa paulista",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/sp/futebol/copa-paulista/",
+    "enabled": true
+  },
+  {
+    "key": "piauiense",
+    "name": "piauiense",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/pi/futebol/campeonato-piauiense/",
+    "enabled": true
+  },
+  {
+    "key": "potiguar",
+    "name": "potiguar",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/rn/futebol/campeonato-potiguar/",
+    "enabled": true
+  },
+  {
+    "key": "rondoniense",
+    "name": "rondoniense",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/ro/futebol/campeonato-rondoniense/",
+    "enabled": true
+  },
+  {
+    "key": "roraimense",
+    "name": "roraimense",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/rr/futebol/campeonato-roraimense/",
+    "enabled": true
+  },
+  {
+    "key": "sergipano",
+    "name": "sergipano",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/se/futebol/campeonato-sergipano/",
+    "enabled": true
+  },
+  {
+    "key": "sul-mato-grossense",
+    "name": "sul-mato-grossense",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/ms/futebol/campeonato-sul-mato-grossense/",
+    "enabled": true
+  },
+  {
+    "key": "tocantinense",
+    "name": "tocantinense",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "url": "https://ge.globo.com/to/futebol/campeonato-tocantinense/",
     "enabled": true
   }
 ]

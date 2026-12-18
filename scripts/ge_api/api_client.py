@@ -1,19 +1,13 @@
 """
-Cliente tipado para dados esportivos do GE.
-
-Estrutura preparada para receber os endpoints capturados pelo
-kalil0321/reverse-api-engineer (HAR -> cliente Python tipado),
-já incluindo suporte pronto para:
-  1. Endpoints clássicos (`api.globoesporte.globo.com/tabela/...`)
-  2. Páginas modernas (`<script id="tabela-context">`)
-  3. Coleta completa de rodadas via Playwright (fallback automático enquanto
-     o endpoint moderno do BFF/GEQL é plugado via reverse-api-engineer).
+Cliente completo para TODAS as competições do GE (catálogo automático + GEQL moderno + API clássica).
+Compatível com kalil0321/reverse-api-engineer e com o tema WordPress blog-anderson-souza.
 """
 from __future__ import annotations
 
 import hashlib
 import json
 import re
+import unicodedata
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Optional
 
@@ -26,6 +20,7 @@ class GeCompetitionResult:
     name: str
     season: str
     url: str
+    group: str = "Competições GE"
     sport: str = "football"
     phase: str = ""
     teams: List[Dict[str, Any]] = field(default_factory=list)
@@ -35,7 +30,11 @@ class GeCompetitionResult:
 
 
 class GeSportsApiClient:
-    """Cliente HTTP + fallback Playwright compatível com saída do reverse-api-engineer."""
+    """Cliente HTTP rápido (GEQL Persisted Query + API clássica do GE + catálogo completo)."""
+
+    CATALOG_URL = "https://interativos.ge.globo.com/tabelas/"
+    GEQL_URL = "https://geql.globo.com/graphql"
+    GEQL_HASH = "9a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea"
 
     DEFAULT_HEADERS = {
         "Accept": "application/json, text/plain, */*",
@@ -54,13 +53,116 @@ class GeSportsApiClient:
         self.session = requests.Session()
         self.session.headers.update(self.DEFAULT_HEADERS)
 
-    # ------------------------------------------------------------------
-    # Helpers de normalização no padrão do tema WordPress blog-anderson-souza
-    # ------------------------------------------------------------------
     @staticmethod
     def _slugify(value: str) -> str:
-        s = re.sub(r"[^a-z0-9]+", "-", value.lower().strip())
+        s = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode("ascii")
+        s = re.sub(r"[^a-z0-9]+", "-", s.lower().strip())
         return s.strip("-") or "item"
+
+    @staticmethod
+    def _sport_from_url(url: str) -> str:
+        if "/volei/" in url:
+            return "volleyball"
+        if "/basquete/" in url:
+            return "basketball"
+        if "/futebol-americano/" in url:
+            return "american-football"
+        return "football"
+
+    def discover_catalog(self, seed: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        """Descobre todas as tabelas públicas em interativos.ge.globo.com/tabelas/ e mescla com o catálogo base."""
+        by_url: Dict[str, Dict[str, Any]] = {}
+        used_keys = set()
+        for item in seed:
+            u = str(item.get("url") or "").strip()
+            if not u.startswith("https://ge.globo.com/"):
+                continue
+            if not u.endswith("/"):
+                u += "/"
+            by_url[u] = dict(item, url=u)
+            used_keys.add(item["key"])
+
+        try:
+            resp = self.session.get(self.CATALOG_URL, timeout=20)
+            if resp.status_code == 200:
+                html = resp.text
+                links = re.findall(
+                    r'<a\b[^>]*href=["\'](https?://(?:ge|globoesporte)\.globo\.com/[^"\'#?]+)["\'][^>]*>(.*?)</a>',
+                    html,
+                    re.I | re.S,
+                )
+                added = 0
+                for raw_href, raw_label in links:
+                    href = re.sub(r"^https?://globoesporte\.globo\.com/", "https://ge.globo.com/", raw_href, flags=re.I)
+                    if not href.endswith("/"):
+                        href += "/"
+                    # Apenas URLs de competições/tabelas (evita notícias, vídeos, times, etc.)
+                    if not re.search(r"^https://ge\.globo\.com/(?:[a-z]{2}/)?(?:futebol|basquete|volei|futebol-americano)/", href):
+                        continue
+                    if any(bad in href for bad in ("/noticia/", "/video/", "/times/", "/jogo/", "/agenda", "/ao-vivo", "/especial/")):
+                        continue
+                    if href in by_url:
+                        continue
+                    label = re.sub(r"<[^>]+>", " ", raw_label)
+                    label = re.sub(r"\s+", " ", label).strip()
+                    if not label or len(label) < 3 or len(label) > 80:
+                        continue
+                    key = self._slugify(label)
+                    if key in used_keys:
+                        key = f"{key}-{hashlib.md5(href.encode()).hexdigest()[:6]}"
+                    used_keys.add(key)
+                    m_yr = re.search(r"\b(20\d{2})\b", label)
+                    by_url[href] = {
+                        "key": key,
+                        "name": label,
+                        "season": m_yr.group(1) if m_yr else "2026",
+                        "group": "Descobertas no GE",
+                        "sport": self._sport_from_url(href),
+                        "url": href,
+                        "enabled": True,
+                    }
+                    added += 1
+                print(f"[catalog] {len(by_url)} competições no total ({added} novas descobertas ao vivo no GE)")
+        except Exception as exc:
+            print(f"[catalog] Aviso ao ler {self.CATALOG_URL}: {exc} (usando catálogo base de {len(by_url)} competições)")
+
+        return list(by_url.values())
+
+    @staticmethod
+    def _extract_embedded_json(script_text: str, var_name: str) -> Any:
+        m = re.search(rf"\b(?:const|let|var)\s+{re.escape(var_name)}\s*=\s*([\[{{])", script_text)
+        if not m:
+            m = re.search(rf'"{re.escape(var_name)}"\s*:\s*([\[{{])', script_text)
+        if not m:
+            return None
+        start = m.start(1)
+        opener = script_text[start]
+        closer = "]" if opener == "[" else "}"
+        depth = 0
+        in_str = False
+        esc = False
+        for i in range(start, min(len(script_text), start + 1_500_000)):
+            ch = script_text[i]
+            if in_str:
+                if esc:
+                    esc = False
+                elif ch == "\\":
+                    esc = True
+                elif ch == '"':
+                    in_str = False
+                continue
+            if ch == '"':
+                in_str = True
+            elif ch == opener:
+                depth += 1
+            elif ch == closer:
+                depth -= 1
+                if depth == 0:
+                    try:
+                        return json.loads(script_text[start : i + 1])
+                    except Exception:
+                        return None
+        return None
 
     @staticmethod
     def _normalize_team(raw: Dict[str, Any]) -> Optional[Dict[str, Any]]:
@@ -113,7 +215,7 @@ class GeSportsApiClient:
         round_label: str = "",
         depth: int = 0,
     ) -> None:
-        if not isinstance(node, (dict, list)) or depth > 20:
+        if not isinstance(node, (dict, list)) or depth > 22:
             return
         if isinstance(node, list):
             for item in node:
@@ -171,10 +273,16 @@ class GeSportsApiClient:
                     ap = node.get("placar_penaltis_visitante")
                 else:
                     sc = node.get("score") or node.get("scoreboard") or {}
+                    if not isinstance(sc, dict):
+                        sc = {}
                     hs = node.get("firstContestantScore", node.get("homeScore", sc.get("firstContestant", sc.get("home"))))
                     as_ = node.get("secondContestantScore", node.get("awayScore", sc.get("secondContestant", sc.get("away"))))
                     hp = node.get("firstContestantPenalties", node.get("homePenalties"))
                     ap = node.get("secondContestantPenalties", node.get("awayPenalties"))
+                    if isinstance(hs, dict):
+                        hs = hs.get("total", hs.get("value"))
+                    if isinstance(as_, dict):
+                        as_ = as_.get("total", as_.get("value"))
 
                 venue = ""
                 for vk in ("location", "venue", "stadium", "sede"):
@@ -229,10 +337,57 @@ class GeSportsApiClient:
             if isinstance(v, (dict, list)):
                 self._collect_matches_recursive(v, found, teams, phase, round_label, depth + 1)
 
-    # ------------------------------------------------------------------
-    # Coleta híbrida: HTML/API direta + Playwright interceptando respostas JSON
-    # ------------------------------------------------------------------
-    def fetch_competition(self, comp: Dict[str, Any], use_browser_rounds: bool = True) -> GeCompetitionResult:
+    def _collect_modern_standings(self, st: Dict[str, Any], standings_out: List[Dict[str, Any]], season: str) -> None:
+        cols = [
+            {
+                "slug": str(c.get("slug") or ""),
+                "name": str(c.get("name") or ""),
+                "shortname": str(c.get("shortname") or c.get("name") or ""),
+                "order": int(c.get("order") or 0),
+            }
+            for c in (st.get("standingColumns") or [])
+            if isinstance(c, dict)
+        ]
+        cols.sort(key=lambda c: c["order"])
+
+        def walk(node: Any, cur_phase: str = "") -> None:
+            if isinstance(node, list):
+                for it in node:
+                    walk(it, cur_phase)
+                return
+            if not isinstance(node, dict):
+                return
+            if isinstance(node.get("phase"), dict) and node["phase"].get("name"):
+                cur_phase = str(node["phase"]["name"])
+            ratings = node.get("ratings") or node.get("standings")
+            if isinstance(ratings, list) and ratings and isinstance(ratings[0], dict) and ratings[0].get("contestant"):
+                rows = []
+                for r in ratings:
+                    cd = (r.get("contestant") or {}).get("contestantData") or {}
+                    tname = str(cd.get("popularName") or cd.get("name") or (r.get("contestant") or {}).get("label") or "").strip()
+                    if not tname:
+                        continue
+                    vals = {
+                        str(v.get("slug") or ""): v.get("value")
+                        for v in (r.get("standingColumns") or [])
+                        if isinstance(v, dict) and "value" in v
+                    }
+                    rows.append({"position": int(r.get("order") or 0), "team": tname, "values": vals})
+                if rows:
+                    standings_out.append({
+                        "phase": cur_phase,
+                        "season": season,
+                        "name": str(node.get("name") or ""),
+                        "columns": cols,
+                        "rows": rows,
+                    })
+            for k, v in node.items():
+                if k not in ("ratings", "standings", "matchesHistory") and isinstance(v, (dict, list)):
+                    walk(v, cur_phase)
+
+        walk(st.get("multisportStandings") or [])
+
+    def fetch_competition(self, comp: Dict[str, Any]) -> GeCompetitionResult:
         url = comp["url"]
         resp = self.session.get(url, timeout=self.timeout)
         resp.raise_for_status()
@@ -243,52 +398,106 @@ class GeSportsApiClient:
         standings: List[Dict[str, Any]] = []
         captured_endpoints: List[str] = []
         phase = ""
+        season = str(comp.get("season") or "2026")
 
-        # 1. Tenta extrair <script id="tabela-context"> (páginas modernas)
+        # 1. Página moderna (<script id="tabela-context">) + GEQL Persisted Query
         m_ctx = re.search(r'<script\b[^>]*\bid=["\']tabela-context["\'][^>]*>(.*?)</script\s*>', html, re.I | re.S)
         if m_ctx:
             try:
                 ctx = json.loads(m_ctx.group(1))
-                ed = ctx.get("getStandingData", {}).get("body", {}).get("standings", {}).get("championshipEdition", {})
-                phase = str(ed.get("currentPhase", {}).get("name") or "")
+                st = ctx.get("getStandingData", {}).get("body", {}).get("standings", {})
+                ed = st.get("championshipEdition", {})
+                ed_slug = str(ed.get("slug") or "")
+                m_yr = re.search(r"\b(20\d{2})\b", ed_slug)
+                if m_yr:
+                    season = m_yr.group(1)
+                phase = str((ed.get("currentPhase") or {}).get("name") or "")
+                self._collect_modern_standings(st, standings, season)
                 self._collect_matches_recursive(ctx, found, teams, phase=phase)
-            except Exception:
-                pass
+                self._collect_rounds_via_geql(ctx, st, ed, found, teams, captured_endpoints, phase)
+            except Exception as exc:
+                print(f"[ge-modern] Erro em {comp['key']}: {exc}")
 
-        # 2. Tenta API clássica (/tabela/{id}/fase/{slug}/rodada/{n}/jogos/)
-        clean_html = html.replace("\\/", "/")
-        m_api = re.search(r"api\.globoesporte\.globo\.com/tabela/([a-zA-Z0-9-]+)/fase/([a-zA-Z0-9-]+)", clean_html)
-        if m_api:
-            tabela_id, fase_slug = m_api.group(1), m_api.group(2)
-            misses = 0
-            for r in range(1, 39):
-                r_url = f"https://api.globoesporte.globo.com/tabela/{tabela_id}/fase/{fase_slug}/rodada/{r}/jogos/"
-                r_res = self.session.get(r_url, timeout=10)
-                if r_res.status_code == 200:
+        # 2. Página clássica (<script> com listaJogos / classificacao / fase) + API REST clássica
+        if not m_ctx or len(found) == 0:
+            scripts_blob = "\n".join(re.findall(r"<script\b[^>]*>(.*?)</script\s*>", html, re.I | re.S))
+            fase_obj = self._extract_embedded_json(scripts_blob, "fase")
+            cls_obj = self._extract_embedded_json(scripts_blob, "classificacao")
+            lista_obj = self._extract_embedded_json(scripts_blob, "listaJogos")
+            if isinstance(fase_obj, dict) and fase_obj.get("nome") and not phase:
+                phase = str(fase_obj["nome"])
+            elif isinstance(cls_obj, dict) and isinstance(cls_obj.get("fase"), dict) and cls_obj["fase"].get("nome") and not phase:
+                phase = str(cls_obj["fase"]["nome"])
+            for cand_slug in (
+                (fase_obj or {}).get("slug") if isinstance(fase_obj, dict) else "",
+                ((cls_obj or {}).get("fase") or {}).get("slug") if isinstance(cls_obj, dict) else "",
+            ):
+                m_yr = re.search(r"\b(20\d{2})\b", str(cand_slug or ""))
+                if m_yr:
+                    season = m_yr.group(1)
+                    break
+            if lista_obj:
+                self._collect_matches_recursive(lista_obj, found, teams, phase=phase)
+            if cls_obj:
+                self._collect_matches_recursive(cls_obj, found, teams, phase=phase)
+                if isinstance(cls_obj, dict) and isinstance(cls_obj.get("classificacao"), list):
+                    standings.append({"phase": phase, "season": season, "name": "", "rows": cls_obj["classificacao"]})
+
+            clean_html = html.replace("\\/", "/")
+            tabela_id = ""
+            fase_slug = ""
+            m_api = re.search(r"api\.globoesporte\.globo\.com/tabela/([a-zA-Z0-9-]+)/fase/([a-zA-Z0-9-]+)", clean_html)
+            if m_api:
+                tabela_id, fase_slug = m_api.group(1), m_api.group(2)
+            else:
+                m_uuid = re.search(
+                    r'"(?:tabela_id|tabelaId|id_tabela|edicao_id)"\s*:\s*"([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})"',
+                    clean_html,
+                    re.I,
+                )
+                if m_uuid:
+                    tabela_id = m_uuid.group(1)
+                if isinstance(fase_obj, dict) and fase_obj.get("slug"):
+                    fase_slug = str(fase_obj["slug"])
+                elif isinstance(cls_obj, dict) and isinstance(cls_obj.get("fase"), dict) and cls_obj["fase"].get("slug"):
+                    fase_slug = str(cls_obj["fase"]["slug"])
+
+            if tabela_id and fase_slug:
+                bulk_url = f"https://api.globoesporte.globo.com/tabela/{tabela_id}/fase/{fase_slug}/jogos/"
+                try:
+                    b_res = self.session.get(bulk_url, timeout=8)
+                    if b_res.status_code == 200:
+                        b_data = b_res.json()
+                        if b_data:
+                            captured_endpoints.append(bulk_url)
+                            self._collect_matches_recursive(b_data, found, teams, phase=phase)
+                except Exception:
+                    pass
+                misses = 0
+                for r in range(1, 39):
+                    r_url = f"https://api.globoesporte.globo.com/tabela/{tabela_id}/fase/{fase_slug}/rodada/{r}/jogos/"
                     try:
-                        data = r_res.json()
-                        if data:
-                            misses = 0
-                            captured_endpoints.append(r_url)
-                            self._collect_matches_recursive(data, found, teams, phase=phase, round_label=f"{r}ª rodada")
-                            continue
+                        r_res = self.session.get(r_url, timeout=8)
+                        if r_res.status_code == 200:
+                            data = r_res.json()
+                            if data:
+                                misses = 0
+                                captured_endpoints.append(r_url)
+                                self._collect_matches_recursive(data, found, teams, phase=phase, round_label=f"{r}ª rodada")
+                                continue
                     except Exception:
                         pass
-                misses += 1
-                if misses >= 2 and r >= 2:
-                    break
-
-        # 3. Se ainda faltam rodadas (ex.: página moderna do GE que carrega rodadas 2..9 via JS),
-        #    usa Playwright para clicar na seta "Próxima rodada" e interceptar o JSON real da rede!
-        if use_browser_rounds and len(found) < 20:
-            self._collect_rounds_via_playwright(url, found, teams, captured_endpoints, phase)
+                    misses += 1
+                    if misses >= 2 and r >= 2:
+                        break
 
         return GeCompetitionResult(
             key=comp["key"],
             name=comp["name"],
-            season=str(comp["season"]),
+            season=season,
             url=url,
-            sport=comp.get("sport", "football"),
+            group=str(comp.get("group") or "Competições GE"),
+            sport=str(comp.get("sport") or self._sport_from_url(url)),
             phase=phase,
             teams=list(teams.values()),
             matches=list(found.values()),
@@ -296,66 +505,90 @@ class GeSportsApiClient:
             captured_endpoints=sorted(set(captured_endpoints)),
         )
 
-    def _collect_rounds_via_playwright(
+    def _collect_rounds_via_geql(
         self,
-        url: str,
+        ctx: Dict[str, Any],
+        st: Dict[str, Any],
+        ed: Dict[str, Any],
         found: Dict[str, Dict[str, Any]],
         teams: Dict[str, Dict[str, Any]],
         captured_endpoints: List[str],
         phase: str,
     ) -> None:
-        try:
-            from playwright.sync_api import sync_playwright
-        except ImportError:
+        ml_m0 = (ctx.get("getMatchListData", {}).get("body", {}).get("matches") or [{}])[0]
+        ed_slug = str(ed.get("slug") or "").strip()
+        champ_slug = str((ed.get("championship") or {}).get("slug") or "").strip()
+        sport_slug = str((st.get("sport") or {}).get("slug") or "futebol").strip()
+        mod_slug = str((st.get("modality") or {}).get("slug") or ("futebol_de_campo" if sport_slug == "futebol" else sport_slug)).strip()
+        cat_slug = str((st.get("category") or {}).get("slug") or "profissional").strip()
+
+        phase_slugs: List[str] = []
+        for cand in [ml_m0.get("phaseSlug"), (ed.get("currentPhase") or {}).get("slug")] + [
+            p.get("slug") for p in (ed.get("phases") or []) if isinstance(p, dict)
+        ]:
+            if cand and str(cand) not in phase_slugs:
+                phase_slugs.append(str(cand))
+
+        if not phase_slugs or not ed_slug or not champ_slug:
             return
 
-        with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True)
-            context = browser.new_context(locale="pt-BR")
-            page = context.new_page()
-
-            def on_response(response) -> None:
-                r_url = response.url
-                if response.status != 200:
-                    return
-                ctype = response.headers.get("content-type", "")
-                if "json" not in ctype:
-                    return
-                if not any(tok in r_url.lower() for tok in ("globo.com", "geql", "tabela", "match", "rodada", "jogos")):
-                    return
+        extensions = json.dumps(
+            {
+                "clientLibrary": {"name": "@apollo/client", "version": "4.3.6"},
+                "persistedQuery": {"version": 1, "sha256Hash": self.GEQL_HASH},
+            },
+            separators=(",", ":"),
+        )
+        for p_slug in phase_slugs:
+            misses = 0
+            for r in range(1, 39):
+                if r == 1 and len(found) >= 4:
+                    continue
+                variables = json.dumps(
+                    {
+                        "multisportMatchesByPhaseFilter": {
+                            "phaseSlug": p_slug,
+                            "championshipSlug": champ_slug,
+                            "championshipEditionSlug": ed_slug,
+                            "sportSlug": sport_slug,
+                            "modalitySlug": mod_slug,
+                            "categorySlug": cat_slug,
+                            "round": r,
+                        }
+                    },
+                    separators=(",", ":"),
+                )
                 try:
-                    payload = response.json()
+                    r_res = self.session.get(
+                        self.GEQL_URL,
+                        params={
+                            "operationName": "GetMultisportMatchesByPhase",
+                            "variables": variables,
+                            "extensions": extensions,
+                        },
+                        timeout=8,
+                    )
                 except Exception:
-                    return
+                    misses += 1
+                    if misses >= 2:
+                        break
+                    continue
+                if r_res.status_code != 200:
+                    misses += 1
+                    if misses >= 2:
+                        break
+                    continue
+                try:
+                    data = r_res.json().get("data")
+                except Exception:
+                    data = None
                 before = len(found)
-                self._collect_matches_recursive(payload, found, teams, phase=phase)
+                if data:
+                    self._collect_matches_recursive(data, found, teams, phase=phase, round_label=f"{r}ª rodada")
                 if len(found) > before:
-                    captured_endpoints.append(r_url)
-
-            page.on("response", on_response)
-            page.goto(url, wait_until="networkidle", timeout=45000)
-
-            # Avança até 15 rodadas clicando no botão de próxima rodada da tabela do GE
-            next_selectors = [
-                'button[aria-label*="próxima" i]',
-                'button[aria-label*="proxima" i]',
-                'button[aria-label*="avançar" i]',
-                '.lista-jogos__navegacao--seta-direita',
-                '[data-testid*="next" i]',
-            ]
-            for _ in range(15):
-                clicked = False
-                for sel in next_selectors:
-                    loc = page.locator(sel).first
-                    if loc.count() > 0 and loc.is_visible() and loc.is_enabled():
-                        try:
-                            loc.click(timeout=3000)
-                            page.wait_for_timeout(1200)
-                            clicked = True
-                            break
-                        except Exception:
-                            pass
-                if not clicked:
-                    break
-
-            browser.close()
+                    misses = 0
+                    captured_endpoints.append(r_res.url)
+                else:
+                    misses += 1
+                    if misses >= 2:
+                        break

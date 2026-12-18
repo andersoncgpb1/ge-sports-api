@@ -3,34 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GE Sports API — Blog Anderson Souza</title>
+  <title>GE Sports API — Todas as Competições</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; color: #111827; background: #fff; }
-    h1 { font-size: 1.5rem; margin-bottom: 0.25rem; }
-    .meta { color: #6b7280; font-size: 0.9rem; margin-bottom: 1.5rem; }
-    table { width: 100%; border-collapse: collapse; }
-    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; }
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 980px; margin: 32px auto; padding: 0 20px; color: #111827; background: #fff; }
+    h1 { font-size: 1.6rem; margin: 0 0 0.25rem; }
+    .meta { color: #6b7280; font-size: 0.92rem; margin-bottom: 1rem; }
+    input[type="search"] { width: 100%; max-width: 420px; padding: 9px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 0.95rem; margin-bottom: 1rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #e5e7eb; }
+    th { background: #f9fafb; font-weight: 600; }
     a { color: #0f766e; text-decoration: none; font-weight: 600; }
     a:hover { text-decoration: underline; }
+    .badge { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 0.78rem; background: #f3f4f6; color: #374151; }
   </style>
 </head>
 <body>
   <h1>GE Sports API</h1>
-  <p class="meta" id="updated">Carregando endpoints...</p>
+  <p class="meta" id="updated">Carregando catálogo completo...</p>
+  <input type="search" id="q" placeholder="Filtrar campeonato ou grupo (ex.: Paraibano, Copa do Brasil, Libertadores)...">
   <table>
-    <thead><tr><th>Campeonato</th><th>Jogos</th><th>Times</th><th>Endpoint JSON</th></tr></thead>
+    <thead><tr><th>Campeonato</th><th>Grupo</th><th>Jogos</th><th>Times</th><th>Tabelas</th><th>Endpoint JSON</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
   <script>
+    let allRows = [];
+    function render(filter) {
+      const f = (filter || '').toLowerCase().trim();
+      const list = f ? allRows.filter(c => (c.name + ' ' + (c.group || '') + ' ' + c.key).toLowerCase().includes(f)) : allRows;
+      document.getElementById('rows').innerHTML = list.map(c =>
+        `<tr><td>${c.name}</td><td><span class="badge">${c.group || 'GE'}</span></td><td>${c.matches}</td><td>${c.teams}</td><td>${c.standings || 0}</td><td><a href="./api/${c.key}.json">api/${c.key}.json</a></td></tr>`
+      ).join('') || '<tr><td colspan="6">Nenhum campeonato encontrado.</td></tr>';
+    }
+    document.getElementById('q').addEventListener('input', e => render(e.target.value));
     fetch('./api/index.json')
       .then(r => r.json())
       .then(data => {
-        document.getElementById('updated').textContent = 'Última atualização (UTC): ' + (data.generated_at || '—');
-        document.getElementById('rows').innerHTML = (data.competitions || []).map(c =>
-          `<tr><td>${c.name}</td><td>${c.matches}</td><td>${c.teams}</td><td><a href="./api/${c.key}.json">api/${c.key}.json</a></td></tr>`
-        ).join('') || '<tr><td colspan="4">Nenhum campeonato publicado ainda.</td></tr>';
+        allRows = data.competitions || [];
+        document.getElementById('updated').textContent =
+          `${data.total_competitions || allRows.length} competições · ${data.total_matches || 0} jogos · Atualizado (UTC): ${data.generated_at || '—'}`;
+        render('');
       })
-      .catch(() => { document.getElementById('updated').textContent = 'Execute o workflow Sync GE no GitHub Actions para gerar os JSONs.'; });
+      .catch(() => { document.getElementById('updated').textContent = 'Execute o workflow Sync GE Sports API no GitHub Actions para gerar os JSONs.'; });
   </script>
 </body>
 </html>
