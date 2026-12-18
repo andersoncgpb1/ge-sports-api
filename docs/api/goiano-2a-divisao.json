@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:57:21.712314+00:00",
+  "generated_at": "2026-12-18T12:29:41.855832+00:00",
   "competition": {
     "name": "goiano 2ª divisão 2026",
     "slug": "goiano-2a-divisao-2026",
@@ -3663,29 +3663,29 @@
           "position": 1,
           "team": "Rio Verde-GO",
           "values": {
+            "aproveitamento": 66.67,
+            "derrotas": 2,
             "empates": 6,
+            "saldo-de-gols": 17,
+            "gols-contra": 13,
             "gols-pro": 30,
             "jogos": 18,
             "pontos": 36,
-            "vitorias": 10,
-            "derrotas": 2,
-            "gols-contra": 13,
-            "saldo-de-gols": 17,
-            "aproveitamento": 66.67
+            "vitorias": 10
           }
         },
         {
           "position": 2,
           "team": "Goianésia",
           "values": {
-            "aproveitamento": 61.11,
             "derrotas": 3,
-            "gols-contra": 19,
-            "gols-pro": 25,
             "empates": 6,
-            "jogos": 18,
             "pontos": 33,
             "saldo-de-gols": 6,
+            "aproveitamento": 61.11,
+            "gols-contra": 19,
+            "gols-pro": 25,
+            "jogos": 18,
             "vitorias": 9
           }
         },
@@ -3693,30 +3693,30 @@
           "position": 3,
           "team": "Bom Jesus-GO",
           "values": {
-            "aproveitamento": 57.41,
             "derrotas": 3,
-            "gols-pro": 24,
-            "empates": 7,
             "gols-contra": 16,
+            "aproveitamento": 57.41,
+            "gols-pro": 24,
             "jogos": 18,
             "pontos": 31,
             "saldo-de-gols": 8,
-            "vitorias": 8
+            "vitorias": 8,
+            "empates": 7
           }
         },
         {
           "position": 4,
           "team": "Mineiros",
           "values": {
-            "saldo-de-gols": 4,
-            "empates": 4,
-            "gols-contra": 16,
-            "pontos": 28,
             "jogos": 18,
+            "pontos": 28,
+            "saldo-de-gols": 4,
             "vitorias": 8,
             "aproveitamento": 51.85,
             "derrotas": 6,
-            "gols-pro": 20
+            "gols-pro": 20,
+            "empates": 4,
+            "gols-contra": 16
           }
         },
         {
@@ -3724,74 +3724,74 @@
           "team": "Morrinhos",
           "values": {
             "empates": 5,
-            "gols-contra": 26,
+            "gols-pro": 26,
+            "pontos": 23,
+            "saldo-de-gols": 0,
             "vitorias": 6,
             "aproveitamento": 42.59,
             "derrotas": 7,
-            "gols-pro": 26,
-            "jogos": 18,
-            "pontos": 23,
-            "saldo-de-gols": 0
+            "gols-contra": 26,
+            "jogos": 18
           }
         },
         {
           "position": 6,
           "team": "Goiânia",
           "values": {
-            "derrotas": 5,
-            "empates": 8,
-            "gols-contra": 19,
-            "saldo-de-gols": -4,
-            "aproveitamento": 42.59,
             "gols-pro": 15,
-            "jogos": 18,
             "pontos": 23,
-            "vitorias": 5
+            "saldo-de-gols": -4,
+            "vitorias": 5,
+            "aproveitamento": 42.59,
+            "derrotas": 5,
+            "gols-contra": 19,
+            "empates": 8,
+            "jogos": 18
           }
         },
         {
           "position": 7,
           "team": "Tupy-GO",
           "values": {
-            "jogos": 18,
-            "pontos": 22,
+            "empates": 7,
+            "gols-pro": 18,
+            "saldo-de-gols": -1,
             "vitorias": 5,
+            "aproveitamento": 40.74,
             "derrotas": 6,
             "gols-contra": 19,
-            "gols-pro": 18,
-            "aproveitamento": 40.74,
-            "empates": 7,
-            "saldo-de-gols": -1
+            "jogos": 18,
+            "pontos": 22
           }
         },
         {
           "position": 8,
           "team": "São Luís-GO",
           "values": {
-            "derrotas": 8,
-            "empates": 7,
-            "jogos": 18,
-            "saldo-de-gols": -10,
-            "vitorias": 3,
-            "aproveitamento": 29.63,
             "gols-contra": 30,
             "gols-pro": 20,
-            "pontos": 16
+            "jogos": 18,
+            "pontos": 16,
+            "saldo-de-gols": -10,
+            "aproveitamento": 29.63,
+            "derrotas": 8,
+            "empates": 7,
+            "vitorias": 3
           }
         },
         {
           "position": 9,
           "team": "Grêmio Anápolis",
           "values": {
-            "aproveitamento": 27.78,
             "derrotas": 9,
-            "gols-contra": 29,
             "gols-pro": 22,
+            "saldo-de-gols": -7,
+            "aproveitamento": 27.78,
+            "empates": 6,
+            "gols-contra": 29,
             "jogos": 18,
             "pontos": 15,
-            "vitorias": 3,
-            "empates": 6,
-            "saldo-de-gols": -7
+            "vitorias": 3
           }
         },
         {
@@ -3799,14 +3799,14 @@
           "team": "Trindade",
           "values": {
             "aproveitamento": 22.22,
+            "derrotas": 10,
             "empates": 6,
             "gols-pro": 15,
-            "vitorias": 2,
-            "derrotas": 10,
-            "gols-contra": 28,
             "jogos": 18,
             "pontos": 12,
-            "saldo-de-gols": -13
+            "saldo-de-gols": -13,
+            "vitorias": 2,
+            "gols-contra": 28
           }
         }
       ]

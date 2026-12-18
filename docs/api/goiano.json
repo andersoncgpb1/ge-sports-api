@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:57:21.712314+00:00",
+  "generated_at": "2026-12-18T12:29:41.855832+00:00",
   "competition": {
     "name": "goiano 2027",
     "slug": "goiano-2027",
@@ -2159,30 +2159,30 @@
           "position": 1,
           "team": "Agro",
           "values": {
-            "derrotas": 0,
-            "gols-pro": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "Anapolina",
           "values": {
-            "aproveitamento": 0,
-            "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0,
-            "gols-contra": 0
+            "saldo-de-gols": 0
           }
         },
         {
@@ -2190,59 +2190,59 @@
           "team": "Anápolis",
           "values": {
             "empates": 0,
-            "pontos": 0,
-            "gols-pro": 0,
+            "gols-contra": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-contra": 0
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Aparecidense",
           "values": {
+            "aproveitamento": 0,
+            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "aproveitamento": 0
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Atlético-GO",
           "values": {
+            "vitorias": 0,
             "empates": 0,
+            "saldo-de-gols": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "CRAC",
           "values": {
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "saldo-de-gols": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "derrotas": 0,
             "gols-contra": 0,
-            "vitorias": 0
+            "gols-pro": 0
           }
         },
         {
@@ -2250,44 +2250,44 @@
           "team": "Goianésia",
           "values": {
             "aproveitamento": 0,
-            "gols-pro": 0,
-            "pontos": 0,
             "derrotas": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "empates": 0,
             "gols-contra": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Goiatuba",
           "values": {
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "derrotas": 0,
-            "gols-pro": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
             "aproveitamento": 0,
-            "empates": 0
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Goiás",
           "values": {
-            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0
+            "vitorias": 0
           }
         },
         {
@@ -2296,27 +2296,27 @@
           "values": {
             "gols-pro": 0,
             "jogos": 0,
-            "vitorias": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0
+            "gols-contra": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Rio Verde-GO",
           "values": {
-            "derrotas": 0,
+            "saldo-de-gols": 0,
             "empates": 0,
             "gols-contra": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "gols-pro": 0,
             "jogos": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "pontos": 0,
             "vitorias": 0
           }
         },
@@ -2324,15 +2324,15 @@
           "position": 1,
           "team": "Vila Nova",
           "values": {
-            "derrotas": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
+            "jogos": 0,
             "pontos": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0
+            "saldo-de-gols": 0
           }
         }
       ]
