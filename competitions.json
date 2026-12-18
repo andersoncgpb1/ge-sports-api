@@ -1,0 +1,34 @@
+[
+  {
+    "key": "paraibano",
+    "name": "Campeonato Paraibano",
+    "season": "2027",
+    "url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/",
+    "sport": "football",
+    "enabled": true
+  },
+  {
+    "key": "copa-do-brasil",
+    "name": "Copa do Brasil",
+    "season": "2027",
+    "url": "https://ge.globo.com/futebol/copa-do-brasil/",
+    "sport": "football",
+    "enabled": true
+  },
+  {
+    "key": "brasileirao-serie-a",
+    "name": "Campeonato Brasileiro Série A",
+    "season": "2026",
+    "url": "https://ge.globo.com/futebol/brasileirao-serie-a/",
+    "sport": "football",
+    "enabled": true
+  },
+  {
+    "key": "brasileirao-serie-b",
+    "name": "Campeonato Brasileiro Série B",
+    "season": "2026",
+    "url": "https://ge.globo.com/futebol/brasileirao-serie-b/",
+    "sport": "football",
+    "enabled": true
+  }
+]

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GE Sports API — Blog Anderson Souza</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; color: #111827; background: #fff; }
+    h1 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+    .meta { color: #6b7280; font-size: 0.9rem; margin-bottom: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; }
+    a { color: #0f766e; text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <h1>GE Sports API</h1>
+  <p class="meta" id="updated">Carregando endpoints...</p>
+  <table>
+    <thead><tr><th>Campeonato</th><th>Jogos</th><th>Times</th><th>Endpoint JSON</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <script>
+    fetch('./api/index.json')
+      .then(r => r.json())
+      .then(data => {
+        document.getElementById('updated').textContent = 'Última atualização (UTC): ' + (data.generated_at || '—');
+        document.getElementById('rows').innerHTML = (data.competitions || []).map(c =>
+          `<tr><td>${c.name}</td><td>${c.matches}</td><td>${c.teams}</td><td><a href="./api/${c.key}.json">api/${c.key}.json</a></td></tr>`
+        ).join('') || '<tr><td colspan="4">Nenhum campeonato publicado ainda.</td></tr>';
+      })
+      .catch(() => { document.getElementById('updated').textContent = 'Execute o workflow Sync GE no GitHub Actions para gerar os JSONs.'; });
+  </script>
+</body>
+</html>
