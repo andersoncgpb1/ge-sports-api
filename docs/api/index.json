@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-18T00:34:26.723810+00:00",
+  "competitions": [
+    {
+      "key": "paraibano",
+      "name": "Campeonato Paraibano 2027",
+      "season": "2027",
+      "matches": 5,
+      "teams": 10,
+      "endpoint": "./paraibano.json",
+      "updated_at": "2026-12-18T00:34:26.723810+00:00"
+    },
+    {
+      "key": "copa-do-brasil",
+      "name": "Copa do Brasil 2027",
+      "season": "2027",
+      "matches": 0,
+      "teams": 0,
+      "endpoint": "./copa-do-brasil.json",
+      "updated_at": "2026-12-18T00:34:26.723810+00:00"
+    },
+    {
+      "key": "brasileirao-serie-a",
+      "name": "Campeonato Brasileiro Série A 2026",
+      "season": "2026",
+      "matches": 0,
+      "teams": 0,
+      "endpoint": "./brasileirao-serie-a.json",
+      "updated_at": "2026-12-18T00:34:26.723810+00:00"
+    },
+    {
+      "key": "brasileirao-serie-b",
+      "name": "Campeonato Brasileiro Série B 2026",
+      "season": "2026",
+      "matches": 0,
+      "teams": 0,
+      "endpoint": "./brasileirao-serie-b.json",
+      "updated_at": "2026-12-18T00:34:26.723810+00:00"
+    }
+  ]
+}
