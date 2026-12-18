@@ -1,0 +1,2173 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "catarinense 2027",
+    "slug": "catarinense-2027",
+    "season": "2027",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "source_id": "ge-api-catarinense-2027",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+  },
+  "phase": "Primeira fase",
+  "counts": {
+    "teams": 10,
+    "matches": 45,
+    "standings": 1
+  },
+  "captured_endpoints": [
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-catarinense-2027%22%2C%22championshipSlug%22%3A%22campeonato-catarinense%22%2C%22championshipEditionSlug%22%3A%22campeonato-catarinense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A2%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-catarinense-2027%22%2C%22championshipSlug%22%3A%22campeonato-catarinense%22%2C%22championshipEditionSlug%22%3A%22campeonato-catarinense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A3%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-catarinense-2027%22%2C%22championshipSlug%22%3A%22campeonato-catarinense%22%2C%22championshipEditionSlug%22%3A%22campeonato-catarinense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A4%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-catarinense-2027%22%2C%22championshipSlug%22%3A%22campeonato-catarinense%22%2C%22championshipEditionSlug%22%3A%22campeonato-catarinense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A5%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-catarinense-2027%22%2C%22championshipSlug%22%3A%22campeonato-catarinense%22%2C%22championshipEditionSlug%22%3A%22campeonato-catarinense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A6%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-catarinense-2027%22%2C%22championshipSlug%22%3A%22campeonato-catarinense%22%2C%22championshipEditionSlug%22%3A%22campeonato-catarinense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A7%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-catarinense-2027%22%2C%22championshipSlug%22%3A%22campeonato-catarinense%22%2C%22championshipEditionSlug%22%3A%22campeonato-catarinense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A8%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-catarinense-2027%22%2C%22championshipSlug%22%3A%22campeonato-catarinense%22%2C%22championshipEditionSlug%22%3A%22campeonato-catarinense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A9%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
+  ],
+  "teams": [
+    {
+      "source_id": "ge-team-6535",
+      "slug": "santa-catarina-6535",
+      "name": "Santa Catarina",
+      "short_name": "SCC",
+      "abbreviation": "SCC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/15/santa-catarina.svg"
+    },
+    {
+      "source_id": "ge-team-1297",
+      "slug": "brusque-1297",
+      "name": "Brusque",
+      "short_name": "BRU",
+      "abbreviation": "BRU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2020/09/06/brusque.svg"
+    },
+    {
+      "source_id": "ge-team-3305",
+      "slug": "camboriu-3305",
+      "name": "Camboriú",
+      "short_name": "CAM",
+      "abbreviation": "CAM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Camboriú.svg"
+    },
+    {
+      "source_id": "ge-team-3032",
+      "slug": "hercilio-luz-3032",
+      "name": "Hercílio Luz",
+      "short_name": "HER",
+      "abbreviation": "HER",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Hercilio-Luz.svg"
+    },
+    {
+      "source_id": "ge-team-4354",
+      "slug": "barra-sc-4354",
+      "name": "Barra-SC",
+      "short_name": "BFC",
+      "abbreviation": "BFC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/19/svg.svg"
+    },
+    {
+      "source_id": "ge-team-314",
+      "slug": "avai-314",
+      "name": "Avaí",
+      "short_name": "AVA",
+      "abbreviation": "AVA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/12/avaí.svg"
+    },
+    {
+      "source_id": "ge-team-288",
+      "slug": "criciuma-288",
+      "name": "Criciúma",
+      "short_name": "CRI",
+      "abbreviation": "CRI",
+      "crest_url": "https://s.sde.globo.com/media/teams/2026/01/16/criciuma-2026-svg-79692.svg"
+    },
+    {
+      "source_id": "ge-team-2901",
+      "slug": "concordia-2901",
+      "name": "Concórdia",
+      "short_name": "CON",
+      "abbreviation": "CON",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Concórdia.svg"
+    },
+    {
+      "source_id": "ge-team-315",
+      "slug": "chapecoense-315",
+      "name": "Chapecoense",
+      "short_name": "CHA",
+      "abbreviation": "CHA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
+    },
+    {
+      "source_id": "ge-team-2660",
+      "slug": "marcilio-dias-2660",
+      "name": "Marcílio Dias",
+      "short_name": "MDI",
+      "abbreviation": "MDI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/10/marcilio.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-6535",
+        "slug": "santa-catarina-6535",
+        "name": "Santa Catarina",
+        "short_name": "SCC",
+        "abbreviation": "SCC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/15/santa-catarina.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1297",
+        "slug": "brusque-1297",
+        "name": "Brusque",
+        "short_name": "BRU",
+        "abbreviation": "BRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/09/06/brusque.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359105",
+        "date": "2027-01-09T16:00:00",
+        "status": "scheduled",
+        "venue": "Alfredo Krieck",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3305",
+        "slug": "camboriu-3305",
+        "name": "Camboriú",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Camboriú.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3032",
+        "slug": "hercilio-luz-3032",
+        "name": "Hercílio Luz",
+        "short_name": "HER",
+        "abbreviation": "HER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Hercilio-Luz.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359106",
+        "date": "2027-01-09T17:00:00",
+        "status": "scheduled",
+        "venue": "Orlando Scarpelli",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4354",
+        "slug": "barra-sc-4354",
+        "name": "Barra-SC",
+        "short_name": "BFC",
+        "abbreviation": "BFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/19/svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-314",
+        "slug": "avai-314",
+        "name": "Avaí",
+        "short_name": "AVA",
+        "abbreviation": "AVA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/12/avaí.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359107",
+        "date": "2027-01-10T16:00:00",
+        "status": "scheduled",
+        "venue": "Arena Barra FC",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-288",
+        "slug": "criciuma-288",
+        "name": "Criciúma",
+        "short_name": "CRI",
+        "abbreviation": "CRI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/01/16/criciuma-2026-svg-79692.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2901",
+        "slug": "concordia-2901",
+        "name": "Concórdia",
+        "short_name": "CON",
+        "abbreviation": "CON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Concórdia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359108",
+        "date": "2027-01-10T18:00:00",
+        "status": "scheduled",
+        "venue": "Heriberto Hülse",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-315",
+        "slug": "chapecoense-315",
+        "name": "Chapecoense",
+        "short_name": "CHA",
+        "abbreviation": "CHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2660",
+        "slug": "marcilio-dias-2660",
+        "name": "Marcílio Dias",
+        "short_name": "MDI",
+        "abbreviation": "MDI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/10/marcilio.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359109",
+        "date": "2027-01-10T19:00:00",
+        "status": "scheduled",
+        "venue": "Arena Condá",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3032",
+        "slug": "hercilio-luz-3032",
+        "name": "Hercílio Luz",
+        "short_name": "HER",
+        "abbreviation": "HER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Hercilio-Luz.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4354",
+        "slug": "barra-sc-4354",
+        "name": "Barra-SC",
+        "short_name": "BFC",
+        "abbreviation": "BFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/19/svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359307",
+        "date": "2027-01-13T19:00:00",
+        "status": "scheduled",
+        "venue": "Aníbal Costa",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2901",
+        "slug": "concordia-2901",
+        "name": "Concórdia",
+        "short_name": "CON",
+        "abbreviation": "CON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Concórdia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6535",
+        "slug": "santa-catarina-6535",
+        "name": "Santa Catarina",
+        "short_name": "SCC",
+        "abbreviation": "SCC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/15/santa-catarina.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359308",
+        "date": "2027-01-13T19:00:00",
+        "status": "scheduled",
+        "venue": "Domingos Lima",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-314",
+        "slug": "avai-314",
+        "name": "Avaí",
+        "short_name": "AVA",
+        "abbreviation": "AVA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/12/avaí.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-315",
+        "slug": "chapecoense-315",
+        "name": "Chapecoense",
+        "short_name": "CHA",
+        "abbreviation": "CHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359309",
+        "date": "2027-01-13T21:30:00",
+        "status": "scheduled",
+        "venue": "Ressacada",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1297",
+        "slug": "brusque-1297",
+        "name": "Brusque",
+        "short_name": "BRU",
+        "abbreviation": "BRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/09/06/brusque.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-288",
+        "slug": "criciuma-288",
+        "name": "Criciúma",
+        "short_name": "CRI",
+        "abbreviation": "CRI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/01/16/criciuma-2026-svg-79692.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359310",
+        "date": "2027-01-14T19:30:00",
+        "status": "scheduled",
+        "venue": "Arena Simon",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2660",
+        "slug": "marcilio-dias-2660",
+        "name": "Marcílio Dias",
+        "short_name": "MDI",
+        "abbreviation": "MDI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/10/marcilio.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3305",
+        "slug": "camboriu-3305",
+        "name": "Camboriú",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Camboriú.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359311",
+        "date": "2027-01-14T20:30:00",
+        "status": "scheduled",
+        "venue": "Gigantão das Avenidas",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2660",
+        "slug": "marcilio-dias-2660",
+        "name": "Marcílio Dias",
+        "short_name": "MDI",
+        "abbreviation": "MDI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/10/marcilio.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2901",
+        "slug": "concordia-2901",
+        "name": "Concórdia",
+        "short_name": "CON",
+        "abbreviation": "CON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Concórdia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359312",
+        "date": "2027-01-17T17:00:00",
+        "status": "scheduled",
+        "venue": "Gigantão das Avenidas",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-315",
+        "slug": "chapecoense-315",
+        "name": "Chapecoense",
+        "short_name": "CHA",
+        "abbreviation": "CHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1297",
+        "slug": "brusque-1297",
+        "name": "Brusque",
+        "short_name": "BRU",
+        "abbreviation": "BRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/09/06/brusque.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359313",
+        "date": "2027-01-17T17:00:00",
+        "status": "scheduled",
+        "venue": "Arena Condá",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-288",
+        "slug": "criciuma-288",
+        "name": "Criciúma",
+        "short_name": "CRI",
+        "abbreviation": "CRI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/01/16/criciuma-2026-svg-79692.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6535",
+        "slug": "santa-catarina-6535",
+        "name": "Santa Catarina",
+        "short_name": "SCC",
+        "abbreviation": "SCC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/15/santa-catarina.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359314",
+        "date": "2027-01-17T17:00:00",
+        "status": "scheduled",
+        "venue": "Heriberto Hülse",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-314",
+        "slug": "avai-314",
+        "name": "Avaí",
+        "short_name": "AVA",
+        "abbreviation": "AVA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/12/avaí.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3032",
+        "slug": "hercilio-luz-3032",
+        "name": "Hercílio Luz",
+        "short_name": "HER",
+        "abbreviation": "HER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Hercilio-Luz.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359315",
+        "date": "2027-01-17T17:00:00",
+        "status": "scheduled",
+        "venue": "Ressacada",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4354",
+        "slug": "barra-sc-4354",
+        "name": "Barra-SC",
+        "short_name": "BFC",
+        "abbreviation": "BFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/19/svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3305",
+        "slug": "camboriu-3305",
+        "name": "Camboriú",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Camboriú.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359316",
+        "date": "2027-01-17T17:00:00",
+        "status": "scheduled",
+        "venue": "Arena Barra FC",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2901",
+        "slug": "concordia-2901",
+        "name": "Concórdia",
+        "short_name": "CON",
+        "abbreviation": "CON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Concórdia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-314",
+        "slug": "avai-314",
+        "name": "Avaí",
+        "short_name": "AVA",
+        "abbreviation": "AVA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/12/avaí.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359317",
+        "date": "2027-01-20T20:00:00",
+        "status": "scheduled",
+        "venue": "Domingos Lima",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6535",
+        "slug": "santa-catarina-6535",
+        "name": "Santa Catarina",
+        "short_name": "SCC",
+        "abbreviation": "SCC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/15/santa-catarina.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4354",
+        "slug": "barra-sc-4354",
+        "name": "Barra-SC",
+        "short_name": "BFC",
+        "abbreviation": "BFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/19/svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359318",
+        "date": "2027-01-20T20:00:00",
+        "status": "scheduled",
+        "venue": "Alfredo Krieck",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1297",
+        "slug": "brusque-1297",
+        "name": "Brusque",
+        "short_name": "BRU",
+        "abbreviation": "BRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/09/06/brusque.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2660",
+        "slug": "marcilio-dias-2660",
+        "name": "Marcílio Dias",
+        "short_name": "MDI",
+        "abbreviation": "MDI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/10/marcilio.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359319",
+        "date": "2027-01-20T20:00:00",
+        "status": "scheduled",
+        "venue": "Arena Brusque",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3305",
+        "slug": "camboriu-3305",
+        "name": "Camboriú",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Camboriú.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-315",
+        "slug": "chapecoense-315",
+        "name": "Chapecoense",
+        "short_name": "CHA",
+        "abbreviation": "CHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359320",
+        "date": "2027-01-20T20:00:00",
+        "status": "scheduled",
+        "venue": "Orlando Scarpelli",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-288",
+        "slug": "criciuma-288",
+        "name": "Criciúma",
+        "short_name": "CRI",
+        "abbreviation": "CRI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/01/16/criciuma-2026-svg-79692.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3032",
+        "slug": "hercilio-luz-3032",
+        "name": "Hercílio Luz",
+        "short_name": "HER",
+        "abbreviation": "HER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Hercilio-Luz.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359321",
+        "date": "2027-01-20T20:00:00",
+        "status": "scheduled",
+        "venue": "Heriberto Hülse",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3032",
+        "slug": "hercilio-luz-3032",
+        "name": "Hercílio Luz",
+        "short_name": "HER",
+        "abbreviation": "HER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Hercilio-Luz.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1297",
+        "slug": "brusque-1297",
+        "name": "Brusque",
+        "short_name": "BRU",
+        "abbreviation": "BRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/09/06/brusque.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359322",
+        "date": "2027-01-24T17:00:00",
+        "status": "scheduled",
+        "venue": "Aníbal Costa",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-315",
+        "slug": "chapecoense-315",
+        "name": "Chapecoense",
+        "short_name": "CHA",
+        "abbreviation": "CHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-288",
+        "slug": "criciuma-288",
+        "name": "Criciúma",
+        "short_name": "CRI",
+        "abbreviation": "CRI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/01/16/criciuma-2026-svg-79692.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359323",
+        "date": "2027-01-24T17:00:00",
+        "status": "scheduled",
+        "venue": "Arena Condá",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-314",
+        "slug": "avai-314",
+        "name": "Avaí",
+        "short_name": "AVA",
+        "abbreviation": "AVA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/12/avaí.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2660",
+        "slug": "marcilio-dias-2660",
+        "name": "Marcílio Dias",
+        "short_name": "MDI",
+        "abbreviation": "MDI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/10/marcilio.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359324",
+        "date": "2027-01-24T17:00:00",
+        "status": "scheduled",
+        "venue": "Ressacada",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4354",
+        "slug": "barra-sc-4354",
+        "name": "Barra-SC",
+        "short_name": "BFC",
+        "abbreviation": "BFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/19/svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2901",
+        "slug": "concordia-2901",
+        "name": "Concórdia",
+        "short_name": "CON",
+        "abbreviation": "CON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Concórdia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359325",
+        "date": "2027-01-24T17:00:00",
+        "status": "scheduled",
+        "venue": "Arena Barra FC",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3305",
+        "slug": "camboriu-3305",
+        "name": "Camboriú",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Camboriú.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6535",
+        "slug": "santa-catarina-6535",
+        "name": "Santa Catarina",
+        "short_name": "SCC",
+        "abbreviation": "SCC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/15/santa-catarina.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359326",
+        "date": "2027-01-24T17:00:00",
+        "status": "scheduled",
+        "venue": "Orlando Scarpelli",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2901",
+        "slug": "concordia-2901",
+        "name": "Concórdia",
+        "short_name": "CON",
+        "abbreviation": "CON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Concórdia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3032",
+        "slug": "hercilio-luz-3032",
+        "name": "Hercílio Luz",
+        "short_name": "HER",
+        "abbreviation": "HER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Hercilio-Luz.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359327",
+        "date": "2027-01-31T17:00:00",
+        "status": "scheduled",
+        "venue": "Domingos Lima",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-288",
+        "slug": "criciuma-288",
+        "name": "Criciúma",
+        "short_name": "CRI",
+        "abbreviation": "CRI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/01/16/criciuma-2026-svg-79692.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3305",
+        "slug": "camboriu-3305",
+        "name": "Camboriú",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Camboriú.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359328",
+        "date": "2027-01-31T17:00:00",
+        "status": "scheduled",
+        "venue": "Heriberto Hülse",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-314",
+        "slug": "avai-314",
+        "name": "Avaí",
+        "short_name": "AVA",
+        "abbreviation": "AVA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/12/avaí.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1297",
+        "slug": "brusque-1297",
+        "name": "Brusque",
+        "short_name": "BRU",
+        "abbreviation": "BRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/09/06/brusque.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359329",
+        "date": "2027-01-31T17:00:00",
+        "status": "scheduled",
+        "venue": "Ressacada",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2660",
+        "slug": "marcilio-dias-2660",
+        "name": "Marcílio Dias",
+        "short_name": "MDI",
+        "abbreviation": "MDI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/10/marcilio.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6535",
+        "slug": "santa-catarina-6535",
+        "name": "Santa Catarina",
+        "short_name": "SCC",
+        "abbreviation": "SCC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/15/santa-catarina.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359330",
+        "date": "2027-01-31T17:00:00",
+        "status": "scheduled",
+        "venue": "Gigantão das Avenidas",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-315",
+        "slug": "chapecoense-315",
+        "name": "Chapecoense",
+        "short_name": "CHA",
+        "abbreviation": "CHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4354",
+        "slug": "barra-sc-4354",
+        "name": "Barra-SC",
+        "short_name": "BFC",
+        "abbreviation": "BFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/19/svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359331",
+        "date": "2027-01-31T17:00:00",
+        "status": "scheduled",
+        "venue": "Arena Condá",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3032",
+        "slug": "hercilio-luz-3032",
+        "name": "Hercílio Luz",
+        "short_name": "HER",
+        "abbreviation": "HER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Hercilio-Luz.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2660",
+        "slug": "marcilio-dias-2660",
+        "name": "Marcílio Dias",
+        "short_name": "MDI",
+        "abbreviation": "MDI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/10/marcilio.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359332",
+        "date": "2027-02-06T17:00:00",
+        "status": "scheduled",
+        "venue": "Aníbal Costa",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4354",
+        "slug": "barra-sc-4354",
+        "name": "Barra-SC",
+        "short_name": "BFC",
+        "abbreviation": "BFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/19/svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-288",
+        "slug": "criciuma-288",
+        "name": "Criciúma",
+        "short_name": "CRI",
+        "abbreviation": "CRI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/01/16/criciuma-2026-svg-79692.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359333",
+        "date": "2027-02-06T17:00:00",
+        "status": "scheduled",
+        "venue": "Arena Barra FC",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1297",
+        "slug": "brusque-1297",
+        "name": "Brusque",
+        "short_name": "BRU",
+        "abbreviation": "BRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/09/06/brusque.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2901",
+        "slug": "concordia-2901",
+        "name": "Concórdia",
+        "short_name": "CON",
+        "abbreviation": "CON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Concórdia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359334",
+        "date": "2027-02-06T17:00:00",
+        "status": "scheduled",
+        "venue": "Arena Brusque",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6535",
+        "slug": "santa-catarina-6535",
+        "name": "Santa Catarina",
+        "short_name": "SCC",
+        "abbreviation": "SCC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/15/santa-catarina.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-315",
+        "slug": "chapecoense-315",
+        "name": "Chapecoense",
+        "short_name": "CHA",
+        "abbreviation": "CHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359335",
+        "date": "2027-02-06T17:00:00",
+        "status": "scheduled",
+        "venue": "Alfredo Krieck",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3305",
+        "slug": "camboriu-3305",
+        "name": "Camboriú",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Camboriú.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-314",
+        "slug": "avai-314",
+        "name": "Avaí",
+        "short_name": "AVA",
+        "abbreviation": "AVA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/12/avaí.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359336",
+        "date": "2027-02-07T17:00:00",
+        "status": "scheduled",
+        "venue": "Orlando Scarpelli",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4354",
+        "slug": "barra-sc-4354",
+        "name": "Barra-SC",
+        "short_name": "BFC",
+        "abbreviation": "BFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/19/svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2660",
+        "slug": "marcilio-dias-2660",
+        "name": "Marcílio Dias",
+        "short_name": "MDI",
+        "abbreviation": "MDI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/10/marcilio.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359337",
+        "date": "2027-02-14T17:00:00",
+        "status": "scheduled",
+        "venue": "Arena Barra FC",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3305",
+        "slug": "camboriu-3305",
+        "name": "Camboriú",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Camboriú.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1297",
+        "slug": "brusque-1297",
+        "name": "Brusque",
+        "short_name": "BRU",
+        "abbreviation": "BRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/09/06/brusque.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359338",
+        "date": "2027-02-14T17:00:00",
+        "status": "scheduled",
+        "venue": "Orlando Scarpelli",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-315",
+        "slug": "chapecoense-315",
+        "name": "Chapecoense",
+        "short_name": "CHA",
+        "abbreviation": "CHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2901",
+        "slug": "concordia-2901",
+        "name": "Concórdia",
+        "short_name": "CON",
+        "abbreviation": "CON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Concórdia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359339",
+        "date": "2027-02-14T17:00:00",
+        "status": "scheduled",
+        "venue": "Arena Condá",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6535",
+        "slug": "santa-catarina-6535",
+        "name": "Santa Catarina",
+        "short_name": "SCC",
+        "abbreviation": "SCC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/15/santa-catarina.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3032",
+        "slug": "hercilio-luz-3032",
+        "name": "Hercílio Luz",
+        "short_name": "HER",
+        "abbreviation": "HER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Hercilio-Luz.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359340",
+        "date": "2027-02-14T17:00:00",
+        "status": "scheduled",
+        "venue": "Alfredo Krieck",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-288",
+        "slug": "criciuma-288",
+        "name": "Criciúma",
+        "short_name": "CRI",
+        "abbreviation": "CRI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/01/16/criciuma-2026-svg-79692.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-314",
+        "slug": "avai-314",
+        "name": "Avaí",
+        "short_name": "AVA",
+        "abbreviation": "AVA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/12/avaí.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359341",
+        "date": "2027-02-14T17:00:00",
+        "status": "scheduled",
+        "venue": "Heriberto Hülse",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1297",
+        "slug": "brusque-1297",
+        "name": "Brusque",
+        "short_name": "BRU",
+        "abbreviation": "BRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/09/06/brusque.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4354",
+        "slug": "barra-sc-4354",
+        "name": "Barra-SC",
+        "short_name": "BFC",
+        "abbreviation": "BFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/19/svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359342",
+        "date": "2027-02-17T17:00:00",
+        "status": "scheduled",
+        "venue": "Arena Brusque",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2901",
+        "slug": "concordia-2901",
+        "name": "Concórdia",
+        "short_name": "CON",
+        "abbreviation": "CON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Concórdia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3305",
+        "slug": "camboriu-3305",
+        "name": "Camboriú",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Camboriú.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359343",
+        "date": "2027-02-17T17:00:00",
+        "status": "scheduled",
+        "venue": "Domingos Lima",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3032",
+        "slug": "hercilio-luz-3032",
+        "name": "Hercílio Luz",
+        "short_name": "HER",
+        "abbreviation": "HER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Hercilio-Luz.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-315",
+        "slug": "chapecoense-315",
+        "name": "Chapecoense",
+        "short_name": "CHA",
+        "abbreviation": "CHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359344",
+        "date": "2027-02-17T17:00:00",
+        "status": "scheduled",
+        "venue": "Aníbal Costa",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-314",
+        "slug": "avai-314",
+        "name": "Avaí",
+        "short_name": "AVA",
+        "abbreviation": "AVA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/12/avaí.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6535",
+        "slug": "santa-catarina-6535",
+        "name": "Santa Catarina",
+        "short_name": "SCC",
+        "abbreviation": "SCC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/15/santa-catarina.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359345",
+        "date": "2027-02-17T17:00:00",
+        "status": "scheduled",
+        "venue": "Ressacada",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2660",
+        "slug": "marcilio-dias-2660",
+        "name": "Marcílio Dias",
+        "short_name": "MDI",
+        "abbreviation": "MDI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/10/marcilio.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-288",
+        "slug": "criciuma-288",
+        "name": "Criciúma",
+        "short_name": "CRI",
+        "abbreviation": "CRI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/01/16/criciuma-2026-svg-79692.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359346",
+        "date": "2027-02-17T17:00:00",
+        "status": "scheduled",
+        "venue": "Gigantão das Avenidas",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "catarinense 2027",
+        "slug": "catarinense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-catarinense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/"
+      }
+    }
+  ],
+  "standings": [
+    {
+      "phase": "Primeira fase",
+      "season": "2027",
+      "name": "",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Avaí",
+          "values": {
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "pontos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Barra-SC",
+          "values": {
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Brusque",
+          "values": {
+            "vitorias": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Camboriú",
+          "values": {
+            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Chapecoense",
+          "values": {
+            "empates": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Concórdia",
+          "values": {
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "jogos": 0,
+            "pontos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Criciúma",
+          "values": {
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "derrotas": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Hercílio Luz",
+          "values": {
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "pontos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Marcílio Dias",
+          "values": {
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Santa Catarina",
+          "values": {
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0
+          }
+        }
+      ]
+    }
+  ]
+}

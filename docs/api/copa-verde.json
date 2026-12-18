@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Copa Verde 2026",
+    "slug": "copa-verde-2026",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "source_id": "ge-api-copa-verde-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/copa-verde/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 2,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-3030",
+      "slug": "anapolis-3030",
+      "name": "Anápolis",
+      "short_name": "AFC",
+      "abbreviation": "AFC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/20/Anápolis_Cib1JGm.svg"
+    },
+    {
+      "source_id": "ge-team-291",
+      "slug": "paysandu-291",
+      "name": "Paysandu",
+      "short_name": "PAY",
+      "abbreviation": "PAY",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/05/29/Paysandu.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-3030",
+        "slug": "anapolis-3030",
+        "name": "Anápolis",
+        "short_name": "AFC",
+        "abbreviation": "AFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/20/Anápolis_Cib1JGm.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-291",
+        "slug": "paysandu-291",
+        "name": "Paysandu",
+        "short_name": "PAY",
+        "abbreviation": "PAY",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/05/29/Paysandu.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353205",
+        "date": "2026-06-04T20:00",
+        "status": "finished",
+        "venue": "Jonas Duarte",
+        "phase": "",
+        "round": "",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/go/futebol/copa-verde/jogo/04-06-2026/anapolis-paysandu.ghtml"
+      },
+      "competition": {
+        "name": "Copa Verde 2026",
+        "slug": "copa-verde-2026",
+        "season": "2026",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-copa-verde-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-verde/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-291",
+        "slug": "paysandu-291",
+        "name": "Paysandu",
+        "short_name": "PAY",
+        "abbreviation": "PAY",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/05/29/Paysandu.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3030",
+        "slug": "anapolis-3030",
+        "name": "Anápolis",
+        "short_name": "AFC",
+        "abbreviation": "AFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/20/Anápolis_Cib1JGm.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353206",
+        "date": "2026-06-07T18:30",
+        "status": "finished",
+        "venue": "Mangueirão",
+        "phase": "",
+        "round": "",
+        "home_score": 4,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/pa/futebol/copa-verde/jogo/07-06-2026/paysandu-anapolis.ghtml"
+      },
+      "competition": {
+        "name": "Copa Verde 2026",
+        "slug": "copa-verde-2026",
+        "season": "2026",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-copa-verde-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-verde/"
+      }
+    }
+  ],
+  "standings": []
+}

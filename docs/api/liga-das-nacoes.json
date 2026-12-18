@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Liga das Nações 2026",
+    "slug": "liga-das-nacoes-2026",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "source_id": "ge-api-liga-das-nacoes-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-das-nacoes/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 2,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-0db8e4d98fa8",
+      "slug": "2o-a1-a2-a3-ou-a4-0db8e4d9",
+      "name": "2º A1, A2, A3 ou A4",
+      "short_name": "2º ",
+      "abbreviation": "2º ",
+      "crest_url": ""
+    },
+    {
+      "source_id": "ge-team-bf0605d4c7ae",
+      "slug": "1o-a1-a2-a3-ou-a4-bf0605d4",
+      "name": "1º A1, A2, A3 ou A4",
+      "short_name": "1º ",
+      "abbreviation": "1º ",
+      "crest_url": ""
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-0db8e4d98fa8",
+        "slug": "2o-a1-a2-a3-ou-a4-0db8e4d9",
+        "name": "2º A1, A2, A3 ou A4",
+        "short_name": "2º ",
+        "abbreviation": "2º ",
+        "crest_url": ""
+      },
+      "away_team": {
+        "source_id": "ge-team-bf0605d4c7ae",
+        "slug": "1o-a1-a2-a3-ou-a4-bf0605d4",
+        "name": "1º A1, A2, A3 ou A4",
+        "short_name": "1º ",
+        "abbreviation": "1º ",
+        "crest_url": ""
+      },
+      "match": {
+        "source_id": "ge-match-74c5f1049d5582",
+        "date": "2027-03-25",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga das Nações 2026",
+        "slug": "liga-das-nacoes-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-das-nacoes-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-das-nacoes/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-bf0605d4c7ae",
+        "slug": "1o-a1-a2-a3-ou-a4-bf0605d4",
+        "name": "1º A1, A2, A3 ou A4",
+        "short_name": "1º ",
+        "abbreviation": "1º ",
+        "crest_url": ""
+      },
+      "away_team": {
+        "source_id": "ge-team-0db8e4d98fa8",
+        "slug": "2o-a1-a2-a3-ou-a4-0db8e4d9",
+        "name": "2º A1, A2, A3 ou A4",
+        "short_name": "2º ",
+        "abbreviation": "2º ",
+        "crest_url": ""
+      },
+      "match": {
+        "source_id": "ge-match-c12827811fdc46",
+        "date": "2027-03-30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga das Nações 2026",
+        "slug": "liga-das-nacoes-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-das-nacoes-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-das-nacoes/"
+      }
+    }
+  ],
+  "standings": []
+}

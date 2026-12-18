@@ -1,0 +1,253 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "eliminatórias - europa 2026",
+    "slug": "eliminatorias-europa-2026",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "source_id": "ge-api-eliminatorias-europa-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-europa/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 8,
+    "matches": 4,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-2865",
+      "slug": "bosnia-2865",
+      "name": "Bósnia",
+      "short_name": "BOS",
+      "abbreviation": "BOS",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/15/Bósnia.svg"
+    },
+    {
+      "source_id": "ge-team-2380",
+      "slug": "italia-2380",
+      "name": "Itália",
+      "short_name": "ITA",
+      "abbreviation": "ITA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Italia.svg"
+    },
+    {
+      "source_id": "ge-team-2368",
+      "slug": "suecia-2368",
+      "name": "Suécia",
+      "short_name": "SUE",
+      "abbreviation": "SUE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/15/Suécia.svg"
+    },
+    {
+      "source_id": "ge-team-2371",
+      "slug": "polonia-2371",
+      "name": "Polônia",
+      "short_name": "POL",
+      "abbreviation": "POL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Polonia_Rl0m1A5.svg"
+    },
+    {
+      "source_id": "ge-team-4373",
+      "slug": "kosovo-4373",
+      "name": "Kosovo",
+      "short_name": "KOS",
+      "abbreviation": "KOS",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/16/Kosovo.svg"
+    },
+    {
+      "source_id": "ge-team-2328",
+      "slug": "turquia-2328",
+      "name": "Turquia",
+      "short_name": "TUR",
+      "abbreviation": "TUR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Turquia_i5NWJC8.svg"
+    },
+    {
+      "source_id": "ge-team-2352",
+      "slug": "republica-tcheca-2352",
+      "name": "República Tcheca",
+      "short_name": "TCH",
+      "abbreviation": "TCH",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Rep._Tcheca_u3JArFF.svg"
+    },
+    {
+      "source_id": "ge-team-2341",
+      "slug": "dinamarca-2341",
+      "name": "Dinamarca",
+      "short_name": "DIN",
+      "abbreviation": "DIN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/16/Dinamarca.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-2865",
+        "slug": "bosnia-2865",
+        "name": "Bósnia",
+        "short_name": "BOS",
+        "abbreviation": "BOS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/15/Bósnia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2380",
+        "slug": "italia-2380",
+        "name": "Itália",
+        "short_name": "ITA",
+        "abbreviation": "ITA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Italia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-351451",
+        "date": "2026-03-31T15:45",
+        "status": "finished",
+        "venue": " Bilino Polje",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": 4,
+        "away_penalties": 1,
+        "ge_match_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-europa/jogo/31-03-2026/bosnia-herzegovina-italia.ghtml"
+      },
+      "competition": {
+        "name": "eliminatórias - europa 2026",
+        "slug": "eliminatorias-europa-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-eliminatorias-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2368",
+        "slug": "suecia-2368",
+        "name": "Suécia",
+        "short_name": "SUE",
+        "abbreviation": "SUE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/15/Suécia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2371",
+        "slug": "polonia-2371",
+        "name": "Polônia",
+        "short_name": "POL",
+        "abbreviation": "POL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Polonia_Rl0m1A5.svg"
+      },
+      "match": {
+        "source_id": "ge-match-351452",
+        "date": "2026-03-31T15:45",
+        "status": "finished",
+        "venue": "Strawberry Arena",
+        "phase": "",
+        "round": "",
+        "home_score": 3,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-europa/jogo/31-03-2026/suecia-polonia.ghtml"
+      },
+      "competition": {
+        "name": "eliminatórias - europa 2026",
+        "slug": "eliminatorias-europa-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-eliminatorias-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4373",
+        "slug": "kosovo-4373",
+        "name": "Kosovo",
+        "short_name": "KOS",
+        "abbreviation": "KOS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/16/Kosovo.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2328",
+        "slug": "turquia-2328",
+        "name": "Turquia",
+        "short_name": "TUR",
+        "abbreviation": "TUR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Turquia_i5NWJC8.svg"
+      },
+      "match": {
+        "source_id": "ge-match-351453",
+        "date": "2026-03-31T15:45",
+        "status": "finished",
+        "venue": "Fadil Vokrri",
+        "phase": "",
+        "round": "",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-europa/jogo/31-03-2026/Kosovo-turquia.ghtml"
+      },
+      "competition": {
+        "name": "eliminatórias - europa 2026",
+        "slug": "eliminatorias-europa-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-eliminatorias-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2352",
+        "slug": "republica-tcheca-2352",
+        "name": "República Tcheca",
+        "short_name": "TCH",
+        "abbreviation": "TCH",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Rep._Tcheca_u3JArFF.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2341",
+        "slug": "dinamarca-2341",
+        "name": "Dinamarca",
+        "short_name": "DIN",
+        "abbreviation": "DIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/16/Dinamarca.svg"
+      },
+      "match": {
+        "source_id": "ge-match-351454",
+        "date": "2026-03-31T15:45",
+        "status": "finished",
+        "venue": "Stadion Letná",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": 3,
+        "away_penalties": 1,
+        "ge_match_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-europa/jogo/31-03-2026/republica-tcheca-dinamarca.ghtml"
+      },
+      "competition": {
+        "name": "eliminatórias - europa 2026",
+        "slug": "eliminatorias-europa-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-eliminatorias-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-europa/"
+      }
+    }
+  ],
+  "standings": []
+}

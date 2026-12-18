@@ -1,0 +1,2173 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "brasiliense 2027",
+    "slug": "brasiliense-2027",
+    "season": "2027",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "source_id": "ge-api-brasiliense-2027",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+  },
+  "phase": "Primeira fase",
+  "counts": {
+    "teams": 10,
+    "matches": 45,
+    "standings": 1
+  },
+  "captured_endpoints": [
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-brasiliense-2027%22%2C%22championshipSlug%22%3A%22campeonato-brasiliense%22%2C%22championshipEditionSlug%22%3A%22campeonato-brasiliense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A2%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-brasiliense-2027%22%2C%22championshipSlug%22%3A%22campeonato-brasiliense%22%2C%22championshipEditionSlug%22%3A%22campeonato-brasiliense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A3%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-brasiliense-2027%22%2C%22championshipSlug%22%3A%22campeonato-brasiliense%22%2C%22championshipEditionSlug%22%3A%22campeonato-brasiliense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A4%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-brasiliense-2027%22%2C%22championshipSlug%22%3A%22campeonato-brasiliense%22%2C%22championshipEditionSlug%22%3A%22campeonato-brasiliense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A5%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-brasiliense-2027%22%2C%22championshipSlug%22%3A%22campeonato-brasiliense%22%2C%22championshipEditionSlug%22%3A%22campeonato-brasiliense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A6%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-brasiliense-2027%22%2C%22championshipSlug%22%3A%22campeonato-brasiliense%22%2C%22championshipEditionSlug%22%3A%22campeonato-brasiliense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A7%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-brasiliense-2027%22%2C%22championshipSlug%22%3A%22campeonato-brasiliense%22%2C%22championshipEditionSlug%22%3A%22campeonato-brasiliense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A8%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-brasiliense-2027%22%2C%22championshipSlug%22%3A%22campeonato-brasiliense%22%2C%22championshipEditionSlug%22%3A%22campeonato-brasiliense-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A9%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
+  ],
+  "teams": [
+    {
+      "source_id": "ge-team-4105",
+      "slug": "samambaia-4105",
+      "name": "Samambaia",
+      "short_name": "SAM",
+      "abbreviation": "SAM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Samambaia.svg"
+    },
+    {
+      "source_id": "ge-team-388",
+      "slug": "brasiliense-388",
+      "name": "Brasiliense",
+      "short_name": "BSE",
+      "abbreviation": "BSE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/brasiliense-svg.svg"
+    },
+    {
+      "source_id": "ge-team-1391",
+      "slug": "ceilandia-1391",
+      "name": "Ceilândia",
+      "short_name": "CEI",
+      "abbreviation": "CEI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Ceilândia.svg"
+    },
+    {
+      "source_id": "ge-team-380",
+      "slug": "sobradinho-380",
+      "name": "Sobradinho",
+      "short_name": "SOB",
+      "abbreviation": "SOB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/21/Sobradinho.svg"
+    },
+    {
+      "source_id": "ge-team-378",
+      "slug": "gama-378",
+      "name": "Gama",
+      "short_name": "GAM",
+      "abbreviation": "GAM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/gama-escudo-svg-66231.svg"
+    },
+    {
+      "source_id": "ge-team-4410",
+      "slug": "paranoa-4410",
+      "name": "Paranoá",
+      "short_name": "PEC",
+      "abbreviation": "PEC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Paranoá.svg"
+    },
+    {
+      "source_id": "ge-team-3385",
+      "slug": "capital-df-3385",
+      "name": "Capital-DF",
+      "short_name": "CAP",
+      "abbreviation": "CAP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Capital.svg"
+    },
+    {
+      "source_id": "ge-team-381",
+      "slug": "taguatinga-381",
+      "name": "Taguatinga",
+      "short_name": "TAG",
+      "abbreviation": "TAG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/11/svg_NFO2qxl.svg"
+    },
+    {
+      "source_id": "ge-team-4417",
+      "slug": "real-brasilia-4417",
+      "name": "Real Brasília",
+      "short_name": "REB",
+      "abbreviation": "REB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2020/01/01/real-brasilia-svg-23252.svg"
+    },
+    {
+      "source_id": "ge-team-5000",
+      "slug": "canaa-df-5000",
+      "name": "Canaã-DF",
+      "short_name": "CAN",
+      "abbreviation": "CAN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Canaa-DF.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-4105",
+        "slug": "samambaia-4105",
+        "name": "Samambaia",
+        "short_name": "SAM",
+        "abbreviation": "SAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Samambaia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-388",
+        "slug": "brasiliense-388",
+        "name": "Brasiliense",
+        "short_name": "BSE",
+        "abbreviation": "BSE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/brasiliense-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358768",
+        "date": "2027-01-09",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1391",
+        "slug": "ceilandia-1391",
+        "name": "Ceilândia",
+        "short_name": "CEI",
+        "abbreviation": "CEI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Ceilândia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-380",
+        "slug": "sobradinho-380",
+        "name": "Sobradinho",
+        "short_name": "SOB",
+        "abbreviation": "SOB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/21/Sobradinho.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358769",
+        "date": "2027-01-09",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-378",
+        "slug": "gama-378",
+        "name": "Gama",
+        "short_name": "GAM",
+        "abbreviation": "GAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/gama-escudo-svg-66231.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4410",
+        "slug": "paranoa-4410",
+        "name": "Paranoá",
+        "short_name": "PEC",
+        "abbreviation": "PEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Paranoá.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358770",
+        "date": "2027-01-09",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3385",
+        "slug": "capital-df-3385",
+        "name": "Capital-DF",
+        "short_name": "CAP",
+        "abbreviation": "CAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Capital.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-381",
+        "slug": "taguatinga-381",
+        "name": "Taguatinga",
+        "short_name": "TAG",
+        "abbreviation": "TAG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/11/svg_NFO2qxl.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358771",
+        "date": "2027-01-09",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4417",
+        "slug": "real-brasilia-4417",
+        "name": "Real Brasília",
+        "short_name": "REB",
+        "abbreviation": "REB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/01/01/real-brasilia-svg-23252.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5000",
+        "slug": "canaa-df-5000",
+        "name": "Canaã-DF",
+        "short_name": "CAN",
+        "abbreviation": "CAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Canaa-DF.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358772",
+        "date": "2027-01-09",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-380",
+        "slug": "sobradinho-380",
+        "name": "Sobradinho",
+        "short_name": "SOB",
+        "abbreviation": "SOB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/21/Sobradinho.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4105",
+        "slug": "samambaia-4105",
+        "name": "Samambaia",
+        "short_name": "SAM",
+        "abbreviation": "SAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Samambaia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358773",
+        "date": "2027-01-16",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-381",
+        "slug": "taguatinga-381",
+        "name": "Taguatinga",
+        "short_name": "TAG",
+        "abbreviation": "TAG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/11/svg_NFO2qxl.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4417",
+        "slug": "real-brasilia-4417",
+        "name": "Real Brasília",
+        "short_name": "REB",
+        "abbreviation": "REB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/01/01/real-brasilia-svg-23252.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358774",
+        "date": "2027-01-16",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4410",
+        "slug": "paranoa-4410",
+        "name": "Paranoá",
+        "short_name": "PEC",
+        "abbreviation": "PEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Paranoá.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3385",
+        "slug": "capital-df-3385",
+        "name": "Capital-DF",
+        "short_name": "CAP",
+        "abbreviation": "CAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Capital.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358775",
+        "date": "2027-01-16",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-388",
+        "slug": "brasiliense-388",
+        "name": "Brasiliense",
+        "short_name": "BSE",
+        "abbreviation": "BSE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/brasiliense-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-378",
+        "slug": "gama-378",
+        "name": "Gama",
+        "short_name": "GAM",
+        "abbreviation": "GAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/gama-escudo-svg-66231.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358776",
+        "date": "2027-01-16",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5000",
+        "slug": "canaa-df-5000",
+        "name": "Canaã-DF",
+        "short_name": "CAN",
+        "abbreviation": "CAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Canaa-DF.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1391",
+        "slug": "ceilandia-1391",
+        "name": "Ceilândia",
+        "short_name": "CEI",
+        "abbreviation": "CEI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Ceilândia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358777",
+        "date": "2027-01-16",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4105",
+        "slug": "samambaia-4105",
+        "name": "Samambaia",
+        "short_name": "SAM",
+        "abbreviation": "SAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Samambaia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5000",
+        "slug": "canaa-df-5000",
+        "name": "Canaã-DF",
+        "short_name": "CAN",
+        "abbreviation": "CAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Canaa-DF.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358778",
+        "date": "2027-01-20",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1391",
+        "slug": "ceilandia-1391",
+        "name": "Ceilândia",
+        "short_name": "CEI",
+        "abbreviation": "CEI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Ceilândia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-381",
+        "slug": "taguatinga-381",
+        "name": "Taguatinga",
+        "short_name": "TAG",
+        "abbreviation": "TAG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/11/svg_NFO2qxl.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358779",
+        "date": "2027-01-20",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-378",
+        "slug": "gama-378",
+        "name": "Gama",
+        "short_name": "GAM",
+        "abbreviation": "GAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/gama-escudo-svg-66231.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-380",
+        "slug": "sobradinho-380",
+        "name": "Sobradinho",
+        "short_name": "SOB",
+        "abbreviation": "SOB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/21/Sobradinho.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358780",
+        "date": "2027-01-20",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-388",
+        "slug": "brasiliense-388",
+        "name": "Brasiliense",
+        "short_name": "BSE",
+        "abbreviation": "BSE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/brasiliense-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4410",
+        "slug": "paranoa-4410",
+        "name": "Paranoá",
+        "short_name": "PEC",
+        "abbreviation": "PEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Paranoá.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358781",
+        "date": "2027-01-20",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4417",
+        "slug": "real-brasilia-4417",
+        "name": "Real Brasília",
+        "short_name": "REB",
+        "abbreviation": "REB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/01/01/real-brasilia-svg-23252.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3385",
+        "slug": "capital-df-3385",
+        "name": "Capital-DF",
+        "short_name": "CAP",
+        "abbreviation": "CAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Capital.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358782",
+        "date": "2027-01-20",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-380",
+        "slug": "sobradinho-380",
+        "name": "Sobradinho",
+        "short_name": "SOB",
+        "abbreviation": "SOB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/21/Sobradinho.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-388",
+        "slug": "brasiliense-388",
+        "name": "Brasiliense",
+        "short_name": "BSE",
+        "abbreviation": "BSE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/brasiliense-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358783",
+        "date": "2027-01-23",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3385",
+        "slug": "capital-df-3385",
+        "name": "Capital-DF",
+        "short_name": "CAP",
+        "abbreviation": "CAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Capital.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1391",
+        "slug": "ceilandia-1391",
+        "name": "Ceilândia",
+        "short_name": "CEI",
+        "abbreviation": "CEI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Ceilândia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358784",
+        "date": "2027-01-23",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-381",
+        "slug": "taguatinga-381",
+        "name": "Taguatinga",
+        "short_name": "TAG",
+        "abbreviation": "TAG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/11/svg_NFO2qxl.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4105",
+        "slug": "samambaia-4105",
+        "name": "Samambaia",
+        "short_name": "SAM",
+        "abbreviation": "SAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Samambaia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358785",
+        "date": "2027-01-23",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4410",
+        "slug": "paranoa-4410",
+        "name": "Paranoá",
+        "short_name": "PEC",
+        "abbreviation": "PEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Paranoá.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4417",
+        "slug": "real-brasilia-4417",
+        "name": "Real Brasília",
+        "short_name": "REB",
+        "abbreviation": "REB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/01/01/real-brasilia-svg-23252.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358786",
+        "date": "2027-01-23",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5000",
+        "slug": "canaa-df-5000",
+        "name": "Canaã-DF",
+        "short_name": "CAN",
+        "abbreviation": "CAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Canaa-DF.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-378",
+        "slug": "gama-378",
+        "name": "Gama",
+        "short_name": "GAM",
+        "abbreviation": "GAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/gama-escudo-svg-66231.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358787",
+        "date": "2027-01-23",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4105",
+        "slug": "samambaia-4105",
+        "name": "Samambaia",
+        "short_name": "SAM",
+        "abbreviation": "SAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Samambaia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3385",
+        "slug": "capital-df-3385",
+        "name": "Capital-DF",
+        "short_name": "CAP",
+        "abbreviation": "CAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Capital.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358788",
+        "date": "2027-01-30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1391",
+        "slug": "ceilandia-1391",
+        "name": "Ceilândia",
+        "short_name": "CEI",
+        "abbreviation": "CEI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Ceilândia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4417",
+        "slug": "real-brasilia-4417",
+        "name": "Real Brasília",
+        "short_name": "REB",
+        "abbreviation": "REB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/01/01/real-brasilia-svg-23252.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358789",
+        "date": "2027-01-30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-380",
+        "slug": "sobradinho-380",
+        "name": "Sobradinho",
+        "short_name": "SOB",
+        "abbreviation": "SOB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/21/Sobradinho.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4410",
+        "slug": "paranoa-4410",
+        "name": "Paranoá",
+        "short_name": "PEC",
+        "abbreviation": "PEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Paranoá.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358790",
+        "date": "2027-01-30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-378",
+        "slug": "gama-378",
+        "name": "Gama",
+        "short_name": "GAM",
+        "abbreviation": "GAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/gama-escudo-svg-66231.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-381",
+        "slug": "taguatinga-381",
+        "name": "Taguatinga",
+        "short_name": "TAG",
+        "abbreviation": "TAG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/11/svg_NFO2qxl.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358791",
+        "date": "2027-01-30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-388",
+        "slug": "brasiliense-388",
+        "name": "Brasiliense",
+        "short_name": "BSE",
+        "abbreviation": "BSE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/brasiliense-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5000",
+        "slug": "canaa-df-5000",
+        "name": "Canaã-DF",
+        "short_name": "CAN",
+        "abbreviation": "CAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Canaa-DF.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358792",
+        "date": "2027-01-30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3385",
+        "slug": "capital-df-3385",
+        "name": "Capital-DF",
+        "short_name": "CAP",
+        "abbreviation": "CAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Capital.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-378",
+        "slug": "gama-378",
+        "name": "Gama",
+        "short_name": "GAM",
+        "abbreviation": "GAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/gama-escudo-svg-66231.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358793",
+        "date": "2027-02-06",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-381",
+        "slug": "taguatinga-381",
+        "name": "Taguatinga",
+        "short_name": "TAG",
+        "abbreviation": "TAG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/11/svg_NFO2qxl.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-388",
+        "slug": "brasiliense-388",
+        "name": "Brasiliense",
+        "short_name": "BSE",
+        "abbreviation": "BSE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/brasiliense-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358794",
+        "date": "2027-02-06",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4410",
+        "slug": "paranoa-4410",
+        "name": "Paranoá",
+        "short_name": "PEC",
+        "abbreviation": "PEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Paranoá.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1391",
+        "slug": "ceilandia-1391",
+        "name": "Ceilândia",
+        "short_name": "CEI",
+        "abbreviation": "CEI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Ceilândia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358795",
+        "date": "2027-02-06",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5000",
+        "slug": "canaa-df-5000",
+        "name": "Canaã-DF",
+        "short_name": "CAN",
+        "abbreviation": "CAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Canaa-DF.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-380",
+        "slug": "sobradinho-380",
+        "name": "Sobradinho",
+        "short_name": "SOB",
+        "abbreviation": "SOB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/21/Sobradinho.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358796",
+        "date": "2027-02-06",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4417",
+        "slug": "real-brasilia-4417",
+        "name": "Real Brasília",
+        "short_name": "REB",
+        "abbreviation": "REB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/01/01/real-brasilia-svg-23252.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4105",
+        "slug": "samambaia-4105",
+        "name": "Samambaia",
+        "short_name": "SAM",
+        "abbreviation": "SAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Samambaia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358797",
+        "date": "2027-02-06",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4105",
+        "slug": "samambaia-4105",
+        "name": "Samambaia",
+        "short_name": "SAM",
+        "abbreviation": "SAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Samambaia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1391",
+        "slug": "ceilandia-1391",
+        "name": "Ceilândia",
+        "short_name": "CEI",
+        "abbreviation": "CEI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Ceilândia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358798",
+        "date": "2027-02-13",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-380",
+        "slug": "sobradinho-380",
+        "name": "Sobradinho",
+        "short_name": "SOB",
+        "abbreviation": "SOB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/21/Sobradinho.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-381",
+        "slug": "taguatinga-381",
+        "name": "Taguatinga",
+        "short_name": "TAG",
+        "abbreviation": "TAG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/11/svg_NFO2qxl.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358799",
+        "date": "2027-02-13",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-378",
+        "slug": "gama-378",
+        "name": "Gama",
+        "short_name": "GAM",
+        "abbreviation": "GAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/gama-escudo-svg-66231.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4417",
+        "slug": "real-brasilia-4417",
+        "name": "Real Brasília",
+        "short_name": "REB",
+        "abbreviation": "REB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/01/01/real-brasilia-svg-23252.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358800",
+        "date": "2027-02-13",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-388",
+        "slug": "brasiliense-388",
+        "name": "Brasiliense",
+        "short_name": "BSE",
+        "abbreviation": "BSE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/brasiliense-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3385",
+        "slug": "capital-df-3385",
+        "name": "Capital-DF",
+        "short_name": "CAP",
+        "abbreviation": "CAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Capital.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358801",
+        "date": "2027-02-13",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5000",
+        "slug": "canaa-df-5000",
+        "name": "Canaã-DF",
+        "short_name": "CAN",
+        "abbreviation": "CAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Canaa-DF.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4410",
+        "slug": "paranoa-4410",
+        "name": "Paranoá",
+        "short_name": "PEC",
+        "abbreviation": "PEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Paranoá.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358802",
+        "date": "2027-02-13",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4105",
+        "slug": "samambaia-4105",
+        "name": "Samambaia",
+        "short_name": "SAM",
+        "abbreviation": "SAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Samambaia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4410",
+        "slug": "paranoa-4410",
+        "name": "Paranoá",
+        "short_name": "PEC",
+        "abbreviation": "PEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Paranoá.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358803",
+        "date": "2027-02-20",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1391",
+        "slug": "ceilandia-1391",
+        "name": "Ceilândia",
+        "short_name": "CEI",
+        "abbreviation": "CEI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Ceilândia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-378",
+        "slug": "gama-378",
+        "name": "Gama",
+        "short_name": "GAM",
+        "abbreviation": "GAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/gama-escudo-svg-66231.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358804",
+        "date": "2027-02-20",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3385",
+        "slug": "capital-df-3385",
+        "name": "Capital-DF",
+        "short_name": "CAP",
+        "abbreviation": "CAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Capital.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-380",
+        "slug": "sobradinho-380",
+        "name": "Sobradinho",
+        "short_name": "SOB",
+        "abbreviation": "SOB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/21/Sobradinho.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358805",
+        "date": "2027-02-20",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-381",
+        "slug": "taguatinga-381",
+        "name": "Taguatinga",
+        "short_name": "TAG",
+        "abbreviation": "TAG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/11/svg_NFO2qxl.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5000",
+        "slug": "canaa-df-5000",
+        "name": "Canaã-DF",
+        "short_name": "CAN",
+        "abbreviation": "CAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Canaa-DF.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358806",
+        "date": "2027-02-20",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4417",
+        "slug": "real-brasilia-4417",
+        "name": "Real Brasília",
+        "short_name": "REB",
+        "abbreviation": "REB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/01/01/real-brasilia-svg-23252.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-388",
+        "slug": "brasiliense-388",
+        "name": "Brasiliense",
+        "short_name": "BSE",
+        "abbreviation": "BSE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/brasiliense-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358807",
+        "date": "2027-02-20",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-380",
+        "slug": "sobradinho-380",
+        "name": "Sobradinho",
+        "short_name": "SOB",
+        "abbreviation": "SOB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/21/Sobradinho.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4417",
+        "slug": "real-brasilia-4417",
+        "name": "Real Brasília",
+        "short_name": "REB",
+        "abbreviation": "REB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/01/01/real-brasilia-svg-23252.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358808",
+        "date": "2027-02-27",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-378",
+        "slug": "gama-378",
+        "name": "Gama",
+        "short_name": "GAM",
+        "abbreviation": "GAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/gama-escudo-svg-66231.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4105",
+        "slug": "samambaia-4105",
+        "name": "Samambaia",
+        "short_name": "SAM",
+        "abbreviation": "SAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Samambaia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358809",
+        "date": "2027-02-27",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4410",
+        "slug": "paranoa-4410",
+        "name": "Paranoá",
+        "short_name": "PEC",
+        "abbreviation": "PEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Paranoá.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-381",
+        "slug": "taguatinga-381",
+        "name": "Taguatinga",
+        "short_name": "TAG",
+        "abbreviation": "TAG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/11/svg_NFO2qxl.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358810",
+        "date": "2027-02-27",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1391",
+        "slug": "ceilandia-1391",
+        "name": "Ceilândia",
+        "short_name": "CEI",
+        "abbreviation": "CEI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Ceilândia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-388",
+        "slug": "brasiliense-388",
+        "name": "Brasiliense",
+        "short_name": "BSE",
+        "abbreviation": "BSE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/brasiliense-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358811",
+        "date": "2027-02-27",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3385",
+        "slug": "capital-df-3385",
+        "name": "Capital-DF",
+        "short_name": "CAP",
+        "abbreviation": "CAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/10/Capital.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5000",
+        "slug": "canaa-df-5000",
+        "name": "Canaã-DF",
+        "short_name": "CAN",
+        "abbreviation": "CAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Canaa-DF.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358812",
+        "date": "2027-02-27",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasiliense 2027",
+        "slug": "brasiliense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-brasiliense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/"
+      }
+    }
+  ],
+  "standings": [
+    {
+      "phase": "Primeira fase",
+      "season": "2027",
+      "name": "",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Brasiliense",
+          "values": {
+            "derrotas": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "pontos": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Canaã-DF",
+          "values": {
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Capital-DF",
+          "values": {
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Ceilândia",
+          "values": {
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Gama",
+          "values": {
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Paranoá",
+          "values": {
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Real Brasília",
+          "values": {
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Samambaia",
+          "values": {
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Sobradinho",
+          "values": {
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Taguatinga",
+          "values": {
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "empates": 0,
+            "jogos": 0,
+            "vitorias": 0
+          }
+        }
+      ]
+    }
+  ]
+}

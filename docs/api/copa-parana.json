@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Copa Paraná 2026",
+    "slug": "copa-parana-2026",
+    "season": "2026",
+    "group": "Campeonatos estaduais",
+    "sport": "football",
+    "source_id": "ge-api-copa-parana-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/pr/futebol/taca-fpf/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 2,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-293",
+      "slug": "athletico-pr-293",
+      "name": "Athletico-PR",
+      "short_name": "CAP",
+      "abbreviation": "CAP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/Athletico-PR.svg"
+    },
+    {
+      "source_id": "ge-team-289",
+      "slug": "parana-289",
+      "name": "Paraná",
+      "short_name": "PAR",
+      "abbreviation": "PAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/parana.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-293",
+        "slug": "athletico-pr-293",
+        "name": "Athletico-PR",
+        "short_name": "CAP",
+        "abbreviation": "CAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/Athletico-PR.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-289",
+        "slug": "parana-289",
+        "name": "Paraná",
+        "short_name": "PAR",
+        "abbreviation": "PAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/parana.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358671",
+        "date": "2026-11-16T20:00",
+        "status": "finished",
+        "venue": "Arena da Baixada",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/pr/futebol/taca-fpf/jogo/16-11-2026/atletico-pr-parana.ghtml"
+      },
+      "competition": {
+        "name": "Copa Paraná 2026",
+        "slug": "copa-parana-2026",
+        "season": "2026",
+        "group": "Campeonatos estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-parana-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pr/futebol/taca-fpf/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-289",
+        "slug": "parana-289",
+        "name": "Paraná",
+        "short_name": "PAR",
+        "abbreviation": "PAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/parana.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-293",
+        "slug": "athletico-pr-293",
+        "name": "Athletico-PR",
+        "short_name": "CAP",
+        "abbreviation": "CAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/Athletico-PR.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358672",
+        "date": "2026-11-21T15:30",
+        "status": "finished",
+        "venue": "Durival Britto",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": 10,
+        "away_penalties": 11,
+        "ge_match_url": "https://ge.globo.com/pr/futebol/taca-fpf/jogo/21-11-2026/parana-atletico-pr.ghtml"
+      },
+      "competition": {
+        "name": "Copa Paraná 2026",
+        "slug": "copa-parana-2026",
+        "season": "2026",
+        "group": "Campeonatos estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-parana-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pr/futebol/taca-fpf/"
+      }
+    }
+  ],
+  "standings": []
+}

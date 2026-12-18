@@ -1,0 +1,1849 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "copa da inglaterra 2026",
+    "slug": "copa-da-inglaterra-2026",
+    "season": "2026",
+    "group": "Internacionais",
+    "sport": "football",
+    "source_id": "ge-api-copa-da-inglaterra-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+  },
+  "phase": "Terceira fase",
+  "counts": {
+    "teams": 64,
+    "matches": 32,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-4435",
+      "slug": "brentford-4435",
+      "name": "Brentford",
+      "short_name": "BRE",
+      "abbreviation": "BRE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/19/Brentford.svg"
+    },
+    {
+      "source_id": "ge-team-3676",
+      "slug": "hull-city-3676",
+      "name": "Hull City",
+      "short_name": "HUL",
+      "abbreviation": "HUL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/03/logo_Hull_City_0v1xj0l.svg"
+    },
+    {
+      "source_id": "ge-team-2674",
+      "slug": "sunderland-2674",
+      "name": "Sunderland",
+      "short_name": "SUN",
+      "abbreviation": "SUN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg"
+    },
+    {
+      "source_id": "ge-team-3607",
+      "slug": "middlesbrough-3607",
+      "name": "Middlesbrough",
+      "short_name": "MID",
+      "abbreviation": "MID",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Middlesbrough_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-6400",
+      "slug": "ipswich-6400",
+      "name": "Ipswich",
+      "short_name": "IPT",
+      "abbreviation": "IPT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/03/ipswich-town-svg-81975.svg"
+    },
+    {
+      "source_id": "ge-team-4224",
+      "slug": "bournemouth-4224",
+      "name": "Bournemouth",
+      "short_name": "BOU",
+      "abbreviation": "BOU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/01/AFC_Bournemouth_2013_1.svg"
+    },
+    {
+      "source_id": "ge-team-3971",
+      "slug": "nottingham-forest-3971",
+      "name": "Nottingham Forest",
+      "short_name": "NOT",
+      "abbreviation": "NOT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/27/nottingham_forest.svg"
+    },
+    {
+      "source_id": "ge-team-2667",
+      "slug": "liverpool-2667",
+      "name": "Liverpool",
+      "short_name": "LIV",
+      "abbreviation": "LIV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/30/Liverpool.svg"
+    },
+    {
+      "source_id": "ge-team-6402",
+      "slug": "wrexham-6402",
+      "name": "Wrexham",
+      "short_name": "WRE",
+      "abbreviation": "WRE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/06/Wrexham_FC_SVG_epKBxj1.svg"
+    },
+    {
+      "source_id": "ge-team-3983",
+      "slug": "watford-3983",
+      "name": "Watford",
+      "short_name": "WAT",
+      "abbreviation": "WAT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Watford_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-4409",
+      "slug": "leeds-united-4409",
+      "name": "Leeds United",
+      "short_name": "LEE",
+      "abbreviation": "LEE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/27/Leeds_United_F.C._logo.svg.svg"
+    },
+    {
+      "source_id": "ge-team-3675",
+      "slug": "crystal-palace-3675",
+      "name": "Crystal Palace",
+      "short_name": "CPA",
+      "abbreviation": "CPA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg"
+    },
+    {
+      "source_id": "ge-team-6403",
+      "slug": "grimsby-town-6403",
+      "name": "Grimsby Town",
+      "short_name": "GRT",
+      "abbreviation": "GRT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Grimsby_Town.svg"
+    },
+    {
+      "source_id": "ge-team-3487",
+      "slug": "reading-3487",
+      "name": "Reading",
+      "short_name": "REA",
+      "abbreviation": "REA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Reading_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-4795",
+      "slug": "sheffield-united-4795",
+      "name": "Sheffield United",
+      "short_name": "SHU",
+      "abbreviation": "SHU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/06/19/svg.svg"
+    },
+    {
+      "source_id": "ge-team-4456",
+      "slug": "lincoln-city-4456",
+      "name": "Lincoln City",
+      "short_name": "LIN",
+      "abbreviation": "LIN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Lincoln_City_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-2677",
+      "slug": "wolverhampton-2677",
+      "name": "Wolverhampton",
+      "short_name": "WOL",
+      "abbreviation": "WOL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/27/Wolverhampton.svg"
+    },
+    {
+      "source_id": "ge-team-2668",
+      "slug": "everton-2668",
+      "name": "Everton",
+      "short_name": "EVE",
+      "abbreviation": "EVE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/11/everton-svg.svg"
+    },
+    {
+      "source_id": "ge-team-3982",
+      "slug": "preston-north-end-3982",
+      "name": "Preston North End",
+      "short_name": "PNE",
+      "abbreviation": "PNE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Preston_North_End_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-2679",
+      "slug": "west-ham-2679",
+      "name": "West Ham",
+      "short_name": "WTH",
+      "abbreviation": "WTH",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/06/06/west-ham-svg.svg"
+    },
+    {
+      "source_id": "ge-team-2666",
+      "slug": "aston-villa-2666",
+      "name": "Aston Villa",
+      "short_name": "ASV",
+      "abbreviation": "ASV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/15/aston-villa-75878.svg"
+    },
+    {
+      "source_id": "ge-team-4543",
+      "slug": "bristol-city-4543",
+      "name": "Bristol City",
+      "short_name": "BRI",
+      "abbreviation": "BRI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/13/Bristol_City.svg"
+    },
+    {
+      "source_id": "ge-team-5598",
+      "slug": "luton-town-5598",
+      "name": "Luton Town",
+      "short_name": "LUT",
+      "abbreviation": "LUT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/25/luton-town-svg.svg"
+    },
+    {
+      "source_id": "ge-team-6394",
+      "slug": "portsmouth-6394",
+      "name": "Portsmouth",
+      "short_name": "POR",
+      "abbreviation": "POR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Portsmouth_FC.svg"
+    },
+    {
+      "source_id": "ge-team-3488",
+      "slug": "southampton-3488",
+      "name": "Southampton",
+      "short_name": "SOU",
+      "abbreviation": "SOU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/27/Southampton_FC.svg.svg"
+    },
+    {
+      "source_id": "ge-team-6399",
+      "slug": "millwall-6399",
+      "name": "Millwall",
+      "short_name": "MIL",
+      "abbreviation": "MIL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Millwall_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-8754",
+      "slug": "leyton-orient-8754",
+      "name": "Leyton Orient",
+      "short_name": "LTO",
+      "abbreviation": "LTO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/08/20/leyton-svg-71654.svg"
+    },
+    {
+      "source_id": "ge-team-5588",
+      "slug": "chesterfield-5588",
+      "name": "Chesterfield",
+      "short_name": "CFC",
+      "abbreviation": "CFC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Chesterfield_FC.svg"
+    },
+    {
+      "source_id": "ge-team-4342",
+      "slug": "shrewsbury-town-4342",
+      "name": "Shrewsbury Town",
+      "short_name": "SHR",
+      "abbreviation": "SHR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Shrewsbury_Town_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-2669",
+      "slug": "birmingham-2669",
+      "name": "Birmingham",
+      "short_name": "BIR",
+      "abbreviation": "BIR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Birmingham.svg"
+    },
+    {
+      "source_id": "ge-team-2936",
+      "slug": "leicester-2936",
+      "name": "Leicester",
+      "short_name": "LEI",
+      "abbreviation": "LEI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/01/Leicester.svg"
+    },
+    {
+      "source_id": "ge-team-2678",
+      "slug": "wigan-2678",
+      "name": "Wigan",
+      "short_name": "WIG",
+      "abbreviation": "WIG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/03/logo_Wigan_b7Jjksp.svg"
+    },
+    {
+      "source_id": "ge-team-2670",
+      "slug": "blackburn-2670",
+      "name": "Blackburn",
+      "short_name": "BLB",
+      "abbreviation": "BLB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Blackburn_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-2680",
+      "slug": "newcastle-2680",
+      "name": "Newcastle",
+      "short_name": "NEW",
+      "abbreviation": "NEW",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Newcastle_United.svg"
+    },
+    {
+      "source_id": "ge-team-3123",
+      "slug": "norwich-3123",
+      "name": "Norwich",
+      "short_name": "NOR",
+      "abbreviation": "NOR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Norwich_City.svg"
+    },
+    {
+      "source_id": "ge-team-3930",
+      "slug": "derby-county-3930",
+      "name": "Derby County",
+      "short_name": "DER",
+      "abbreviation": "DER",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Derby_County.svg"
+    },
+    {
+      "source_id": "ge-team-4577",
+      "slug": "barnet-4577",
+      "name": "Barnet",
+      "short_name": "BAR",
+      "abbreviation": "BAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Barnet_FC.svg"
+    },
+    {
+      "source_id": "ge-team-10051",
+      "slug": "york-city-10051",
+      "name": "York City",
+      "short_name": "YCF",
+      "abbreviation": "YCF",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/York_City_FC.svg"
+    },
+    {
+      "source_id": "ge-team-6401",
+      "slug": "coventry-city-6401",
+      "name": "Coventry City",
+      "short_name": "CVC",
+      "abbreviation": "CVC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/03/coventry-city-svg-81974.svg"
+    },
+    {
+      "source_id": "ge-team-8756",
+      "slug": "barrow-8756",
+      "name": "Barrow",
+      "short_name": "BAR",
+      "abbreviation": "BAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Barrow.svg"
+    },
+    {
+      "source_id": "ge-team-2682",
+      "slug": "blackpool-2682",
+      "name": "Blackpool",
+      "short_name": "BLP",
+      "abbreviation": "BLP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Blackpool_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-3124",
+      "slug": "queens-park-rangers-3124",
+      "name": "Queens Park Rangers",
+      "short_name": "QPR",
+      "abbreviation": "QPR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Queens_Park_Rangers_crest.svg"
+    },
+    {
+      "source_id": "ge-team-6644",
+      "slug": "mansfield-town-6644",
+      "name": "Mansfield Town",
+      "short_name": "MTO",
+      "abbreviation": "MTO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/22/mansfield-town-63351.svg"
+    },
+    {
+      "source_id": "ge-team-2664",
+      "slug": "tottenham-2664",
+      "name": "Tottenham",
+      "short_name": "TOT",
+      "abbreviation": "TOT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/tottenham.svg"
+    },
+    {
+      "source_id": "ge-team-4331",
+      "slug": "exeter-city-4331",
+      "name": "Exeter City",
+      "short_name": "EXE",
+      "abbreviation": "EXE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/27/svg-exeter-city-74885.svg"
+    },
+    {
+      "source_id": "ge-team-2665",
+      "slug": "manchester-city-2665",
+      "name": "Manchester City",
+      "short_name": "MAC",
+      "abbreviation": "MAC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/manchester-city.svg"
+    },
+    {
+      "source_id": "ge-team-4757",
+      "slug": "newport-county-4757",
+      "name": "Newport County",
+      "short_name": "NWC",
+      "abbreviation": "NWC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/02/14/newport-county-svg.svg"
+    },
+    {
+      "source_id": "ge-team-3122",
+      "slug": "swansea-3122",
+      "name": "Swansea",
+      "short_name": "SWA",
+      "abbreviation": "SWA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Swansea.svg"
+    },
+    {
+      "source_id": "ge-team-6646",
+      "slug": "bradford-city-6646",
+      "name": "Bradford City",
+      "short_name": "BCI",
+      "abbreviation": "BCI",
+      "crest_url": "https://s.sde.globo.com/media/teams/2023/08/22/bradford-city-63347.svg"
+    },
+    {
+      "source_id": "ge-team-2663",
+      "slug": "arsenal-2663",
+      "name": "Arsenal",
+      "short_name": "ARS",
+      "abbreviation": "ARS",
+      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/arsenal.svg"
+    },
+    {
+      "source_id": "ge-team-2673",
+      "slug": "fulham-2673",
+      "name": "Fulham",
+      "short_name": "FUL",
+      "abbreviation": "FUL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/04/fulham-svg-72605.svg"
+    },
+    {
+      "source_id": "ge-team-4436",
+      "slug": "brighton-4436",
+      "name": "Brighton",
+      "short_name": "BFC",
+      "abbreviation": "BFC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/04/25/Brighton_xcDfo4Q.svg"
+    },
+    {
+      "source_id": "ge-team-4338",
+      "slug": "milton-keynes-dons-4338",
+      "name": "Milton Keynes Dons",
+      "short_name": "MKD",
+      "abbreviation": "MKD",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Milton_Keynes_Dons_FC.svg"
+    },
+    {
+      "source_id": "ge-team-3176",
+      "slug": "cardiff-3176",
+      "name": "Cardiff",
+      "short_name": "CAR",
+      "abbreviation": "CAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/16/svg.svg"
+    },
+    {
+      "source_id": "ge-team-4003",
+      "slug": "charlton-4003",
+      "name": "Charlton",
+      "short_name": "CHA",
+      "abbreviation": "CHA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/10/charlton_svg_K9P4zIQ.svg"
+    },
+    {
+      "source_id": "ge-team-4750",
+      "slug": "rotherham-united-4750",
+      "name": "Rotherham United",
+      "short_name": "ROU",
+      "abbreviation": "ROU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Rotherham_United.svg"
+    },
+    {
+      "source_id": "ge-team-6643",
+      "slug": "crewe-alexandra-6643",
+      "name": "Crewe Alexandra",
+      "short_name": "CAL",
+      "abbreviation": "CAL",
+      "crest_url": "https://s.sde.globo.com/media/teams/2023/08/22/crewe-alexandra-63349.svg"
+    },
+    {
+      "source_id": "ge-team-10052",
+      "slug": "notts-county-10052",
+      "name": "Notts County",
+      "short_name": "NCO",
+      "abbreviation": "NCO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Notts_County_FC.svg"
+    },
+    {
+      "source_id": "ge-team-2661",
+      "slug": "chelsea-2661",
+      "name": "Chelsea",
+      "short_name": "CHE",
+      "abbreviation": "CHE",
+      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/chelsea.svg"
+    },
+    {
+      "source_id": "ge-team-2662",
+      "slug": "manchester-united-2662",
+      "name": "Manchester United",
+      "short_name": "MAN",
+      "abbreviation": "MAN",
+      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/manchester-united.svg"
+    },
+    {
+      "source_id": "ge-team-2681",
+      "slug": "west-bromwich-2681",
+      "name": "West Bromwich",
+      "short_name": "WBA",
+      "abbreviation": "WBA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/West_Bromwich.svg"
+    },
+    {
+      "source_id": "ge-team-2672",
+      "slug": "stoke-city-2672",
+      "name": "Stoke City",
+      "short_name": "STC",
+      "abbreviation": "STC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/19/stoke-city.svg"
+    },
+    {
+      "source_id": "ge-team-2676",
+      "slug": "bolton-2676",
+      "name": "Bolton",
+      "short_name": "BOL",
+      "abbreviation": "BOL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Bolton_Wanderers_FC.svg"
+    },
+    {
+      "source_id": "ge-team-4019",
+      "slug": "burnley-4019",
+      "name": "Burnley",
+      "short_name": "BUR",
+      "abbreviation": "BUR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/08/Burnley_Football_Club.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-4435",
+        "slug": "brentford-4435",
+        "name": "Brentford",
+        "short_name": "BRE",
+        "abbreviation": "BRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/19/Brentford.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3676",
+        "slug": "hull-city-3676",
+        "name": "Hull City",
+        "short_name": "HUL",
+        "abbreviation": "HUL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/03/logo_Hull_City_0v1xj0l.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359845",
+        "date": "2027-01-10T11:30:00",
+        "status": "scheduled",
+        "venue": "Brentford Community Stadium",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2674",
+        "slug": "sunderland-2674",
+        "name": "Sunderland",
+        "short_name": "SUN",
+        "abbreviation": "SUN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3607",
+        "slug": "middlesbrough-3607",
+        "name": "Middlesbrough",
+        "short_name": "MID",
+        "abbreviation": "MID",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Middlesbrough_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359846",
+        "date": "2027-01-09T09:15:00",
+        "status": "scheduled",
+        "venue": "Stadium of Light",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6400",
+        "slug": "ipswich-6400",
+        "name": "Ipswich",
+        "short_name": "IPT",
+        "abbreviation": "IPT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/03/ipswich-town-svg-81975.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4224",
+        "slug": "bournemouth-4224",
+        "name": "Bournemouth",
+        "short_name": "BOU",
+        "abbreviation": "BOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/01/AFC_Bournemouth_2013_1.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359847",
+        "date": "2027-01-09T12:00:00",
+        "status": "scheduled",
+        "venue": "Portman Road",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3971",
+        "slug": "nottingham-forest-3971",
+        "name": "Nottingham Forest",
+        "short_name": "NOT",
+        "abbreviation": "NOT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/27/nottingham_forest.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2667",
+        "slug": "liverpool-2667",
+        "name": "Liverpool",
+        "short_name": "LIV",
+        "abbreviation": "LIV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/30/Liverpool.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359848",
+        "date": "2027-01-09T14:15:00",
+        "status": "scheduled",
+        "venue": "City Ground",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6402",
+        "slug": "wrexham-6402",
+        "name": "Wrexham",
+        "short_name": "WRE",
+        "abbreviation": "WRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/06/Wrexham_FC_SVG_epKBxj1.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3983",
+        "slug": "watford-3983",
+        "name": "Watford",
+        "short_name": "WAT",
+        "abbreviation": "WAT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Watford_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359849",
+        "date": "2027-01-09T14:15:00",
+        "status": "scheduled",
+        "venue": "Estádio do Hipódromo",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4409",
+        "slug": "leeds-united-4409",
+        "name": "Leeds United",
+        "short_name": "LEE",
+        "abbreviation": "LEE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/27/Leeds_United_F.C._logo.svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3675",
+        "slug": "crystal-palace-3675",
+        "name": "Crystal Palace",
+        "short_name": "CPA",
+        "abbreviation": "CPA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359875",
+        "date": "2027-01-09T14:45:00",
+        "status": "scheduled",
+        "venue": "Elland Road",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6403",
+        "slug": "grimsby-town-6403",
+        "name": "Grimsby Town",
+        "short_name": "GRT",
+        "abbreviation": "GRT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Grimsby_Town.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3487",
+        "slug": "reading-3487",
+        "name": "Reading",
+        "short_name": "REA",
+        "abbreviation": "REA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Reading_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359850",
+        "date": "2027-01-10T11:30:00",
+        "status": "scheduled",
+        "venue": "Blundell Park",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4795",
+        "slug": "sheffield-united-4795",
+        "name": "Sheffield United",
+        "short_name": "SHU",
+        "abbreviation": "SHU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/06/19/svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4456",
+        "slug": "lincoln-city-4456",
+        "name": "Lincoln City",
+        "short_name": "LIN",
+        "abbreviation": "LIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Lincoln_City_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359851",
+        "date": "2027-01-09T12:00:00",
+        "status": "scheduled",
+        "venue": "Bramall Lane",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2677",
+        "slug": "wolverhampton-2677",
+        "name": "Wolverhampton",
+        "short_name": "WOL",
+        "abbreviation": "WOL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/27/Wolverhampton.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2668",
+        "slug": "everton-2668",
+        "name": "Everton",
+        "short_name": "EVE",
+        "abbreviation": "EVE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/11/everton-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359852",
+        "date": "2027-01-08T16:30:00",
+        "status": "scheduled",
+        "venue": "Molineux",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3982",
+        "slug": "preston-north-end-3982",
+        "name": "Preston North End",
+        "short_name": "PNE",
+        "abbreviation": "PNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Preston_North_End_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2679",
+        "slug": "west-ham-2679",
+        "name": "West Ham",
+        "short_name": "WTH",
+        "abbreviation": "WTH",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/06/06/west-ham-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359853",
+        "date": "2027-01-10T11:30:00",
+        "status": "scheduled",
+        "venue": "Deepdale Stadium",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2666",
+        "slug": "aston-villa-2666",
+        "name": "Aston Villa",
+        "short_name": "ASV",
+        "abbreviation": "ASV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/15/aston-villa-75878.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4543",
+        "slug": "bristol-city-4543",
+        "name": "Bristol City",
+        "short_name": "BRI",
+        "abbreviation": "BRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/13/Bristol_City.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359854",
+        "date": "2027-01-09T14:45:00",
+        "status": "scheduled",
+        "venue": "Villa Park",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5598",
+        "slug": "luton-town-5598",
+        "name": "Luton Town",
+        "short_name": "LUT",
+        "abbreviation": "LUT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/25/luton-town-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6394",
+        "slug": "portsmouth-6394",
+        "name": "Portsmouth",
+        "short_name": "POR",
+        "abbreviation": "POR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Portsmouth_FC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359855",
+        "date": "2027-01-09T12:00:00",
+        "status": "scheduled",
+        "venue": "Kenilworth Road",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3488",
+        "slug": "southampton-3488",
+        "name": "Southampton",
+        "short_name": "SOU",
+        "abbreviation": "SOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/27/Southampton_FC.svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6399",
+        "slug": "millwall-6399",
+        "name": "Millwall",
+        "short_name": "MIL",
+        "abbreviation": "MIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Millwall_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359856",
+        "date": "2027-01-08T16:30:00",
+        "status": "scheduled",
+        "venue": "St. Mary's Stadium",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-8754",
+        "slug": "leyton-orient-8754",
+        "name": "Leyton Orient",
+        "short_name": "LTO",
+        "abbreviation": "LTO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/08/20/leyton-svg-71654.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5588",
+        "slug": "chesterfield-5588",
+        "name": "Chesterfield",
+        "short_name": "CFC",
+        "abbreviation": "CFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Chesterfield_FC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359857",
+        "date": "2027-01-09T12:00:00",
+        "status": "scheduled",
+        "venue": "Brisbane Road",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4342",
+        "slug": "shrewsbury-town-4342",
+        "name": "Shrewsbury Town",
+        "short_name": "SHR",
+        "abbreviation": "SHR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Shrewsbury_Town_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2669",
+        "slug": "birmingham-2669",
+        "name": "Birmingham",
+        "short_name": "BIR",
+        "abbreviation": "BIR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Birmingham.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359858",
+        "date": "2027-01-09T09:15:00",
+        "status": "scheduled",
+        "venue": "New Meadow",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2936",
+        "slug": "leicester-2936",
+        "name": "Leicester",
+        "short_name": "LEI",
+        "abbreviation": "LEI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/01/Leicester.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2678",
+        "slug": "wigan-2678",
+        "name": "Wigan",
+        "short_name": "WIG",
+        "abbreviation": "WIG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/03/logo_Wigan_b7Jjksp.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359859",
+        "date": "2027-01-08T16:30:00",
+        "status": "scheduled",
+        "venue": "Leicester Stadium",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2670",
+        "slug": "blackburn-2670",
+        "name": "Blackburn",
+        "short_name": "BLB",
+        "abbreviation": "BLB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Blackburn_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2680",
+        "slug": "newcastle-2680",
+        "name": "Newcastle",
+        "short_name": "NEW",
+        "abbreviation": "NEW",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Newcastle_United.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359860",
+        "date": "2027-01-11T16:30:00",
+        "status": "scheduled",
+        "venue": "Ewood Park",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3123",
+        "slug": "norwich-3123",
+        "name": "Norwich",
+        "short_name": "NOR",
+        "abbreviation": "NOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Norwich_City.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3930",
+        "slug": "derby-county-3930",
+        "name": "Derby County",
+        "short_name": "DER",
+        "abbreviation": "DER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Derby_County.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359876",
+        "date": "2027-01-10T11:30:00",
+        "status": "scheduled",
+        "venue": "Hive Stadium",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4577",
+        "slug": "barnet-4577",
+        "name": "Barnet",
+        "short_name": "BAR",
+        "abbreviation": "BAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Barnet_FC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10051",
+        "slug": "york-city-10051",
+        "name": "York City",
+        "short_name": "YCF",
+        "abbreviation": "YCF",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/York_City_FC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359861",
+        "date": "2027-01-09T12:00:00",
+        "status": "scheduled",
+        "venue": "Hive Stadium",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6401",
+        "slug": "coventry-city-6401",
+        "name": "Coventry City",
+        "short_name": "CVC",
+        "abbreviation": "CVC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/03/coventry-city-svg-81974.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-8756",
+        "slug": "barrow-8756",
+        "name": "Barrow",
+        "short_name": "BAR",
+        "abbreviation": "BAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Barrow.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359862",
+        "date": "2027-01-10T09:00:00",
+        "status": "scheduled",
+        "venue": "City of Coventry (CBS Arena)",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2682",
+        "slug": "blackpool-2682",
+        "name": "Blackpool",
+        "short_name": "BLP",
+        "abbreviation": "BLP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Blackpool_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3124",
+        "slug": "queens-park-rangers-3124",
+        "name": "Queens Park Rangers",
+        "short_name": "QPR",
+        "abbreviation": "QPR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Queens_Park_Rangers_crest.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359863",
+        "date": "2027-01-09T12:00:00",
+        "status": "scheduled",
+        "venue": "Bloomfield Road",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6644",
+        "slug": "mansfield-town-6644",
+        "name": "Mansfield Town",
+        "short_name": "MTO",
+        "abbreviation": "MTO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/22/mansfield-town-63351.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2664",
+        "slug": "tottenham-2664",
+        "name": "Tottenham",
+        "short_name": "TOT",
+        "abbreviation": "TOT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/tottenham.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359864",
+        "date": "2027-01-10T10:30:00",
+        "status": "scheduled",
+        "venue": "Field Mill",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4331",
+        "slug": "exeter-city-4331",
+        "name": "Exeter City",
+        "short_name": "EXE",
+        "abbreviation": "EXE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/27/svg-exeter-city-74885.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2665",
+        "slug": "manchester-city-2665",
+        "name": "Manchester City",
+        "short_name": "MAC",
+        "abbreviation": "MAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/manchester-city.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359865",
+        "date": "2027-01-09T17:00:00",
+        "status": "scheduled",
+        "venue": "St. James' Park",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4757",
+        "slug": "newport-county-4757",
+        "name": "Newport County",
+        "short_name": "NWC",
+        "abbreviation": "NWC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/02/14/newport-county-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3122",
+        "slug": "swansea-3122",
+        "name": "Swansea",
+        "short_name": "SWA",
+        "abbreviation": "SWA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Swansea.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359866",
+        "date": "2027-01-09T09:15:00",
+        "status": "scheduled",
+        "venue": "Rodney Parade",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6646",
+        "slug": "bradford-city-6646",
+        "name": "Bradford City",
+        "short_name": "BCI",
+        "abbreviation": "BCI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/08/22/bradford-city-63347.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2663",
+        "slug": "arsenal-2663",
+        "name": "Arsenal",
+        "short_name": "ARS",
+        "abbreviation": "ARS",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/arsenal.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359867",
+        "date": "2027-01-08T16:45:00",
+        "status": "scheduled",
+        "venue": "Valley Parade",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2673",
+        "slug": "fulham-2673",
+        "name": "Fulham",
+        "short_name": "FUL",
+        "abbreviation": "FUL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/04/fulham-svg-72605.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4436",
+        "slug": "brighton-4436",
+        "name": "Brighton",
+        "short_name": "BFC",
+        "abbreviation": "BFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/04/25/Brighton_xcDfo4Q.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359868",
+        "date": "2027-01-09T12:00:00",
+        "status": "scheduled",
+        "venue": "Craven Cottage",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4338",
+        "slug": "milton-keynes-dons-4338",
+        "name": "Milton Keynes Dons",
+        "short_name": "MKD",
+        "abbreviation": "MKD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Milton_Keynes_Dons_FC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3176",
+        "slug": "cardiff-3176",
+        "name": "Cardiff",
+        "short_name": "CAR",
+        "abbreviation": "CAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/16/svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359869",
+        "date": "2027-01-09T12:00:00",
+        "status": "scheduled",
+        "venue": "Stadium MK",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4003",
+        "slug": "charlton-4003",
+        "name": "Charlton",
+        "short_name": "CHA",
+        "abbreviation": "CHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/10/charlton_svg_K9P4zIQ.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4750",
+        "slug": "rotherham-united-4750",
+        "name": "Rotherham United",
+        "short_name": "ROU",
+        "abbreviation": "ROU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Rotherham_United.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359870",
+        "date": "2027-01-09T12:00:00",
+        "status": "scheduled",
+        "venue": "The Valley",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6643",
+        "slug": "crewe-alexandra-6643",
+        "name": "Crewe Alexandra",
+        "short_name": "CAL",
+        "abbreviation": "CAL",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/08/22/crewe-alexandra-63349.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10052",
+        "slug": "notts-county-10052",
+        "name": "Notts County",
+        "short_name": "NCO",
+        "abbreviation": "NCO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Notts_County_FC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359871",
+        "date": "2027-01-09T12:00:00",
+        "status": "scheduled",
+        "venue": "Gresty Road",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2661",
+        "slug": "chelsea-2661",
+        "name": "Chelsea",
+        "short_name": "CHE",
+        "abbreviation": "CHE",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/chelsea.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2662",
+        "slug": "manchester-united-2662",
+        "name": "Manchester United",
+        "short_name": "MAN",
+        "abbreviation": "MAN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/manchester-united.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359872",
+        "date": "2027-01-10T13:30:00",
+        "status": "scheduled",
+        "venue": "Stamford Bridge",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2681",
+        "slug": "west-bromwich-2681",
+        "name": "West Bromwich",
+        "short_name": "WBA",
+        "abbreviation": "WBA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/West_Bromwich.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2672",
+        "slug": "stoke-city-2672",
+        "name": "Stoke City",
+        "short_name": "STC",
+        "abbreviation": "STC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/19/stoke-city.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359873",
+        "date": "2027-01-10T11:30:00",
+        "status": "scheduled",
+        "venue": "The Hawthorns",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2676",
+        "slug": "bolton-2676",
+        "name": "Bolton",
+        "short_name": "BOL",
+        "abbreviation": "BOL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/11/Bolton_Wanderers_FC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4019",
+        "slug": "burnley-4019",
+        "name": "Burnley",
+        "short_name": "BUR",
+        "abbreviation": "BUR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/08/Burnley_Football_Club.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359874",
+        "date": "2027-01-09T09:15:00",
+        "status": "scheduled",
+        "venue": "Toughsheet Community Stadium",
+        "phase": "Terceira fase",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa da inglaterra 2026",
+        "slug": "copa-da-inglaterra-2026",
+        "season": "2026",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-inglaterra-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/"
+      }
+    }
+  ],
+  "standings": []
+}

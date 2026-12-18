@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Brasileirão Feminino Série A3 2025",
+    "slug": "brasileirao-feminino-serie-a3-2025",
+    "season": "2025",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "source_id": "ge-api-brasileirao-feminino-serie-a3-2025",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/futebol-feminino/brasileiro-feminino-serie-a3/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 2,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-9812",
+      "slug": "planalto-go-9812",
+      "name": "Planalto-GO",
+      "short_name": "PEC",
+      "abbreviation": "PEC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/13/escudo-planalto.svg"
+    },
+    {
+      "source_id": "ge-team-9297",
+      "slug": "juventude-se-9297",
+      "name": "Juventude-SE",
+      "short_name": "JUV",
+      "abbreviation": "JUV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/11/juv-se.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-9812",
+        "slug": "planalto-go-9812",
+        "name": "Planalto-GO",
+        "short_name": "PEC",
+        "abbreviation": "PEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/13/escudo-planalto.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9297",
+        "slug": "juventude-se-9297",
+        "name": "Juventude-SE",
+        "short_name": "JUV",
+        "abbreviation": "JUV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/11/juv-se.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356510",
+        "date": "2026-08-30T18:00",
+        "status": "finished",
+        "venue": "Aníbal Toledo",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Brasileirão Feminino Série A3 2025",
+        "slug": "brasileirao-feminino-serie-a3-2025",
+        "season": "2025",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-brasileirao-feminino-serie-a3-2025",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-feminino/brasileiro-feminino-serie-a3/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9297",
+        "slug": "juventude-se-9297",
+        "name": "Juventude-SE",
+        "short_name": "JUV",
+        "abbreviation": "JUV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/11/juv-se.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9812",
+        "slug": "planalto-go-9812",
+        "name": "Planalto-GO",
+        "short_name": "PEC",
+        "abbreviation": "PEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/13/escudo-planalto.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356511",
+        "date": "2026-09-05T21:30",
+        "status": "finished",
+        "venue": "Batistão (SE)",
+        "phase": "",
+        "round": "",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Brasileirão Feminino Série A3 2025",
+        "slug": "brasileirao-feminino-serie-a3-2025",
+        "season": "2025",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-brasileirao-feminino-serie-a3-2025",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-feminino/brasileiro-feminino-serie-a3/"
+      }
+    }
+  ],
+  "standings": []
+}

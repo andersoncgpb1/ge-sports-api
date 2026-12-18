@@ -1,0 +1,2173 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "capixaba 2027",
+    "slug": "capixaba-2027",
+    "season": "2027",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "source_id": "ge-api-capixaba-2027",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+  },
+  "phase": "Primeira fase",
+  "counts": {
+    "teams": 10,
+    "matches": 45,
+    "standings": 1
+  },
+  "captured_endpoints": [
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-capixaba-2027%22%2C%22championshipSlug%22%3A%22campeonato-capixaba%22%2C%22championshipEditionSlug%22%3A%22capixaba-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A2%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-capixaba-2027%22%2C%22championshipSlug%22%3A%22campeonato-capixaba%22%2C%22championshipEditionSlug%22%3A%22capixaba-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A3%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-capixaba-2027%22%2C%22championshipSlug%22%3A%22campeonato-capixaba%22%2C%22championshipEditionSlug%22%3A%22capixaba-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A4%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-capixaba-2027%22%2C%22championshipSlug%22%3A%22campeonato-capixaba%22%2C%22championshipEditionSlug%22%3A%22capixaba-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A5%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-capixaba-2027%22%2C%22championshipSlug%22%3A%22campeonato-capixaba%22%2C%22championshipEditionSlug%22%3A%22capixaba-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A6%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-capixaba-2027%22%2C%22championshipSlug%22%3A%22campeonato-capixaba%22%2C%22championshipEditionSlug%22%3A%22capixaba-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A7%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-capixaba-2027%22%2C%22championshipSlug%22%3A%22campeonato-capixaba%22%2C%22championshipEditionSlug%22%3A%22capixaba-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A8%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-capixaba-2027%22%2C%22championshipSlug%22%3A%22campeonato-capixaba%22%2C%22championshipEditionSlug%22%3A%22capixaba-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A9%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
+  ],
+  "teams": [
+    {
+      "source_id": "ge-team-1405",
+      "slug": "vilavelhense-1405",
+      "name": "Vilavelhense",
+      "short_name": "VIL",
+      "abbreviation": "VIL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Vilavelhense.svg"
+    },
+    {
+      "source_id": "ge-team-4753",
+      "slug": "forte-4753",
+      "name": "Forte",
+      "short_name": "FOR",
+      "abbreviation": "FOR",
+      "crest_url": "https://s.sde.globo.com/media/teams/2025/10/06/Forte-FC.svg"
+    },
+    {
+      "source_id": "ge-team-1344",
+      "slug": "serra-1344",
+      "name": "Serra",
+      "short_name": "SER",
+      "abbreviation": "SER",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Serra.svg"
+    },
+    {
+      "source_id": "ge-team-324",
+      "slug": "desportiva-ferroviaria-324",
+      "name": "Desportiva Ferroviária",
+      "short_name": "DES",
+      "abbreviation": "DES",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Desportiva-Ferroviaria.svg"
+    },
+    {
+      "source_id": "ge-team-326",
+      "slug": "vitoria-es-326",
+      "name": "Vitória-ES",
+      "short_name": "VIT",
+      "abbreviation": "VIT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/25/novo_escudo_vitória-es_2025_1.svg"
+    },
+    {
+      "source_id": "ge-team-1387",
+      "slug": "estrela-do-norte-1387",
+      "name": "Estrela do Norte",
+      "short_name": "EST",
+      "abbreviation": "EST",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Estrela-do-Norte.svg"
+    },
+    {
+      "source_id": "ge-team-4527",
+      "slug": "porto-vitoria-4527",
+      "name": "Porto Vitória",
+      "short_name": "PVT",
+      "abbreviation": "PVT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Porto-Vitoria.svg"
+    },
+    {
+      "source_id": "ge-team-2914",
+      "slug": "linhares-fc-2914",
+      "name": "Linhares FC",
+      "short_name": "LIN",
+      "abbreviation": "LIN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/10/linhares-fc-svg-83011.svg"
+    },
+    {
+      "source_id": "ge-team-3119",
+      "slug": "real-noroeste-3119",
+      "name": "Real Noroeste",
+      "short_name": "RNO",
+      "abbreviation": "RNO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/17/real-noroeste-svg-74168.svg"
+    },
+    {
+      "source_id": "ge-team-325",
+      "slug": "rio-branco-es-325",
+      "name": "Rio Branco-ES",
+      "short_name": "RIB",
+      "abbreviation": "RIB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/20/rio-branco-es-svg_7qgX1Gc.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-1405",
+        "slug": "vilavelhense-1405",
+        "name": "Vilavelhense",
+        "short_name": "VIL",
+        "abbreviation": "VIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Vilavelhense.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4753",
+        "slug": "forte-4753",
+        "name": "Forte",
+        "short_name": "FOR",
+        "abbreviation": "FOR",
+        "crest_url": "https://s.sde.globo.com/media/teams/2025/10/06/Forte-FC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359482",
+        "date": "2027-01-12T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1344",
+        "slug": "serra-1344",
+        "name": "Serra",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Serra.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-324",
+        "slug": "desportiva-ferroviaria-324",
+        "name": "Desportiva Ferroviária",
+        "short_name": "DES",
+        "abbreviation": "DES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Desportiva-Ferroviaria.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359483",
+        "date": "2027-01-12T20:30:00",
+        "status": "scheduled",
+        "venue": "Robertão (ES)",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-326",
+        "slug": "vitoria-es-326",
+        "name": "Vitória-ES",
+        "short_name": "VIT",
+        "abbreviation": "VIT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/25/novo_escudo_vitória-es_2025_1.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1387",
+        "slug": "estrela-do-norte-1387",
+        "name": "Estrela do Norte",
+        "short_name": "EST",
+        "abbreviation": "EST",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Estrela-do-Norte.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359484",
+        "date": "2027-01-13T19:00:00",
+        "status": "scheduled",
+        "venue": "Salvador Costa",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4527",
+        "slug": "porto-vitoria-4527",
+        "name": "Porto Vitória",
+        "short_name": "PVT",
+        "abbreviation": "PVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Porto-Vitoria.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2914",
+        "slug": "linhares-fc-2914",
+        "name": "Linhares FC",
+        "short_name": "LIN",
+        "abbreviation": "LIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/10/linhares-fc-svg-83011.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359485",
+        "date": "2027-01-13T21:00:00",
+        "status": "scheduled",
+        "venue": "Kleber Andrade",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3119",
+        "slug": "real-noroeste-3119",
+        "name": "Real Noroeste",
+        "short_name": "RNO",
+        "abbreviation": "RNO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/17/real-noroeste-svg-74168.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-325",
+        "slug": "rio-branco-es-325",
+        "name": "Rio Branco-ES",
+        "short_name": "RIB",
+        "abbreviation": "RIB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/20/rio-branco-es-svg_7qgX1Gc.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359486",
+        "date": "2027-01-14T16:00:00",
+        "status": "scheduled",
+        "venue": "José Olímpio da Rocha",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-324",
+        "slug": "desportiva-ferroviaria-324",
+        "name": "Desportiva Ferroviária",
+        "short_name": "DES",
+        "abbreviation": "DES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Desportiva-Ferroviaria.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1405",
+        "slug": "vilavelhense-1405",
+        "name": "Vilavelhense",
+        "short_name": "VIL",
+        "abbreviation": "VIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Vilavelhense.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359487",
+        "date": "2027-01-15T18:45:00",
+        "status": "scheduled",
+        "venue": "Engenheiro Araripe",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-326",
+        "slug": "vitoria-es-326",
+        "name": "Vitória-ES",
+        "short_name": "VIT",
+        "abbreviation": "VIT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/25/novo_escudo_vitória-es_2025_1.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4527",
+        "slug": "porto-vitoria-4527",
+        "name": "Porto Vitória",
+        "short_name": "PVT",
+        "abbreviation": "PVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Porto-Vitoria.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359488",
+        "date": "2027-01-16T16:00:00",
+        "status": "scheduled",
+        "venue": "Salvador Costa",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1387",
+        "slug": "estrela-do-norte-1387",
+        "name": "Estrela do Norte",
+        "short_name": "EST",
+        "abbreviation": "EST",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Estrela-do-Norte.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1344",
+        "slug": "serra-1344",
+        "name": "Serra",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Serra.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359489",
+        "date": "2027-01-16T19:00:00",
+        "status": "scheduled",
+        "venue": "Sumaré",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-325",
+        "slug": "rio-branco-es-325",
+        "name": "Rio Branco-ES",
+        "short_name": "RIB",
+        "abbreviation": "RIB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/20/rio-branco-es-svg_7qgX1Gc.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2914",
+        "slug": "linhares-fc-2914",
+        "name": "Linhares FC",
+        "short_name": "LIN",
+        "abbreviation": "LIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/10/linhares-fc-svg-83011.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359490",
+        "date": "2027-01-17T16:00:00",
+        "status": "scheduled",
+        "venue": "Kleber Andrade",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4753",
+        "slug": "forte-4753",
+        "name": "Forte",
+        "short_name": "FOR",
+        "abbreviation": "FOR",
+        "crest_url": "https://s.sde.globo.com/media/teams/2025/10/06/Forte-FC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3119",
+        "slug": "real-noroeste-3119",
+        "name": "Real Noroeste",
+        "short_name": "RNO",
+        "abbreviation": "RNO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/17/real-noroeste-svg-74168.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359491",
+        "date": "2027-01-17T16:00:00",
+        "status": "scheduled",
+        "venue": "Vargem Alta",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1344",
+        "slug": "serra-1344",
+        "name": "Serra",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Serra.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-326",
+        "slug": "vitoria-es-326",
+        "name": "Vitória-ES",
+        "short_name": "VIT",
+        "abbreviation": "VIT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/25/novo_escudo_vitória-es_2025_1.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359492",
+        "date": "2027-01-19T18:30:00",
+        "status": "scheduled",
+        "venue": "Robertão (ES)",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4527",
+        "slug": "porto-vitoria-4527",
+        "name": "Porto Vitória",
+        "short_name": "PVT",
+        "abbreviation": "PVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Porto-Vitoria.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-325",
+        "slug": "rio-branco-es-325",
+        "name": "Rio Branco-ES",
+        "short_name": "RIB",
+        "abbreviation": "RIB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/20/rio-branco-es-svg_7qgX1Gc.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359493",
+        "date": "2027-01-19T20:30:00",
+        "status": "scheduled",
+        "venue": "Kleber Andrade",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3119",
+        "slug": "real-noroeste-3119",
+        "name": "Real Noroeste",
+        "short_name": "RNO",
+        "abbreviation": "RNO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/17/real-noroeste-svg-74168.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-324",
+        "slug": "desportiva-ferroviaria-324",
+        "name": "Desportiva Ferroviária",
+        "short_name": "DES",
+        "abbreviation": "DES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Desportiva-Ferroviaria.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359494",
+        "date": "2027-01-20T18:45:00",
+        "status": "scheduled",
+        "venue": "José Olímpio da Rocha",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2914",
+        "slug": "linhares-fc-2914",
+        "name": "Linhares FC",
+        "short_name": "LIN",
+        "abbreviation": "LIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/10/linhares-fc-svg-83011.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4753",
+        "slug": "forte-4753",
+        "name": "Forte",
+        "short_name": "FOR",
+        "abbreviation": "FOR",
+        "crest_url": "https://s.sde.globo.com/media/teams/2025/10/06/Forte-FC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359495",
+        "date": "2027-01-20T19:30:00",
+        "status": "scheduled",
+        "venue": "Conilon",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1405",
+        "slug": "vilavelhense-1405",
+        "name": "Vilavelhense",
+        "short_name": "VIL",
+        "abbreviation": "VIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Vilavelhense.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1387",
+        "slug": "estrela-do-norte-1387",
+        "name": "Estrela do Norte",
+        "short_name": "EST",
+        "abbreviation": "EST",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Estrela-do-Norte.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359496",
+        "date": "2027-01-21T18:45:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1344",
+        "slug": "serra-1344",
+        "name": "Serra",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Serra.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4527",
+        "slug": "porto-vitoria-4527",
+        "name": "Porto Vitória",
+        "short_name": "PVT",
+        "abbreviation": "PVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Porto-Vitoria.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359497",
+        "date": "2027-01-22T20:00:00",
+        "status": "scheduled",
+        "venue": "Robertão (ES)",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-324",
+        "slug": "desportiva-ferroviaria-324",
+        "name": "Desportiva Ferroviária",
+        "short_name": "DES",
+        "abbreviation": "DES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Desportiva-Ferroviaria.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2914",
+        "slug": "linhares-fc-2914",
+        "name": "Linhares FC",
+        "short_name": "LIN",
+        "abbreviation": "LIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/10/linhares-fc-svg-83011.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359498",
+        "date": "2027-01-23T16:00:00",
+        "status": "scheduled",
+        "venue": "Engenheiro Araripe",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-326",
+        "slug": "vitoria-es-326",
+        "name": "Vitória-ES",
+        "short_name": "VIT",
+        "abbreviation": "VIT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/25/novo_escudo_vitória-es_2025_1.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1405",
+        "slug": "vilavelhense-1405",
+        "name": "Vilavelhense",
+        "short_name": "VIL",
+        "abbreviation": "VIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Vilavelhense.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359499",
+        "date": "2027-01-24T16:00:00",
+        "status": "scheduled",
+        "venue": "Salvador Costa",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4753",
+        "slug": "forte-4753",
+        "name": "Forte",
+        "short_name": "FOR",
+        "abbreviation": "FOR",
+        "crest_url": "https://s.sde.globo.com/media/teams/2025/10/06/Forte-FC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-325",
+        "slug": "rio-branco-es-325",
+        "name": "Rio Branco-ES",
+        "short_name": "RIB",
+        "abbreviation": "RIB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/20/rio-branco-es-svg_7qgX1Gc.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359500",
+        "date": "2027-01-24T18:30:00",
+        "status": "scheduled",
+        "venue": "Vargem Alta",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1387",
+        "slug": "estrela-do-norte-1387",
+        "name": "Estrela do Norte",
+        "short_name": "EST",
+        "abbreviation": "EST",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Estrela-do-Norte.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3119",
+        "slug": "real-noroeste-3119",
+        "name": "Real Noroeste",
+        "short_name": "RNO",
+        "abbreviation": "RNO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/17/real-noroeste-svg-74168.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359501",
+        "date": "2027-01-25T20:00:00",
+        "status": "scheduled",
+        "venue": "Sumaré",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2914",
+        "slug": "linhares-fc-2914",
+        "name": "Linhares FC",
+        "short_name": "LIN",
+        "abbreviation": "LIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/10/linhares-fc-svg-83011.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1387",
+        "slug": "estrela-do-norte-1387",
+        "name": "Estrela do Norte",
+        "short_name": "EST",
+        "abbreviation": "EST",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Estrela-do-Norte.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359502",
+        "date": "2027-01-28T18:45:00",
+        "status": "scheduled",
+        "venue": "Conilon",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-325",
+        "slug": "rio-branco-es-325",
+        "name": "Rio Branco-ES",
+        "short_name": "RIB",
+        "abbreviation": "RIB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/20/rio-branco-es-svg_7qgX1Gc.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-324",
+        "slug": "desportiva-ferroviaria-324",
+        "name": "Desportiva Ferroviária",
+        "short_name": "DES",
+        "abbreviation": "DES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Desportiva-Ferroviaria.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359503",
+        "date": "2027-01-30T16:00:00",
+        "status": "scheduled",
+        "venue": "Kleber Andrade",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3119",
+        "slug": "real-noroeste-3119",
+        "name": "Real Noroeste",
+        "short_name": "RNO",
+        "abbreviation": "RNO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/17/real-noroeste-svg-74168.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-326",
+        "slug": "vitoria-es-326",
+        "name": "Vitória-ES",
+        "short_name": "VIT",
+        "abbreviation": "VIT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/25/novo_escudo_vitória-es_2025_1.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359504",
+        "date": "2027-01-31T16:00:00",
+        "status": "scheduled",
+        "venue": "José Olímpio da Rocha",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4527",
+        "slug": "porto-vitoria-4527",
+        "name": "Porto Vitória",
+        "short_name": "PVT",
+        "abbreviation": "PVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Porto-Vitoria.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4753",
+        "slug": "forte-4753",
+        "name": "Forte",
+        "short_name": "FOR",
+        "abbreviation": "FOR",
+        "crest_url": "https://s.sde.globo.com/media/teams/2025/10/06/Forte-FC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359505",
+        "date": "2027-01-31T16:00:00",
+        "status": "scheduled",
+        "venue": "Kleber Andrade",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1405",
+        "slug": "vilavelhense-1405",
+        "name": "Vilavelhense",
+        "short_name": "VIL",
+        "abbreviation": "VIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Vilavelhense.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1344",
+        "slug": "serra-1344",
+        "name": "Serra",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Serra.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359506",
+        "date": "2027-02-01T18:45:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1387",
+        "slug": "estrela-do-norte-1387",
+        "name": "Estrela do Norte",
+        "short_name": "EST",
+        "abbreviation": "EST",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Estrela-do-Norte.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-325",
+        "slug": "rio-branco-es-325",
+        "name": "Rio Branco-ES",
+        "short_name": "RIB",
+        "abbreviation": "RIB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/20/rio-branco-es-svg_7qgX1Gc.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359507",
+        "date": "2027-02-02T20:00:00",
+        "status": "scheduled",
+        "venue": "Sumaré",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-326",
+        "slug": "vitoria-es-326",
+        "name": "Vitória-ES",
+        "short_name": "VIT",
+        "abbreviation": "VIT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/25/novo_escudo_vitória-es_2025_1.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2914",
+        "slug": "linhares-fc-2914",
+        "name": "Linhares FC",
+        "short_name": "LIN",
+        "abbreviation": "LIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/10/linhares-fc-svg-83011.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359508",
+        "date": "2027-02-03T19:00:00",
+        "status": "scheduled",
+        "venue": "Salvador Costa",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-324",
+        "slug": "desportiva-ferroviaria-324",
+        "name": "Desportiva Ferroviária",
+        "short_name": "DES",
+        "abbreviation": "DES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Desportiva-Ferroviaria.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4753",
+        "slug": "forte-4753",
+        "name": "Forte",
+        "short_name": "FOR",
+        "abbreviation": "FOR",
+        "crest_url": "https://s.sde.globo.com/media/teams/2025/10/06/Forte-FC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359509",
+        "date": "2027-02-03T20:00:00",
+        "status": "scheduled",
+        "venue": "Engenheiro Araripe",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1405",
+        "slug": "vilavelhense-1405",
+        "name": "Vilavelhense",
+        "short_name": "VIL",
+        "abbreviation": "VIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Vilavelhense.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4527",
+        "slug": "porto-vitoria-4527",
+        "name": "Porto Vitória",
+        "short_name": "PVT",
+        "abbreviation": "PVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Porto-Vitoria.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359510",
+        "date": "2027-02-04T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1344",
+        "slug": "serra-1344",
+        "name": "Serra",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Serra.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3119",
+        "slug": "real-noroeste-3119",
+        "name": "Real Noroeste",
+        "short_name": "RNO",
+        "abbreviation": "RNO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/17/real-noroeste-svg-74168.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359511",
+        "date": "2027-02-04T20:30:00",
+        "status": "scheduled",
+        "venue": "Robertão (ES)",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2914",
+        "slug": "linhares-fc-2914",
+        "name": "Linhares FC",
+        "short_name": "LIN",
+        "abbreviation": "LIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/10/linhares-fc-svg-83011.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1344",
+        "slug": "serra-1344",
+        "name": "Serra",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Serra.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359512",
+        "date": "2027-02-10T19:00:00",
+        "status": "scheduled",
+        "venue": "Conilon",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-325",
+        "slug": "rio-branco-es-325",
+        "name": "Rio Branco-ES",
+        "short_name": "RIB",
+        "abbreviation": "RIB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/20/rio-branco-es-svg_7qgX1Gc.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-326",
+        "slug": "vitoria-es-326",
+        "name": "Vitória-ES",
+        "short_name": "VIT",
+        "abbreviation": "VIT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/25/novo_escudo_vitória-es_2025_1.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359513",
+        "date": "2027-02-10T20:00:00",
+        "status": "scheduled",
+        "venue": "Kleber Andrade",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4753",
+        "slug": "forte-4753",
+        "name": "Forte",
+        "short_name": "FOR",
+        "abbreviation": "FOR",
+        "crest_url": "https://s.sde.globo.com/media/teams/2025/10/06/Forte-FC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1387",
+        "slug": "estrela-do-norte-1387",
+        "name": "Estrela do Norte",
+        "short_name": "EST",
+        "abbreviation": "EST",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Estrela-do-Norte.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359514",
+        "date": "2027-02-11T19:00:00",
+        "status": "scheduled",
+        "venue": "Vargem Alta",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4527",
+        "slug": "porto-vitoria-4527",
+        "name": "Porto Vitória",
+        "short_name": "PVT",
+        "abbreviation": "PVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Porto-Vitoria.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-324",
+        "slug": "desportiva-ferroviaria-324",
+        "name": "Desportiva Ferroviária",
+        "short_name": "DES",
+        "abbreviation": "DES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Desportiva-Ferroviaria.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359515",
+        "date": "2027-02-11T20:00:00",
+        "status": "scheduled",
+        "venue": "Kleber Andrade",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3119",
+        "slug": "real-noroeste-3119",
+        "name": "Real Noroeste",
+        "short_name": "RNO",
+        "abbreviation": "RNO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/17/real-noroeste-svg-74168.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1405",
+        "slug": "vilavelhense-1405",
+        "name": "Vilavelhense",
+        "short_name": "VIL",
+        "abbreviation": "VIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Vilavelhense.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359516",
+        "date": "2027-02-12T18:45:00",
+        "status": "scheduled",
+        "venue": "José Olímpio da Rocha",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1344",
+        "slug": "serra-1344",
+        "name": "Serra",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Serra.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-325",
+        "slug": "rio-branco-es-325",
+        "name": "Rio Branco-ES",
+        "short_name": "RIB",
+        "abbreviation": "RIB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/20/rio-branco-es-svg_7qgX1Gc.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359517",
+        "date": "2027-02-13T16:00:00",
+        "status": "scheduled",
+        "venue": "Robertão (ES)",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-326",
+        "slug": "vitoria-es-326",
+        "name": "Vitória-ES",
+        "short_name": "VIT",
+        "abbreviation": "VIT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/25/novo_escudo_vitória-es_2025_1.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4753",
+        "slug": "forte-4753",
+        "name": "Forte",
+        "short_name": "FOR",
+        "abbreviation": "FOR",
+        "crest_url": "https://s.sde.globo.com/media/teams/2025/10/06/Forte-FC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359519",
+        "date": "2027-02-14T16:00:00",
+        "status": "scheduled",
+        "venue": "Salvador Costa",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3119",
+        "slug": "real-noroeste-3119",
+        "name": "Real Noroeste",
+        "short_name": "RNO",
+        "abbreviation": "RNO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/17/real-noroeste-svg-74168.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4527",
+        "slug": "porto-vitoria-4527",
+        "name": "Porto Vitória",
+        "short_name": "PVT",
+        "abbreviation": "PVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Porto-Vitoria.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359520",
+        "date": "2027-02-15T18:30:00",
+        "status": "scheduled",
+        "venue": "José Olímpio da Rocha",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1387",
+        "slug": "estrela-do-norte-1387",
+        "name": "Estrela do Norte",
+        "short_name": "EST",
+        "abbreviation": "EST",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Estrela-do-Norte.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-324",
+        "slug": "desportiva-ferroviaria-324",
+        "name": "Desportiva Ferroviária",
+        "short_name": "DES",
+        "abbreviation": "DES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Desportiva-Ferroviaria.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359521",
+        "date": "2027-02-15T20:00:00",
+        "status": "scheduled",
+        "venue": "Sumaré",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1405",
+        "slug": "vilavelhense-1405",
+        "name": "Vilavelhense",
+        "short_name": "VIL",
+        "abbreviation": "VIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Vilavelhense.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2914",
+        "slug": "linhares-fc-2914",
+        "name": "Linhares FC",
+        "short_name": "LIN",
+        "abbreviation": "LIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/10/linhares-fc-svg-83011.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359522",
+        "date": "2027-02-16T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4527",
+        "slug": "porto-vitoria-4527",
+        "name": "Porto Vitória",
+        "short_name": "PVT",
+        "abbreviation": "PVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Porto-Vitoria.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1387",
+        "slug": "estrela-do-norte-1387",
+        "name": "Estrela do Norte",
+        "short_name": "EST",
+        "abbreviation": "EST",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Estrela-do-Norte.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359523",
+        "date": "2027-02-20T16:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2914",
+        "slug": "linhares-fc-2914",
+        "name": "Linhares FC",
+        "short_name": "LIN",
+        "abbreviation": "LIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/10/linhares-fc-svg-83011.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3119",
+        "slug": "real-noroeste-3119",
+        "name": "Real Noroeste",
+        "short_name": "RNO",
+        "abbreviation": "RNO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/17/real-noroeste-svg-74168.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359524",
+        "date": "2027-02-20T16:00:00",
+        "status": "scheduled",
+        "venue": "Conilon",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-324",
+        "slug": "desportiva-ferroviaria-324",
+        "name": "Desportiva Ferroviária",
+        "short_name": "DES",
+        "abbreviation": "DES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Desportiva-Ferroviaria.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-326",
+        "slug": "vitoria-es-326",
+        "name": "Vitória-ES",
+        "short_name": "VIT",
+        "abbreviation": "VIT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/25/novo_escudo_vitória-es_2025_1.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359525",
+        "date": "2027-02-20T16:00:00",
+        "status": "scheduled",
+        "venue": "Engenheiro Araripe",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-325",
+        "slug": "rio-branco-es-325",
+        "name": "Rio Branco-ES",
+        "short_name": "RIB",
+        "abbreviation": "RIB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/20/rio-branco-es-svg_7qgX1Gc.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1405",
+        "slug": "vilavelhense-1405",
+        "name": "Vilavelhense",
+        "short_name": "VIL",
+        "abbreviation": "VIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Vilavelhense.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359526",
+        "date": "2027-02-20T16:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4753",
+        "slug": "forte-4753",
+        "name": "Forte",
+        "short_name": "FOR",
+        "abbreviation": "FOR",
+        "crest_url": "https://s.sde.globo.com/media/teams/2025/10/06/Forte-FC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1344",
+        "slug": "serra-1344",
+        "name": "Serra",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Serra.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359527",
+        "date": "2027-02-20T16:00:00",
+        "status": "scheduled",
+        "venue": "Vargem Alta",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "capixaba 2027",
+        "slug": "capixaba-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-capixaba-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/"
+      }
+    }
+  ],
+  "standings": [
+    {
+      "phase": "Primeira fase",
+      "season": "2027",
+      "name": "",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Desportiva Ferroviária",
+          "values": {
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "empates": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Estrela do Norte",
+          "values": {
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "jogos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Forte",
+          "values": {
+            "gols-contra": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "gols-pro": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Linhares FC",
+          "values": {
+            "jogos": 0,
+            "vitorias": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "pontos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Porto Vitória",
+          "values": {
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "vitorias": 0,
+            "aproveitamento": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Real Noroeste",
+          "values": {
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "pontos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Rio Branco-ES",
+          "values": {
+            "derrotas": 0,
+            "gols-pro": 0,
+            "vitorias": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Serra",
+          "values": {
+            "empates": 0,
+            "gols-pro": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Vilavelhense",
+          "values": {
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "gols-pro": 0,
+            "pontos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Vitória-ES",
+          "values": {
+            "empates": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "jogos": 0
+          }
+        }
+      ]
+    }
+  ]
+}

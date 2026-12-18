@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Copa Sul-Americana 2026",
+    "slug": "copa-sul-americana-2026",
+    "season": "2026",
+    "group": "Principais competições 2026",
+    "sport": "football",
+    "source_id": "ge-api-copa-sul-americana-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/copa-sul-americana/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 1,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-282",
+      "slug": "atletico-mg-282",
+      "name": "Atlético-MG",
+      "short_name": "CAM",
+      "abbreviation": "CAM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg"
+    },
+    {
+      "source_id": "ge-team-2409",
+      "slug": "boca-juniors-2409",
+      "name": "Boca Juniors",
+      "short_name": "BOC",
+      "abbreviation": "BOC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/02/19/boca-juniors-svg-13083.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-282",
+        "slug": "atletico-mg-282",
+        "name": "Atlético-MG",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2409",
+        "slug": "boca-juniors-2409",
+        "name": "Boca Juniors",
+        "short_name": "BOC",
+        "abbreviation": "BOC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/02/19/boca-juniors-svg-13083.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358496",
+        "date": "2026-11-21T19:30",
+        "status": "finished",
+        "venue": "Metropolitano Barranquilla",
+        "phase": "",
+        "round": "",
+        "home_score": 0,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/mg/futebol/copa-sul-americana/jogo/21-11-2026/atletico-mg-boca-juniors.ghtml"
+      },
+      "competition": {
+        "name": "Copa Sul-Americana 2026",
+        "slug": "copa-sul-americana-2026",
+        "season": "2026",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-sul-americana-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-sul-americana/"
+      }
+    }
+  ],
+  "standings": []
+}

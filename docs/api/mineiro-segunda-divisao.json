@@ -1,0 +1,196 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Mineiro Segunda Divisão 2026",
+    "slug": "mineiro-segunda-divisao-2026",
+    "season": "2026",
+    "group": "Campeonatos estaduais",
+    "sport": "football",
+    "source_id": "ge-api-mineiro-segunda-divisao-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/mg/futebol/mineiro-segunda-divisao/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 6,
+    "matches": 3,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-9991",
+      "slug": "betim-b-9991",
+      "name": "Betim B",
+      "short_name": "BET",
+      "abbreviation": "BET",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/22/Betim.svg"
+    },
+    {
+      "source_id": "ge-team-9989",
+      "slug": "sao-joao-del-rei-9989",
+      "name": "São João del Rei",
+      "short_name": "SJR",
+      "abbreviation": "SJR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/15/São_João_del-Rei_Esporte_Clube.svg"
+    },
+    {
+      "source_id": "ge-team-5677",
+      "slug": "paracatu-5677",
+      "name": "Paracatu",
+      "short_name": "PAR",
+      "abbreviation": "PAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/10/paracatu-svg-minas.svg"
+    },
+    {
+      "source_id": "ge-team-4375",
+      "slug": "venda-nova-4375",
+      "name": "Venda Nova",
+      "short_name": "VNF",
+      "abbreviation": "VNF",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/15/Venda_Nova_Futebol_Clube.svg"
+    },
+    {
+      "source_id": "ge-team-4103",
+      "slug": "nacional-de-muriae-4103",
+      "name": "Nacional de Muriaé",
+      "short_name": "NAC",
+      "abbreviation": "NAC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/15/nacional-de-muriae-svg-82376.svg"
+    },
+    {
+      "source_id": "ge-team-3738",
+      "slug": "novo-esporte-3738",
+      "name": "Novo Esporte",
+      "short_name": "NVE",
+      "abbreviation": "NVE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/19/Novo_Esporte_do_Mineiro.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-9991",
+        "slug": "betim-b-9991",
+        "name": "Betim B",
+        "short_name": "BET",
+        "abbreviation": "BET",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/22/Betim.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9989",
+        "slug": "sao-joao-del-rei-9989",
+        "name": "São João del Rei",
+        "short_name": "SJR",
+        "abbreviation": "SJR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/15/São_João_del-Rei_Esporte_Clube.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358589",
+        "date": "2026-11-21T15:00",
+        "status": "finished",
+        "venue": "Arena Urbsan",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mineiro Segunda Divisão 2026",
+        "slug": "mineiro-segunda-divisao-2026",
+        "season": "2026",
+        "group": "Campeonatos estaduais",
+        "sport": "football",
+        "source_id": "ge-api-mineiro-segunda-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/mg/futebol/mineiro-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5677",
+        "slug": "paracatu-5677",
+        "name": "Paracatu",
+        "short_name": "PAR",
+        "abbreviation": "PAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/10/paracatu-svg-minas.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4375",
+        "slug": "venda-nova-4375",
+        "name": "Venda Nova",
+        "short_name": "VNF",
+        "abbreviation": "VNF",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/15/Venda_Nova_Futebol_Clube.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358590",
+        "date": "2026-11-21T15:00",
+        "status": "finished",
+        "venue": "Frei Norberto",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mineiro Segunda Divisão 2026",
+        "slug": "mineiro-segunda-divisao-2026",
+        "season": "2026",
+        "group": "Campeonatos estaduais",
+        "sport": "football",
+        "source_id": "ge-api-mineiro-segunda-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/mg/futebol/mineiro-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4103",
+        "slug": "nacional-de-muriae-4103",
+        "name": "Nacional de Muriaé",
+        "short_name": "NAC",
+        "abbreviation": "NAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/15/nacional-de-muriae-svg-82376.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3738",
+        "slug": "novo-esporte-3738",
+        "name": "Novo Esporte",
+        "short_name": "NVE",
+        "abbreviation": "NVE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/19/Novo_Esporte_do_Mineiro.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358591",
+        "date": "2026-11-21T15:00",
+        "status": "finished",
+        "venue": "Soares de Azevedo",
+        "phase": "",
+        "round": "",
+        "home_score": 6,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mineiro Segunda Divisão 2026",
+        "slug": "mineiro-segunda-divisao-2026",
+        "season": "2026",
+        "group": "Campeonatos estaduais",
+        "sport": "football",
+        "source_id": "ge-api-mineiro-segunda-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/mg/futebol/mineiro-segunda-divisao/"
+      }
+    }
+  ],
+  "standings": []
+}

@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "copa do mundo de clubes 2025",
+    "slug": "copa-do-mundo-de-clubes-2025",
+    "season": "2025",
+    "group": "Internacionais",
+    "sport": "football",
+    "source_id": "ge-api-copa-do-mundo-de-clubes-2025",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/mundial-de-clubes/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 1,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-2661",
+      "slug": "chelsea-2661",
+      "name": "Chelsea",
+      "short_name": "CHE",
+      "abbreviation": "CHE",
+      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/chelsea.svg"
+    },
+    {
+      "source_id": "ge-team-2696",
+      "slug": "paris-saint-germain-2696",
+      "name": "Paris Saint-Germain",
+      "short_name": "PSG",
+      "abbreviation": "PSG",
+      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/12/paris-saint-germain.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-2661",
+        "slug": "chelsea-2661",
+        "name": "Chelsea",
+        "short_name": "CHE",
+        "abbreviation": "CHE",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/chelsea.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2696",
+        "slug": "paris-saint-germain-2696",
+        "name": "Paris Saint-Germain",
+        "short_name": "PSG",
+        "abbreviation": "PSG",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/12/paris-saint-germain.svg"
+      },
+      "match": {
+        "source_id": "ge-match-340216",
+        "date": "2025-07-13T16:00",
+        "status": "finished",
+        "venue": "Nova Jersey",
+        "phase": "",
+        "round": "",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/futebol/mundial-de-clubes/jogo/13-07-2025/chelsea-psg.ghtml"
+      },
+      "competition": {
+        "name": "copa do mundo de clubes 2025",
+        "slug": "copa-do-mundo-de-clubes-2025",
+        "season": "2025",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-mundo-de-clubes-2025",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-de-clubes/"
+      }
+    }
+  ],
+  "standings": []
+}

@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Copa do Brasil Feminina 2026",
+    "slug": "copa-do-brasil-feminina-2026",
+    "season": "2026",
+    "group": "Principais competições 2026",
+    "sport": "football",
+    "source_id": "ge-api-copa-do-brasil-feminina-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-do-brasil-feminina/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 2,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-4305",
+      "slug": "flamengo-4305",
+      "name": "Flamengo",
+      "short_name": "FLA",
+      "abbreviation": "FLA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/04/10/Flamengo-2018.svg"
+    },
+    {
+      "source_id": "ge-team-4771",
+      "slug": "internacional-4771",
+      "name": "Internacional",
+      "short_name": "INT",
+      "abbreviation": "INT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/internacional.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-4305",
+        "slug": "flamengo-4305",
+        "name": "Flamengo",
+        "short_name": "FLA",
+        "abbreviation": "FLA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/04/10/Flamengo-2018.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4771",
+        "slug": "internacional-4771",
+        "name": "Internacional",
+        "short_name": "INT",
+        "abbreviation": "INT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/internacional.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358664",
+        "date": "2026-11-11T21:30",
+        "status": "finished",
+        "venue": "Luso-Brasileiro",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/rs/futebol/futebol-feminino/copa-do-brasil-feminina/jogo/11-11-2026/flamengo-internacional.ghtml"
+      },
+      "competition": {
+        "name": "Copa do Brasil Feminina 2026",
+        "slug": "copa-do-brasil-feminina-2026",
+        "season": "2026",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-feminina-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-do-brasil-feminina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4771",
+        "slug": "internacional-4771",
+        "name": "Internacional",
+        "short_name": "INT",
+        "abbreviation": "INT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/internacional.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4305",
+        "slug": "flamengo-4305",
+        "name": "Flamengo",
+        "short_name": "FLA",
+        "abbreviation": "FLA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/04/10/Flamengo-2018.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358665",
+        "date": "2026-11-15T16:00",
+        "status": "finished",
+        "venue": "Beira-Rio",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/rs/futebol/futebol-feminino/copa-do-brasil-feminina/jogo/15-11-2026/internacional-flamengo-feminino.ghtml"
+      },
+      "competition": {
+        "name": "Copa do Brasil Feminina 2026",
+        "slug": "copa-do-brasil-feminina-2026",
+        "season": "2026",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-feminina-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-do-brasil-feminina/"
+      }
+    }
+  ],
+  "standings": []
+}

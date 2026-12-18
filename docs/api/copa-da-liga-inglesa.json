@@ -1,0 +1,253 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Copa da Liga Inglesa 2026",
+    "slug": "copa-da-liga-inglesa-2026",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "source_id": "ge-api-copa-da-liga-inglesa-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-liga-inglesa/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 8,
+    "matches": 4,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-2665",
+      "slug": "manchester-city-2665",
+      "name": "Manchester City",
+      "short_name": "MAC",
+      "abbreviation": "MAC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/manchester-city.svg"
+    },
+    {
+      "source_id": "ge-team-6646",
+      "slug": "bradford-city-6646",
+      "name": "Bradford City",
+      "short_name": "BCI",
+      "abbreviation": "BCI",
+      "crest_url": "https://s.sde.globo.com/media/teams/2023/08/22/bradford-city-63347.svg"
+    },
+    {
+      "source_id": "ge-team-3675",
+      "slug": "crystal-palace-3675",
+      "name": "Crystal Palace",
+      "short_name": "CPA",
+      "abbreviation": "CPA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg"
+    },
+    {
+      "source_id": "ge-team-2674",
+      "slug": "sunderland-2674",
+      "name": "Sunderland",
+      "short_name": "SUN",
+      "abbreviation": "SUN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg"
+    },
+    {
+      "source_id": "ge-team-2667",
+      "slug": "liverpool-2667",
+      "name": "Liverpool",
+      "short_name": "LIV",
+      "abbreviation": "LIV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/30/Liverpool.svg"
+    },
+    {
+      "source_id": "ge-team-4224",
+      "slug": "bournemouth-4224",
+      "name": "Bournemouth",
+      "short_name": "BOU",
+      "abbreviation": "BOU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/01/AFC_Bournemouth_2013_1.svg"
+    },
+    {
+      "source_id": "ge-team-6398",
+      "slug": "fleetwood-town-6398",
+      "name": "Fleetwood Town",
+      "short_name": "FLT",
+      "abbreviation": "FLT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Fleetwood_Town_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-2668",
+      "slug": "everton-2668",
+      "name": "Everton",
+      "short_name": "EVE",
+      "abbreviation": "EVE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/11/everton-svg.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-2665",
+        "slug": "manchester-city-2665",
+        "name": "Manchester City",
+        "short_name": "MAC",
+        "abbreviation": "MAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/manchester-city.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6646",
+        "slug": "bradford-city-6646",
+        "name": "Bradford City",
+        "short_name": "BCI",
+        "abbreviation": "BCI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/08/22/bradford-city-63347.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360281",
+        "date": "2026-12-15T17:00",
+        "status": "finished",
+        "venue": "City of Manchester",
+        "phase": "",
+        "round": "",
+        "home_score": 5,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-liga-inglesa/jogo/15-12-2026/manchester-city-bradford-city.ghtml"
+      },
+      "competition": {
+        "name": "Copa da Liga Inglesa 2026",
+        "slug": "copa-da-liga-inglesa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-liga-inglesa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-liga-inglesa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3675",
+        "slug": "crystal-palace-3675",
+        "name": "Crystal Palace",
+        "short_name": "CPA",
+        "abbreviation": "CPA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2674",
+        "slug": "sunderland-2674",
+        "name": "Sunderland",
+        "short_name": "SUN",
+        "abbreviation": "SUN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360282",
+        "date": "2026-12-16T16:30",
+        "status": "finished",
+        "venue": "Selhurst Park ",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa da Liga Inglesa 2026",
+        "slug": "copa-da-liga-inglesa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-liga-inglesa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-liga-inglesa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2667",
+        "slug": "liverpool-2667",
+        "name": "Liverpool",
+        "short_name": "LIV",
+        "abbreviation": "LIV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/30/Liverpool.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4224",
+        "slug": "bournemouth-4224",
+        "name": "Bournemouth",
+        "short_name": "BOU",
+        "abbreviation": "BOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/01/AFC_Bournemouth_2013_1.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360283",
+        "date": "2026-12-16T17:00",
+        "status": "finished",
+        "venue": "Anfield",
+        "phase": "",
+        "round": "",
+        "home_score": 4,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa da Liga Inglesa 2026",
+        "slug": "copa-da-liga-inglesa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-liga-inglesa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-liga-inglesa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6398",
+        "slug": "fleetwood-town-6398",
+        "name": "Fleetwood Town",
+        "short_name": "FLT",
+        "abbreviation": "FLT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/Fleetwood_Town_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2668",
+        "slug": "everton-2668",
+        "name": "Everton",
+        "short_name": "EVE",
+        "abbreviation": "EVE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/11/everton-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360284",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Highbury",
+        "phase": "",
+        "round": "",
+        "home_score": 0,
+        "away_score": 4,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa da Liga Inglesa 2026",
+        "slug": "copa-da-liga-inglesa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-copa-da-liga-inglesa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-liga-inglesa/"
+      }
+    }
+  ],
+  "standings": []
+}

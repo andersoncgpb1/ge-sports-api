@@ -1,0 +1,3815 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "goiano 2ª divisão 2026",
+    "slug": "goiano-2a-divisao-2026",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "source_id": "ge-api-goiano-2a-divisao-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+  },
+  "phase": "Fase única",
+  "counts": {
+    "teams": 10,
+    "matches": 85,
+    "standings": 1
+  },
+  "captured_endpoints": [
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22fase-unica%22%2C%22championshipSlug%22%3A%22goiano-segunda-divisao%22%2C%22championshipEditionSlug%22%3A%22goiano-segunda-divisao-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A10%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22fase-unica%22%2C%22championshipSlug%22%3A%22goiano-segunda-divisao%22%2C%22championshipEditionSlug%22%3A%22goiano-segunda-divisao-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A11%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22fase-unica%22%2C%22championshipSlug%22%3A%22goiano-segunda-divisao%22%2C%22championshipEditionSlug%22%3A%22goiano-segunda-divisao-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A12%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22fase-unica%22%2C%22championshipSlug%22%3A%22goiano-segunda-divisao%22%2C%22championshipEditionSlug%22%3A%22goiano-segunda-divisao-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A13%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22fase-unica%22%2C%22championshipSlug%22%3A%22goiano-segunda-divisao%22%2C%22championshipEditionSlug%22%3A%22goiano-segunda-divisao-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A14%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22fase-unica%22%2C%22championshipSlug%22%3A%22goiano-segunda-divisao%22%2C%22championshipEditionSlug%22%3A%22goiano-segunda-divisao-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A15%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22fase-unica%22%2C%22championshipSlug%22%3A%22goiano-segunda-divisao%22%2C%22championshipEditionSlug%22%3A%22goiano-segunda-divisao-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A16%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22fase-unica%22%2C%22championshipSlug%22%3A%22goiano-segunda-divisao%22%2C%22championshipEditionSlug%22%3A%22goiano-segunda-divisao-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A17%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22fase-unica%22%2C%22championshipSlug%22%3A%22goiano-segunda-divisao%22%2C%22championshipEditionSlug%22%3A%22goiano-segunda-divisao-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A2%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22fase-unica%22%2C%22championshipSlug%22%3A%22goiano-segunda-divisao%22%2C%22championshipEditionSlug%22%3A%22goiano-segunda-divisao-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A3%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
+  ],
+  "teams": [
+    {
+      "source_id": "ge-team-2578",
+      "slug": "trindade-2578",
+      "name": "Trindade",
+      "short_name": "TRI",
+      "abbreviation": "TRI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+    },
+    {
+      "source_id": "ge-team-9927",
+      "slug": "tupy-go-9927",
+      "name": "Tupy-GO",
+      "short_name": "TUP",
+      "abbreviation": "TUP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+    },
+    {
+      "source_id": "ge-team-374",
+      "slug": "goiania-374",
+      "name": "Goiânia",
+      "short_name": "GNA",
+      "abbreviation": "GNA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+    },
+    {
+      "source_id": "ge-team-1395",
+      "slug": "mineiros-1395",
+      "name": "Mineiros",
+      "short_name": "MIN",
+      "abbreviation": "MIN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-2903",
+      "slug": "goianesia-2903",
+      "name": "Goianésia",
+      "short_name": "GNE",
+      "abbreviation": "GNE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+    },
+    {
+      "source_id": "ge-team-9930",
+      "slug": "bom-jesus-go-9930",
+      "name": "Bom Jesus-GO",
+      "short_name": "BJS",
+      "abbreviation": "BJS",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-2579",
+      "slug": "morrinhos-2579",
+      "name": "Morrinhos",
+      "short_name": "MOR",
+      "abbreviation": "MOR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-3584",
+      "slug": "gremio-anapolis-3584",
+      "name": "Grêmio Anápolis",
+      "short_name": "GRE",
+      "abbreviation": "GRE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-3307",
+      "slug": "rio-verde-go-3307",
+      "name": "Rio Verde-GO",
+      "short_name": "RVD",
+      "abbreviation": "RVD",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-9929",
+      "slug": "sao-luis-go-9929",
+      "name": "São Luís-GO",
+      "short_name": "SAO",
+      "abbreviation": "SAO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354981",
+        "date": "2026-10-09T19:00:00",
+        "status": "finished",
+        "venue": "Abrão Costa",
+        "phase": "Fase única",
+        "round": "18ª rodada",
+        "home_score": 2,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354982",
+        "date": "2026-10-11T15:30:00",
+        "status": "finished",
+        "venue": "Aníbal Toledo",
+        "phase": "Fase única",
+        "round": "18ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354979",
+        "date": "2026-10-11T16:00:00",
+        "status": "finished",
+        "venue": "Valdeir Oliveira",
+        "phase": "Fase única",
+        "round": "18ª rodada",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354980",
+        "date": "2026-10-11T16:00:00",
+        "status": "finished",
+        "venue": "João Vilela",
+        "phase": "Fase única",
+        "round": "18ª rodada",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354983",
+        "date": "2026-10-11T16:00:00",
+        "status": "finished",
+        "venue": "Mozart Veloso do Carmo",
+        "phase": "Fase única",
+        "round": "18ª rodada",
+        "home_score": 4,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354899",
+        "date": "2026-07-29T19:30:00",
+        "status": "finished",
+        "venue": "Abrão Costa",
+        "phase": "Fase única",
+        "round": "2ª rodada",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354900",
+        "date": "2026-07-29T19:30:00",
+        "status": "finished",
+        "venue": "Aníbal Toledo",
+        "phase": "Fase única",
+        "round": "2ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354901",
+        "date": "2026-07-29T19:30:00",
+        "status": "finished",
+        "venue": "Mozart Veloso do Carmo",
+        "phase": "Fase única",
+        "round": "2ª rodada",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354902",
+        "date": "2026-07-29T20:00:00",
+        "status": "finished",
+        "venue": "Valdeir Oliveira",
+        "phase": "Fase única",
+        "round": "2ª rodada",
+        "home_score": 3,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354903",
+        "date": "2026-07-29T20:00:00",
+        "status": "finished",
+        "venue": "João Vilela",
+        "phase": "Fase única",
+        "round": "2ª rodada",
+        "home_score": 1,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354904",
+        "date": "2026-08-01T16:00:00",
+        "status": "finished",
+        "venue": "Aníbal Toledo",
+        "phase": "Fase única",
+        "round": "3ª rodada",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354905",
+        "date": "2026-08-01T17:00:00",
+        "status": "finished",
+        "venue": "Abrão Costa",
+        "phase": "Fase única",
+        "round": "3ª rodada",
+        "home_score": 0,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354906",
+        "date": "2026-08-02T16:00:00",
+        "status": "finished",
+        "venue": "Valdeir Oliveira",
+        "phase": "Fase única",
+        "round": "3ª rodada",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354907",
+        "date": "2026-08-02T16:00:00",
+        "status": "finished",
+        "venue": "João Vilela",
+        "phase": "Fase única",
+        "round": "3ª rodada",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354908",
+        "date": "2026-08-02T17:00:00",
+        "status": "finished",
+        "venue": "Mozart Veloso do Carmo",
+        "phase": "Fase única",
+        "round": "3ª rodada",
+        "home_score": 4,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354909",
+        "date": "2026-08-08T15:30:00",
+        "status": "finished",
+        "venue": "Geraldão",
+        "phase": "Fase única",
+        "round": "4ª rodada",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354910",
+        "date": "2026-08-08T16:00:00",
+        "status": "finished",
+        "venue": "Jonas Duarte",
+        "phase": "Fase única",
+        "round": "4ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354911",
+        "date": "2026-08-08T16:00:00",
+        "status": "finished",
+        "venue": "Jutair Neto",
+        "phase": "Fase única",
+        "round": "4ª rodada",
+        "home_score": 3,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354912",
+        "date": "2026-08-09T10:00:00",
+        "status": "finished",
+        "venue": "Gilmar Alves",
+        "phase": "Fase única",
+        "round": "4ª rodada",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354913",
+        "date": "2026-08-09T16:00:00",
+        "status": "finished",
+        "venue": "Odilon Flores",
+        "phase": "Fase única",
+        "round": "4ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354918",
+        "date": "2026-08-12T15:30:00",
+        "status": "finished",
+        "venue": "Jutair Neto",
+        "phase": "Fase única",
+        "round": "5ª rodada",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354914",
+        "date": "2026-08-12T19:00:00",
+        "status": "finished",
+        "venue": "Jonas Duarte",
+        "phase": "Fase única",
+        "round": "5ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354916",
+        "date": "2026-08-12T19:30:00",
+        "status": "finished",
+        "venue": "Odilon Flores",
+        "phase": "Fase única",
+        "round": "5ª rodada",
+        "home_score": 1,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354917",
+        "date": "2026-08-12T19:30:00",
+        "status": "finished",
+        "venue": "Aníbal Toledo",
+        "phase": "Fase única",
+        "round": "5ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354915",
+        "date": "2026-08-12T20:00:00",
+        "status": "finished",
+        "venue": "Valdeir Oliveira",
+        "phase": "Fase única",
+        "round": "5ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354919",
+        "date": "2026-08-15T15:30:00",
+        "status": "finished",
+        "venue": "Geraldão",
+        "phase": "Fase única",
+        "round": "6ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354920",
+        "date": "2026-08-15T17:00:00",
+        "status": "finished",
+        "venue": "Abrão Costa",
+        "phase": "Fase única",
+        "round": "6ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354922",
+        "date": "2026-08-16T10:00:00",
+        "status": "finished",
+        "venue": "João Vilela",
+        "phase": "Fase única",
+        "round": "6ª rodada",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354921",
+        "date": "2026-08-16T15:30:00",
+        "status": "finished",
+        "venue": "Gilmar Alves",
+        "phase": "Fase única",
+        "round": "6ª rodada",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354923",
+        "date": "2026-08-16T17:00:00",
+        "status": "finished",
+        "venue": "Mozart Veloso do Carmo",
+        "phase": "Fase única",
+        "round": "6ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354928",
+        "date": "2026-08-22T15:30:00",
+        "status": "finished",
+        "venue": "Jutair Neto",
+        "phase": "Fase única",
+        "round": "7ª rodada",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354924",
+        "date": "2026-08-22T16:00:00",
+        "status": "finished",
+        "venue": "Jonas Duarte",
+        "phase": "Fase única",
+        "round": "7ª rodada",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354925",
+        "date": "2026-08-22T16:00:00",
+        "status": "finished",
+        "venue": "Aníbal Toledo",
+        "phase": "Fase única",
+        "round": "7ª rodada",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354926",
+        "date": "2026-08-22T18:00:00",
+        "status": "finished",
+        "venue": "Mozart Veloso do Carmo",
+        "phase": "Fase única",
+        "round": "7ª rodada",
+        "home_score": 1,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354927",
+        "date": "2026-08-22T18:30:00",
+        "status": "finished",
+        "venue": "Valdeir Oliveira",
+        "phase": "Fase única",
+        "round": "7ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354930",
+        "date": "2026-08-26T19:00:00",
+        "status": "finished",
+        "venue": "Jonas Duarte",
+        "phase": "Fase única",
+        "round": "8ª rodada",
+        "home_score": 1,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354929",
+        "date": "2026-08-26T19:30:00",
+        "status": "finished",
+        "venue": "Geraldão",
+        "phase": "Fase única",
+        "round": "8ª rodada",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354931",
+        "date": "2026-08-26T19:30:00",
+        "status": "finished",
+        "venue": "Odilon Flores",
+        "phase": "Fase única",
+        "round": "8ª rodada",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354932",
+        "date": "2026-08-26T19:30:00",
+        "status": "finished",
+        "venue": "Abrão Costa",
+        "phase": "Fase única",
+        "round": "8ª rodada",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354933",
+        "date": "2026-08-26T19:30:00",
+        "status": "finished",
+        "venue": "Aníbal Toledo",
+        "phase": "Fase única",
+        "round": "8ª rodada",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354937",
+        "date": "2026-08-29T15:30:00",
+        "status": "finished",
+        "venue": "Jutair Neto",
+        "phase": "Fase única",
+        "round": "9ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354935",
+        "date": "2026-08-29T16:00:00",
+        "status": "finished",
+        "venue": "Valdeir Oliveira",
+        "phase": "Fase única",
+        "round": "9ª rodada",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354934",
+        "date": "2026-08-30T15:30:00",
+        "status": "finished",
+        "venue": "Gilmar Alves",
+        "phase": "Fase única",
+        "round": "9ª rodada",
+        "home_score": 1,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354936",
+        "date": "2026-08-30T16:00:00",
+        "status": "finished",
+        "venue": "João Vilela",
+        "phase": "Fase única",
+        "round": "9ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354938",
+        "date": "2026-09-01T19:30:00",
+        "status": "finished",
+        "venue": "Mozart Veloso do Carmo",
+        "phase": "Fase única",
+        "round": "9ª rodada",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354940",
+        "date": "2026-09-05T17:00:00",
+        "status": "finished",
+        "venue": "Abrão Costa",
+        "phase": "Fase única",
+        "round": "10ª rodada",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354939",
+        "date": "2026-09-05T18:00:00",
+        "status": "finished",
+        "venue": "Geraldão",
+        "phase": "Fase única",
+        "round": "10ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354942",
+        "date": "2026-09-05T18:00:00",
+        "status": "finished",
+        "venue": "João Vilela",
+        "phase": "Fase única",
+        "round": "10ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354943",
+        "date": "2026-09-05T18:00:00",
+        "status": "finished",
+        "venue": "Mozart Veloso do Carmo",
+        "phase": "Fase única",
+        "round": "10ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354941",
+        "date": "2026-09-06T15:30:00",
+        "status": "finished",
+        "venue": "Gilmar Alves",
+        "phase": "Fase única",
+        "round": "10ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354948",
+        "date": "2026-09-09T18:30:00",
+        "status": "finished",
+        "venue": "Aníbal Toledo",
+        "phase": "Fase única",
+        "round": "11ª rodada",
+        "home_score": 2,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354944",
+        "date": "2026-09-09T19:00:00",
+        "status": "finished",
+        "venue": "Geraldão",
+        "phase": "Fase única",
+        "round": "11ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354945",
+        "date": "2026-09-09T19:00:00",
+        "status": "finished",
+        "venue": "Jonas Duarte",
+        "phase": "Fase única",
+        "round": "11ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354946",
+        "date": "2026-09-09T19:30:00",
+        "status": "finished",
+        "venue": "Odilon Flores",
+        "phase": "Fase única",
+        "round": "11ª rodada",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354947",
+        "date": "2026-09-09T19:30:00",
+        "status": "finished",
+        "venue": "Abrão Costa",
+        "phase": "Fase única",
+        "round": "11ª rodada",
+        "home_score": 0,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354949",
+        "date": "2026-09-13T15:30:00",
+        "status": "finished",
+        "venue": "Gilmar Alves",
+        "phase": "Fase única",
+        "round": "12ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354952",
+        "date": "2026-09-13T15:30:00",
+        "status": "finished",
+        "venue": "Jutair Neto",
+        "phase": "Fase única",
+        "round": "12ª rodada",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354950",
+        "date": "2026-09-13T17:00:00",
+        "status": "finished",
+        "venue": "Valdeir Oliveira",
+        "phase": "Fase única",
+        "round": "12ª rodada",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354953",
+        "date": "2026-09-13T17:00:00",
+        "status": "finished",
+        "venue": "Mozart Veloso do Carmo",
+        "phase": "Fase única",
+        "round": "12ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354951",
+        "date": "2026-09-14T19:00:00",
+        "status": "finished",
+        "venue": "João Vilela",
+        "phase": "Fase única",
+        "round": "12ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354956",
+        "date": "2026-09-19T17:00:00",
+        "status": "finished",
+        "venue": "Abrão Costa",
+        "phase": "Fase única",
+        "round": "13ª rodada",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354955",
+        "date": "2026-09-19T18:00:00",
+        "status": "finished",
+        "venue": "Geraldão",
+        "phase": "Fase única",
+        "round": "13ª rodada",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354954",
+        "date": "2026-09-20T15:30:00",
+        "status": "finished",
+        "venue": "Gilmar Alves",
+        "phase": "Fase única",
+        "round": "13ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354958",
+        "date": "2026-09-20T16:00:00",
+        "status": "finished",
+        "venue": "Odilon Flores",
+        "phase": "Fase única",
+        "round": "13ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354957",
+        "date": "2026-09-20T17:00:00",
+        "status": "finished",
+        "venue": "João Vilela",
+        "phase": "Fase única",
+        "round": "13ª rodada",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354959",
+        "date": "2026-09-23T19:00:00",
+        "status": "finished",
+        "venue": "Jonas Duarte",
+        "phase": "Fase única",
+        "round": "14ª rodada",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354963",
+        "date": "2026-09-23T19:00:00",
+        "status": "finished",
+        "venue": "Jutair Neto",
+        "phase": "Fase única",
+        "round": "14ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354961",
+        "date": "2026-09-23T19:30:00",
+        "status": "finished",
+        "venue": "Odilon Flores",
+        "phase": "Fase única",
+        "round": "14ª rodada",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354962",
+        "date": "2026-09-23T19:30:00",
+        "status": "finished",
+        "venue": "Abrão Costa",
+        "phase": "Fase única",
+        "round": "14ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354960",
+        "date": "2026-09-23T21:00:00",
+        "status": "finished",
+        "venue": "Valdeir Oliveira",
+        "phase": "Fase única",
+        "round": "14ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354964",
+        "date": "2026-09-26T15:30:00",
+        "status": "finished",
+        "venue": "Aníbal Toledo",
+        "phase": "Fase única",
+        "round": "15ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354965",
+        "date": "2026-09-27T17:00:00",
+        "status": "finished",
+        "venue": "Valdeir Oliveira",
+        "phase": "Fase única",
+        "round": "15ª rodada",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354966",
+        "date": "2026-09-27T17:00:00",
+        "status": "finished",
+        "venue": "João Vilela",
+        "phase": "Fase única",
+        "round": "15ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354967",
+        "date": "2026-09-27T17:00:00",
+        "status": "finished",
+        "venue": "Abrão Costa",
+        "phase": "Fase única",
+        "round": "15ª rodada",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354968",
+        "date": "2026-09-27T17:00:00",
+        "status": "finished",
+        "venue": "Mozart Veloso do Carmo",
+        "phase": "Fase única",
+        "round": "15ª rodada",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354972",
+        "date": "2026-10-02T19:30:00",
+        "status": "finished",
+        "venue": "Odilon Flores",
+        "phase": "Fase única",
+        "round": "16ª rodada",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354969",
+        "date": "2026-10-03T10:00:00",
+        "status": "finished",
+        "venue": "Gilmar Alves",
+        "phase": "Fase única",
+        "round": "16ª rodada",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354973",
+        "date": "2026-10-03T15:30:00",
+        "status": "finished",
+        "venue": "Jutair Neto",
+        "phase": "Fase única",
+        "round": "16ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354971",
+        "date": "2026-10-03T16:00:00",
+        "status": "finished",
+        "venue": "Jonas Duarte",
+        "phase": "Fase única",
+        "round": "16ª rodada",
+        "home_score": 1,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354970",
+        "date": "2026-10-03T18:00:00",
+        "status": "finished",
+        "venue": "Geraldão",
+        "phase": "Fase única",
+        "round": "16ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9930",
+        "slug": "bom-jesus-go-9930",
+        "name": "Bom Jesus-GO",
+        "short_name": "BJS",
+        "abbreviation": "BJS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Bom_Jesus_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2579",
+        "slug": "morrinhos-2579",
+        "name": "Morrinhos",
+        "short_name": "MOR",
+        "abbreviation": "MOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Morrinhos_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354974",
+        "date": "2026-10-07T15:30:00",
+        "status": "finished",
+        "venue": "Gilmar Alves",
+        "phase": "Fase única",
+        "round": "17ª rodada",
+        "home_score": 3,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9929",
+        "slug": "sao-luis-go-9929",
+        "name": "São Luís-GO",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/saoluis2.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2903",
+        "slug": "goianesia-2903",
+        "name": "Goianésia",
+        "short_name": "GNE",
+        "abbreviation": "GNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Goianesia-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354976",
+        "date": "2026-10-07T15:30:00",
+        "status": "finished",
+        "venue": "Jutair Neto",
+        "phase": "Fase única",
+        "round": "17ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9927",
+        "slug": "tupy-go-9927",
+        "name": "Tupy-GO",
+        "short_name": "TUP",
+        "abbreviation": "TUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Tupy-GO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3307",
+        "slug": "rio-verde-go-3307",
+        "name": "Rio Verde-GO",
+        "short_name": "RVD",
+        "abbreviation": "RVD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Rio_Verde-GO_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354975",
+        "date": "2026-10-07T19:00:00",
+        "status": "finished",
+        "venue": "Geraldão",
+        "phase": "Fase única",
+        "round": "17ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3584",
+        "slug": "gremio-anapolis-3584",
+        "name": "Grêmio Anápolis",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Gremio_Anapolis_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-374",
+        "slug": "goiania-374",
+        "name": "Goiânia",
+        "short_name": "GNA",
+        "abbreviation": "GNA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/goiania-ec.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354977",
+        "date": "2026-10-07T19:00:00",
+        "status": "finished",
+        "venue": "Jonas Duarte",
+        "phase": "Fase única",
+        "round": "17ª rodada",
+        "home_score": 4,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1395",
+        "slug": "mineiros-1395",
+        "name": "Mineiros",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/Mineiros_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2578",
+        "slug": "trindade-2578",
+        "name": "Trindade",
+        "short_name": "TRI",
+        "abbreviation": "TRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Trindade-GO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354978",
+        "date": "2026-10-07T19:30:00",
+        "status": "finished",
+        "venue": "Odilon Flores",
+        "phase": "Fase única",
+        "round": "17ª rodada",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "goiano 2ª divisão 2026",
+        "slug": "goiano-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-goiano-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/"
+      }
+    }
+  ],
+  "standings": [
+    {
+      "phase": "Fase única",
+      "season": "2026",
+      "name": "",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Rio Verde-GO",
+          "values": {
+            "gols-contra": 13,
+            "vitorias": 10,
+            "aproveitamento": 66.67,
+            "derrotas": 2,
+            "empates": 6,
+            "gols-pro": 30,
+            "jogos": 18,
+            "pontos": 36,
+            "saldo-de-gols": 17
+          }
+        },
+        {
+          "position": 2,
+          "team": "Goianésia",
+          "values": {
+            "jogos": 18,
+            "saldo-de-gols": 6,
+            "derrotas": 3,
+            "gols-contra": 19,
+            "gols-pro": 25,
+            "vitorias": 9,
+            "aproveitamento": 61.11,
+            "empates": 6,
+            "pontos": 33
+          }
+        },
+        {
+          "position": 3,
+          "team": "Bom Jesus-GO",
+          "values": {
+            "jogos": 18,
+            "gols-contra": 16,
+            "derrotas": 3,
+            "empates": 7,
+            "gols-pro": 24,
+            "pontos": 31,
+            "saldo-de-gols": 8,
+            "vitorias": 8,
+            "aproveitamento": 57.41
+          }
+        },
+        {
+          "position": 4,
+          "team": "Mineiros",
+          "values": {
+            "gols-contra": 16,
+            "gols-pro": 20,
+            "derrotas": 6,
+            "empates": 4,
+            "pontos": 28,
+            "saldo-de-gols": 4,
+            "vitorias": 8,
+            "aproveitamento": 51.85,
+            "jogos": 18
+          }
+        },
+        {
+          "position": 5,
+          "team": "Morrinhos",
+          "values": {
+            "aproveitamento": 42.59,
+            "empates": 5,
+            "gols-contra": 26,
+            "jogos": 18,
+            "saldo-de-gols": 0,
+            "vitorias": 6,
+            "derrotas": 7,
+            "gols-pro": 26,
+            "pontos": 23
+          }
+        },
+        {
+          "position": 6,
+          "team": "Goiânia",
+          "values": {
+            "derrotas": 5,
+            "gols-contra": 19,
+            "gols-pro": 15,
+            "jogos": 18,
+            "vitorias": 5,
+            "aproveitamento": 42.59,
+            "empates": 8,
+            "pontos": 23,
+            "saldo-de-gols": -4
+          }
+        },
+        {
+          "position": 7,
+          "team": "Tupy-GO",
+          "values": {
+            "saldo-de-gols": -1,
+            "aproveitamento": 40.74,
+            "gols-contra": 19,
+            "gols-pro": 18,
+            "jogos": 18,
+            "derrotas": 6,
+            "empates": 7,
+            "pontos": 22,
+            "vitorias": 5
+          }
+        },
+        {
+          "position": 8,
+          "team": "São Luís-GO",
+          "values": {
+            "gols-contra": 30,
+            "gols-pro": 20,
+            "pontos": 16,
+            "vitorias": 3,
+            "aproveitamento": 29.63,
+            "derrotas": 8,
+            "empates": 7,
+            "jogos": 18,
+            "saldo-de-gols": -10
+          }
+        },
+        {
+          "position": 9,
+          "team": "Grêmio Anápolis",
+          "values": {
+            "derrotas": 9,
+            "empates": 6,
+            "gols-contra": 29,
+            "gols-pro": 22,
+            "pontos": 15,
+            "vitorias": 3,
+            "aproveitamento": 27.78,
+            "saldo-de-gols": -7,
+            "jogos": 18
+          }
+        },
+        {
+          "position": 10,
+          "team": "Trindade",
+          "values": {
+            "saldo-de-gols": -13,
+            "vitorias": 2,
+            "derrotas": 10,
+            "gols-contra": 28,
+            "gols-pro": 15,
+            "pontos": 12,
+            "aproveitamento": 22.22,
+            "empates": 6,
+            "jogos": 18
+          }
+        }
+      ]
+    }
+  ]
+}

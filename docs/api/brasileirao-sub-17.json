@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Brasileirão Sub-17 2026",
+    "slug": "brasileirao-sub-17-2026",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "source_id": "ge-api-brasileirao-sub-17-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/brasileirao-sub-17/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 2,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-5637",
+      "slug": "corinthians-5637",
+      "name": "Corinthians",
+      "short_name": "COR",
+      "abbreviation": "COR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
+    },
+    {
+      "source_id": "ge-team-5620",
+      "slug": "cruzeiro-5620",
+      "name": "Cruzeiro",
+      "short_name": "CRU",
+      "abbreviation": "CRU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-5637",
+        "slug": "corinthians-5637",
+        "name": "Corinthians",
+        "short_name": "COR",
+        "abbreviation": "COR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5620",
+        "slug": "cruzeiro-5620",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358626",
+        "date": "2026-10-31T11:00",
+        "status": "finished",
+        "venue": "Neo Química Arena",
+        "phase": "",
+        "round": "",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/mg/triangulo-mineiro/futebol/brasileirao-sub-17/jogo/31-10-2026/corinthians-cruzeiro.ghtml"
+      },
+      "competition": {
+        "name": "Brasileirão Sub-17 2026",
+        "slug": "brasileirao-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-brasileirao-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/brasileirao-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5620",
+        "slug": "cruzeiro-5620",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5637",
+        "slug": "corinthians-5637",
+        "name": "Corinthians",
+        "short_name": "COR",
+        "abbreviation": "COR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358627",
+        "date": "2026-11-03T21:30",
+        "status": "finished",
+        "venue": "Independência",
+        "phase": "",
+        "round": "",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/mg/triangulo-mineiro/futebol/brasileirao-sub-17/jogo/03-11-2026/cruzeiro-corinthians.ghtml"
+      },
+      "competition": {
+        "name": "Brasileirão Sub-17 2026",
+        "slug": "brasileirao-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-brasileirao-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/brasileirao-sub-17/"
+      }
+    }
+  ],
+  "standings": []
+}

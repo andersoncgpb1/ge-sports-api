@@ -1,20 +1,1165 @@
 {
-  "generated_at": "2026-12-18T00:34:26.723810+00:00",
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
   "competition": {
     "name": "Copa do Brasil 2027",
     "slug": "copa-do-brasil-2027",
     "season": "2027",
+    "group": "Principais competições 2026",
+    "sport": "football",
     "source_id": "ge-api-copa-do-brasil-2027",
     "provider": "ge-github-api",
     "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
   },
   "phase": "",
   "counts": {
-    "teams": 0,
-    "matches": 0
+    "teams": 40,
+    "matches": 20,
+    "standings": 0
   },
   "captured_endpoints": [],
-  "teams": [],
-  "matches": [],
+  "teams": [
+    {
+      "source_id": "ge-team-326",
+      "slug": "vitoria-es-326",
+      "name": "Vitória-ES",
+      "short_name": "VIT",
+      "abbreviation": "VIT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/25/novo_escudo_vitória-es_2025_1.svg"
+    },
+    {
+      "source_id": "ge-team-9140",
+      "slug": "porto-ba-9140",
+      "name": "Porto-BA",
+      "short_name": "PSC",
+      "abbreviation": "PSC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/11/Porto-BA.svg"
+    },
+    {
+      "source_id": "ge-team-1302",
+      "slug": "ji-parana-1302",
+      "name": "Ji-Paraná",
+      "short_name": "JPR",
+      "abbreviation": "JPR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/11/Ji-Paraná-RO.svg"
+    },
+    {
+      "source_id": "ge-team-3597",
+      "slug": "galvez-3597",
+      "name": "Galvez",
+      "short_name": "GAL",
+      "abbreviation": "GAL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Galvez-AC.svg"
+    },
+    {
+      "source_id": "ge-team-2565",
+      "slug": "luverdense-2565",
+      "name": "Luverdense",
+      "short_name": "LUV",
+      "abbreviation": "LUV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/31/Luverdense.svg"
+    },
+    {
+      "source_id": "ge-team-2919",
+      "slug": "gurupi-2919",
+      "name": "Gurupi",
+      "short_name": "GUR",
+      "abbreviation": "GUR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/19/Gurupi_Esporte_Clube.svg"
+    },
+    {
+      "source_id": "ge-team-4303",
+      "slug": "rondoniense-4303",
+      "name": "Rondoniense",
+      "short_name": "RON",
+      "abbreviation": "RON",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/16/svg_AkChM4d.svg"
+    },
+    {
+      "source_id": "ge-team-1323",
+      "slug": "rio-branco-ac-1323",
+      "name": "Rio Branco-AC",
+      "short_name": "RBC",
+      "abbreviation": "RBC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/09/Rio_Branco-AC.svg"
+    },
+    {
+      "source_id": "ge-team-1352",
+      "slug": "castanhal-1352",
+      "name": "Castanhal",
+      "short_name": "CAS",
+      "abbreviation": "CAS",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/10/castanhal-fc.svg"
+    },
+    {
+      "source_id": "ge-team-1287",
+      "slug": "sao-jose-ap-1287",
+      "name": "São José-AP",
+      "short_name": "SJO",
+      "abbreviation": "SJO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Sao_Jose-AP.svg"
+    },
+    {
+      "source_id": "ge-team-1390",
+      "slug": "icasa-1390",
+      "name": "Icasa",
+      "short_name": "ICA",
+      "abbreviation": "ICA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/19/icasa.svg"
+    },
+    {
+      "source_id": "ge-team-4516",
+      "slug": "decisao-4516",
+      "name": "Decisão",
+      "short_name": "DFC",
+      "abbreviation": "DFC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/06/decisao-01-79593.svg"
+    },
+    {
+      "source_id": "ge-team-2656",
+      "slug": "cameta-2656",
+      "name": "Cametá",
+      "short_name": "CAM",
+      "abbreviation": "CAM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/12/cametá.svg"
+    },
+    {
+      "source_id": "ge-team-2990",
+      "slug": "oratorio-2990",
+      "name": "Oratório",
+      "short_name": "ORA",
+      "abbreviation": "ORA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Oratorio-AP.svg"
+    },
+    {
+      "source_id": "ge-team-2894",
+      "slug": "cse-2894",
+      "name": "CSE",
+      "short_name": "CSE",
+      "abbreviation": "CSE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/cse.svg"
+    },
+    {
+      "source_id": "ge-team-353",
+      "slug": "potiguar-de-mossoro-353",
+      "name": "Potiguar de Mossoró",
+      "short_name": "POT",
+      "abbreviation": "POT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/11/Potiguar_de_Mossoró-RN.svg"
+    },
+    {
+      "source_id": "ge-team-10034",
+      "slug": "agro-10034",
+      "name": "Agro",
+      "short_name": "AGR",
+      "abbreviation": "AGR",
+      "crest_url": "https://s.sde.globo.com/media/teams/2026/12/07/svg-agro-esporte-clube-82980.svg"
+    },
+    {
+      "source_id": "ge-team-1324",
+      "slug": "bare-1324",
+      "name": "Baré",
+      "short_name": "BAR",
+      "abbreviation": "BAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/05/Baré.svg"
+    },
+    {
+      "source_id": "ge-team-1317",
+      "slug": "uniao-to-1317",
+      "name": "União-TO",
+      "short_name": "UAC",
+      "abbreviation": "UAC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/08/Uniao.svg"
+    },
+    {
+      "source_id": "ge-team-5519",
+      "slug": "sport-sinop-5519",
+      "name": "Sport Sinop",
+      "short_name": "SSI",
+      "abbreviation": "SSI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Sport_Sinop-MT.svg"
+    },
+    {
+      "source_id": "ge-team-289",
+      "slug": "parana-289",
+      "name": "Paraná",
+      "short_name": "PAR",
+      "abbreviation": "PAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/parana.svg"
+    },
+    {
+      "source_id": "ge-team-312",
+      "slug": "novo-hamburgo-312",
+      "name": "Novo Hamburgo",
+      "short_name": "NHA",
+      "abbreviation": "NHA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/02/Novo_Hamburgo-01.svg"
+    },
+    {
+      "source_id": "ge-team-5487",
+      "slug": "capitao-poco-5487",
+      "name": "Capitão Poço",
+      "short_name": "CAP",
+      "abbreviation": "CAP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Capitão_Poço-PA.svg"
+    },
+    {
+      "source_id": "ge-team-8634",
+      "slug": "atletico-pi-8634",
+      "name": "Atlético-PI",
+      "short_name": "CAP",
+      "abbreviation": "CAP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/14/Atletico_Piauiense.svg"
+    },
+    {
+      "source_id": "ge-team-4529",
+      "slug": "jequie-4529",
+      "name": "Jequié",
+      "short_name": "JEQ",
+      "abbreviation": "JEQ",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Jequié.svg"
+    },
+    {
+      "source_id": "ge-team-5667",
+      "slug": "north-5667",
+      "name": "North",
+      "short_name": "NEC",
+      "abbreviation": "NEC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/06/North_EC.svg"
+    },
+    {
+      "source_id": "ge-team-3316",
+      "slug": "capivariano-3316",
+      "name": "Capivariano",
+      "short_name": "CPV",
+      "abbreviation": "CPV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/capivariano-66502.svg"
+    },
+    {
+      "source_id": "ge-team-9443",
+      "slug": "bataguassu-9443",
+      "name": "Bataguassu",
+      "short_name": "AAB",
+      "abbreviation": "AAB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/Bataguassu_8Nw5Y0C.svg"
+    },
+    {
+      "source_id": "ge-team-380",
+      "slug": "sobradinho-380",
+      "name": "Sobradinho",
+      "short_name": "SOB",
+      "abbreviation": "SOB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/21/Sobradinho.svg"
+    },
+    {
+      "source_id": "ge-team-372",
+      "slug": "anapolina-372",
+      "name": "Anapolina",
+      "short_name": "ANA",
+      "abbreviation": "ANA",
+      "crest_url": "https://s.sde.globo.com/media/teams/2026/01/10/anapolina-2.svg"
+    },
+    {
+      "source_id": "ge-team-1318",
+      "slug": "madureira-1318",
+      "name": "Madureira",
+      "short_name": "MAD",
+      "abbreviation": "MAD",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/madureira.svg"
+    },
+    {
+      "source_id": "ge-team-1344",
+      "slug": "serra-1344",
+      "name": "Serra",
+      "short_name": "SER",
+      "abbreviation": "SER",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Serra.svg"
+    },
+    {
+      "source_id": "ge-team-2567",
+      "slug": "naviraiense-2567",
+      "name": "Naviraiense",
+      "short_name": "NAV",
+      "abbreviation": "NAV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/Naviraiense.svg"
+    },
+    {
+      "source_id": "ge-team-4563",
+      "slug": "sao-joseense-4563",
+      "name": "São Joseense",
+      "short_name": "ISJ",
+      "abbreviation": "ISJ",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/03/São_Joseense.svg"
+    },
+    {
+      "source_id": "ge-team-269",
+      "slug": "bangu-269",
+      "name": "Bangu",
+      "short_name": "BAN",
+      "abbreviation": "BAN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2020/02/10/bangu-logo-escudo.svg"
+    },
+    {
+      "source_id": "ge-team-281",
+      "slug": "uniao-sao-joao-281",
+      "name": "União São João",
+      "short_name": "USJ",
+      "abbreviation": "USJ",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/24/uniao-sao-joao-66831.svg"
+    },
+    {
+      "source_id": "ge-team-1339",
+      "slug": "urt-1339",
+      "name": "URT",
+      "short_name": "URT",
+      "abbreviation": "URT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/URT.svg"
+    },
+    {
+      "source_id": "ge-team-2195",
+      "slug": "boavista-2195",
+      "name": "Boavista",
+      "short_name": "BVT",
+      "abbreviation": "BVT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Boavista-RJ-2024_mfHhZWb.svg"
+    },
+    {
+      "source_id": "ge-team-2660",
+      "slug": "marcilio-dias-2660",
+      "name": "Marcílio Dias",
+      "short_name": "MDI",
+      "abbreviation": "MDI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/10/marcilio.svg"
+    },
+    {
+      "source_id": "ge-team-3418",
+      "slug": "primavera-sp-3418",
+      "name": "Primavera-SP",
+      "short_name": "PRI",
+      "abbreviation": "PRI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/24/primavera-indaiatuba.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-326",
+        "slug": "vitoria-es-326",
+        "name": "Vitória-ES",
+        "short_name": "VIT",
+        "abbreviation": "VIT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/25/novo_escudo_vitória-es_2025_1.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9140",
+        "slug": "porto-ba-9140",
+        "name": "Porto-BA",
+        "short_name": "PSC",
+        "abbreviation": "PSC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/11/Porto-BA.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360649",
+        "date": "2027-01-06T19:30",
+        "status": "scheduled",
+        "venue": "Salvador Costa",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1302",
+        "slug": "ji-parana-1302",
+        "name": "Ji-Paraná",
+        "short_name": "JPR",
+        "abbreviation": "JPR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/11/Ji-Paraná-RO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3597",
+        "slug": "galvez-3597",
+        "name": "Galvez",
+        "short_name": "GAL",
+        "abbreviation": "GAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Galvez-AC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360650",
+        "date": "2027-01-07T21:30",
+        "status": "scheduled",
+        "venue": "Biancão",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2565",
+        "slug": "luverdense-2565",
+        "name": "Luverdense",
+        "short_name": "LUV",
+        "abbreviation": "LUV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/31/Luverdense.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2919",
+        "slug": "gurupi-2919",
+        "name": "Gurupi",
+        "short_name": "GUR",
+        "abbreviation": "GUR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/19/Gurupi_Esporte_Clube.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360651",
+        "date": "2027-01-07T21:30",
+        "status": "scheduled",
+        "venue": "Passo das Emas",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4303",
+        "slug": "rondoniense-4303",
+        "name": "Rondoniense",
+        "short_name": "RON",
+        "abbreviation": "RON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/16/svg_AkChM4d.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1323",
+        "slug": "rio-branco-ac-1323",
+        "name": "Rio Branco-AC",
+        "short_name": "RBC",
+        "abbreviation": "RBC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/09/Rio_Branco-AC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360654",
+        "date": "2027-01-06T19:30",
+        "status": "scheduled",
+        "venue": "Cassolão",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1352",
+        "slug": "castanhal-1352",
+        "name": "Castanhal",
+        "short_name": "CAS",
+        "abbreviation": "CAS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/10/castanhal-fc.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1287",
+        "slug": "sao-jose-ap-1287",
+        "name": "São José-AP",
+        "short_name": "SJO",
+        "abbreviation": "SJO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Sao_Jose-AP.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360655",
+        "date": "2027-01-06T19:30",
+        "status": "scheduled",
+        "venue": "Modelão",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1390",
+        "slug": "icasa-1390",
+        "name": "Icasa",
+        "short_name": "ICA",
+        "abbreviation": "ICA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/19/icasa.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4516",
+        "slug": "decisao-4516",
+        "name": "Decisão",
+        "short_name": "DFC",
+        "abbreviation": "DFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/06/decisao-01-79593.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360656",
+        "date": "2027-01-06T19:30",
+        "status": "scheduled",
+        "venue": "Romeirão",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2656",
+        "slug": "cameta-2656",
+        "name": "Cametá",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/12/cametá.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2990",
+        "slug": "oratorio-2990",
+        "name": "Oratório",
+        "short_name": "ORA",
+        "abbreviation": "ORA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Oratorio-AP.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360659",
+        "date": "2027-01-07T19:30",
+        "status": "scheduled",
+        "venue": "Parque do Bacurau",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2894",
+        "slug": "cse-2894",
+        "name": "CSE",
+        "short_name": "CSE",
+        "abbreviation": "CSE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/cse.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-353",
+        "slug": "potiguar-de-mossoro-353",
+        "name": "Potiguar de Mossoró",
+        "short_name": "POT",
+        "abbreviation": "POT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/11/Potiguar_de_Mossoró-RN.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360660",
+        "date": "2027-01-06T19:30",
+        "status": "scheduled",
+        "venue": "Juca Sampaio",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10034",
+        "slug": "agro-10034",
+        "name": "Agro",
+        "short_name": "AGR",
+        "abbreviation": "AGR",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/12/07/svg-agro-esporte-clube-82980.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1324",
+        "slug": "bare-1324",
+        "name": "Baré",
+        "short_name": "BAR",
+        "abbreviation": "BAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/05/Baré.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360661",
+        "date": "2027-01-06T19:30",
+        "status": "scheduled",
+        "venue": "Luiz Benedito",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1317",
+        "slug": "uniao-to-1317",
+        "name": "União-TO",
+        "short_name": "UAC",
+        "abbreviation": "UAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/08/Uniao.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5519",
+        "slug": "sport-sinop-5519",
+        "name": "Sport Sinop",
+        "short_name": "SSI",
+        "abbreviation": "SSI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Sport_Sinop-MT.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360679",
+        "date": "2027-01-05T19:30",
+        "status": "scheduled",
+        "venue": "Mirandão (TO)",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-289",
+        "slug": "parana-289",
+        "name": "Paraná",
+        "short_name": "PAR",
+        "abbreviation": "PAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/parana.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-312",
+        "slug": "novo-hamburgo-312",
+        "name": "Novo Hamburgo",
+        "short_name": "NHA",
+        "abbreviation": "NHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/02/Novo_Hamburgo-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360662",
+        "date": "2027-01-06T19:30",
+        "status": "scheduled",
+        "venue": "Durival Britto",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5487",
+        "slug": "capitao-poco-5487",
+        "name": "Capitão Poço",
+        "short_name": "CAP",
+        "abbreviation": "CAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/21/Capitão_Poço-PA.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-8634",
+        "slug": "atletico-pi-8634",
+        "name": "Atlético-PI",
+        "short_name": "CAP",
+        "abbreviation": "CAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/14/Atletico_Piauiense.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360665",
+        "date": "2027-01-05T19:30",
+        "status": "scheduled",
+        "venue": "Modelão",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4529",
+        "slug": "jequie-4529",
+        "name": "Jequié",
+        "short_name": "JEQ",
+        "abbreviation": "JEQ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Jequié.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5667",
+        "slug": "north-5667",
+        "name": "North",
+        "short_name": "NEC",
+        "abbreviation": "NEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/06/North_EC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360666",
+        "date": "2027-01-06T19:30",
+        "status": "scheduled",
+        "venue": "Waldomirão",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3316",
+        "slug": "capivariano-3316",
+        "name": "Capivariano",
+        "short_name": "CPV",
+        "abbreviation": "CPV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/capivariano-66502.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9443",
+        "slug": "bataguassu-9443",
+        "name": "Bataguassu",
+        "short_name": "AAB",
+        "abbreviation": "AAB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/Bataguassu_8Nw5Y0C.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360667",
+        "date": "2027-01-05T21:30",
+        "status": "scheduled",
+        "venue": "Carlos Colnaghi",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-380",
+        "slug": "sobradinho-380",
+        "name": "Sobradinho",
+        "short_name": "SOB",
+        "abbreviation": "SOB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/21/Sobradinho.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-372",
+        "slug": "anapolina-372",
+        "name": "Anapolina",
+        "short_name": "ANA",
+        "abbreviation": "ANA",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/01/10/anapolina-2.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360668",
+        "date": "2027-01-07T19:30",
+        "status": "scheduled",
+        "venue": "Augustinho Lima",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1318",
+        "slug": "madureira-1318",
+        "name": "Madureira",
+        "short_name": "MAD",
+        "abbreviation": "MAD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/madureira.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1344",
+        "slug": "serra-1344",
+        "name": "Serra",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/23/Serra.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360669",
+        "date": "2027-01-05T19:30",
+        "status": "scheduled",
+        "venue": "Conselheiro Galvão",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2567",
+        "slug": "naviraiense-2567",
+        "name": "Naviraiense",
+        "short_name": "NAV",
+        "abbreviation": "NAV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/07/Naviraiense.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4563",
+        "slug": "sao-joseense-4563",
+        "name": "São Joseense",
+        "short_name": "ISJ",
+        "abbreviation": "ISJ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/03/São_Joseense.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360670",
+        "date": "2027-01-06T19:30",
+        "status": "scheduled",
+        "venue": "Virotão",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-269",
+        "slug": "bangu-269",
+        "name": "Bangu",
+        "short_name": "BAN",
+        "abbreviation": "BAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/02/10/bangu-logo-escudo.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-281",
+        "slug": "uniao-sao-joao-281",
+        "name": "União São João",
+        "short_name": "USJ",
+        "abbreviation": "USJ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/24/uniao-sao-joao-66831.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360690",
+        "date": "2027-01-06T21:30",
+        "status": "scheduled",
+        "venue": "Moça Bonita",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1339",
+        "slug": "urt-1339",
+        "name": "URT",
+        "short_name": "URT",
+        "abbreviation": "URT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/URT.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2195",
+        "slug": "boavista-2195",
+        "name": "Boavista",
+        "short_name": "BVT",
+        "abbreviation": "BVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Boavista-RJ-2024_mfHhZWb.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360673",
+        "date": "2027-01-07T19:30",
+        "status": "scheduled",
+        "venue": "Zama Maciel",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2660",
+        "slug": "marcilio-dias-2660",
+        "name": "Marcílio Dias",
+        "short_name": "MDI",
+        "abbreviation": "MDI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/10/marcilio.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3418",
+        "slug": "primavera-sp-3418",
+        "name": "Primavera-SP",
+        "short_name": "PRI",
+        "abbreviation": "PRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/24/primavera-indaiatuba.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360676",
+        "date": "2027-01-05T19:30",
+        "status": "scheduled",
+        "venue": "Gigantão das Avenidas",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Brasil 2027",
+        "slug": "copa-do-brasil-2027",
+        "season": "2027",
+        "group": "Principais competições 2026",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-brasil-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-do-brasil/"
+      }
+    }
+  ],
   "standings": []
 }

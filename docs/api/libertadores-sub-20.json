@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Libertadores Sub-20 2026",
+    "slug": "libertadores-sub-20-2026",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "source_id": "ge-api-libertadores-sub-20-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/libertadores-sub-20/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 1,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-3848",
+      "slug": "flamengo-3848",
+      "name": "Flamengo",
+      "short_name": "FLA",
+      "abbreviation": "FLA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/04/10/Flamengo-2018.svg"
+    },
+    {
+      "source_id": "ge-team-9758",
+      "slug": "santiago-wanderers-9758",
+      "name": "Santiago Wanderers",
+      "short_name": "STW",
+      "abbreviation": "STW",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/21/santiago-wanderers.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-3848",
+        "slug": "flamengo-3848",
+        "name": "Flamengo",
+        "short_name": "FLA",
+        "abbreviation": "FLA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/04/10/Flamengo-2018.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9758",
+        "slug": "santiago-wanderers-9758",
+        "name": "Santiago Wanderers",
+        "short_name": "STW",
+        "abbreviation": "STW",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/21/santiago-wanderers.svg"
+      },
+      "match": {
+        "source_id": "ge-match-351002",
+        "date": "2026-03-22T18:30",
+        "status": "finished",
+        "venue": "Banco Guayaquil",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": 4,
+        "away_penalties": 5,
+        "ge_match_url": "https://ge.globo.com/pb/futebol/libertadores-sub-20/jogo/22-03-2026/flamengo-santiago-wanderers.ghtml"
+      },
+      "competition": {
+        "name": "Libertadores Sub-20 2026",
+        "slug": "libertadores-sub-20-2026",
+        "season": "2026",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-libertadores-sub-20-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/libertadores-sub-20/"
+      }
+    }
+  ],
+  "standings": []
+}

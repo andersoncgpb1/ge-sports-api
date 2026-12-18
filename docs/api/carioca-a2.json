@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "carioca a2 2026",
+    "slug": "carioca-a2-2026",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "source_id": "ge-api-carioca-a2-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/rj/futebol/carioca-serie-a2/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 2,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-2304",
+      "slug": "resende-2304",
+      "name": "Resende",
+      "short_name": "RES",
+      "abbreviation": "RES",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Resende_FC_2026.svg"
+    },
+    {
+      "source_id": "ge-team-271",
+      "slug": "americano-271",
+      "name": "Americano",
+      "short_name": "AMN",
+      "abbreviation": "AMN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/19/escudos-01-81201.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-2304",
+        "slug": "resende-2304",
+        "name": "Resende",
+        "short_name": "RES",
+        "abbreviation": "RES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Resende_FC_2026.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-271",
+        "slug": "americano-271",
+        "name": "Americano",
+        "short_name": "AMN",
+        "abbreviation": "AMN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/19/escudos-01-81201.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353646",
+        "date": "2026-07-25T17:00",
+        "status": "finished",
+        "venue": "Trabalhador",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/rj/sul-do-rio-costa-verde/futebol/carioca-serie-a2/jogo/25-07-2026/resende-americano.ghtml"
+      },
+      "competition": {
+        "name": "carioca a2 2026",
+        "slug": "carioca-a2-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-carioca-a2-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/carioca-serie-a2/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-271",
+        "slug": "americano-271",
+        "name": "Americano",
+        "short_name": "AMN",
+        "abbreviation": "AMN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/19/escudos-01-81201.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2304",
+        "slug": "resende-2304",
+        "name": "Resende",
+        "short_name": "RES",
+        "abbreviation": "RES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Resende_FC_2026.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353647",
+        "date": "2026-08-01T14:45",
+        "status": "finished",
+        "venue": "Ary de Oliveira",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": 6,
+        "away_penalties": 5,
+        "ge_match_url": "https://ge.globo.com/rj/sul-do-rio-costa-verde/futebol/carioca-serie-a2/jogo/01-08-2026/americano-resende.ghtml"
+      },
+      "competition": {
+        "name": "carioca a2 2026",
+        "slug": "carioca-a2-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-carioca-a2-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/carioca-serie-a2/"
+      }
+    }
+  ],
+  "standings": []
+}

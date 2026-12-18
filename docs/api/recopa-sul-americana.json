@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Recopa Sul-Americana 2027",
+    "slug": "recopa-sul-americana-2027",
+    "season": "2027",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "source_id": "ge-api-recopa-sul-americana-2027",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/recopa-sul-americana/"
+  },
+  "phase": "Final",
+  "counts": {
+    "teams": 2,
+    "matches": 2,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-2409",
+      "slug": "boca-juniors-2409",
+      "name": "Boca Juniors",
+      "short_name": "BOC",
+      "abbreviation": "BOC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/02/19/boca-juniors-svg-13083.svg"
+    },
+    {
+      "source_id": "ge-team-275",
+      "slug": "palmeiras-275",
+      "name": "Palmeiras",
+      "short_name": "PAL",
+      "abbreviation": "PAL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-2409",
+        "slug": "boca-juniors-2409",
+        "name": "Boca Juniors",
+        "short_name": "BOC",
+        "abbreviation": "BOC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/02/19/boca-juniors-svg-13083.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-275",
+        "slug": "palmeiras-275",
+        "name": "Palmeiras",
+        "short_name": "PAL",
+        "abbreviation": "PAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359150",
+        "date": "2027-02-18T21:30:00",
+        "status": "scheduled",
+        "venue": "La Bombonera",
+        "phase": "Final",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Recopa Sul-Americana 2027",
+        "slug": "recopa-sul-americana-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-recopa-sul-americana-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/recopa-sul-americana/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-275",
+        "slug": "palmeiras-275",
+        "name": "Palmeiras",
+        "short_name": "PAL",
+        "abbreviation": "PAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2409",
+        "slug": "boca-juniors-2409",
+        "name": "Boca Juniors",
+        "short_name": "BOC",
+        "abbreviation": "BOC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/02/19/boca-juniors-svg-13083.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359151",
+        "date": "2027-02-25T21:30:00",
+        "status": "scheduled",
+        "venue": "Nubank Parque",
+        "phase": "Final",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Recopa Sul-Americana 2027",
+        "slug": "recopa-sul-americana-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-recopa-sul-americana-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/recopa-sul-americana/"
+      }
+    }
+  ],
+  "standings": []
+}

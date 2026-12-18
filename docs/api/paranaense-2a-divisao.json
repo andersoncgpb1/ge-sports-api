@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "paranaense 2ª divisão 2026",
+    "slug": "paranaense-2a-divisao-2026",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "source_id": "ge-api-paranaense-2a-divisao-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/pr/futebol/paranaense-serie-b/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 2,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-1376",
+      "slug": "paranavai-1376",
+      "name": "Paranavaí",
+      "short_name": "PRV",
+      "abbreviation": "PRV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/20/Atletico_Clube_Paranavai.svg"
+    },
+    {
+      "source_id": "ge-team-289",
+      "slug": "parana-289",
+      "name": "Paraná",
+      "short_name": "PAR",
+      "abbreviation": "PAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/parana.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-1376",
+        "slug": "paranavai-1376",
+        "name": "Paranavaí",
+        "short_name": "PRV",
+        "abbreviation": "PRV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/20/Atletico_Clube_Paranavai.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-289",
+        "slug": "parana-289",
+        "name": "Paraná",
+        "short_name": "PAR",
+        "abbreviation": "PAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/parana.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353178",
+        "date": "2026-05-30T15:00",
+        "status": "finished",
+        "venue": "Felipão (PR)",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/pr/futebol/paranaense-serie-b/jogo/30-05-2026/paranavai-parana.ghtml"
+      },
+      "competition": {
+        "name": "paranaense 2ª divisão 2026",
+        "slug": "paranaense-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paranaense-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pr/futebol/paranaense-serie-b/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-289",
+        "slug": "parana-289",
+        "name": "Paraná",
+        "short_name": "PAR",
+        "abbreviation": "PAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/parana.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1376",
+        "slug": "paranavai-1376",
+        "name": "Paranavaí",
+        "short_name": "PRV",
+        "abbreviation": "PRV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/20/Atletico_Clube_Paranavai.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353179",
+        "date": "2026-06-06T15:30",
+        "status": "finished",
+        "venue": "Durival Britto",
+        "phase": "",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": 2,
+        "away_penalties": 4,
+        "ge_match_url": "https://ge.globo.com/pr/futebol/paranaense-serie-b/jogo/06-06-2026/parana-paranavai.ghtml"
+      },
+      "competition": {
+        "name": "paranaense 2ª divisão 2026",
+        "slug": "paranaense-2a-divisao-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paranaense-2a-divisao-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pr/futebol/paranaense-serie-b/"
+      }
+    }
+  ],
+  "standings": []
+}

@@ -1,0 +1,196 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "sul-americano sub-20 2025",
+    "slug": "sul-americano-sub-20-2025",
+    "season": "2025",
+    "group": "Internacionais",
+    "sport": "football",
+    "source_id": "ge-api-sul-americano-sub-20-2025",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/sul-americano-sub-20/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 6,
+    "matches": 3,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-3089",
+      "slug": "uruguai-3089",
+      "name": "Uruguai",
+      "short_name": "URU",
+      "abbreviation": "URU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Uruguai.svg"
+    },
+    {
+      "source_id": "ge-team-3074",
+      "slug": "colombia-3074",
+      "name": "Colômbia",
+      "short_name": "COL",
+      "abbreviation": "COL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Colombia.svg"
+    },
+    {
+      "source_id": "ge-team-3065",
+      "slug": "brasil-3065",
+      "name": "Brasil",
+      "short_name": "BRA",
+      "abbreviation": "BRA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Brasil_rgYHF6Z.svg"
+    },
+    {
+      "source_id": "ge-team-3669",
+      "slug": "chile-3669",
+      "name": "Chile",
+      "short_name": "CHI",
+      "abbreviation": "CHI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/13/Chile.svg"
+    },
+    {
+      "source_id": "ge-team-3103",
+      "slug": "argentina-3103",
+      "name": "Argentina",
+      "short_name": "ARG",
+      "abbreviation": "ARG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Argentina.svg"
+    },
+    {
+      "source_id": "ge-team-3670",
+      "slug": "paraguai-3670",
+      "name": "Paraguai",
+      "short_name": "PAR",
+      "abbreviation": "PAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Paraguai.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-3089",
+        "slug": "uruguai-3089",
+        "name": "Uruguai",
+        "short_name": "URU",
+        "abbreviation": "URU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Uruguai.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3074",
+        "slug": "colombia-3074",
+        "name": "Colômbia",
+        "short_name": "COL",
+        "abbreviation": "COL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Colombia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-333721",
+        "date": "2025-02-16T16:00",
+        "status": "finished",
+        "venue": "Olimpico de la UCV",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "sul-americano sub-20 2025",
+        "slug": "sul-americano-sub-20-2025",
+        "season": "2025",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-sul-americano-sub-20-2025",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/sul-americano-sub-20/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3065",
+        "slug": "brasil-3065",
+        "name": "Brasil",
+        "short_name": "BRA",
+        "abbreviation": "BRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Brasil_rgYHF6Z.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3669",
+        "slug": "chile-3669",
+        "name": "Chile",
+        "short_name": "CHI",
+        "abbreviation": "CHI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/13/Chile.svg"
+      },
+      "match": {
+        "source_id": "ge-match-333722",
+        "date": "2025-02-16T18:30",
+        "status": "finished",
+        "venue": "Olimpico de la UCV",
+        "phase": "",
+        "round": "",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/futebol/sul-americano-sub-20/jogo/16-02-2025/brasil-junior-chile-junior.ghtml"
+      },
+      "competition": {
+        "name": "sul-americano sub-20 2025",
+        "slug": "sul-americano-sub-20-2025",
+        "season": "2025",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-sul-americano-sub-20-2025",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/sul-americano-sub-20/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3103",
+        "slug": "argentina-3103",
+        "name": "Argentina",
+        "short_name": "ARG",
+        "abbreviation": "ARG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Argentina.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3670",
+        "slug": "paraguai-3670",
+        "name": "Paraguai",
+        "short_name": "PAR",
+        "abbreviation": "PAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Paraguai.svg"
+      },
+      "match": {
+        "source_id": "ge-match-333720",
+        "date": "2025-02-16T21:30",
+        "status": "finished",
+        "venue": "Olimpico de la UCV",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/futebol/sul-americano-sub-20/jogo/16-02-2025/argentina-paraguai-junior.ghtml"
+      },
+      "competition": {
+        "name": "sul-americano sub-20 2025",
+        "slug": "sul-americano-sub-20-2025",
+        "season": "2025",
+        "group": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-sul-americano-sub-20-2025",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/sul-americano-sub-20/"
+      }
+    }
+  ],
+  "standings": []
+}

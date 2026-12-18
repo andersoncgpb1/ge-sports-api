@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "brasileirão feminino a2 2026",
+    "slug": "brasileirao-feminino-a2-2026",
+    "season": "2026",
+    "group": "Descobertas no GE",
+    "sport": "football",
+    "source_id": "ge-api-brasileirao-feminino-a2-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/brasileiro-feminino-serie-a2/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 2,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-9293",
+      "slug": "itabirito-9293",
+      "name": "Itabirito",
+      "short_name": "ITB",
+      "abbreviation": "ITB",
+      "crest_url": "https://s.sde.globo.com/media/teams/2026/12/10/itabirito-svg-83019.svg"
+    },
+    {
+      "source_id": "ge-team-3763",
+      "slug": "vasco-3763",
+      "name": "Vasco",
+      "short_name": "VAS",
+      "abbreviation": "VAS",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2021/09/04/vasco_SVG.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-9293",
+        "slug": "itabirito-9293",
+        "name": "Itabirito",
+        "short_name": "ITB",
+        "abbreviation": "ITB",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/12/10/itabirito-svg-83019.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3763",
+        "slug": "vasco-3763",
+        "name": "Vasco",
+        "short_name": "VAS",
+        "abbreviation": "VAS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/09/04/vasco_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357103",
+        "date": "2026-09-13T11:00",
+        "status": "finished",
+        "venue": "Arena do Jacaré",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/pi/futebol/futebol-feminino/brasileiro-feminino-serie-a2/jogo/13-09-2026/itabirito-futebol-clube-mg-vasco.ghtml"
+      },
+      "competition": {
+        "name": "brasileirão feminino a2 2026",
+        "slug": "brasileirao-feminino-a2-2026",
+        "season": "2026",
+        "group": "Descobertas no GE",
+        "sport": "football",
+        "source_id": "ge-api-brasileirao-feminino-a2-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/brasileiro-feminino-serie-a2/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3763",
+        "slug": "vasco-3763",
+        "name": "Vasco",
+        "short_name": "VAS",
+        "abbreviation": "VAS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/09/04/vasco_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9293",
+        "slug": "itabirito-9293",
+        "name": "Itabirito",
+        "short_name": "ITB",
+        "abbreviation": "ITB",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/12/10/itabirito-svg-83019.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357104",
+        "date": "2026-09-20T11:00",
+        "status": "finished",
+        "venue": "São Januário",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "brasileirão feminino a2 2026",
+        "slug": "brasileirao-feminino-a2-2026",
+        "season": "2026",
+        "group": "Descobertas no GE",
+        "sport": "football",
+        "source_id": "ge-api-brasileirao-feminino-a2-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/brasileiro-feminino-serie-a2/"
+      }
+    }
+  ],
+  "standings": []
+}

@@ -1,0 +1,5668 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Superliga Masculina de Vôlei 2026",
+    "slug": "superliga-masculina-de-volei-2026",
+    "season": "2026",
+    "group": "Outros esportes",
+    "sport": "volleyball",
+    "source_id": "ge-api-superliga-masculina-de-volei-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+  },
+  "phase": "Primeira fase",
+  "counts": {
+    "teams": 12,
+    "matches": 126,
+    "standings": 1
+  },
+  "captured_endpoints": [
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-masculina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-masculina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-masculina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-masculino%22%2C%22round%22%3A11%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-masculina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-masculina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-masculina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-masculino%22%2C%22round%22%3A12%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-masculina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-masculina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-masculina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-masculino%22%2C%22round%22%3A13%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-masculina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-masculina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-masculina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-masculino%22%2C%22round%22%3A14%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-masculina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-masculina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-masculina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-masculino%22%2C%22round%22%3A15%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-masculina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-masculina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-masculina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-masculino%22%2C%22round%22%3A16%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-masculina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-masculina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-masculina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-masculino%22%2C%22round%22%3A17%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-masculina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-masculina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-masculina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-masculino%22%2C%22round%22%3A18%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-masculina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-masculina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-masculina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-masculino%22%2C%22round%22%3A19%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-masculina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-masculina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-masculina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-masculino%22%2C%22round%22%3A2%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
+  ],
+  "teams": [
+    {
+      "source_id": "ge-team-6735",
+      "slug": "cruzeiro-6735",
+      "name": "Cruzeiro",
+      "short_name": "CRU",
+      "abbreviation": "CRU",
+      "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+    },
+    {
+      "source_id": "ge-team-6748",
+      "slug": "monte-carmelo-6748",
+      "name": "Monte Carmelo",
+      "short_name": "MTC",
+      "abbreviation": "MTC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+    },
+    {
+      "source_id": "ge-team-10001",
+      "slug": "montes-claros-10001",
+      "name": "Montes Claros",
+      "short_name": "MCV",
+      "abbreviation": "MCV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+    },
+    {
+      "source_id": "ge-team-6740",
+      "slug": "campinas-6740",
+      "name": "Campinas",
+      "short_name": "CAM",
+      "abbreviation": "CAM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+    },
+    {
+      "source_id": "ge-team-6737",
+      "slug": "minas-6737",
+      "name": "Minas",
+      "short_name": "MIN",
+      "abbreviation": "MIN",
+      "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+    },
+    {
+      "source_id": "ge-team-6744",
+      "slug": "sao-jose-dos-campos-6744",
+      "name": "São José dos Campos",
+      "short_name": "SJC",
+      "abbreviation": "SJC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+    },
+    {
+      "source_id": "ge-team-10002",
+      "slug": "norde-volei-10002",
+      "name": "Norde Vôlei",
+      "short_name": "NDV",
+      "abbreviation": "NDV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+    },
+    {
+      "source_id": "ge-team-9085",
+      "slug": "praia-clube-9085",
+      "name": "Praia Clube",
+      "short_name": "PRA",
+      "abbreviation": "PRA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+    },
+    {
+      "source_id": "ge-team-6742",
+      "slug": "sesi-bauru-6742",
+      "name": "Sesi-Bauru",
+      "short_name": "BAU",
+      "abbreviation": "BAU",
+      "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+    },
+    {
+      "source_id": "ge-team-6745",
+      "slug": "suzano-6745",
+      "name": "Suzano",
+      "short_name": "SUZ",
+      "abbreviation": "SUZ",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+    },
+    {
+      "source_id": "ge-team-9083",
+      "slug": "goias-9083",
+      "name": "Goiás",
+      "short_name": "GOI",
+      "abbreviation": "GOI",
+      "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+    },
+    {
+      "source_id": "ge-team-6734",
+      "slug": "guarulhos-6734",
+      "name": "Guarulhos",
+      "short_name": "GUA",
+      "abbreviation": "GUA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357688",
+        "date": "2026-10-29T19:00:00",
+        "status": "finished",
+        "venue": "Poliesportivo do Riacho",
+        "phase": "Primeira fase",
+        "round": "10ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357689",
+        "date": "2026-11-25T19:00:00",
+        "status": "finished",
+        "venue": "Ginásio Tancredo Neves",
+        "phase": "Primeira fase",
+        "round": "10ª rodada",
+        "home_score": 2,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/sp/campinas-e-regiao/volei/jogo/25-11-2026/montes-claros-campinas.ghtml"
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357690",
+        "date": "2026-12-16T18:30:00",
+        "status": "finished",
+        "venue": "Arena UniBH",
+        "phase": "Primeira fase",
+        "round": "10ª rodada",
+        "home_score": 3,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357691",
+        "date": "2026-12-17T18:30:00",
+        "status": "finished",
+        "venue": "Paulo Sarasate",
+        "phase": "Primeira fase",
+        "round": "10ª rodada",
+        "home_score": 2,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357692",
+        "date": "2026-12-17T18:30:00",
+        "status": "finished",
+        "venue": "Arena Paulo Skaf",
+        "phase": "Primeira fase",
+        "round": "10ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357693",
+        "date": "2026-12-17T21:00:00",
+        "status": "scheduled",
+        "venue": "Ginásio Rio Vermelho",
+        "phase": "Primeira fase",
+        "round": "10ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357640",
+        "date": "2026-11-02T16:00:00",
+        "status": "finished",
+        "venue": "Ginásio Tancredo Neves",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357641",
+        "date": "2026-11-02T18:30:00",
+        "status": "finished",
+        "venue": "Arena Paulo Skaf",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357642",
+        "date": "2026-11-02T21:00:00",
+        "status": "finished",
+        "venue": "Ginásio da Ponte Grande",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357643",
+        "date": "2026-11-03T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio Rio Vermelho",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357644",
+        "date": "2026-11-03T21:00:00",
+        "status": "finished",
+        "venue": "Ginásio Raul Belém",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357645",
+        "date": "2026-11-03T21:00:00",
+        "status": "finished",
+        "venue": "Farma Conde Arena",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": 2,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357646",
+        "date": "2026-11-09T18:30:00",
+        "status": "finished",
+        "venue": "Arena UniBH",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": 3,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/mg/triangulo-mineiro/volei/jogo/09-11-2026/minas-monte-carmelo.ghtml"
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357647",
+        "date": "2026-11-09T21:00:00",
+        "status": "finished",
+        "venue": "Ginásio do Taquaral",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357648",
+        "date": "2026-11-10T18:30:00",
+        "status": "finished",
+        "venue": "Farma Conde Arena",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357649",
+        "date": "2026-11-10T21:00:00",
+        "status": "finished",
+        "venue": "Paulo Sarasate",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357650",
+        "date": "2026-11-11T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio do UTC",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357651",
+        "date": "2026-11-11T21:00:00",
+        "status": "finished",
+        "venue": "Arena Suzano",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357652",
+        "date": "2026-11-14T16:00:00",
+        "status": "finished",
+        "venue": "Paulo Sarasate",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357653",
+        "date": "2026-11-14T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio Tancredo Neves",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357654",
+        "date": "2026-11-15T11:00:00",
+        "status": "finished",
+        "venue": "Ginásio Raul Belém",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": 2,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357655",
+        "date": "2026-11-16T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio Rio Vermelho",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357656",
+        "date": "2026-11-16T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio da Ponte Grande",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357657",
+        "date": "2026-11-16T21:00:00",
+        "status": "finished",
+        "venue": "Poliesportivo do Riacho",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357658",
+        "date": "2026-11-20T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio do Taquaral",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357659",
+        "date": "2026-11-20T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio Rio Vermelho",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357660",
+        "date": "2026-11-20T21:00:00",
+        "status": "finished",
+        "venue": "Ginásio do UTC",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357661",
+        "date": "2026-11-21T16:00:00",
+        "status": "finished",
+        "venue": "Farma Conde Arena",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": 3,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357662",
+        "date": "2026-11-21T18:30:00",
+        "status": "finished",
+        "venue": "Arena Suzano",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357663",
+        "date": "2026-11-23T18:30:00",
+        "status": "finished",
+        "venue": "Arena Paulo Skaf",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": 3,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357664",
+        "date": "2026-11-27T18:30:00",
+        "status": "finished",
+        "venue": "Aécio de Borba",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357666",
+        "date": "2026-11-27T18:30:00",
+        "status": "finished",
+        "venue": "Arena Paulo Skaf",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357665",
+        "date": "2026-11-27T21:00:00",
+        "status": "finished",
+        "venue": "Poliesportivo do Riacho",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": 3,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357669",
+        "date": "2026-11-28T16:00:00",
+        "status": "finished",
+        "venue": "Ginásio Tancredo Neves",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": 2,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357667",
+        "date": "2026-11-28T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio da Ponte Grande",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357668",
+        "date": "2026-11-28T21:00:00",
+        "status": "finished",
+        "venue": "Arena Suzano",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357670",
+        "date": "2026-12-01T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio do Taquaral",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/sp/campinas-e-regiao/volei/jogo/01-12-2026/campinas-suzano.ghtml"
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357671",
+        "date": "2026-12-01T21:00:00",
+        "status": "finished",
+        "venue": "Poliesportivo do Riacho",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357672",
+        "date": "2026-12-02T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio do UTC",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357674",
+        "date": "2026-12-02T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio Raul Belém",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357673",
+        "date": "2026-12-02T21:00:00",
+        "status": "finished",
+        "venue": "Ginásio Rio Vermelho",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357675",
+        "date": "2026-12-03T21:00:00",
+        "status": "finished",
+        "venue": "Ginásio Tancredo Neves",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357676",
+        "date": "2026-12-06T11:00:00",
+        "status": "finished",
+        "venue": "Farma Conde Arena",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357677",
+        "date": "2026-12-06T16:00:00",
+        "status": "finished",
+        "venue": "Arena Paulo Skaf",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357679",
+        "date": "2026-12-07T18:30:00",
+        "status": "finished",
+        "venue": "Poliesportivo do Riacho",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": 2,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357678",
+        "date": "2026-12-07T21:00:00",
+        "status": "finished",
+        "venue": "Arena UniBH",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357680",
+        "date": "2026-12-08T18:30:00",
+        "status": "finished",
+        "venue": "Arena Suzano",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": 3,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357681",
+        "date": "2026-12-08T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio da Ponte Grande",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357682",
+        "date": "2026-12-10T19:30:00",
+        "status": "finished",
+        "venue": "Poliesportivo do Riacho",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357684",
+        "date": "2026-12-11T14:30:00",
+        "status": "finished",
+        "venue": "Ginásio do Taquaral",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/mg/triangulo-mineiro/volei/jogo/11-12-2026/campinas-praia-clube.ghtml"
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357683",
+        "date": "2026-12-11T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio Tancredo Neves",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357686",
+        "date": "2026-12-11T21:00:00",
+        "status": "finished",
+        "venue": "Ginásio Raul Belém",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357797",
+        "date": "2026-12-11T21:00:00",
+        "status": "finished",
+        "venue": "Paulo Sarasate",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357687",
+        "date": "2026-12-12T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio da Ponte Grande",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": 2,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357694",
+        "date": "2026-11-13T18:30:00",
+        "status": "finished",
+        "venue": "Ginásio do Taquaral",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357695",
+        "date": "2026-12-21T18:30:00",
+        "status": "scheduled",
+        "venue": "Ginásio Raul Belém",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357696",
+        "date": "2026-12-21T18:30:00",
+        "status": "scheduled",
+        "venue": "Ginásio do UTC",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357697",
+        "date": "2026-12-22T21:00:00",
+        "status": "scheduled",
+        "venue": "Paulo Sarasate",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357698",
+        "date": "2026-12-23T18:30:00",
+        "status": "scheduled",
+        "venue": "Ginásio da Ponte Grande",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357699",
+        "date": "2026-12-23T18:30:00",
+        "status": "scheduled",
+        "venue": "Farma Conde Arena",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357701",
+        "date": "2027-01-11T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "12ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357702",
+        "date": "2027-01-11T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "12ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357700",
+        "date": "2027-01-11T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "12ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357705",
+        "date": "2027-01-12T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "12ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357703",
+        "date": "2027-01-12T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "12ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357704",
+        "date": "2027-01-14T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "12ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357708",
+        "date": "2027-01-17T19:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "13ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357710",
+        "date": "2027-01-18T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "13ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357707",
+        "date": "2027-01-18T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "13ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357706",
+        "date": "2027-01-19T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "13ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357709",
+        "date": "2027-01-19T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "13ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357711",
+        "date": "2027-01-20T19:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "13ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357715",
+        "date": "2027-01-23T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "14ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357712",
+        "date": "2027-01-24T11:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "14ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357713",
+        "date": "2027-01-24T17:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "14ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357717",
+        "date": "2027-01-25T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "14ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357714",
+        "date": "2027-01-25T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "14ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357716",
+        "date": "2027-01-26T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "14ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357721",
+        "date": "2027-02-03T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "15ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357719",
+        "date": "2027-02-03T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "15ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357722",
+        "date": "2027-02-04T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "15ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357723",
+        "date": "2027-02-04T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "15ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357720",
+        "date": "2027-02-06T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "15ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357718",
+        "date": "2027-02-06T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "15ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357725",
+        "date": "2027-02-11T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357724",
+        "date": "2027-02-11T19:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357727",
+        "date": "2027-02-12T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357726",
+        "date": "2027-02-13T16:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357729",
+        "date": "2027-02-16T19:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357728",
+        "date": "2027-02-17T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357730",
+        "date": "2027-02-25T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "17ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357735",
+        "date": "2027-02-25T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "17ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357732",
+        "date": "2027-02-25T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "17ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357731",
+        "date": "2027-02-26T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "17ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357733",
+        "date": "2027-02-26T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "17ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357734",
+        "date": "2027-02-26T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "17ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357741",
+        "date": "2027-03-01T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "18ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357739",
+        "date": "2027-03-01T19:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "18ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357736",
+        "date": "2027-03-01T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "18ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357740",
+        "date": "2027-03-02T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "18ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357738",
+        "date": "2027-03-02T19:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "18ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357737",
+        "date": "2027-03-02T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "18ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357747",
+        "date": "2027-03-06T16:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "19ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357744",
+        "date": "2027-03-06T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "19ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357745",
+        "date": "2027-03-06T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "19ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357742",
+        "date": "2027-03-07T11:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "19ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357746",
+        "date": "2027-03-07T17:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "19ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357743",
+        "date": "2027-03-07T19:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "19ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357753",
+        "date": "2027-03-19T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "20ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357752",
+        "date": "2027-03-19T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "20ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357748",
+        "date": "2027-03-20T11:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "20ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357798",
+        "date": "2027-03-20T16:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "20ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357750",
+        "date": "2027-03-20T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "20ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357749",
+        "date": "2027-03-20T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "20ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357756",
+        "date": "2027-03-26T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "21ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357754",
+        "date": "2027-03-26T19:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "21ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357755",
+        "date": "2027-03-26T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "21ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357759",
+        "date": "2027-03-27T16:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "21ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357757",
+        "date": "2027-03-27T18:30:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "21ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357758",
+        "date": "2027-03-27T21:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "21ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6735",
+        "slug": "cruzeiro-6735",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sada-cruzeiro-svg-65044.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6740",
+        "slug": "campinas-6740",
+        "name": "Campinas",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/VOLEI-RENATA.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357760",
+        "date": "2027-04-02T20:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "22ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9083",
+        "slug": "goias-9083",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/10/15/GOIAS-SANEAGO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6748",
+        "slug": "monte-carmelo-6748",
+        "name": "Monte Carmelo",
+        "short_name": "MTC",
+        "abbreviation": "MTC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/azulim-monte-carmelo-svg-65024.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357761",
+        "date": "2027-04-02T20:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "22ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10001",
+        "slug": "montes-claros-10001",
+        "name": "Montes Claros",
+        "short_name": "MCV",
+        "abbreviation": "MCV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/montes-claros-svg-82442.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9085",
+        "slug": "praia-clube-9085",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/03/21/praia-clube-68140.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357762",
+        "date": "2027-04-02T20:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "22ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6737",
+        "slug": "minas-6737",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/minas-svg-65040.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10002",
+        "slug": "norde-volei-10002",
+        "name": "Norde Vôlei",
+        "short_name": "NDV",
+        "abbreviation": "NDV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/29/norde-svg-82446.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357763",
+        "date": "2027-04-02T20:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "22ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6742",
+        "slug": "sesi-bauru-6742",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-sp-svg-65052.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6734",
+        "slug": "guarulhos-6734",
+        "name": "Guarulhos",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/guarulhos-svg-65032.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357764",
+        "date": "2027-04-02T20:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "22ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6745",
+        "slug": "suzano-6745",
+        "name": "Suzano",
+        "short_name": "SUZ",
+        "abbreviation": "SUZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/suzano-svg-65056.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6744",
+        "slug": "sao-jose-dos-campos-6744",
+        "name": "São José dos Campos",
+        "short_name": "SJC",
+        "abbreviation": "SJC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/SAO_JOSE.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357765",
+        "date": "2027-04-02T20:00:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "22ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Masculina de Vôlei 2026",
+        "slug": "superliga-masculina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-masculina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-masculina/"
+      }
+    }
+  ],
+  "standings": [
+    {
+      "phase": "Primeira fase",
+      "season": "2026",
+      "name": "",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 4
+        },
+        {
+          "slug": "sets-ganhos",
+          "name": "Sets Ganhos",
+          "shortname": "SG",
+          "order": 5
+        },
+        {
+          "slug": "sets-perdidos",
+          "name": "Sets Perdidos",
+          "shortname": "SP",
+          "order": 6
+        },
+        {
+          "slug": "pontos-feitos",
+          "name": "Pontos Feitos",
+          "shortname": "PF",
+          "order": 7
+        },
+        {
+          "slug": "pontos-sofridos",
+          "name": "Pontos Sofridos",
+          "shortname": "PS",
+          "order": 8
+        },
+        {
+          "slug": "3-0",
+          "name": "3-0",
+          "shortname": "3-0",
+          "order": 9
+        },
+        {
+          "slug": "3-1",
+          "name": "3-1",
+          "shortname": "3-1",
+          "order": 10
+        },
+        {
+          "slug": "3-2",
+          "name": "3-2",
+          "shortname": "3-2",
+          "order": 11
+        },
+        {
+          "slug": "2-3",
+          "name": "2-3",
+          "shortname": "2-3",
+          "order": 12
+        },
+        {
+          "slug": "1-3",
+          "name": "1-3",
+          "shortname": "1-3",
+          "order": 13
+        },
+        {
+          "slug": "0-3",
+          "name": "0-3",
+          "shortname": "0-3",
+          "order": 14
+        },
+        {
+          "slug": "media-sets",
+          "name": "Média Sets",
+          "shortname": "MS",
+          "order": 15
+        },
+        {
+          "slug": "media-pontos",
+          "name": "Média Pontos",
+          "shortname": "MP",
+          "order": 16
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Campinas",
+          "values": {
+            "vitorias": 9,
+            "3-0": 3,
+            "3-2": 2,
+            "media-sets": 2,
+            "sets-ganhos": 28,
+            "sets-perdidos": 14,
+            "2-3": 0,
+            "derrotas": 2,
+            "pontos-feitos": 1002,
+            "1-3": 1,
+            "media-pontos": 1.11,
+            "pontos": 25,
+            "0-3": 1,
+            "3-1": 4,
+            "jogos": 11,
+            "pontos-sofridos": 902
+          }
+        },
+        {
+          "position": 2,
+          "team": "Cruzeiro",
+          "values": {
+            "3-2": 2,
+            "derrotas": 3,
+            "3-0": 4,
+            "3-1": 2,
+            "pontos-feitos": 975,
+            "sets-ganhos": 28,
+            "sets-perdidos": 15,
+            "vitorias": 8,
+            "1-3": 0,
+            "pontos-sofridos": 933,
+            "0-3": 1,
+            "jogos": 11,
+            "media-pontos": 1.05,
+            "media-sets": 1.87,
+            "pontos": 24,
+            "2-3": 2
+          }
+        },
+        {
+          "position": 3,
+          "team": "Sesi-Bauru",
+          "values": {
+            "3-1": 3,
+            "derrotas": 2,
+            "pontos-feitos": 877,
+            "pontos-sofridos": 796,
+            "jogos": 10,
+            "media-sets": 2.27,
+            "0-3": 1,
+            "sets-perdidos": 11,
+            "media-pontos": 1.1,
+            "pontos": 23,
+            "sets-ganhos": 25,
+            "vitorias": 8,
+            "1-3": 1,
+            "2-3": 0,
+            "3-0": 4,
+            "3-2": 1
+          }
+        },
+        {
+          "position": 4,
+          "team": "Praia Clube",
+          "values": {
+            "sets-perdidos": 14,
+            "vitorias": 8,
+            "0-3": 2,
+            "2-3": 0,
+            "pontos-feitos": 871,
+            "pontos-sofridos": 816,
+            "3-0": 3,
+            "derrotas": 2,
+            "jogos": 10,
+            "pontos": 21,
+            "1-3": 0,
+            "3-2": 3,
+            "media-sets": 1.71,
+            "3-1": 2,
+            "media-pontos": 1.07,
+            "sets-ganhos": 24
+          }
+        },
+        {
+          "position": 5,
+          "team": "Minas",
+          "values": {
+            "3-1": 2,
+            "pontos": 20,
+            "pontos-feitos": 958,
+            "derrotas": 3,
+            "media-pontos": 1.08,
+            "pontos-sofridos": 885,
+            "sets-ganhos": 25,
+            "1-3": 2,
+            "3-0": 3,
+            "3-2": 2,
+            "jogos": 10,
+            "media-sets": 1.67,
+            "sets-perdidos": 15,
+            "vitorias": 7,
+            "0-3": 0,
+            "2-3": 1
+          }
+        },
+        {
+          "position": 6,
+          "team": "São José dos Campos",
+          "values": {
+            "2-3": 2,
+            "sets-perdidos": 21,
+            "vitorias": 5,
+            "1-3": 1,
+            "3-2": 2,
+            "jogos": 10,
+            "pontos-feitos": 906,
+            "0-3": 2,
+            "derrotas": 5,
+            "media-pontos": 0.98,
+            "pontos-sofridos": 926,
+            "3-0": 1,
+            "3-1": 2,
+            "media-sets": 0.95,
+            "pontos": 15,
+            "sets-ganhos": 20
+          }
+        },
+        {
+          "position": 7,
+          "team": "Suzano",
+          "values": {
+            "media-sets": 1.06,
+            "pontos-feitos": 842,
+            "0-3": 1,
+            "derrotas": 5,
+            "3-0": 3,
+            "3-2": 1,
+            "media-pontos": 1.01,
+            "pontos": 14,
+            "vitorias": 5,
+            "1-3": 4,
+            "2-3": 0,
+            "sets-ganhos": 19,
+            "sets-perdidos": 18,
+            "3-1": 1,
+            "pontos-sofridos": 834,
+            "jogos": 10
+          }
+        },
+        {
+          "position": 8,
+          "team": "Monte Carmelo",
+          "values": {
+            "0-3": 4,
+            "3-2": 1,
+            "jogos": 10,
+            "media-sets": 0.58,
+            "sets-ganhos": 14,
+            "vitorias": 3,
+            "1-3": 1,
+            "2-3": 2,
+            "pontos-feitos": 841,
+            "3-0": 1,
+            "3-1": 1,
+            "media-pontos": 0.95,
+            "pontos": 10,
+            "sets-perdidos": 24,
+            "derrotas": 7,
+            "pontos-sofridos": 887
+          }
+        },
+        {
+          "position": 9,
+          "team": "Montes Claros",
+          "values": {
+            "1-3": 4,
+            "derrotas": 8,
+            "jogos": 10,
+            "media-sets": 0.72,
+            "pontos-sofridos": 1006,
+            "vitorias": 2,
+            "sets-ganhos": 18,
+            "sets-perdidos": 25,
+            "0-3": 0,
+            "2-3": 4,
+            "3-0": 1,
+            "3-1": 1,
+            "media-pontos": 0.96,
+            "pontos-feitos": 970,
+            "3-2": 0,
+            "pontos": 10
+          }
+        },
+        {
+          "position": 10,
+          "team": "Norde Vôlei",
+          "values": {
+            "3-0": 1,
+            "pontos": 8,
+            "pontos-sofridos": 876,
+            "sets-ganhos": 12,
+            "sets-perdidos": 25,
+            "vitorias": 2,
+            "1-3": 2,
+            "pontos-feitos": 797,
+            "derrotas": 8,
+            "jogos": 10,
+            "media-pontos": 0.91,
+            "3-2": 0,
+            "2-3": 2,
+            "3-1": 1,
+            "media-sets": 0.48,
+            "0-3": 4
+          }
+        },
+        {
+          "position": 11,
+          "team": "Guarulhos",
+          "values": {
+            "media-sets": 0.43,
+            "3-2": 0,
+            "pontos-sofridos": 784,
+            "3-0": 0,
+            "2-3": 1,
+            "3-1": 2,
+            "derrotas": 7,
+            "jogos": 9,
+            "media-pontos": 0.93,
+            "pontos": 7,
+            "sets-ganhos": 10,
+            "1-3": 2,
+            "vitorias": 2,
+            "pontos-feitos": 727,
+            "sets-perdidos": 23,
+            "0-3": 4
+          }
+        },
+        {
+          "position": 12,
+          "team": "Goiás",
+          "values": {
+            "pontos-feitos": 670,
+            "sets-perdidos": 25,
+            "2-3": 0,
+            "jogos": 9,
+            "media-sets": 0.28,
+            "0-3": 4,
+            "media-pontos": 0.85,
+            "sets-ganhos": 7,
+            "derrotas": 8,
+            "pontos": 3,
+            "vitorias": 1,
+            "3-0": 0,
+            "3-1": 1,
+            "3-2": 0,
+            "1-3": 4,
+            "pontos-sofridos": 791
+          }
+        }
+      ]
+    }
+  ]
+}

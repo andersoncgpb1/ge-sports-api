@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Brasileirão Série B Sub-20 2026",
+    "slug": "brasileirao-serie-b-sub-20-2026",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "source_id": "ge-api-brasileirao-serie-b-sub-20-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/brasileirao-serie-b-sub-20/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 1,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-3828",
+      "slug": "ceara-3828",
+      "name": "Ceará",
+      "short_name": "CEA",
+      "abbreviation": "CEA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/10/ceara.svg"
+    },
+    {
+      "source_id": "ge-team-3836",
+      "slug": "goias-3836",
+      "name": "Goiás",
+      "short_name": "GOI",
+      "abbreviation": "GOI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2021/03/01/GOIAS-2021.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-3828",
+        "slug": "ceara-3828",
+        "name": "Ceará",
+        "short_name": "CEA",
+        "abbreviation": "CEA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/10/ceara.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3836",
+        "slug": "goias-3836",
+        "name": "Goiás",
+        "short_name": "GOI",
+        "abbreviation": "GOI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/03/01/GOIAS-2021.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353563",
+        "date": "2026-07-23T20:00",
+        "status": "finished",
+        "venue": "Presidente Vargas (CE)",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": 10,
+        "away_penalties": 11,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Brasileirão Série B Sub-20 2026",
+        "slug": "brasileirao-serie-b-sub-20-2026",
+        "season": "2026",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-brasileirao-serie-b-sub-20-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/brasileirao-serie-b-sub-20/"
+      }
+    }
+  ],
+  "standings": []
+}

@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "potiguar 2026",
+    "slug": "potiguar-2026",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "source_id": "ge-api-potiguar-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/rn/futebol/campeonato-potiguar/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 2,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-351",
+      "slug": "america-rn-351",
+      "name": "América-RN",
+      "short_name": "ARN",
+      "abbreviation": "ARN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/06/07/AmericaFC-RN.svg"
+    },
+    {
+      "source_id": "ge-team-350",
+      "slug": "abc-350",
+      "name": "ABC",
+      "short_name": "ABC",
+      "abbreviation": "ABC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2022/11/14/ABC-RN.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-351",
+        "slug": "america-rn-351",
+        "name": "América-RN",
+        "short_name": "ARN",
+        "abbreviation": "ARN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/06/07/AmericaFC-RN.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-350",
+        "slug": "abc-350",
+        "name": "ABC",
+        "short_name": "ABC",
+        "abbreviation": "ABC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/11/14/ABC-RN.svg"
+      },
+      "match": {
+        "source_id": "ge-match-350925",
+        "date": "2026-03-18T20:30",
+        "status": "finished",
+        "venue": "Arena das Dunas",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/rn/futebol/campeonato-potiguar/jogo/18-03-2026/america-rn-abc.ghtml"
+      },
+      "competition": {
+        "name": "potiguar 2026",
+        "slug": "potiguar-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-potiguar-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rn/futebol/campeonato-potiguar/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-350",
+        "slug": "abc-350",
+        "name": "ABC",
+        "short_name": "ABC",
+        "abbreviation": "ABC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/11/14/ABC-RN.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-351",
+        "slug": "america-rn-351",
+        "name": "América-RN",
+        "short_name": "ARN",
+        "abbreviation": "ARN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/06/07/AmericaFC-RN.svg"
+      },
+      "match": {
+        "source_id": "ge-match-350926",
+        "date": "2026-03-21T16:00",
+        "status": "finished",
+        "venue": "Arena das Dunas",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": 2,
+        "away_penalties": 4,
+        "ge_match_url": "https://ge.globo.com/rn/futebol/campeonato-potiguar/jogo/21-03-2026/abc-america-rn.ghtml"
+      },
+      "competition": {
+        "name": "potiguar 2026",
+        "slug": "potiguar-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-potiguar-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rn/futebol/campeonato-potiguar/"
+      }
+    }
+  ],
+  "standings": []
+}

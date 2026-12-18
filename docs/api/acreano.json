@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "acreano 2026",
+    "slug": "acreano-2026",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "source_id": "ge-api-acreano-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/ac/futebol/campeonato-acreano/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 1,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-1323",
+      "slug": "rio-branco-ac-1323",
+      "name": "Rio Branco-AC",
+      "short_name": "RBC",
+      "abbreviation": "RBC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/09/Rio_Branco-AC.svg"
+    },
+    {
+      "source_id": "ge-team-9306",
+      "slug": "santa-cruz-ac-9306",
+      "name": "Santa Cruz-AC",
+      "short_name": "SCA",
+      "abbreviation": "SCA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/23/svg.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-1323",
+        "slug": "rio-branco-ac-1323",
+        "name": "Rio Branco-AC",
+        "short_name": "RBC",
+        "abbreviation": "RBC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/09/Rio_Branco-AC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9306",
+        "slug": "santa-cruz-ac-9306",
+        "name": "Santa Cruz-AC",
+        "short_name": "SCA",
+        "abbreviation": "SCA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/23/svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-350952",
+        "date": "2026-03-21T20:00",
+        "status": "finished",
+        "venue": "Tonicão (SP)",
+        "phase": "",
+        "round": "",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/ac/futebol/campeonato-acreano/jogo/21-03-2026/rio-branco-ac-santa-cruz-ac.ghtml"
+      },
+      "competition": {
+        "name": "acreano 2026",
+        "slug": "acreano-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-acreano-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/ac/futebol/campeonato-acreano/"
+      }
+    }
+  ],
+  "standings": []
+}

@@ -1,0 +1,5168 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Mundial Sub-17 2026",
+    "slug": "mundial-sub-17-2026",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "source_id": "ge-api-mundial-sub-17-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+  },
+  "phase": "Final",
+  "counts": {
+    "teams": 48,
+    "matches": 80,
+    "standings": 12
+  },
+  "captured_endpoints": [
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22fase-de-grupos-mundial-sub-17-2026%22%2C%22championshipSlug%22%3A%22mundial-sub-17%22%2C%22championshipEditionSlug%22%3A%22mundial-sub-17-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22futebol-juvenil%22%2C%22round%22%3A2%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
+  ],
+  "teams": [
+    {
+      "source_id": "ge-team-4507",
+      "slug": "espanha-4507",
+      "name": "Espanha",
+      "short_name": "ESP",
+      "abbreviation": "ESP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Espanha.svg"
+    },
+    {
+      "source_id": "ge-team-6678",
+      "slug": "uzbequistao-6678",
+      "name": "Uzbequistão",
+      "short_name": "UZB",
+      "abbreviation": "UZB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/08/Uzbequistão.svg"
+    },
+    {
+      "source_id": "ge-team-9425",
+      "slug": "irlanda-9425",
+      "name": "Irlanda",
+      "short_name": "IRL",
+      "abbreviation": "IRL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/16/Irlanda.svg"
+    },
+    {
+      "source_id": "ge-team-9416",
+      "slug": "costa-do-marfim-9416",
+      "name": "Costa do Marfim",
+      "short_name": "CDM",
+      "abbreviation": "CDM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Costa_do_Marfim.svg"
+    },
+    {
+      "source_id": "ge-team-4266",
+      "slug": "croacia-4266",
+      "name": "Croácia",
+      "short_name": "CRO",
+      "abbreviation": "CRO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Croacia.svg"
+    },
+    {
+      "source_id": "ge-team-4973",
+      "slug": "uruguai-4973",
+      "name": "Uruguai",
+      "short_name": "URU",
+      "abbreviation": "URU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Uruguai.svg"
+    },
+    {
+      "source_id": "ge-team-4278",
+      "slug": "mexico-4278",
+      "name": "México",
+      "short_name": "MEX",
+      "abbreviation": "MEX",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Mexico.svg"
+    },
+    {
+      "source_id": "ge-team-4260",
+      "slug": "argentina-4260",
+      "name": "Argentina",
+      "short_name": "ARG",
+      "abbreviation": "ARG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Argentina.svg"
+    },
+    {
+      "source_id": "ge-team-4276",
+      "slug": "mali-4276",
+      "name": "Mali",
+      "short_name": "MAL",
+      "abbreviation": "MAL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Mali.svg"
+    },
+    {
+      "source_id": "ge-team-6532",
+      "slug": "republica-dominicana-6532",
+      "name": "República Dominicana",
+      "short_name": "DOM",
+      "abbreviation": "DOM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Republica_Dominicana_U4Xc2qv.svg"
+    },
+    {
+      "source_id": "ge-team-4896",
+      "slug": "venezuela-4896",
+      "name": "Venezuela",
+      "short_name": "VEN",
+      "abbreviation": "VEN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Venezuela.svg"
+    },
+    {
+      "source_id": "ge-team-10017",
+      "slug": "argelia-10017",
+      "name": "Argélia",
+      "short_name": "AGL",
+      "abbreviation": "AGL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/08/Argélia.svg"
+    },
+    {
+      "source_id": "ge-team-10006",
+      "slug": "grecia-10006",
+      "name": "Grécia",
+      "short_name": "GRE",
+      "abbreviation": "GRE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Grécia.svg"
+    },
+    {
+      "source_id": "ge-team-4270",
+      "slug": "equador-4270",
+      "name": "Equador",
+      "short_name": "EQU",
+      "abbreviation": "EQU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Equador.svg"
+    },
+    {
+      "source_id": "ge-team-4263",
+      "slug": "australia-4263",
+      "name": "Austrália",
+      "short_name": "AUS",
+      "abbreviation": "AUS",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Australia.svg"
+    },
+    {
+      "source_id": "ge-team-4855",
+      "slug": "senegal-4855",
+      "name": "Senegal",
+      "short_name": "SEN",
+      "abbreviation": "SEN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Senegal.svg"
+    },
+    {
+      "source_id": "ge-team-4269",
+      "slug": "coreia-do-sul-4269",
+      "name": "Coreia do Sul",
+      "short_name": "COR",
+      "abbreviation": "COR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/01/Coreia_do_Sul.svg"
+    },
+    {
+      "source_id": "ge-team-4512",
+      "slug": "japao-4512",
+      "name": "Japão",
+      "short_name": "JAP",
+      "abbreviation": "JAP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Japao.svg"
+    },
+    {
+      "source_id": "ge-team-9432",
+      "slug": "egito-9432",
+      "name": "Egito",
+      "short_name": "EGI",
+      "abbreviation": "EGI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/08/Egito.svg"
+    },
+    {
+      "source_id": "ge-team-4506",
+      "slug": "colombia-4506",
+      "name": "Colômbia",
+      "short_name": "COL",
+      "abbreviation": "COL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Colombia.svg"
+    },
+    {
+      "source_id": "ge-team-10013",
+      "slug": "servia-10013",
+      "name": "Sérvia",
+      "short_name": "SER",
+      "abbreviation": "SER",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Servia.svg"
+    },
+    {
+      "source_id": "ge-team-10012",
+      "slug": "china-10012",
+      "name": "China",
+      "short_name": "CHN",
+      "abbreviation": "CHN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/01/China.svg"
+    },
+    {
+      "source_id": "ge-team-4272",
+      "slug": "franca-4272",
+      "name": "França",
+      "short_name": "FRA",
+      "abbreviation": "FRA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Franca.svg"
+    },
+    {
+      "source_id": "ge-team-9429",
+      "slug": "uganda-9429",
+      "name": "Uganda",
+      "short_name": "UGA",
+      "abbreviation": "UGA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/11/Uganda.svg"
+    },
+    {
+      "source_id": "ge-team-4856",
+      "slug": "italia-4856",
+      "name": "Itália",
+      "short_name": "ITA",
+      "abbreviation": "ITA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Italia.svg"
+    },
+    {
+      "source_id": "ge-team-10016",
+      "slug": "tajiquistao-10016",
+      "name": "Tajiquistão",
+      "short_name": "TAJ",
+      "abbreviation": "TAJ",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Tadjiquistão.svg"
+    },
+    {
+      "source_id": "ge-team-4264",
+      "slug": "belgica-4264",
+      "name": "Bélgica",
+      "short_name": "BEL",
+      "abbreviation": "BEL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Belgica.svg"
+    },
+    {
+      "source_id": "ge-team-9415",
+      "slug": "arabia-saudita-9415",
+      "name": "Arábia Saudita",
+      "short_name": "SAU",
+      "abbreviation": "SAU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Arabia_Saudita.svg"
+    },
+    {
+      "source_id": "ge-team-3066",
+      "slug": "brasil-3066",
+      "name": "Brasil",
+      "short_name": "BRA",
+      "abbreviation": "BRA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Brasil_rgYHF6Z.svg"
+    },
+    {
+      "source_id": "ge-team-10009",
+      "slug": "mocambique-10009",
+      "name": "Moçambique",
+      "short_name": "MOC",
+      "abbreviation": "MOC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Moçambique.svg"
+    },
+    {
+      "source_id": "ge-team-4265",
+      "slug": "chile-4265",
+      "name": "Chile",
+      "short_name": "CHI",
+      "abbreviation": "CHI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/13/Chile.svg"
+    },
+    {
+      "source_id": "ge-team-6681",
+      "slug": "marrocos-6681",
+      "name": "Marrocos",
+      "short_name": "MAR",
+      "abbreviation": "MAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Marrocos.svg"
+    },
+    {
+      "source_id": "ge-team-6680",
+      "slug": "panama-6680",
+      "name": "Panamá",
+      "short_name": "PAN",
+      "abbreviation": "PAN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Panamá.svg"
+    },
+    {
+      "source_id": "ge-team-9414",
+      "slug": "catar-9414",
+      "name": "Catar",
+      "short_name": "CAT",
+      "abbreviation": "CAT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/06/Catar.svg"
+    },
+    {
+      "source_id": "ge-team-4514",
+      "slug": "nova-caledonia-4514",
+      "name": "Nova Caledônia",
+      "short_name": "NCA",
+      "abbreviation": "NCA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/17/Nova_Caledônia.svg"
+    },
+    {
+      "source_id": "ge-team-10005",
+      "slug": "dinamarca-10005",
+      "name": "Dinamarca",
+      "short_name": "DIN",
+      "abbreviation": "DIN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/16/Dinamarca.svg"
+    },
+    {
+      "source_id": "ge-team-4850",
+      "slug": "haiti-4850",
+      "name": "Haiti",
+      "short_name": "HAI",
+      "abbreviation": "HAI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Haiti.svg"
+    },
+    {
+      "source_id": "ge-team-10007",
+      "slug": "jamaica-10007",
+      "name": "Jamaica",
+      "short_name": "JAM",
+      "abbreviation": "JAM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Jamaica.svg"
+    },
+    {
+      "source_id": "ge-team-4895",
+      "slug": "cuba-4895",
+      "name": "Cuba",
+      "short_name": "CUB",
+      "abbreviation": "CUB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Cuba_FvlDH83.svg"
+    },
+    {
+      "source_id": "ge-team-10015",
+      "slug": "vietna-10015",
+      "name": "Vietnã",
+      "short_name": "VIE",
+      "abbreviation": "VIE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Vietnã.svg"
+    },
+    {
+      "source_id": "ge-team-4279",
+      "slug": "nova-zelandia-4279",
+      "name": "Nova Zelândia",
+      "short_name": "NZE",
+      "abbreviation": "NZE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/01/Nova_Zelandia.svg"
+    },
+    {
+      "source_id": "ge-team-9422",
+      "slug": "fiji-9422",
+      "name": "Fiji",
+      "short_name": "FIJ",
+      "abbreviation": "FIJ",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/02/Fiji.svg"
+    },
+    {
+      "source_id": "ge-team-4267",
+      "slug": "costa-rica-4267",
+      "name": "Costa Rica",
+      "short_name": "CRC",
+      "abbreviation": "CRC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Costa_Rica.svg"
+    },
+    {
+      "source_id": "ge-team-10014",
+      "slug": "tanzania-10014",
+      "name": "Tanzânia",
+      "short_name": "TAN",
+      "abbreviation": "TAN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Tanzânia.svg"
+    },
+    {
+      "source_id": "ge-team-10010",
+      "slug": "montenegro-10010",
+      "name": "Montenegro",
+      "short_name": "MON",
+      "abbreviation": "MON",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Montenegro.svg"
+    },
+    {
+      "source_id": "ge-team-10011",
+      "slug": "romenia-10011",
+      "name": "Romênia",
+      "short_name": "ROM",
+      "abbreviation": "ROM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/17/Romênia.svg"
+    },
+    {
+      "source_id": "ge-team-4854",
+      "slug": "camaroes-4854",
+      "name": "Camarões",
+      "short_name": "CAM",
+      "abbreviation": "CAM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Camaroes.svg"
+    },
+    {
+      "source_id": "ge-team-4277",
+      "slug": "honduras-4277",
+      "name": "Honduras",
+      "short_name": "HON",
+      "abbreviation": "HON",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Honduras.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-4507",
+        "slug": "espanha-4507",
+        "name": "Espanha",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Espanha.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6678",
+        "slug": "uzbequistao-6678",
+        "name": "Uzbequistão",
+        "short_name": "UZB",
+        "abbreviation": "UZB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/08/Uzbequistão.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358983",
+        "date": "2026-11-30T12:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 4,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9425",
+        "slug": "irlanda-9425",
+        "name": "Irlanda",
+        "short_name": "IRL",
+        "abbreviation": "IRL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/16/Irlanda.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9416",
+        "slug": "costa-do-marfim-9416",
+        "name": "Costa do Marfim",
+        "short_name": "CDM",
+        "abbreviation": "CDM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Costa_do_Marfim.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358984",
+        "date": "2026-11-30T11:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4266",
+        "slug": "croacia-4266",
+        "name": "Croácia",
+        "short_name": "CRO",
+        "abbreviation": "CRO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Croacia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4973",
+        "slug": "uruguai-4973",
+        "name": "Uruguai",
+        "short_name": "URU",
+        "abbreviation": "URU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Uruguai.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358985",
+        "date": "2026-11-30T09:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4278",
+        "slug": "mexico-4278",
+        "name": "México",
+        "short_name": "MEX",
+        "abbreviation": "MEX",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Mexico.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4260",
+        "slug": "argentina-4260",
+        "name": "Argentina",
+        "short_name": "ARG",
+        "abbreviation": "ARG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Argentina.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358986",
+        "date": "2026-11-30T12:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 1,
+        "away_score": 4,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4276",
+        "slug": "mali-4276",
+        "name": "Mali",
+        "short_name": "MAL",
+        "abbreviation": "MAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Mali.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6532",
+        "slug": "republica-dominicana-6532",
+        "name": "República Dominicana",
+        "short_name": "DOM",
+        "abbreviation": "DOM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Republica_Dominicana_U4Xc2qv.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358987",
+        "date": "2026-12-01T09:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 4,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4896",
+        "slug": "venezuela-4896",
+        "name": "Venezuela",
+        "short_name": "VEN",
+        "abbreviation": "VEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Venezuela.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10017",
+        "slug": "argelia-10017",
+        "name": "Argélia",
+        "short_name": "AGL",
+        "abbreviation": "AGL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/08/Argélia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358988",
+        "date": "2026-12-01T12:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10006",
+        "slug": "grecia-10006",
+        "name": "Grécia",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Grécia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4270",
+        "slug": "equador-4270",
+        "name": "Equador",
+        "short_name": "EQU",
+        "abbreviation": "EQU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Equador.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358989",
+        "date": "2026-12-01T11:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4263",
+        "slug": "australia-4263",
+        "name": "Austrália",
+        "short_name": "AUS",
+        "abbreviation": "AUS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Australia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4855",
+        "slug": "senegal-4855",
+        "name": "Senegal",
+        "short_name": "SEN",
+        "abbreviation": "SEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Senegal.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358990",
+        "date": "2026-12-01T09:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 0,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4269",
+        "slug": "coreia-do-sul-4269",
+        "name": "Coreia do Sul",
+        "short_name": "COR",
+        "abbreviation": "COR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/01/Coreia_do_Sul.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4512",
+        "slug": "japao-4512",
+        "name": "Japão",
+        "short_name": "JAP",
+        "abbreviation": "JAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Japao.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358991",
+        "date": "2026-12-01T10:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9432",
+        "slug": "egito-9432",
+        "name": "Egito",
+        "short_name": "EGI",
+        "abbreviation": "EGI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/08/Egito.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4506",
+        "slug": "colombia-4506",
+        "name": "Colômbia",
+        "short_name": "COL",
+        "abbreviation": "COL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Colombia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358992",
+        "date": "2026-12-01T12:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 1,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10013",
+        "slug": "servia-10013",
+        "name": "Sérvia",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Servia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10012",
+        "slug": "china-10012",
+        "name": "China",
+        "short_name": "CHN",
+        "abbreviation": "CHN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/01/China.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358993",
+        "date": "2026-12-01T10:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 4,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4272",
+        "slug": "franca-4272",
+        "name": "França",
+        "short_name": "FRA",
+        "abbreviation": "FRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Franca.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9429",
+        "slug": "uganda-9429",
+        "name": "Uganda",
+        "short_name": "UGA",
+        "abbreviation": "UGA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/11/Uganda.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358994",
+        "date": "2026-12-01T12:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4856",
+        "slug": "italia-4856",
+        "name": "Itália",
+        "short_name": "ITA",
+        "abbreviation": "ITA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Italia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10016",
+        "slug": "tajiquistao-10016",
+        "name": "Tajiquistão",
+        "short_name": "TAJ",
+        "abbreviation": "TAJ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Tadjiquistão.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358995",
+        "date": "2026-11-30T09:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4264",
+        "slug": "belgica-4264",
+        "name": "Bélgica",
+        "short_name": "BEL",
+        "abbreviation": "BEL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Belgica.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9415",
+        "slug": "arabia-saudita-9415",
+        "name": "Arábia Saudita",
+        "short_name": "SAU",
+        "abbreviation": "SAU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Arabia_Saudita.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358996",
+        "date": "2026-11-30T10:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3066",
+        "slug": "brasil-3066",
+        "name": "Brasil",
+        "short_name": "BRA",
+        "abbreviation": "BRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Brasil_rgYHF6Z.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10009",
+        "slug": "mocambique-10009",
+        "name": "Moçambique",
+        "short_name": "MOC",
+        "abbreviation": "MOC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Moçambique.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358997",
+        "date": "2026-11-30T10:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 5,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/pr/futebol/jogo/30-11-2026/brasil-juvenil-mocambique-sub17.ghtml"
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4265",
+        "slug": "chile-4265",
+        "name": "Chile",
+        "short_name": "CHI",
+        "abbreviation": "CHI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/13/Chile.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6681",
+        "slug": "marrocos-6681",
+        "name": "Marrocos",
+        "short_name": "MAR",
+        "abbreviation": "MAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Marrocos.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358998",
+        "date": "2026-11-30T12:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Segunda fase",
+        "round": "",
+        "home_score": 1,
+        "away_score": 4,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4507",
+        "slug": "espanha-4507",
+        "name": "Espanha",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Espanha.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9425",
+        "slug": "irlanda-9425",
+        "name": "Irlanda",
+        "short_name": "IRL",
+        "abbreviation": "IRL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/16/Irlanda.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359110",
+        "date": "2026-12-03T13:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4266",
+        "slug": "croacia-4266",
+        "name": "Croácia",
+        "short_name": "CRO",
+        "abbreviation": "CRO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Croacia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4260",
+        "slug": "argentina-4260",
+        "name": "Argentina",
+        "short_name": "ARG",
+        "abbreviation": "ARG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Argentina.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359111",
+        "date": "2026-12-03T11:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 2,
+        "away_score": 4,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4276",
+        "slug": "mali-4276",
+        "name": "Mali",
+        "short_name": "MAL",
+        "abbreviation": "MAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Mali.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4896",
+        "slug": "venezuela-4896",
+        "name": "Venezuela",
+        "short_name": "VEN",
+        "abbreviation": "VEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Venezuela.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359213",
+        "date": "2026-12-04T10:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10006",
+        "slug": "grecia-10006",
+        "name": "Grécia",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Grécia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4855",
+        "slug": "senegal-4855",
+        "name": "Senegal",
+        "short_name": "SEN",
+        "abbreviation": "SEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Senegal.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359210",
+        "date": "2026-12-04T11:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4512",
+        "slug": "japao-4512",
+        "name": "Japão",
+        "short_name": "JAP",
+        "abbreviation": "JAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Japao.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4506",
+        "slug": "colombia-4506",
+        "name": "Colômbia",
+        "short_name": "COL",
+        "abbreviation": "COL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Colombia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359211",
+        "date": "2026-12-04T13:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10013",
+        "slug": "servia-10013",
+        "name": "Sérvia",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Servia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4272",
+        "slug": "franca-4272",
+        "name": "França",
+        "short_name": "FRA",
+        "abbreviation": "FRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Franca.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359212",
+        "date": "2026-12-04T12:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4856",
+        "slug": "italia-4856",
+        "name": "Itália",
+        "short_name": "ITA",
+        "abbreviation": "ITA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Italia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4264",
+        "slug": "belgica-4264",
+        "name": "Bélgica",
+        "short_name": "BEL",
+        "abbreviation": "BEL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Belgica.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359112",
+        "date": "2026-12-03T10:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3066",
+        "slug": "brasil-3066",
+        "name": "Brasil",
+        "short_name": "BRA",
+        "abbreviation": "BRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Brasil_rgYHF6Z.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6681",
+        "slug": "marrocos-6681",
+        "name": "Marrocos",
+        "short_name": "MAR",
+        "abbreviation": "MAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Marrocos.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359113",
+        "date": "2026-12-03T12:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/pr/futebol/jogo/03-12-2026/brasil-marrocos-mundial-sub-17.ghtml"
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4507",
+        "slug": "espanha-4507",
+        "name": "Espanha",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Espanha.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4260",
+        "slug": "argentina-4260",
+        "name": "Argentina",
+        "short_name": "ARG",
+        "abbreviation": "ARG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Argentina.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359348",
+        "date": "2026-12-07T13:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Quartas de final",
+        "round": "",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4276",
+        "slug": "mali-4276",
+        "name": "Mali",
+        "short_name": "MAL",
+        "abbreviation": "MAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Mali.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4855",
+        "slug": "senegal-4855",
+        "name": "Senegal",
+        "short_name": "SEN",
+        "abbreviation": "SEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Senegal.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359349",
+        "date": "2026-12-07T12:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Quartas de final",
+        "round": "",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4512",
+        "slug": "japao-4512",
+        "name": "Japão",
+        "short_name": "JAP",
+        "abbreviation": "JAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Japao.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4272",
+        "slug": "franca-4272",
+        "name": "França",
+        "short_name": "FRA",
+        "abbreviation": "FRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Franca.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359350",
+        "date": "2026-12-07T10:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Quartas de final",
+        "round": "",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4856",
+        "slug": "italia-4856",
+        "name": "Itália",
+        "short_name": "ITA",
+        "abbreviation": "ITA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Italia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3066",
+        "slug": "brasil-3066",
+        "name": "Brasil",
+        "short_name": "BRA",
+        "abbreviation": "BRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Brasil_rgYHF6Z.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359351",
+        "date": "2026-12-07T11:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Quartas de final",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/pr/futebol/jogo/07-12-2026/italia-brasil-mundial-sub-17.ghtml"
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4507",
+        "slug": "espanha-4507",
+        "name": "Espanha",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Espanha.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4855",
+        "slug": "senegal-4855",
+        "name": "Senegal",
+        "short_name": "SEN",
+        "abbreviation": "SEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Senegal.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359404",
+        "date": "2026-12-10T10:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Semifinal",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4272",
+        "slug": "franca-4272",
+        "name": "França",
+        "short_name": "FRA",
+        "abbreviation": "FRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Franca.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4856",
+        "slug": "italia-4856",
+        "name": "Itália",
+        "short_name": "ITA",
+        "abbreviation": "ITA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Italia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359405",
+        "date": "2026-12-10T12:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Semifinal",
+        "round": "",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4855",
+        "slug": "senegal-4855",
+        "name": "Senegal",
+        "short_name": "SEN",
+        "abbreviation": "SEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Senegal.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4272",
+        "slug": "franca-4272",
+        "name": "França",
+        "short_name": "FRA",
+        "abbreviation": "FRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Franca.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359808",
+        "date": "2026-12-13T09:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Disputa do 3º lugar",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4507",
+        "slug": "espanha-4507",
+        "name": "Espanha",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Espanha.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4856",
+        "slug": "italia-4856",
+        "name": "Itália",
+        "short_name": "ITA",
+        "abbreviation": "ITA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Italia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359809",
+        "date": "2026-12-13T13:00:00",
+        "status": "finished",
+        "venue": "Ahmad bin Ali",
+        "phase": "Final",
+        "round": "",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6680",
+        "slug": "panama-6680",
+        "name": "Panamá",
+        "short_name": "PAN",
+        "abbreviation": "PAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Panamá.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9432",
+        "slug": "egito-9432",
+        "name": "Egito",
+        "short_name": "EGI",
+        "abbreviation": "EGI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/08/Egito.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358557",
+        "date": "2026-11-25T11:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 1,
+        "away_score": 4,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10006",
+        "slug": "grecia-10006",
+        "name": "Grécia",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Grécia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9414",
+        "slug": "catar-9414",
+        "name": "Catar",
+        "short_name": "CAT",
+        "abbreviation": "CAT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/06/Catar.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358556",
+        "date": "2026-11-25T11:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 4,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9429",
+        "slug": "uganda-9429",
+        "name": "Uganda",
+        "short_name": "UGA",
+        "abbreviation": "UGA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/11/Uganda.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4514",
+        "slug": "nova-caledonia-4514",
+        "name": "Nova Caledônia",
+        "short_name": "NCA",
+        "abbreviation": "NCA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/17/Nova_Caledônia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358553",
+        "date": "2026-11-25T09:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 6,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4270",
+        "slug": "equador-4270",
+        "name": "Equador",
+        "short_name": "EQU",
+        "abbreviation": "EQU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Equador.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4269",
+        "slug": "coreia-do-sul-4269",
+        "name": "Coreia do Sul",
+        "short_name": "COR",
+        "abbreviation": "COR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/01/Coreia_do_Sul.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358552",
+        "date": "2026-11-25T09:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 2,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4263",
+        "slug": "australia-4263",
+        "name": "Austrália",
+        "short_name": "AUS",
+        "abbreviation": "AUS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Australia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10009",
+        "slug": "mocambique-10009",
+        "name": "Moçambique",
+        "short_name": "MOC",
+        "abbreviation": "MOC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Moçambique.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358559",
+        "date": "2026-11-25T12:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10005",
+        "slug": "dinamarca-10005",
+        "name": "Dinamarca",
+        "short_name": "DIN",
+        "abbreviation": "DIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/16/Dinamarca.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4260",
+        "slug": "argentina-4260",
+        "name": "Argentina",
+        "short_name": "ARG",
+        "abbreviation": "ARG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Argentina.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358558",
+        "date": "2026-11-25T12:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 3,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4850",
+        "slug": "haiti-4850",
+        "name": "Haiti",
+        "short_name": "HAI",
+        "abbreviation": "HAI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Haiti.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9415",
+        "slug": "arabia-saudita-9415",
+        "name": "Arábia Saudita",
+        "short_name": "SAU",
+        "abbreviation": "SAU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Arabia_Saudita.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358555",
+        "date": "2026-11-25T10:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 1,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4973",
+        "slug": "uruguai-4973",
+        "name": "Uruguai",
+        "short_name": "URU",
+        "abbreviation": "URU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Uruguai.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4272",
+        "slug": "franca-4272",
+        "name": "França",
+        "short_name": "FRA",
+        "abbreviation": "FRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Franca.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358554",
+        "date": "2026-11-25T10:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6678",
+        "slug": "uzbequistao-6678",
+        "name": "Uzbequistão",
+        "short_name": "UZB",
+        "abbreviation": "UZB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/08/Uzbequistão.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4856",
+        "slug": "italia-4856",
+        "name": "Itália",
+        "short_name": "ITA",
+        "abbreviation": "ITA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Italia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358562",
+        "date": "2026-11-26T11:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10007",
+        "slug": "jamaica-10007",
+        "name": "Jamaica",
+        "short_name": "JAM",
+        "abbreviation": "JAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Jamaica.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9416",
+        "slug": "costa-do-marfim-9416",
+        "name": "Costa do Marfim",
+        "short_name": "CDM",
+        "abbreviation": "CDM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Costa_do_Marfim.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358563",
+        "date": "2026-11-26T11:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4266",
+        "slug": "croacia-4266",
+        "name": "Croácia",
+        "short_name": "CRO",
+        "abbreviation": "CRO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Croacia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4895",
+        "slug": "cuba-4895",
+        "name": "Cuba",
+        "short_name": "CUB",
+        "abbreviation": "CUB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Cuba_FvlDH83.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358567",
+        "date": "2026-11-26T13:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 7,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10016",
+        "slug": "tajiquistao-10016",
+        "name": "Tajiquistão",
+        "short_name": "TAJ",
+        "abbreviation": "TAJ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Tadjiquistão.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4855",
+        "slug": "senegal-4855",
+        "name": "Senegal",
+        "short_name": "SEN",
+        "abbreviation": "SEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Senegal.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358566",
+        "date": "2026-11-26T13:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10015",
+        "slug": "vietna-10015",
+        "name": "Vietnã",
+        "short_name": "VIE",
+        "abbreviation": "VIE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Vietnã.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4276",
+        "slug": "mali-4276",
+        "name": "Mali",
+        "short_name": "MAL",
+        "abbreviation": "MAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Mali.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358560",
+        "date": "2026-11-26T10:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 0,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4279",
+        "slug": "nova-zelandia-4279",
+        "name": "Nova Zelândia",
+        "short_name": "NZE",
+        "abbreviation": "NZE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/01/Nova_Zelandia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4264",
+        "slug": "belgica-4264",
+        "name": "Bélgica",
+        "short_name": "BEL",
+        "abbreviation": "BEL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Belgica.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358561",
+        "date": "2026-11-26T10:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 0,
+        "away_score": 6,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6681",
+        "slug": "marrocos-6681",
+        "name": "Marrocos",
+        "short_name": "MAR",
+        "abbreviation": "MAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Marrocos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4507",
+        "slug": "espanha-4507",
+        "name": "Espanha",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Espanha.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358564",
+        "date": "2026-11-26T12:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 0,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10012",
+        "slug": "china-10012",
+        "name": "China",
+        "short_name": "CHN",
+        "abbreviation": "CHN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/01/China.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9422",
+        "slug": "fiji-9422",
+        "name": "Fiji",
+        "short_name": "FIJ",
+        "abbreviation": "FIJ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/02/Fiji.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358565",
+        "date": "2026-11-26T12:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 8,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4267",
+        "slug": "costa-rica-4267",
+        "name": "Costa Rica",
+        "short_name": "CRC",
+        "abbreviation": "CRC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Costa_Rica.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3066",
+        "slug": "brasil-3066",
+        "name": "Brasil",
+        "short_name": "BRA",
+        "abbreviation": "BRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Brasil_rgYHF6Z.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358570",
+        "date": "2026-11-27T11:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/ba/futebol/jogo/27-11-2026/costa-rica-brasil-mundial-sub-17.ghtml"
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9425",
+        "slug": "irlanda-9425",
+        "name": "Irlanda",
+        "short_name": "IRL",
+        "abbreviation": "IRL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/16/Irlanda.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10014",
+        "slug": "tanzania-10014",
+        "name": "Tanzânia",
+        "short_name": "TAN",
+        "abbreviation": "TAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Tanzânia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358571",
+        "date": "2026-11-27T11:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10010",
+        "slug": "montenegro-10010",
+        "name": "Montenegro",
+        "short_name": "MON",
+        "abbreviation": "MON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Montenegro.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4265",
+        "slug": "chile-4265",
+        "name": "Chile",
+        "short_name": "CHI",
+        "abbreviation": "CHI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/13/Chile.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358573",
+        "date": "2026-11-27T12:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10017",
+        "slug": "argelia-10017",
+        "name": "Argélia",
+        "short_name": "AGL",
+        "abbreviation": "AGL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/08/Argélia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6532",
+        "slug": "republica-dominicana-6532",
+        "name": "República Dominicana",
+        "short_name": "DOM",
+        "abbreviation": "DOM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Republica_Dominicana_U4Xc2qv.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358828",
+        "date": "2026-11-27T12:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4896",
+        "slug": "venezuela-4896",
+        "name": "Venezuela",
+        "short_name": "VEN",
+        "abbreviation": "VEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Venezuela.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4278",
+        "slug": "mexico-4278",
+        "name": "México",
+        "short_name": "MEX",
+        "abbreviation": "MEX",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Mexico.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358574",
+        "date": "2026-11-27T13:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10011",
+        "slug": "romenia-10011",
+        "name": "Romênia",
+        "short_name": "ROM",
+        "abbreviation": "ROM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/17/Romênia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4854",
+        "slug": "camaroes-4854",
+        "name": "Camarões",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Camaroes.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358575",
+        "date": "2026-11-27T13:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4506",
+        "slug": "colombia-4506",
+        "name": "Colômbia",
+        "short_name": "COL",
+        "abbreviation": "COL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Colombia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10013",
+        "slug": "servia-10013",
+        "name": "Sérvia",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Servia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358569",
+        "date": "2026-11-27T10:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4277",
+        "slug": "honduras-4277",
+        "name": "Honduras",
+        "short_name": "HON",
+        "abbreviation": "HON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Honduras.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4512",
+        "slug": "japao-4512",
+        "name": "Japão",
+        "short_name": "JAP",
+        "abbreviation": "JAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Japao.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358568",
+        "date": "2026-11-27T10:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "3ª rodada",
+        "home_score": 0,
+        "away_score": 7,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10006",
+        "slug": "grecia-10006",
+        "name": "Grécia",
+        "short_name": "GRE",
+        "abbreviation": "GRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Grécia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6680",
+        "slug": "panama-6680",
+        "name": "Panamá",
+        "short_name": "PAN",
+        "abbreviation": "PAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Panamá.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358528",
+        "date": "2026-11-22T09:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9414",
+        "slug": "catar-9414",
+        "name": "Catar",
+        "short_name": "CAT",
+        "abbreviation": "CAT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/06/Catar.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9432",
+        "slug": "egito-9432",
+        "name": "Egito",
+        "short_name": "EGI",
+        "abbreviation": "EGI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/08/Egito.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358533",
+        "date": "2026-11-22T12:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 0,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4270",
+        "slug": "equador-4270",
+        "name": "Equador",
+        "short_name": "EQU",
+        "abbreviation": "EQU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Equador.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9429",
+        "slug": "uganda-9429",
+        "name": "Uganda",
+        "short_name": "UGA",
+        "abbreviation": "UGA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/11/Uganda.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358530",
+        "date": "2026-11-22T10:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4269",
+        "slug": "coreia-do-sul-4269",
+        "name": "Coreia do Sul",
+        "short_name": "COR",
+        "abbreviation": "COR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/01/Coreia_do_Sul.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4514",
+        "slug": "nova-caledonia-4514",
+        "name": "Nova Caledônia",
+        "short_name": "NCA",
+        "abbreviation": "NCA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/17/Nova_Caledônia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358532",
+        "date": "2026-11-22T11:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 6,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10005",
+        "slug": "dinamarca-10005",
+        "name": "Dinamarca",
+        "short_name": "DIN",
+        "abbreviation": "DIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/16/Dinamarca.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4263",
+        "slug": "australia-4263",
+        "name": "Austrália",
+        "short_name": "AUS",
+        "abbreviation": "AUS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Australia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358529",
+        "date": "2026-11-22T09:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4260",
+        "slug": "argentina-4260",
+        "name": "Argentina",
+        "short_name": "ARG",
+        "abbreviation": "ARG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Argentina.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10009",
+        "slug": "mocambique-10009",
+        "name": "Moçambique",
+        "short_name": "MOC",
+        "abbreviation": "MOC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Moçambique.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358534",
+        "date": "2026-11-22T12:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4272",
+        "slug": "franca-4272",
+        "name": "França",
+        "short_name": "FRA",
+        "abbreviation": "FRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Franca.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9415",
+        "slug": "arabia-saudita-9415",
+        "name": "Arábia Saudita",
+        "short_name": "SAU",
+        "abbreviation": "SAU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Arabia_Saudita.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358531",
+        "date": "2026-11-22T10:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4973",
+        "slug": "uruguai-4973",
+        "name": "Uruguai",
+        "short_name": "URU",
+        "abbreviation": "URU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Uruguai.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4850",
+        "slug": "haiti-4850",
+        "name": "Haiti",
+        "short_name": "HAI",
+        "abbreviation": "HAI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Haiti.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358535",
+        "date": "2026-11-22T12:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 4,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6678",
+        "slug": "uzbequistao-6678",
+        "name": "Uzbequistão",
+        "short_name": "UZB",
+        "abbreviation": "UZB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/08/Uzbequistão.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10007",
+        "slug": "jamaica-10007",
+        "name": "Jamaica",
+        "short_name": "JAM",
+        "abbreviation": "JAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Jamaica.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358538",
+        "date": "2026-11-23T10:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 6,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4856",
+        "slug": "italia-4856",
+        "name": "Itália",
+        "short_name": "ITA",
+        "abbreviation": "ITA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Italia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9416",
+        "slug": "costa-do-marfim-9416",
+        "name": "Costa do Marfim",
+        "short_name": "CDM",
+        "abbreviation": "CDM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Costa_do_Marfim.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358540",
+        "date": "2026-11-23T11:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10016",
+        "slug": "tajiquistao-10016",
+        "name": "Tajiquistão",
+        "short_name": "TAJ",
+        "abbreviation": "TAJ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Tadjiquistão.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4266",
+        "slug": "croacia-4266",
+        "name": "Croácia",
+        "short_name": "CRO",
+        "abbreviation": "CRO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Croacia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358536",
+        "date": "2026-11-23T09:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 0,
+        "away_score": 4,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4855",
+        "slug": "senegal-4855",
+        "name": "Senegal",
+        "short_name": "SEN",
+        "abbreviation": "SEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Senegal.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4895",
+        "slug": "cuba-4895",
+        "name": "Cuba",
+        "short_name": "CUB",
+        "abbreviation": "CUB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Cuba_FvlDH83.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358539",
+        "date": "2026-11-23T10:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 9,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4276",
+        "slug": "mali-4276",
+        "name": "Mali",
+        "short_name": "MAL",
+        "abbreviation": "MAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Mali.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4264",
+        "slug": "belgica-4264",
+        "name": "Bélgica",
+        "short_name": "BEL",
+        "abbreviation": "BEL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Belgica.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358542",
+        "date": "2026-11-23T12:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10015",
+        "slug": "vietna-10015",
+        "name": "Vietnã",
+        "short_name": "VIE",
+        "abbreviation": "VIE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Vietnã.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4279",
+        "slug": "nova-zelandia-4279",
+        "name": "Nova Zelândia",
+        "short_name": "NZE",
+        "abbreviation": "NZE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/01/Nova_Zelandia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358543",
+        "date": "2026-11-23T12:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 3,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4507",
+        "slug": "espanha-4507",
+        "name": "Espanha",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Espanha.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9422",
+        "slug": "fiji-9422",
+        "name": "Fiji",
+        "short_name": "FIJ",
+        "abbreviation": "FIJ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/02/Fiji.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358537",
+        "date": "2026-11-23T09:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 15,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6681",
+        "slug": "marrocos-6681",
+        "name": "Marrocos",
+        "short_name": "MAR",
+        "abbreviation": "MAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Marrocos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10012",
+        "slug": "china-10012",
+        "name": "China",
+        "short_name": "CHN",
+        "abbreviation": "CHN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/01/China.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358541",
+        "date": "2026-11-23T12:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4267",
+        "slug": "costa-rica-4267",
+        "name": "Costa Rica",
+        "short_name": "CRC",
+        "abbreviation": "CRC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Costa_Rica.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9425",
+        "slug": "irlanda-9425",
+        "name": "Irlanda",
+        "short_name": "IRL",
+        "abbreviation": "IRL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/16/Irlanda.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358544",
+        "date": "2026-11-24T09:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 0,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3066",
+        "slug": "brasil-3066",
+        "name": "Brasil",
+        "short_name": "BRA",
+        "abbreviation": "BRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Brasil_rgYHF6Z.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10014",
+        "slug": "tanzania-10014",
+        "name": "Tanzânia",
+        "short_name": "TAN",
+        "abbreviation": "TAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/09/Tanzânia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358549",
+        "date": "2026-11-24T12:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/rs/futebol/jogo/24-11-2026/brasil-tanzania-mundial-sub17.ghtml"
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6532",
+        "slug": "republica-dominicana-6532",
+        "name": "República Dominicana",
+        "short_name": "DOM",
+        "abbreviation": "DOM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Republica_Dominicana_U4Xc2qv.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4265",
+        "slug": "chile-4265",
+        "name": "Chile",
+        "short_name": "CHI",
+        "abbreviation": "CHI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/13/Chile.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358827",
+        "date": "2026-11-24T11:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10017",
+        "slug": "argelia-10017",
+        "name": "Argélia",
+        "short_name": "AGL",
+        "abbreviation": "AGL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/08/Argélia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10010",
+        "slug": "montenegro-10010",
+        "name": "Montenegro",
+        "short_name": "MON",
+        "abbreviation": "MON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Montenegro.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358550",
+        "date": "2026-11-24T12:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4896",
+        "slug": "venezuela-4896",
+        "name": "Venezuela",
+        "short_name": "VEN",
+        "abbreviation": "VEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Venezuela.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10011",
+        "slug": "romenia-10011",
+        "name": "Romênia",
+        "short_name": "ROM",
+        "abbreviation": "ROM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/17/Romênia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358545",
+        "date": "2026-11-24T09:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4278",
+        "slug": "mexico-4278",
+        "name": "México",
+        "short_name": "MEX",
+        "abbreviation": "MEX",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Mexico.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4854",
+        "slug": "camaroes-4854",
+        "name": "Camarões",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/12/01/Camaroes.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358547",
+        "date": "2026-11-24T10:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 4,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4512",
+        "slug": "japao-4512",
+        "name": "Japão",
+        "short_name": "JAP",
+        "abbreviation": "JAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Japao.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10013",
+        "slug": "servia-10013",
+        "name": "Sérvia",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/02/Servia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358546",
+        "date": "2026-11-24T10:00:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4277",
+        "slug": "honduras-4277",
+        "name": "Honduras",
+        "short_name": "HON",
+        "abbreviation": "HON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Honduras.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4506",
+        "slug": "colombia-4506",
+        "name": "Colômbia",
+        "short_name": "COL",
+        "abbreviation": "COL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/14/Colombia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358551",
+        "date": "2026-11-24T12:30:00",
+        "status": "finished",
+        "venue": "Aspire Zone",
+        "phase": "Fase de grupos",
+        "round": "2ª rodada",
+        "home_score": 0,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mundial Sub-17 2026",
+        "slug": "mundial-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-mundial-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/mundial-sub-17/"
+      }
+    }
+  ],
+  "standings": [
+    {
+      "phase": "Fase de grupos",
+      "season": "2026",
+      "name": "Grupo A",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Grécia",
+          "values": {
+            "gols-pro": 8,
+            "jogos": 3,
+            "aproveitamento": 100,
+            "derrotas": 0,
+            "pontos": 9,
+            "saldo-de-gols": 5,
+            "vitorias": 3,
+            "empates": 0,
+            "gols-contra": 3
+          }
+        },
+        {
+          "position": 2,
+          "team": "Egito",
+          "values": {
+            "aproveitamento": 66.67,
+            "gols-contra": 3,
+            "pontos": 6,
+            "saldo-de-gols": 4,
+            "vitorias": 2,
+            "derrotas": 1,
+            "empates": 0,
+            "gols-pro": 7,
+            "jogos": 3
+          }
+        },
+        {
+          "position": 3,
+          "team": "Catar",
+          "values": {
+            "aproveitamento": 33.33,
+            "empates": 0,
+            "gols-contra": 6,
+            "jogos": 3,
+            "saldo-de-gols": -3,
+            "derrotas": 2,
+            "gols-pro": 3,
+            "pontos": 3,
+            "vitorias": 1
+          }
+        },
+        {
+          "position": 4,
+          "team": "Panamá",
+          "values": {
+            "vitorias": 0,
+            "jogos": 3,
+            "pontos": 0,
+            "empates": 0,
+            "gols-contra": 8,
+            "gols-pro": 2,
+            "saldo-de-gols": -6,
+            "aproveitamento": 0,
+            "derrotas": 3
+          }
+        }
+      ]
+    },
+    {
+      "phase": "Fase de grupos",
+      "season": "2026",
+      "name": "Grupo B",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Coreia do Sul",
+          "values": {
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 12,
+            "pontos": 9,
+            "saldo-de-gols": 10,
+            "vitorias": 3,
+            "aproveitamento": 100,
+            "jogos": 3,
+            "gols-contra": 2
+          }
+        },
+        {
+          "position": 2,
+          "team": "Uganda",
+          "values": {
+            "jogos": 3,
+            "pontos": 4,
+            "vitorias": 1,
+            "aproveitamento": 44.44,
+            "empates": 1,
+            "gols-contra": 3,
+            "derrotas": 1,
+            "gols-pro": 6,
+            "saldo-de-gols": 3
+          }
+        },
+        {
+          "position": 3,
+          "team": "Equador",
+          "values": {
+            "empates": 1,
+            "jogos": 3,
+            "vitorias": 1,
+            "pontos": 4,
+            "saldo-de-gols": 0,
+            "aproveitamento": 44.44,
+            "derrotas": 1,
+            "gols-contra": 3,
+            "gols-pro": 3
+          }
+        },
+        {
+          "position": 4,
+          "team": "Nova Caledônia",
+          "values": {
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 13,
+            "gols-pro": 0,
+            "saldo-de-gols": -13,
+            "derrotas": 3,
+            "jogos": 3,
+            "pontos": 0,
+            "vitorias": 0
+          }
+        }
+      ]
+    },
+    {
+      "phase": "Fase de grupos",
+      "season": "2026",
+      "name": "Grupo C",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Austrália",
+          "values": {
+            "empates": 2,
+            "gols-contra": 2,
+            "pontos": 5,
+            "saldo-de-gols": 2,
+            "aproveitamento": 55.56,
+            "derrotas": 0,
+            "gols-pro": 4,
+            "jogos": 3,
+            "vitorias": 1
+          }
+        },
+        {
+          "position": 2,
+          "team": "Argentina",
+          "values": {
+            "gols-pro": 5,
+            "pontos": 4,
+            "saldo-de-gols": -1,
+            "vitorias": 1,
+            "derrotas": 1,
+            "gols-contra": 6,
+            "jogos": 3,
+            "aproveitamento": 44.44,
+            "empates": 1
+          }
+        },
+        {
+          "position": 3,
+          "team": "Moçambique",
+          "values": {
+            "vitorias": 1,
+            "derrotas": 1,
+            "gols-contra": 4,
+            "gols-pro": 7,
+            "jogos": 3,
+            "pontos": 4,
+            "saldo-de-gols": 3,
+            "aproveitamento": 44.44,
+            "empates": 1
+          }
+        },
+        {
+          "position": 4,
+          "team": "Dinamarca",
+          "values": {
+            "empates": 2,
+            "gols-pro": 3,
+            "jogos": 3,
+            "pontos": 2,
+            "vitorias": 0,
+            "aproveitamento": 22.22,
+            "gols-contra": 7,
+            "saldo-de-gols": -4,
+            "derrotas": 1
+          }
+        }
+      ]
+    },
+    {
+      "phase": "Fase de grupos",
+      "season": "2026",
+      "name": "Grupo D",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "França",
+          "values": {
+            "derrotas": 1,
+            "gols-contra": 2,
+            "jogos": 3,
+            "saldo-de-gols": 4,
+            "vitorias": 2,
+            "aproveitamento": 66.67,
+            "gols-pro": 6,
+            "pontos": 6,
+            "empates": 0
+          }
+        },
+        {
+          "position": 2,
+          "team": "Arábia Saudita",
+          "values": {
+            "derrotas": 1,
+            "pontos": 6,
+            "gols-pro": 5,
+            "jogos": 3,
+            "saldo-de-gols": 1,
+            "vitorias": 2,
+            "aproveitamento": 66.67,
+            "empates": 0,
+            "gols-contra": 4
+          }
+        },
+        {
+          "position": 3,
+          "team": "Uruguai",
+          "values": {
+            "aproveitamento": 66.67,
+            "gols-contra": 6,
+            "gols-pro": 7,
+            "saldo-de-gols": 1,
+            "vitorias": 2,
+            "derrotas": 1,
+            "empates": 0,
+            "jogos": 3,
+            "pontos": 6
+          }
+        },
+        {
+          "position": 4,
+          "team": "Haiti",
+          "values": {
+            "empates": 0,
+            "gols-pro": 3,
+            "saldo-de-gols": -6,
+            "vitorias": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
+            "derrotas": 3,
+            "gols-contra": 9,
+            "jogos": 3
+          }
+        }
+      ]
+    },
+    {
+      "phase": "Fase de grupos",
+      "season": "2026",
+      "name": "Grupo E",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Itália",
+          "values": {
+            "gols-pro": 11,
+            "pontos": 9,
+            "aproveitamento": 100,
+            "empates": 0,
+            "jogos": 3,
+            "saldo-de-gols": 9,
+            "vitorias": 3,
+            "derrotas": 0,
+            "gols-contra": 2
+          }
+        },
+        {
+          "position": 2,
+          "team": "Costa do Marfim",
+          "values": {
+            "aproveitamento": 66.67,
+            "empates": 0,
+            "jogos": 3,
+            "saldo-de-gols": 2,
+            "derrotas": 1,
+            "gols-contra": 4,
+            "gols-pro": 6,
+            "pontos": 6,
+            "vitorias": 2
+          }
+        },
+        {
+          "position": 3,
+          "team": "Uzbequistão",
+          "values": {
+            "aproveitamento": 33.33,
+            "derrotas": 2,
+            "gols-contra": 7,
+            "gols-pro": 8,
+            "saldo-de-gols": 1,
+            "vitorias": 1,
+            "empates": 0,
+            "jogos": 3,
+            "pontos": 3
+          }
+        },
+        {
+          "position": 4,
+          "team": "Jamaica",
+          "values": {
+            "empates": 0,
+            "gols-pro": 3,
+            "pontos": 0,
+            "vitorias": 0,
+            "derrotas": 3,
+            "gols-contra": 15,
+            "jogos": 3,
+            "saldo-de-gols": -12,
+            "aproveitamento": 0
+          }
+        }
+      ]
+    },
+    {
+      "phase": "Fase de grupos",
+      "season": "2026",
+      "name": "Grupo F",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Croácia",
+          "values": {
+            "derrotas": 0,
+            "gols-pro": 12,
+            "jogos": 3,
+            "saldo-de-gols": 11,
+            "vitorias": 2,
+            "aproveitamento": 77.78,
+            "empates": 1,
+            "gols-contra": 1,
+            "pontos": 7
+          }
+        },
+        {
+          "position": 2,
+          "team": "Senegal",
+          "values": {
+            "pontos": 5,
+            "saldo-de-gols": 9,
+            "vitorias": 1,
+            "empates": 2,
+            "jogos": 3,
+            "gols-contra": 2,
+            "gols-pro": 11,
+            "aproveitamento": 55.56,
+            "derrotas": 0
+          }
+        },
+        {
+          "position": 3,
+          "team": "Tajiquistão",
+          "values": {
+            "jogos": 3,
+            "pontos": 4,
+            "saldo-de-gols": -2,
+            "aproveitamento": 44.44,
+            "empates": 1,
+            "gols-contra": 8,
+            "derrotas": 1,
+            "gols-pro": 6,
+            "vitorias": 1
+          }
+        },
+        {
+          "position": 4,
+          "team": "Cuba",
+          "values": {
+            "derrotas": 3,
+            "gols-pro": 3,
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 21,
+            "jogos": 3,
+            "saldo-de-gols": -18
+          }
+        }
+      ]
+    },
+    {
+      "phase": "Fase de grupos",
+      "season": "2026",
+      "name": "Grupo G",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Mali",
+          "values": {
+            "empates": 0,
+            "jogos": 3,
+            "saldo-de-gols": 6,
+            "aproveitamento": 100,
+            "derrotas": 0,
+            "gols-contra": 1,
+            "gols-pro": 7,
+            "pontos": 9,
+            "vitorias": 3
+          }
+        },
+        {
+          "position": 2,
+          "team": "Bélgica",
+          "values": {
+            "vitorias": 2,
+            "derrotas": 1,
+            "empates": 0,
+            "gols-contra": 4,
+            "gols-pro": 10,
+            "jogos": 3,
+            "pontos": 6,
+            "saldo-de-gols": 6,
+            "aproveitamento": 66.67
+          }
+        },
+        {
+          "position": 3,
+          "team": "Vietnã",
+          "values": {
+            "vitorias": 0,
+            "derrotas": 2,
+            "gols-contra": 8,
+            "gols-pro": 5,
+            "saldo-de-gols": -3,
+            "aproveitamento": 11.11,
+            "empates": 1,
+            "jogos": 3,
+            "pontos": 1
+          }
+        },
+        {
+          "position": 4,
+          "team": "Nova Zelândia",
+          "values": {
+            "vitorias": 0,
+            "aproveitamento": 11.11,
+            "derrotas": 2,
+            "empates": 1,
+            "pontos": 1,
+            "gols-contra": 12,
+            "gols-pro": 3,
+            "jogos": 3,
+            "saldo-de-gols": -9
+          }
+        }
+      ]
+    },
+    {
+      "phase": "Fase de grupos",
+      "season": "2026",
+      "name": "Grupo H",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Espanha",
+          "values": {
+            "derrotas": 0,
+            "jogos": 3,
+            "pontos": 9,
+            "saldo-de-gols": 22,
+            "aproveitamento": 100,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 22,
+            "vitorias": 3
+          }
+        },
+        {
+          "position": 2,
+          "team": "Marrocos",
+          "values": {
+            "derrotas": 1,
+            "gols-contra": 4,
+            "gols-pro": 8,
+            "jogos": 3,
+            "pontos": 4,
+            "saldo-de-gols": 4,
+            "aproveitamento": 44.44,
+            "empates": 1,
+            "vitorias": 1
+          }
+        },
+        {
+          "position": 3,
+          "team": "China",
+          "values": {
+            "derrotas": 1,
+            "empates": 1,
+            "jogos": 3,
+            "saldo-de-gols": 3,
+            "vitorias": 1,
+            "aproveitamento": 44.44,
+            "gols-contra": 7,
+            "gols-pro": 10,
+            "pontos": 4
+          }
+        },
+        {
+          "position": 4,
+          "team": "Fiji",
+          "values": {
+            "aproveitamento": 0,
+            "derrotas": 3,
+            "empates": 0,
+            "vitorias": 0,
+            "gols-contra": 29,
+            "gols-pro": 0,
+            "jogos": 3,
+            "pontos": 0,
+            "saldo-de-gols": -29
+          }
+        }
+      ]
+    },
+    {
+      "phase": "Fase de grupos",
+      "season": "2026",
+      "name": "Grupo I",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Brasil",
+          "values": {
+            "pontos": 9,
+            "vitorias": 3,
+            "derrotas": 0,
+            "gols-contra": 1,
+            "gols-pro": 6,
+            "jogos": 3,
+            "aproveitamento": 100,
+            "empates": 0,
+            "saldo-de-gols": 5
+          }
+        },
+        {
+          "position": 2,
+          "team": "Irlanda",
+          "values": {
+            "saldo-de-gols": 3,
+            "vitorias": 2,
+            "aproveitamento": 66.67,
+            "empates": 0,
+            "pontos": 6,
+            "jogos": 3,
+            "derrotas": 1,
+            "gols-contra": 3,
+            "gols-pro": 6
+          }
+        },
+        {
+          "position": 3,
+          "team": "Tanzânia",
+          "values": {
+            "aproveitamento": 11.11,
+            "jogos": 3,
+            "vitorias": 0,
+            "derrotas": 2,
+            "empates": 1,
+            "gols-contra": 6,
+            "gols-pro": 3,
+            "pontos": 1,
+            "saldo-de-gols": -3
+          }
+        },
+        {
+          "position": 4,
+          "team": "Costa Rica",
+          "values": {
+            "empates": 1,
+            "gols-contra": 7,
+            "jogos": 3,
+            "vitorias": 0,
+            "aproveitamento": 11.11,
+            "derrotas": 2,
+            "gols-pro": 2,
+            "pontos": 1,
+            "saldo-de-gols": -5
+          }
+        }
+      ]
+    },
+    {
+      "phase": "Fase de grupos",
+      "season": "2026",
+      "name": "Grupo J",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Chile",
+          "values": {
+            "gols-contra": 4,
+            "saldo-de-gols": 2,
+            "vitorias": 2,
+            "derrotas": 1,
+            "empates": 0,
+            "jogos": 3,
+            "pontos": 6,
+            "aproveitamento": 66.67,
+            "gols-pro": 6
+          }
+        },
+        {
+          "position": 2,
+          "team": "Argélia",
+          "values": {
+            "jogos": 3,
+            "saldo-de-gols": 0,
+            "vitorias": 2,
+            "aproveitamento": 66.67,
+            "empates": 0,
+            "gols-contra": 5,
+            "gols-pro": 5,
+            "pontos": 6,
+            "derrotas": 1
+          }
+        },
+        {
+          "position": 3,
+          "team": "República Dominicana",
+          "values": {
+            "aproveitamento": 44.44,
+            "jogos": 3,
+            "derrotas": 1,
+            "empates": 1,
+            "gols-contra": 3,
+            "gols-pro": 3,
+            "pontos": 4,
+            "saldo-de-gols": 0,
+            "vitorias": 1
+          }
+        },
+        {
+          "position": 4,
+          "team": "Montenegro",
+          "values": {
+            "derrotas": 2,
+            "empates": 1,
+            "gols-contra": 4,
+            "jogos": 3,
+            "pontos": 1,
+            "vitorias": 0,
+            "aproveitamento": 11.11,
+            "gols-pro": 2,
+            "saldo-de-gols": -2
+          }
+        }
+      ]
+    },
+    {
+      "phase": "Fase de grupos",
+      "season": "2026",
+      "name": "Grupo K",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "México",
+          "values": {
+            "empates": 1,
+            "gols-contra": 0,
+            "gols-pro": 5,
+            "jogos": 3,
+            "pontos": 7,
+            "saldo-de-gols": 5,
+            "vitorias": 2,
+            "aproveitamento": 77.78,
+            "derrotas": 0
+          }
+        },
+        {
+          "position": 2,
+          "team": "Venezuela",
+          "values": {
+            "derrotas": 0,
+            "gols-contra": 1,
+            "pontos": 7,
+            "saldo-de-gols": 2,
+            "vitorias": 2,
+            "aproveitamento": 77.78,
+            "empates": 1,
+            "gols-pro": 3,
+            "jogos": 3
+          }
+        },
+        {
+          "position": 3,
+          "team": "Romênia",
+          "values": {
+            "gols-pro": 3,
+            "jogos": 3,
+            "pontos": 3,
+            "aproveitamento": 33.33,
+            "derrotas": 2,
+            "empates": 0,
+            "gols-contra": 3,
+            "saldo-de-gols": 0,
+            "vitorias": 1
+          }
+        },
+        {
+          "position": 4,
+          "team": "Camarões",
+          "values": {
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 9,
+            "jogos": 3,
+            "pontos": 0,
+            "derrotas": 3,
+            "gols-pro": 2,
+            "saldo-de-gols": -7
+          }
+        }
+      ]
+    },
+    {
+      "phase": "Fase de grupos",
+      "season": "2026",
+      "name": "Grupo L",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Sérvia",
+          "values": {
+            "aproveitamento": 100,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 4,
+            "jogos": 3,
+            "saldo-de-gols": 4,
+            "empates": 0,
+            "pontos": 9,
+            "vitorias": 3
+          }
+        },
+        {
+          "position": 2,
+          "team": "Colômbia",
+          "values": {
+            "pontos": 6,
+            "aproveitamento": 66.67,
+            "derrotas": 1,
+            "gols-pro": 4,
+            "jogos": 3,
+            "empates": 0,
+            "gols-contra": 2,
+            "saldo-de-gols": 2,
+            "vitorias": 2
+          }
+        },
+        {
+          "position": 3,
+          "team": "Japão",
+          "values": {
+            "aproveitamento": 33.33,
+            "jogos": 3,
+            "saldo-de-gols": 5,
+            "vitorias": 1,
+            "derrotas": 2,
+            "empates": 0,
+            "gols-contra": 3,
+            "gols-pro": 8,
+            "pontos": 3
+          }
+        },
+        {
+          "position": 4,
+          "team": "Honduras",
+          "values": {
+            "saldo-de-gols": -11,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 3,
+            "pontos": 0,
+            "vitorias": 0,
+            "derrotas": 3,
+            "empates": 0,
+            "gols-contra": 11
+          }
+        }
+      ]
+    }
+  ]
+}

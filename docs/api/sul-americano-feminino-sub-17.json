@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Sul-Americano Feminino Sub-17 2026",
+    "slug": "sul-americano-feminino-sub-17-2026",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "source_id": "ge-api-sul-americano-feminino-sub-17-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/futebol-feminino/sul-americano-feminino-sub-17/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 1,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-9223",
+      "slug": "argentina-9223",
+      "name": "Argentina",
+      "short_name": "ARG",
+      "abbreviation": "ARG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Argentina.svg"
+    },
+    {
+      "source_id": "ge-team-9086",
+      "slug": "brasil-9086",
+      "name": "Brasil",
+      "short_name": "BRA",
+      "abbreviation": "BRA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Brasil_rgYHF6Z.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-9223",
+        "slug": "argentina-9223",
+        "name": "Argentina",
+        "short_name": "ARG",
+        "abbreviation": "ARG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/15/Argentina.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9086",
+        "slug": "brasil-9086",
+        "name": "Brasil",
+        "short_name": "BRA",
+        "abbreviation": "BRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/16/Brasil_rgYHF6Z.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353021",
+        "date": "2026-05-09T19:30",
+        "status": "finished",
+        "venue": "Defensores del Chaco",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Sul-Americano Feminino Sub-17 2026",
+        "slug": "sul-americano-feminino-sub-17-2026",
+        "season": "2026",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-sul-americano-feminino-sub-17-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-feminino/sul-americano-feminino-sub-17/"
+      }
+    }
+  ],
+  "standings": []
+}

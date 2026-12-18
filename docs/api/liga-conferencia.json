@@ -1,0 +1,2067 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Liga Conferência 2026",
+    "slug": "liga-conferencia-2026",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "source_id": "ge-api-liga-conferencia-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 36,
+    "matches": 18,
+    "standings": 1
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-9980",
+      "slug": "kauno-zalgiris-9980",
+      "name": "Kauno Zalgiris",
+      "short_name": "KZA",
+      "abbreviation": "KZA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/BC_Zalgiris_logo.svg"
+    },
+    {
+      "source_id": "ge-team-2697",
+      "slug": "freiburg-2697",
+      "name": "Freiburg",
+      "short_name": "FRB",
+      "abbreviation": "FRB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Freiburg.svg"
+    },
+    {
+      "source_id": "ge-team-2963",
+      "slug": "atalanta-2963",
+      "name": "Atalanta",
+      "short_name": "ATA",
+      "abbreviation": "ATA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/atalanda-svg-81759.svg"
+    },
+    {
+      "source_id": "ge-team-9863",
+      "slug": "mjallby-9863",
+      "name": "Mjällby",
+      "short_name": "MAI",
+      "abbreviation": "MAI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/Mjallby_AIF.svg"
+    },
+    {
+      "source_id": "ge-team-80",
+      "slug": "braga-80",
+      "name": "Braga",
+      "short_name": "BRG",
+      "abbreviation": "BRG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/SC_Braga.svg"
+    },
+    {
+      "source_id": "ge-team-9982",
+      "slug": "egnatia-9982",
+      "name": "Egnatia",
+      "short_name": "EGN",
+      "abbreviation": "EGN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/Egnatia_Club_Logo.svg"
+    },
+    {
+      "source_id": "ge-team-2793",
+      "slug": "ajax-2793",
+      "name": "Ajax",
+      "short_name": "AJA",
+      "abbreviation": "AJA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/12/escudo-ajax-77633.svg"
+    },
+    {
+      "source_id": "ge-team-2641",
+      "slug": "getafe-2641",
+      "name": "Getafe",
+      "short_name": "GET",
+      "abbreviation": "GET",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/24/Getafe.svg"
+    },
+    {
+      "source_id": "ge-team-2711",
+      "slug": "monaco-2711",
+      "name": "Monaco",
+      "short_name": "MON",
+      "abbreviation": "MON",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/monaco.svg"
+    },
+    {
+      "source_id": "ge-team-5482",
+      "slug": "lincoln-red-imps-5482",
+      "name": "Lincoln Red Imps",
+      "short_name": "LRI",
+      "abbreviation": "LRI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/lincoln-red-imps-svg-82223.svg"
+    },
+    {
+      "source_id": "ge-team-3541",
+      "slug": "midtjylland-3541",
+      "name": "Midtjylland",
+      "short_name": "MID",
+      "abbreviation": "MID",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/07/FC_Midtjylland_logo.svg"
+    },
+    {
+      "source_id": "ge-team-2853",
+      "slug": "hajduk-split-2853",
+      "name": "Hajduk Split",
+      "short_name": "HAJ",
+      "abbreviation": "HAJ",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/hajduk-split-svg-82214.svg"
+    },
+    {
+      "source_id": "ge-team-2970",
+      "slug": "estrela-vermelha-2970",
+      "name": "Estrela Vermelha",
+      "short_name": "EST",
+      "abbreviation": "EST",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Estrela_vermelha.svg"
+    },
+    {
+      "source_id": "ge-team-59",
+      "slug": "trabzonspor-59",
+      "name": "Trabzonspor",
+      "short_name": "TRA",
+      "abbreviation": "TRA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/trabzonspor-svg-82235.svg"
+    },
+    {
+      "source_id": "ge-team-2798",
+      "slug": "gent-2798",
+      "name": "Gent",
+      "short_name": "GEN",
+      "abbreviation": "GEN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/gent-svg-82210.svg"
+    },
+    {
+      "source_id": "ge-team-6663",
+      "slug": "brann-6663",
+      "name": "Brann",
+      "short_name": "BRA",
+      "abbreviation": "BRA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Brann.svg"
+    },
+    {
+      "source_id": "ge-team-2800",
+      "slug": "panathinaikos-2800",
+      "name": "Panathinaikos",
+      "short_name": "PAN",
+      "abbreviation": "PAN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Panathinaikos.svg"
+    },
+    {
+      "source_id": "ge-team-4436",
+      "slug": "brighton-4436",
+      "name": "Brighton",
+      "short_name": "BFC",
+      "abbreviation": "BFC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/04/25/Brighton_xcDfo4Q.svg"
+    },
+    {
+      "source_id": "ge-team-8748",
+      "slug": "pafos-8748",
+      "name": "Pafos",
+      "short_name": "PAF",
+      "abbreviation": "PAF",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/08/20/escudo-pafos-71603.svg"
+    },
+    {
+      "source_id": "ge-team-3150",
+      "slug": "hearts-3150",
+      "name": "Hearts",
+      "short_name": "HEA",
+      "abbreviation": "HEA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/hearts-svg-82215.svg"
+    },
+    {
+      "source_id": "ge-team-4504",
+      "slug": "lugano-4504",
+      "name": "Lugano",
+      "short_name": "LUG",
+      "abbreviation": "LUG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/08/31/lugano.svg"
+    },
+    {
+      "source_id": "ge-team-9866",
+      "slug": "sint-truiden-9866",
+      "name": "Sint-Truiden",
+      "short_name": "STN",
+      "abbreviation": "STN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/VV_St._Truiden_Logo.svg"
+    },
+    {
+      "source_id": "ge-team-2802",
+      "slug": "twente-2802",
+      "name": "Twente",
+      "short_name": "TWE",
+      "abbreviation": "TWE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/24/twente-svg-72438.svg"
+    },
+    {
+      "source_id": "ge-team-4242",
+      "slug": "kairat-4242",
+      "name": "Kairat",
+      "short_name": "KAI",
+      "abbreviation": "KAI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/29/FC_Kairat_logo.svg"
+    },
+    {
+      "source_id": "ge-team-3946",
+      "slug": "borac-banja-luka-3946",
+      "name": "Borac Banja Luka",
+      "short_name": "BBL",
+      "abbreviation": "BBL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/08/17/borac-banja-svg.svg"
+    },
+    {
+      "source_id": "ge-team-4906",
+      "slug": "riga-4906",
+      "name": "Riga",
+      "short_name": "RIG",
+      "abbreviation": "RIG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/06/riga-football-club-svg-82305_6SBgo7f.svg"
+    },
+    {
+      "source_id": "ge-team-9382",
+      "slug": "universitatea-craiova-9382",
+      "name": "Universitatea Craiova",
+      "short_name": "CRV",
+      "abbreviation": "CRV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/universitatea-craiova-svg-82250.svg"
+    },
+    {
+      "source_id": "ge-team-2792",
+      "slug": "copenhagen-2792",
+      "name": "Copenhagen",
+      "short_name": "COP",
+      "abbreviation": "COP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Copenhagen.svg"
+    },
+    {
+      "source_id": "ge-team-3724",
+      "slug": "jablonec-3724",
+      "name": "Jablonec",
+      "short_name": "JAB",
+      "abbreviation": "JAB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/jablonec-svg-82219.svg"
+    },
+    {
+      "source_id": "ge-team-9981",
+      "slug": "iberia-tbilisi-9981",
+      "name": "Iberia Tbilisi",
+      "short_name": "IBT",
+      "abbreviation": "IBT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/28/Iberia_1999_Tiflis.svg"
+    },
+    {
+      "source_id": "ge-team-3153",
+      "slug": "nordsjaelland-3153",
+      "name": "Nordsjaelland",
+      "short_name": "NOR",
+      "abbreviation": "NOR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/nordsjaelland-svg-82227.svg"
+    },
+    {
+      "source_id": "ge-team-5314",
+      "slug": "kups-5314",
+      "name": "KuPS",
+      "short_name": "KUP",
+      "abbreviation": "KUP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/KuPS.svg"
+    },
+    {
+      "source_id": "ge-team-9979",
+      "slug": "inter-escaldes-9979",
+      "name": "Inter Escaldes",
+      "short_name": "IES",
+      "abbreviation": "IES",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/Inter_dEscaldes.svg"
+    },
+    {
+      "source_id": "ge-team-9907",
+      "slug": "agf-aarhus-9907",
+      "name": "AGF Aarhus",
+      "short_name": "AAR",
+      "abbreviation": "AAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/AGF_Aarhus_logo.svg"
+    },
+    {
+      "source_id": "ge-team-2857",
+      "slug": "cska-sofia-2857",
+      "name": "CSKA Sofia",
+      "short_name": "CSS",
+      "abbreviation": "CSS",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/cska-sofia-svg-82206.svg"
+    },
+    {
+      "source_id": "ge-team-3159",
+      "slug": "thun-3159",
+      "name": "Thun",
+      "short_name": "THU",
+      "abbreviation": "THU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/thun-svg-82231.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-9980",
+        "slug": "kauno-zalgiris-9980",
+        "name": "Kauno Zalgiris",
+        "short_name": "KZA",
+        "abbreviation": "KZA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/BC_Zalgiris_logo.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2697",
+        "slug": "freiburg-2697",
+        "name": "Freiburg",
+        "short_name": "FRB",
+        "abbreviation": "FRB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Freiburg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356977",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "S. Darius e S. Girėnas",
+        "phase": "",
+        "round": "",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2963",
+        "slug": "atalanta-2963",
+        "name": "Atalanta",
+        "short_name": "ATA",
+        "abbreviation": "ATA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/atalanda-svg-81759.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9863",
+        "slug": "mjallby-9863",
+        "name": "Mjällby",
+        "short_name": "MAI",
+        "abbreviation": "MAI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/Mjallby_AIF.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356978",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Atleti Azzurri d'Italia",
+        "phase": "",
+        "round": "",
+        "home_score": 4,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-80",
+        "slug": "braga-80",
+        "name": "Braga",
+        "short_name": "BRG",
+        "abbreviation": "BRG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/SC_Braga.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9982",
+        "slug": "egnatia-9982",
+        "name": "Egnatia",
+        "short_name": "EGN",
+        "abbreviation": "EGN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/Egnatia_Club_Logo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356979",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Municipal de Braga",
+        "phase": "",
+        "round": "",
+        "home_score": 4,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2793",
+        "slug": "ajax-2793",
+        "name": "Ajax",
+        "short_name": "AJA",
+        "abbreviation": "AJA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/12/escudo-ajax-77633.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2641",
+        "slug": "getafe-2641",
+        "name": "Getafe",
+        "short_name": "GET",
+        "abbreviation": "GET",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/24/Getafe.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356980",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Johan Cruijff Arena",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2711",
+        "slug": "monaco-2711",
+        "name": "Monaco",
+        "short_name": "MON",
+        "abbreviation": "MON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/monaco.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5482",
+        "slug": "lincoln-red-imps-5482",
+        "name": "Lincoln Red Imps",
+        "short_name": "LRI",
+        "abbreviation": "LRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/lincoln-red-imps-svg-82223.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356981",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Louis II",
+        "phase": "",
+        "round": "",
+        "home_score": 6,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3541",
+        "slug": "midtjylland-3541",
+        "name": "Midtjylland",
+        "short_name": "MID",
+        "abbreviation": "MID",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/07/FC_Midtjylland_logo.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2853",
+        "slug": "hajduk-split-2853",
+        "name": "Hajduk Split",
+        "short_name": "HAJ",
+        "abbreviation": "HAJ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/hajduk-split-svg-82214.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356982",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Arena Herning",
+        "phase": "",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2970",
+        "slug": "estrela-vermelha-2970",
+        "name": "Estrela Vermelha",
+        "short_name": "EST",
+        "abbreviation": "EST",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Estrela_vermelha.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-59",
+        "slug": "trabzonspor-59",
+        "name": "Trabzonspor",
+        "short_name": "TRA",
+        "abbreviation": "TRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/trabzonspor-svg-82235.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356983",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Marakana",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2798",
+        "slug": "gent-2798",
+        "name": "Gent",
+        "short_name": "GEN",
+        "abbreviation": "GEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/gent-svg-82210.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6663",
+        "slug": "brann-6663",
+        "name": "Brann",
+        "short_name": "BRA",
+        "abbreviation": "BRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Brann.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356984",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Ghelamco Arena",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2800",
+        "slug": "panathinaikos-2800",
+        "name": "Panathinaikos",
+        "short_name": "PAN",
+        "abbreviation": "PAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Panathinaikos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4436",
+        "slug": "brighton-4436",
+        "name": "Brighton",
+        "short_name": "BFC",
+        "abbreviation": "BFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/04/25/Brighton_xcDfo4Q.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356985",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Olímpico de Atenas",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-8748",
+        "slug": "pafos-8748",
+        "name": "Pafos",
+        "short_name": "PAF",
+        "abbreviation": "PAF",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/08/20/escudo-pafos-71603.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3150",
+        "slug": "hearts-3150",
+        "name": "Hearts",
+        "short_name": "HEA",
+        "abbreviation": "HEA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/hearts-svg-82215.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356986",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Limassol Arena",
+        "phase": "",
+        "round": "",
+        "home_score": 0,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4504",
+        "slug": "lugano-4504",
+        "name": "Lugano",
+        "short_name": "LUG",
+        "abbreviation": "LUG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/08/31/lugano.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9866",
+        "slug": "sint-truiden-9866",
+        "name": "Sint-Truiden",
+        "short_name": "STN",
+        "abbreviation": "STN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/VV_St._Truiden_Logo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356987",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Lugano Arena",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2802",
+        "slug": "twente-2802",
+        "name": "Twente",
+        "short_name": "TWE",
+        "abbreviation": "TWE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/24/twente-svg-72438.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4242",
+        "slug": "kairat-4242",
+        "name": "Kairat",
+        "short_name": "KAI",
+        "abbreviation": "KAI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/29/FC_Kairat_logo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356988",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "De Grolsch Veste",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3946",
+        "slug": "borac-banja-luka-3946",
+        "name": "Borac Banja Luka",
+        "short_name": "BBL",
+        "abbreviation": "BBL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/08/17/borac-banja-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4906",
+        "slug": "riga-4906",
+        "name": "Riga",
+        "short_name": "RIG",
+        "abbreviation": "RIG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/06/riga-football-club-svg-82305_6SBgo7f.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356989",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Municipal de Banja Luka",
+        "phase": "",
+        "round": "",
+        "home_score": 0,
+        "away_score": 6,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9382",
+        "slug": "universitatea-craiova-9382",
+        "name": "Universitatea Craiova",
+        "short_name": "CRV",
+        "abbreviation": "CRV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/universitatea-craiova-svg-82250.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2792",
+        "slug": "copenhagen-2792",
+        "name": "Copenhagen",
+        "short_name": "COP",
+        "abbreviation": "COP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Copenhagen.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356990",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Ion Oblemenco",
+        "phase": "",
+        "round": "",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3724",
+        "slug": "jablonec-3724",
+        "name": "Jablonec",
+        "short_name": "JAB",
+        "abbreviation": "JAB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/jablonec-svg-82219.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9981",
+        "slug": "iberia-tbilisi-9981",
+        "name": "Iberia Tbilisi",
+        "short_name": "IBT",
+        "abbreviation": "IBT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/28/Iberia_1999_Tiflis.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356991",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Chance Arena",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3153",
+        "slug": "nordsjaelland-3153",
+        "name": "Nordsjaelland",
+        "short_name": "NOR",
+        "abbreviation": "NOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/nordsjaelland-svg-82227.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5314",
+        "slug": "kups-5314",
+        "name": "KuPS",
+        "short_name": "KUP",
+        "abbreviation": "KUP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/KuPS.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356992",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Right to Dream Park",
+        "phase": "",
+        "round": "",
+        "home_score": 5,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9979",
+        "slug": "inter-escaldes-9979",
+        "name": "Inter Escaldes",
+        "short_name": "IES",
+        "abbreviation": "IES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/Inter_dEscaldes.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9907",
+        "slug": "agf-aarhus-9907",
+        "name": "AGF Aarhus",
+        "short_name": "AAR",
+        "abbreviation": "AAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/AGF_Aarhus_logo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356993",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Estadi FAF",
+        "phase": "",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2857",
+        "slug": "cska-sofia-2857",
+        "name": "CSKA Sofia",
+        "short_name": "CSS",
+        "abbreviation": "CSS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/cska-sofia-svg-82206.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3159",
+        "slug": "thun-3159",
+        "name": "Thun",
+        "short_name": "THU",
+        "abbreviation": "THU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/01/thun-svg-82231.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356994",
+        "date": "2026-12-17T17:00",
+        "status": "finished",
+        "venue": "Nacional Vasil Levski",
+        "phase": "",
+        "round": "",
+        "home_score": 4,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Conferência 2026",
+        "slug": "liga-conferencia-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-conferencia-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/"
+      }
+    }
+  ],
+  "standings": [
+    {
+      "phase": "",
+      "season": "2026",
+      "name": "",
+      "rows": [
+        {
+          "aproveitamento": 88,
+          "derrotas": 0,
+          "empates": 1,
+          "equipe_id": 2711,
+          "escudo": "https://s.sde.globo.com/media/organizations/2018/03/11/monaco.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 5,
+          "gols_pro": 18,
+          "jogos": 6,
+          "nome_popular": "Monaco",
+          "ordem": 1,
+          "pontos": 16,
+          "saldo_gols": 13,
+          "sigla": "MON",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "v",
+            "e",
+            "v"
+          ],
+          "variacao": 0,
+          "vitorias": 5
+        },
+        {
+          "aproveitamento": 83,
+          "derrotas": 1,
+          "empates": 0,
+          "equipe_id": 2697,
+          "escudo": "https://s.sde.globo.com/media/organizations/2023/08/18/Freiburg.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 7,
+          "gols_pro": 11,
+          "jogos": 6,
+          "nome_popular": "Freiburg",
+          "ordem": 2,
+          "pontos": 15,
+          "saldo_gols": 4,
+          "sigla": "FRB",
+          "ultimos_jogos": [
+            "d",
+            "v",
+            "v",
+            "v",
+            "v"
+          ],
+          "variacao": 2,
+          "vitorias": 5
+        },
+        {
+          "aproveitamento": 72,
+          "derrotas": 1,
+          "empates": 1,
+          "equipe_id": 2963,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/07/21/atalanda-svg-81759.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 7,
+          "gols_pro": 17,
+          "jogos": 6,
+          "nome_popular": "Atalanta",
+          "ordem": 3,
+          "pontos": 13,
+          "saldo_gols": 10,
+          "sigla": "ATA",
+          "ultimos_jogos": [
+            "d",
+            "e",
+            "v",
+            "v",
+            "v"
+          ],
+          "variacao": 3,
+          "vitorias": 4
+        },
+        {
+          "aproveitamento": 72,
+          "derrotas": 1,
+          "empates": 1,
+          "equipe_id": 4504,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/08/31/lugano.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 7,
+          "gols_pro": 14,
+          "jogos": 6,
+          "nome_popular": "Lugano",
+          "ordem": 4,
+          "pontos": 13,
+          "saldo_gols": 7,
+          "sigla": "LUG",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "d",
+            "e",
+            "v"
+          ],
+          "variacao": 3,
+          "vitorias": 4
+        },
+        {
+          "aproveitamento": 72,
+          "derrotas": 1,
+          "empates": 1,
+          "equipe_id": 9866,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/29/VV_St._Truiden_Logo.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 3,
+          "gols_pro": 8,
+          "jogos": 6,
+          "nome_popular": "Sint-Truiden",
+          "ordem": 5,
+          "pontos": 13,
+          "saldo_gols": 5,
+          "sigla": "STN",
+          "ultimos_jogos": [
+            "v",
+            "e",
+            "v",
+            "v",
+            "d"
+          ],
+          "variacao": -3,
+          "vitorias": 4
+        },
+        {
+          "aproveitamento": 66,
+          "derrotas": 0,
+          "empates": 3,
+          "equipe_id": 4436,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/04/25/Brighton_xcDfo4Q.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 3,
+          "gols_pro": 12,
+          "jogos": 6,
+          "nome_popular": "Brighton",
+          "ordem": 6,
+          "pontos": 12,
+          "saldo_gols": 9,
+          "sigla": "BFC",
+          "ultimos_jogos": [
+            "e",
+            "v",
+            "v",
+            "e",
+            "e"
+          ],
+          "variacao": -1,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 66,
+          "derrotas": 2,
+          "empates": 0,
+          "equipe_id": 59,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/09/01/trabzonspor-svg-82235.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 6,
+          "gols_pro": 11,
+          "jogos": 6,
+          "nome_popular": "Trabzonspor",
+          "ordem": 7,
+          "pontos": 12,
+          "saldo_gols": 5,
+          "sigla": "TRA",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "v",
+            "v",
+            "d"
+          ],
+          "variacao": -4,
+          "vitorias": 4
+        },
+        {
+          "aproveitamento": 66,
+          "derrotas": 2,
+          "empates": 0,
+          "equipe_id": 2802,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/09/24/twente-svg-72438.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 5,
+          "gols_pro": 10,
+          "jogos": 6,
+          "nome_popular": "Twente",
+          "ordem": 8,
+          "pontos": 12,
+          "saldo_gols": 5,
+          "sigla": "TWE",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "d",
+            "d",
+            "v"
+          ],
+          "variacao": 4,
+          "vitorias": 4
+        },
+        {
+          "aproveitamento": 61,
+          "derrotas": 1,
+          "empates": 2,
+          "equipe_id": 3153,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/09/01/nordsjaelland-svg-82227.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 8,
+          "gols_pro": 15,
+          "jogos": 6,
+          "nome_popular": "Nordsjaelland",
+          "ordem": 9,
+          "pontos": 11,
+          "saldo_gols": 7,
+          "sigla": "NOR",
+          "ultimos_jogos": [
+            "e",
+            "d",
+            "v",
+            "v",
+            "v"
+          ],
+          "variacao": 4,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 61,
+          "derrotas": 1,
+          "empates": 2,
+          "equipe_id": 2792,
+          "escudo": "https://s.sde.globo.com/media/organizations/2023/09/04/Copenhagen.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 6,
+          "gols_pro": 11,
+          "jogos": 6,
+          "nome_popular": "Copenhagen",
+          "ordem": 10,
+          "pontos": 11,
+          "saldo_gols": 5,
+          "sigla": "COP",
+          "ultimos_jogos": [
+            "e",
+            "v",
+            "d",
+            "e",
+            "v"
+          ],
+          "variacao": 5,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 61,
+          "derrotas": 1,
+          "empates": 2,
+          "equipe_id": 2970,
+          "escudo": "https://s.sde.globo.com/media/organizations/2023/09/04/Estrela_vermelha.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 8,
+          "gols_pro": 10,
+          "jogos": 6,
+          "nome_popular": "Estrela Vermelha",
+          "ordem": 11,
+          "pontos": 11,
+          "saldo_gols": 2,
+          "sigla": "EST",
+          "ultimos_jogos": [
+            "e",
+            "v",
+            "e",
+            "v",
+            "v"
+          ],
+          "variacao": 5,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 61,
+          "derrotas": 1,
+          "empates": 2,
+          "equipe_id": 2798,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/09/01/gent-svg-82210.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 5,
+          "gols_pro": 7,
+          "jogos": 6,
+          "nome_popular": "Gent",
+          "ordem": 12,
+          "pontos": 11,
+          "saldo_gols": 2,
+          "sigla": "GEN",
+          "ultimos_jogos": [
+            "d",
+            "e",
+            "e",
+            "v",
+            "v"
+          ],
+          "variacao": 6,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 55,
+          "derrotas": 2,
+          "empates": 1,
+          "equipe_id": 2800,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/02/14/Panathinaikos.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 9,
+          "gols_pro": 13,
+          "jogos": 6,
+          "nome_popular": "Panathinaikos",
+          "ordem": 13,
+          "pontos": 10,
+          "saldo_gols": 4,
+          "sigla": "PAN",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "d",
+            "d",
+            "e"
+          ],
+          "variacao": -2,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 55,
+          "derrotas": 2,
+          "empates": 1,
+          "equipe_id": 80,
+          "escudo": "https://s.sde.globo.com/media/organizations/2023/09/04/SC_Braga.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 6,
+          "gols_pro": 10,
+          "jogos": 6,
+          "nome_popular": "Braga",
+          "ordem": 14,
+          "pontos": 10,
+          "saldo_gols": 4,
+          "sigla": "BRG",
+          "ultimos_jogos": [
+            "v",
+            "e",
+            "v",
+            "d",
+            "v"
+          ],
+          "variacao": 5,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 55,
+          "derrotas": 2,
+          "empates": 1,
+          "equipe_id": 6663,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/02/14/Brann.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 9,
+          "gols_pro": 9,
+          "jogos": 6,
+          "nome_popular": "Brann",
+          "ordem": 15,
+          "pontos": 10,
+          "saldo_gols": 0,
+          "sigla": "BRA",
+          "ultimos_jogos": [
+            "v",
+            "e",
+            "d",
+            "v",
+            "d"
+          ],
+          "variacao": -6,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 55,
+          "derrotas": 2,
+          "empates": 1,
+          "equipe_id": 9382,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/09/01/universitatea-craiova-svg-82250.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 9,
+          "gols_pro": 9,
+          "jogos": 6,
+          "nome_popular": "Universitatea Craiova",
+          "ordem": 15,
+          "pontos": 10,
+          "saldo_gols": 0,
+          "sigla": "CRV",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "d",
+            "v",
+            "d"
+          ],
+          "variacao": -7,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 50,
+          "derrotas": 3,
+          "empates": 0,
+          "equipe_id": 2793,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/09/12/escudo-ajax-77633.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 7,
+          "gols_pro": 14,
+          "jogos": 6,
+          "nome_popular": "Ajax",
+          "ordem": 17,
+          "pontos": 9,
+          "saldo_gols": 7,
+          "sigla": "AJA",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "v",
+            "d",
+            "d"
+          ],
+          "variacao": -7,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 50,
+          "derrotas": 1,
+          "empates": 3,
+          "equipe_id": 9907,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/29/AGF_Aarhus_logo.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 3,
+          "gols_pro": 6,
+          "jogos": 6,
+          "nome_popular": "AGF Aarhus",
+          "ordem": 18,
+          "pontos": 9,
+          "saldo_gols": 3,
+          "sigla": "AAR",
+          "ultimos_jogos": [
+            "e",
+            "e",
+            "v",
+            "v",
+            "e"
+          ],
+          "variacao": -4,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 44,
+          "derrotas": 2,
+          "empates": 2,
+          "equipe_id": 3541,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/03/07/FC_Midtjylland_logo.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 8,
+          "gols_pro": 8,
+          "jogos": 6,
+          "nome_popular": "Midtjylland",
+          "ordem": 19,
+          "pontos": 8,
+          "saldo_gols": 0,
+          "sigla": "MID",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "v",
+            "v",
+            "e"
+          ],
+          "variacao": 2,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 44,
+          "derrotas": 2,
+          "empates": 2,
+          "equipe_id": 3724,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/09/01/jablonec-svg-82219.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 6,
+          "gols_pro": 6,
+          "jogos": 6,
+          "nome_popular": "Jablonec",
+          "ordem": 20,
+          "pontos": 8,
+          "saldo_gols": 0,
+          "sigla": "JAB",
+          "ultimos_jogos": [
+            "e",
+            "e",
+            "v",
+            "d",
+            "v"
+          ],
+          "variacao": 3,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 44,
+          "derrotas": 2,
+          "empates": 2,
+          "equipe_id": 9982,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/29/Egnatia_Club_Logo.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 10,
+          "gols_pro": 9,
+          "jogos": 6,
+          "nome_popular": "Egnatia",
+          "ordem": 21,
+          "pontos": 8,
+          "saldo_gols": -1,
+          "sigla": "EGN",
+          "ultimos_jogos": [
+            "e",
+            "d",
+            "v",
+            "v",
+            "d"
+          ],
+          "variacao": -4,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 38,
+          "derrotas": 3,
+          "empates": 1,
+          "equipe_id": 2857,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/09/01/cska-sofia-svg-82206.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 9,
+          "gols_pro": 10,
+          "jogos": 6,
+          "nome_popular": "CSKA Sofia",
+          "ordem": 22,
+          "pontos": 7,
+          "saldo_gols": 1,
+          "sigla": "CSS",
+          "ultimos_jogos": [
+            "e",
+            "d",
+            "d",
+            "v",
+            "v"
+          ],
+          "variacao": 4,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 38,
+          "derrotas": 3,
+          "empates": 1,
+          "equipe_id": 2641,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/09/24/Getafe.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 10,
+          "gols_pro": 9,
+          "jogos": 6,
+          "nome_popular": "Getafe",
+          "ordem": 23,
+          "pontos": 7,
+          "saldo_gols": -1,
+          "sigla": "GET",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "d",
+            "v",
+            "v"
+          ],
+          "variacao": 2,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 38,
+          "derrotas": 3,
+          "empates": 1,
+          "equipe_id": 3150,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/09/01/hearts-svg-82215.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 9,
+          "gols_pro": 7,
+          "jogos": 6,
+          "nome_popular": "Hearts",
+          "ordem": 24,
+          "pontos": 7,
+          "saldo_gols": -2,
+          "sigla": "HEA",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "d",
+            "v",
+            "v"
+          ],
+          "variacao": 4,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 38,
+          "derrotas": 3,
+          "empates": 1,
+          "equipe_id": 9863,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/29/Mjallby_AIF.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 7,
+          "gols_pro": 5,
+          "jogos": 6,
+          "nome_popular": "Mjällby",
+          "ordem": 25,
+          "pontos": 7,
+          "saldo_gols": -2,
+          "sigla": "MAI",
+          "ultimos_jogos": [
+            "e",
+            "v",
+            "d",
+            "d",
+            "d"
+          ],
+          "variacao": -5,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 38,
+          "derrotas": 3,
+          "empates": 1,
+          "equipe_id": 2853,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/09/01/hajduk-split-svg-82214.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 8,
+          "gols_pro": 3,
+          "jogos": 6,
+          "nome_popular": "Hajduk Split",
+          "ordem": 26,
+          "pontos": 7,
+          "saldo_gols": -5,
+          "sigla": "HAJ",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "d",
+            "d",
+            "e"
+          ],
+          "variacao": -4,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 33,
+          "derrotas": 2,
+          "empates": 3,
+          "equipe_id": 4906,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/09/06/riga-football-club-svg-82305_6SBgo7f.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 11,
+          "gols_pro": 10,
+          "jogos": 6,
+          "nome_popular": "Riga",
+          "ordem": 27,
+          "pontos": 6,
+          "saldo_gols": -1,
+          "sigla": "RIG",
+          "ultimos_jogos": [
+            "e",
+            "e",
+            "d",
+            "d",
+            "v"
+          ],
+          "variacao": 6,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 27,
+          "derrotas": 3,
+          "empates": 2,
+          "equipe_id": 4242,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/09/29/FC_Kairat_logo.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 11,
+          "gols_pro": 4,
+          "jogos": 6,
+          "nome_popular": "Kairat",
+          "ordem": 28,
+          "pontos": 5,
+          "saldo_gols": -7,
+          "sigla": "KAI",
+          "ultimos_jogos": [
+            "d",
+            "e",
+            "v",
+            "d",
+            "d"
+          ],
+          "variacao": -4,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 22,
+          "derrotas": 4,
+          "empates": 1,
+          "equipe_id": 9981,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/28/Iberia_1999_Tiflis.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 7,
+          "gols_pro": 3,
+          "jogos": 6,
+          "nome_popular": "Iberia Tbilisi",
+          "ordem": 29,
+          "pontos": 4,
+          "saldo_gols": -4,
+          "sigla": "IBT",
+          "ultimos_jogos": [
+            "e",
+            "d",
+            "v",
+            "d",
+            "d"
+          ],
+          "variacao": -2,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 22,
+          "derrotas": 4,
+          "empates": 1,
+          "equipe_id": 9979,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/29/Inter_dEscaldes.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 11,
+          "gols_pro": 5,
+          "jogos": 6,
+          "nome_popular": "Inter Escaldes",
+          "ordem": 30,
+          "pontos": 4,
+          "saldo_gols": -6,
+          "sigla": "IES",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "v",
+            "d",
+            "e"
+          ],
+          "variacao": 2,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 22,
+          "derrotas": 4,
+          "empates": 1,
+          "equipe_id": 8748,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/08/20/escudo-pafos-71603.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 11,
+          "gols_pro": 4,
+          "jogos": 6,
+          "nome_popular": "Pafos",
+          "ordem": 31,
+          "pontos": 4,
+          "saldo_gols": -7,
+          "sigla": "PAF",
+          "ultimos_jogos": [
+            "e",
+            "d",
+            "d",
+            "v",
+            "d"
+          ],
+          "variacao": -2,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 16,
+          "derrotas": 5,
+          "empates": 0,
+          "equipe_id": 3159,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/09/01/thun-svg-82231.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 14,
+          "gols_pro": 6,
+          "jogos": 6,
+          "nome_popular": "Thun",
+          "ordem": 32,
+          "pontos": 3,
+          "saldo_gols": -8,
+          "sigla": "THU",
+          "ultimos_jogos": [
+            "d",
+            "v",
+            "d",
+            "d",
+            "d"
+          ],
+          "variacao": -1,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 16,
+          "derrotas": 5,
+          "empates": 0,
+          "equipe_id": 3946,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/08/17/borac-banja-svg.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 14,
+          "gols_pro": 5,
+          "jogos": 6,
+          "nome_popular": "Borac Banja Luka",
+          "ordem": 33,
+          "pontos": 3,
+          "saldo_gols": -9,
+          "sigla": "BBL",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "d",
+            "d",
+            "d"
+          ],
+          "variacao": -3,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 16,
+          "derrotas": 5,
+          "empates": 0,
+          "equipe_id": 9980,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/29/BC_Zalgiris_logo.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 17,
+          "gols_pro": 4,
+          "jogos": 6,
+          "nome_popular": "Kauno Zalgiris",
+          "ordem": 34,
+          "pontos": 3,
+          "saldo_gols": -13,
+          "sigla": "KZA",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "v",
+            "d",
+            "d"
+          ],
+          "variacao": 1,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 16,
+          "derrotas": 5,
+          "empates": 0,
+          "equipe_id": 5482,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/09/01/lincoln-red-imps-svg-82223.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 18,
+          "gols_pro": 4,
+          "jogos": 6,
+          "nome_popular": "Lincoln Red Imps",
+          "ordem": 35,
+          "pontos": 3,
+          "saldo_gols": -14,
+          "sigla": "LRI",
+          "ultimos_jogos": [
+            "d",
+            "v",
+            "d",
+            "d",
+            "d"
+          ],
+          "variacao": -1,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 5,
+          "derrotas": 5,
+          "empates": 1,
+          "equipe_id": 5314,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/02/14/KuPS.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 16,
+          "gols_pro": 3,
+          "jogos": 6,
+          "nome_popular": "KuPS",
+          "ordem": 36,
+          "pontos": 1,
+          "saldo_gols": -13,
+          "sigla": "KUP",
+          "ultimos_jogos": [
+            "d",
+            "e",
+            "d",
+            "d",
+            "d"
+          ],
+          "variacao": 0,
+          "vitorias": 0
+        }
+      ]
+    }
+  ]
+}

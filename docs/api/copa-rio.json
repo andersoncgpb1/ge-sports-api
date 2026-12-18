@@ -1,0 +1,2185 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "copa rio 2026",
+    "slug": "copa-rio-2026",
+    "season": "2026",
+    "group": "Regionais e estaduais",
+    "sport": "football",
+    "source_id": "ge-api-copa-rio-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+  },
+  "phase": "Final",
+  "counts": {
+    "teams": 24,
+    "matches": 48,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-4009",
+      "slug": "santa-cruz-rj-4009",
+      "name": "Santa Cruz-RJ",
+      "short_name": "SCR",
+      "abbreviation": "SCR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/21/santa-cruz-svg-81236.svg"
+    },
+    {
+      "source_id": "ge-team-4291",
+      "slug": "perolas-negras-4291",
+      "name": "Pérolas Negras",
+      "short_name": "PNE",
+      "abbreviation": "PNE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/20/escudos-a2.svg"
+    },
+    {
+      "source_id": "ge-team-2175",
+      "slug": "sao-cristovao-2175",
+      "name": "São Cristóvão",
+      "short_name": "SCR",
+      "abbreviation": "SCR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/06/15/São_Cristóvão_FC_1.svg"
+    },
+    {
+      "source_id": "ge-team-6534",
+      "slug": "araruama-6534",
+      "name": "Araruama",
+      "short_name": "ARA",
+      "abbreviation": "ARA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/03/araruama-fc-svg-60473.svg"
+    },
+    {
+      "source_id": "ge-team-2303",
+      "slug": "macae-2303",
+      "name": "Macaé",
+      "short_name": "MAC",
+      "abbreviation": "MAC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Macae-esporte-fc-rj.svg"
+    },
+    {
+      "source_id": "ge-team-271",
+      "slug": "americano-271",
+      "name": "Americano",
+      "short_name": "AMN",
+      "abbreviation": "AMN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/19/escudos-01-81201.svg"
+    },
+    {
+      "source_id": "ge-team-2177",
+      "slug": "bonsucesso-2177",
+      "name": "Bonsucesso",
+      "short_name": "BON",
+      "abbreviation": "BON",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/Bonsucesso.svg"
+    },
+    {
+      "source_id": "ge-team-1320",
+      "slug": "cabofriense-1320",
+      "name": "Cabofriense",
+      "short_name": "CAB",
+      "abbreviation": "CAB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Cabofriense.svg"
+    },
+    {
+      "source_id": "ge-team-2193",
+      "slug": "duque-de-caxias-2193",
+      "name": "Duque de Caxias",
+      "short_name": "DCA",
+      "abbreviation": "DCA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/19/escudos-01-81212.svg"
+    },
+    {
+      "source_id": "ge-team-270",
+      "slug": "olaria-270",
+      "name": "Olaria",
+      "short_name": "OLA",
+      "abbreviation": "OLA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/olaria.svg"
+    },
+    {
+      "source_id": "ge-team-274",
+      "slug": "goytacaz-274",
+      "name": "Goytacaz",
+      "short_name": "GOY",
+      "abbreviation": "GOY",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/goytacaz_fc.svg"
+    },
+    {
+      "source_id": "ge-team-268",
+      "slug": "america-rj-268",
+      "name": "America-RJ",
+      "short_name": "AME",
+      "abbreviation": "AME",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2021/01/11/america-2020-svg-37154.svg"
+    },
+    {
+      "source_id": "ge-team-2183",
+      "slug": "serrano-rj-2183",
+      "name": "Serrano-RJ",
+      "short_name": "SER",
+      "abbreviation": "SER",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/Serrano.svg"
+    },
+    {
+      "source_id": "ge-team-3646",
+      "slug": "sao-goncalo-ec-3646",
+      "name": "São Gonçalo EC",
+      "short_name": "SGE",
+      "abbreviation": "SGE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/São_Gonçalo.svg"
+    },
+    {
+      "source_id": "ge-team-9862",
+      "slug": "belford-roxo-9862",
+      "name": "Belford Roxo",
+      "short_name": "BEL",
+      "abbreviation": "BEL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/12/belford-roxo-81155.svg"
+    },
+    {
+      "source_id": "ge-team-2304",
+      "slug": "resende-2304",
+      "name": "Resende",
+      "short_name": "RES",
+      "abbreviation": "RES",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Resende_FC_2026.svg"
+    },
+    {
+      "source_id": "ge-team-3644",
+      "slug": "marica-3644",
+      "name": "Maricá",
+      "short_name": "MFC",
+      "abbreviation": "MFC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/26/marica-svg.svg"
+    },
+    {
+      "source_id": "ge-team-2195",
+      "slug": "boavista-2195",
+      "name": "Boavista",
+      "short_name": "BVT",
+      "abbreviation": "BVT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Boavista-RJ-2024_mfHhZWb.svg"
+    },
+    {
+      "source_id": "ge-team-2176",
+      "slug": "portuguesa-rj-2176",
+      "name": "Portuguesa-RJ",
+      "short_name": "POR",
+      "abbreviation": "POR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/portuguesa-rj-escudo-svg-66234.svg"
+    },
+    {
+      "source_id": "ge-team-1318",
+      "slug": "madureira-1318",
+      "name": "Madureira",
+      "short_name": "MAD",
+      "abbreviation": "MAD",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/madureira.svg"
+    },
+    {
+      "source_id": "ge-team-269",
+      "slug": "bangu-269",
+      "name": "Bangu",
+      "short_name": "BAN",
+      "abbreviation": "BAN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2020/02/10/bangu-logo-escudo.svg"
+    },
+    {
+      "source_id": "ge-team-2192",
+      "slug": "nova-iguacu-2192",
+      "name": "Nova Iguaçu",
+      "short_name": "NIG",
+      "abbreviation": "NIG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Nova-Iguacu-01.svg"
+    },
+    {
+      "source_id": "ge-team-272",
+      "slug": "volta-redonda-272",
+      "name": "Volta Redonda",
+      "short_name": "VRE",
+      "abbreviation": "VRE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2021/04/27/Volta-Redonda-2020.svg"
+    },
+    {
+      "source_id": "ge-team-3344",
+      "slug": "sampaio-correa-rj-3344",
+      "name": "Sampaio Corrêa-RJ",
+      "short_name": "SCO",
+      "abbreviation": "SCO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/17/sampaio_correia_rj.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-4009",
+        "slug": "santa-cruz-rj-4009",
+        "name": "Santa Cruz-RJ",
+        "short_name": "SCR",
+        "abbreviation": "SCR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/21/santa-cruz-svg-81236.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4291",
+        "slug": "perolas-negras-4291",
+        "name": "Pérolas Negras",
+        "short_name": "PNE",
+        "abbreviation": "PNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/20/escudos-a2.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353070",
+        "date": "2026-06-17T14:45:00",
+        "status": "finished",
+        "venue": "Jair Toscano",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 0,
+        "away_score": 5,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4291",
+        "slug": "perolas-negras-4291",
+        "name": "Pérolas Negras",
+        "short_name": "PNE",
+        "abbreviation": "PNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/20/escudos-a2.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4009",
+        "slug": "santa-cruz-rj-4009",
+        "name": "Santa Cruz-RJ",
+        "short_name": "SCR",
+        "abbreviation": "SCR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/21/santa-cruz-svg-81236.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353071",
+        "date": "2026-06-23T14:45:00",
+        "status": "finished",
+        "venue": "Jair Toscano",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 5,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2175",
+        "slug": "sao-cristovao-2175",
+        "name": "São Cristóvão",
+        "short_name": "SCR",
+        "abbreviation": "SCR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/06/15/São_Cristóvão_FC_1.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6534",
+        "slug": "araruama-6534",
+        "name": "Araruama",
+        "short_name": "ARA",
+        "abbreviation": "ARA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/03/araruama-fc-svg-60473.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353068",
+        "date": "2026-06-17T14:45:00",
+        "status": "finished",
+        "venue": "Figueira de Melo",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6534",
+        "slug": "araruama-6534",
+        "name": "Araruama",
+        "short_name": "ARA",
+        "abbreviation": "ARA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/03/araruama-fc-svg-60473.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2175",
+        "slug": "sao-cristovao-2175",
+        "name": "São Cristóvão",
+        "short_name": "SCR",
+        "abbreviation": "SCR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/06/15/São_Cristóvão_FC_1.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353069",
+        "date": "2026-07-08T14:45:00",
+        "status": "finished",
+        "venue": "Rei Pelé (RJ)",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2303",
+        "slug": "macae-2303",
+        "name": "Macaé",
+        "short_name": "MAC",
+        "abbreviation": "MAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Macae-esporte-fc-rj.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-271",
+        "slug": "americano-271",
+        "name": "Americano",
+        "short_name": "AMN",
+        "abbreviation": "AMN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/19/escudos-01-81201.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353086",
+        "date": "2026-06-17T14:45:00",
+        "status": "finished",
+        "venue": "Cardoso Moreira",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-271",
+        "slug": "americano-271",
+        "name": "Americano",
+        "short_name": "AMN",
+        "abbreviation": "AMN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/19/escudos-01-81201.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2303",
+        "slug": "macae-2303",
+        "name": "Macaé",
+        "short_name": "MAC",
+        "abbreviation": "MAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Macae-esporte-fc-rj.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353087",
+        "date": "2026-06-23T14:45:00",
+        "status": "finished",
+        "venue": "Ary de Oliveira",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2177",
+        "slug": "bonsucesso-2177",
+        "name": "Bonsucesso",
+        "short_name": "BON",
+        "abbreviation": "BON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/Bonsucesso.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1320",
+        "slug": "cabofriense-1320",
+        "name": "Cabofriense",
+        "short_name": "CAB",
+        "abbreviation": "CAB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Cabofriense.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353064",
+        "date": "2026-06-17T14:45:00",
+        "status": "finished",
+        "venue": "Teixeira de Castro",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1320",
+        "slug": "cabofriense-1320",
+        "name": "Cabofriense",
+        "short_name": "CAB",
+        "abbreviation": "CAB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Cabofriense.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2177",
+        "slug": "bonsucesso-2177",
+        "name": "Bonsucesso",
+        "short_name": "BON",
+        "abbreviation": "BON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/Bonsucesso.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353065",
+        "date": "2026-06-23T14:45:00",
+        "status": "finished",
+        "venue": "Correão (RJ)",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2193",
+        "slug": "duque-de-caxias-2193",
+        "name": "Duque de Caxias",
+        "short_name": "DCA",
+        "abbreviation": "DCA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/19/escudos-01-81212.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-270",
+        "slug": "olaria-270",
+        "name": "Olaria",
+        "short_name": "OLA",
+        "abbreviation": "OLA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/olaria.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353074",
+        "date": "2026-06-17T14:45:00",
+        "status": "finished",
+        "venue": "Los Larios",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 0,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-270",
+        "slug": "olaria-270",
+        "name": "Olaria",
+        "short_name": "OLA",
+        "abbreviation": "OLA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/olaria.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2193",
+        "slug": "duque-de-caxias-2193",
+        "name": "Duque de Caxias",
+        "short_name": "DCA",
+        "abbreviation": "DCA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/19/escudos-01-81212.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353075",
+        "date": "2026-06-23T14:45:00",
+        "status": "finished",
+        "venue": "Bariri",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 4,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-274",
+        "slug": "goytacaz-274",
+        "name": "Goytacaz",
+        "short_name": "GOY",
+        "abbreviation": "GOY",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/goytacaz_fc.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-268",
+        "slug": "america-rj-268",
+        "name": "America-RJ",
+        "short_name": "AME",
+        "abbreviation": "AME",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/01/11/america-2020-svg-37154.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353072",
+        "date": "",
+        "status": "finished",
+        "venue": "JOGO CANCELADO",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-268",
+        "slug": "america-rj-268",
+        "name": "America-RJ",
+        "short_name": "AME",
+        "abbreviation": "AME",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/01/11/america-2020-svg-37154.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-274",
+        "slug": "goytacaz-274",
+        "name": "Goytacaz",
+        "short_name": "GOY",
+        "abbreviation": "GOY",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/goytacaz_fc.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353073",
+        "date": "",
+        "status": "finished",
+        "venue": "JOGO CANCELADO",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2183",
+        "slug": "serrano-rj-2183",
+        "name": "Serrano-RJ",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/Serrano.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3646",
+        "slug": "sao-goncalo-ec-3646",
+        "name": "São Gonçalo EC",
+        "short_name": "SGE",
+        "abbreviation": "SGE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/São_Gonçalo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353076",
+        "date": "2026-06-17T14:45:00",
+        "status": "finished",
+        "venue": "Atílio Marotti",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3646",
+        "slug": "sao-goncalo-ec-3646",
+        "name": "São Gonçalo EC",
+        "short_name": "SGE",
+        "abbreviation": "SGE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/São_Gonçalo.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2183",
+        "slug": "serrano-rj-2183",
+        "name": "Serrano-RJ",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/Serrano.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353077",
+        "date": "2026-06-24T11:00:00",
+        "status": "finished",
+        "venue": "Los Larios",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 3,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9862",
+        "slug": "belford-roxo-9862",
+        "name": "Belford Roxo",
+        "short_name": "BEL",
+        "abbreviation": "BEL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/12/belford-roxo-81155.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2304",
+        "slug": "resende-2304",
+        "name": "Resende",
+        "short_name": "RES",
+        "abbreviation": "RES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Resende_FC_2026.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353078",
+        "date": "2026-06-17T14:45:00",
+        "status": "finished",
+        "venue": "Nélio Gomes",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2304",
+        "slug": "resende-2304",
+        "name": "Resende",
+        "short_name": "RES",
+        "abbreviation": "RES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Resende_FC_2026.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9862",
+        "slug": "belford-roxo-9862",
+        "name": "Belford Roxo",
+        "short_name": "BEL",
+        "abbreviation": "BEL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/12/belford-roxo-81155.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353079",
+        "date": "2026-06-23T19:30:00",
+        "status": "finished",
+        "venue": "Trabalhador",
+        "phase": "Primeira fase",
+        "round": "",
+        "home_score": 8,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4291",
+        "slug": "perolas-negras-4291",
+        "name": "Pérolas Negras",
+        "short_name": "PNE",
+        "abbreviation": "PNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/20/escudos-a2.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3644",
+        "slug": "marica-3644",
+        "name": "Maricá",
+        "short_name": "MFC",
+        "abbreviation": "MFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/26/marica-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353438",
+        "date": "2026-07-15T14:45:00",
+        "status": "finished",
+        "venue": "Jair Toscano",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3644",
+        "slug": "marica-3644",
+        "name": "Maricá",
+        "short_name": "MFC",
+        "abbreviation": "MFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/26/marica-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4291",
+        "slug": "perolas-negras-4291",
+        "name": "Pérolas Negras",
+        "short_name": "PNE",
+        "abbreviation": "PNE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/20/escudos-a2.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353439",
+        "date": "2026-07-22T14:45:00",
+        "status": "finished",
+        "venue": "João Saldanha",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6534",
+        "slug": "araruama-6534",
+        "name": "Araruama",
+        "short_name": "ARA",
+        "abbreviation": "ARA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/03/araruama-fc-svg-60473.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2195",
+        "slug": "boavista-2195",
+        "name": "Boavista",
+        "short_name": "BVT",
+        "abbreviation": "BVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Boavista-RJ-2024_mfHhZWb.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353554",
+        "date": "2026-07-15T16:00:00",
+        "status": "finished",
+        "venue": "Bacaxá",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2195",
+        "slug": "boavista-2195",
+        "name": "Boavista",
+        "short_name": "BVT",
+        "abbreviation": "BVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Boavista-RJ-2024_mfHhZWb.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6534",
+        "slug": "araruama-6534",
+        "name": "Araruama",
+        "short_name": "ARA",
+        "abbreviation": "ARA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/03/araruama-fc-svg-60473.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353555",
+        "date": "2026-07-22T16:00:00",
+        "status": "finished",
+        "venue": "Bacaxá",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 4,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-271",
+        "slug": "americano-271",
+        "name": "Americano",
+        "short_name": "AMN",
+        "abbreviation": "AMN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/19/escudos-01-81201.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2176",
+        "slug": "portuguesa-rj-2176",
+        "name": "Portuguesa-RJ",
+        "short_name": "POR",
+        "abbreviation": "POR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/portuguesa-rj-escudo-svg-66234.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353436",
+        "date": "2026-07-15T14:45:00",
+        "status": "finished",
+        "venue": "Ary de Oliveira",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2176",
+        "slug": "portuguesa-rj-2176",
+        "name": "Portuguesa-RJ",
+        "short_name": "POR",
+        "abbreviation": "POR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/portuguesa-rj-escudo-svg-66234.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-271",
+        "slug": "americano-271",
+        "name": "Americano",
+        "short_name": "AMN",
+        "abbreviation": "AMN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/19/escudos-01-81201.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353437",
+        "date": "2026-07-22T21:00:00",
+        "status": "finished",
+        "venue": "Luso-Brasileiro",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2177",
+        "slug": "bonsucesso-2177",
+        "name": "Bonsucesso",
+        "short_name": "BON",
+        "abbreviation": "BON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/Bonsucesso.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1318",
+        "slug": "madureira-1318",
+        "name": "Madureira",
+        "short_name": "MAD",
+        "abbreviation": "MAD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/madureira.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353434",
+        "date": "2026-07-15T14:45:00",
+        "status": "finished",
+        "venue": "Teixeira de Castro",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1318",
+        "slug": "madureira-1318",
+        "name": "Madureira",
+        "short_name": "MAD",
+        "abbreviation": "MAD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/madureira.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2177",
+        "slug": "bonsucesso-2177",
+        "name": "Bonsucesso",
+        "short_name": "BON",
+        "abbreviation": "BON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/Bonsucesso.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353435",
+        "date": "2026-07-22T14:45:00",
+        "status": "finished",
+        "venue": "Conselheiro Galvão",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-270",
+        "slug": "olaria-270",
+        "name": "Olaria",
+        "short_name": "OLA",
+        "abbreviation": "OLA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/olaria.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-269",
+        "slug": "bangu-269",
+        "name": "Bangu",
+        "short_name": "BAN",
+        "abbreviation": "BAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/02/10/bangu-logo-escudo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353442",
+        "date": "2026-07-15T14:45:00",
+        "status": "finished",
+        "venue": "Bariri",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-269",
+        "slug": "bangu-269",
+        "name": "Bangu",
+        "short_name": "BAN",
+        "abbreviation": "BAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/02/10/bangu-logo-escudo.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-270",
+        "slug": "olaria-270",
+        "name": "Olaria",
+        "short_name": "OLA",
+        "abbreviation": "OLA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/olaria.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353443",
+        "date": "2026-07-22T14:45:00",
+        "status": "finished",
+        "venue": "Moça Bonita",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-268",
+        "slug": "america-rj-268",
+        "name": "America-RJ",
+        "short_name": "AME",
+        "abbreviation": "AME",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/01/11/america-2020-svg-37154.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2192",
+        "slug": "nova-iguacu-2192",
+        "name": "Nova Iguaçu",
+        "short_name": "NIG",
+        "abbreviation": "NIG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Nova-Iguacu-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353440",
+        "date": "2026-07-15T14:45:00",
+        "status": "finished",
+        "venue": "Giulite Coutinho",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2192",
+        "slug": "nova-iguacu-2192",
+        "name": "Nova Iguaçu",
+        "short_name": "NIG",
+        "abbreviation": "NIG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Nova-Iguacu-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-268",
+        "slug": "america-rj-268",
+        "name": "America-RJ",
+        "short_name": "AME",
+        "abbreviation": "AME",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/01/11/america-2020-svg-37154.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353441",
+        "date": "2026-07-22T14:45:00",
+        "status": "finished",
+        "venue": "Laranjão",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3646",
+        "slug": "sao-goncalo-ec-3646",
+        "name": "São Gonçalo EC",
+        "short_name": "SGE",
+        "abbreviation": "SGE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/São_Gonçalo.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-272",
+        "slug": "volta-redonda-272",
+        "name": "Volta Redonda",
+        "short_name": "VRE",
+        "abbreviation": "VRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/04/27/Volta-Redonda-2020.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353444",
+        "date": "2026-07-16T14:45:00",
+        "status": "finished",
+        "venue": "Los Larios",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-272",
+        "slug": "volta-redonda-272",
+        "name": "Volta Redonda",
+        "short_name": "VRE",
+        "abbreviation": "VRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/04/27/Volta-Redonda-2020.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3646",
+        "slug": "sao-goncalo-ec-3646",
+        "name": "São Gonçalo EC",
+        "short_name": "SGE",
+        "abbreviation": "SGE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/São_Gonçalo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353445",
+        "date": "2026-07-20T19:00:00",
+        "status": "finished",
+        "venue": "Raulino de Oliveira",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2304",
+        "slug": "resende-2304",
+        "name": "Resende",
+        "short_name": "RES",
+        "abbreviation": "RES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Resende_FC_2026.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3344",
+        "slug": "sampaio-correa-rj-3344",
+        "name": "Sampaio Corrêa-RJ",
+        "short_name": "SCO",
+        "abbreviation": "SCO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/17/sampaio_correia_rj.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353446",
+        "date": "2026-07-15T19:30:00",
+        "status": "finished",
+        "venue": "Trabalhador",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3344",
+        "slug": "sampaio-correa-rj-3344",
+        "name": "Sampaio Corrêa-RJ",
+        "short_name": "SCO",
+        "abbreviation": "SCO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/17/sampaio_correia_rj.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2304",
+        "slug": "resende-2304",
+        "name": "Resende",
+        "short_name": "RES",
+        "abbreviation": "RES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/05/Resende_FC_2026.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353447",
+        "date": "2026-07-22T19:30:00",
+        "status": "finished",
+        "venue": "Lourivaldão",
+        "phase": "Oitavas de final",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3644",
+        "slug": "marica-3644",
+        "name": "Maricá",
+        "short_name": "MFC",
+        "abbreviation": "MFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/26/marica-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2195",
+        "slug": "boavista-2195",
+        "name": "Boavista",
+        "short_name": "BVT",
+        "abbreviation": "BVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Boavista-RJ-2024_mfHhZWb.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353711",
+        "date": "2026-08-05T15:00:00",
+        "status": "finished",
+        "venue": "João Saldanha",
+        "phase": "Quartas de final",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2195",
+        "slug": "boavista-2195",
+        "name": "Boavista",
+        "short_name": "BVT",
+        "abbreviation": "BVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Boavista-RJ-2024_mfHhZWb.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3644",
+        "slug": "marica-3644",
+        "name": "Maricá",
+        "short_name": "MFC",
+        "abbreviation": "MFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/12/26/marica-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353712",
+        "date": "2026-08-12T16:00:00",
+        "status": "finished",
+        "venue": "Bacaxá",
+        "phase": "Quartas de final",
+        "round": "",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2176",
+        "slug": "portuguesa-rj-2176",
+        "name": "Portuguesa-RJ",
+        "short_name": "POR",
+        "abbreviation": "POR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/portuguesa-rj-escudo-svg-66234.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1318",
+        "slug": "madureira-1318",
+        "name": "Madureira",
+        "short_name": "MAD",
+        "abbreviation": "MAD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/madureira.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353709",
+        "date": "2026-08-05T19:00:00",
+        "status": "finished",
+        "venue": "Luso-Brasileiro",
+        "phase": "Quartas de final",
+        "round": "",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1318",
+        "slug": "madureira-1318",
+        "name": "Madureira",
+        "short_name": "MAD",
+        "abbreviation": "MAD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/madureira.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2176",
+        "slug": "portuguesa-rj-2176",
+        "name": "Portuguesa-RJ",
+        "short_name": "POR",
+        "abbreviation": "POR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/04/portuguesa-rj-escudo-svg-66234.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353710",
+        "date": "2026-08-12T14:45:00",
+        "status": "finished",
+        "venue": "Conselheiro Galvão",
+        "phase": "Quartas de final",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-270",
+        "slug": "olaria-270",
+        "name": "Olaria",
+        "short_name": "OLA",
+        "abbreviation": "OLA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/olaria.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2192",
+        "slug": "nova-iguacu-2192",
+        "name": "Nova Iguaçu",
+        "short_name": "NIG",
+        "abbreviation": "NIG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Nova-Iguacu-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353713",
+        "date": "2026-08-05T15:00:00",
+        "status": "finished",
+        "venue": "Bariri",
+        "phase": "Quartas de final",
+        "round": "",
+        "home_score": 0,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2192",
+        "slug": "nova-iguacu-2192",
+        "name": "Nova Iguaçu",
+        "short_name": "NIG",
+        "abbreviation": "NIG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Nova-Iguacu-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-270",
+        "slug": "olaria-270",
+        "name": "Olaria",
+        "short_name": "OLA",
+        "abbreviation": "OLA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/olaria.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353714",
+        "date": "2026-08-12T14:45:00",
+        "status": "finished",
+        "venue": "Laranjão",
+        "phase": "Quartas de final",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3646",
+        "slug": "sao-goncalo-ec-3646",
+        "name": "São Gonçalo EC",
+        "short_name": "SGE",
+        "abbreviation": "SGE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/São_Gonçalo.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3344",
+        "slug": "sampaio-correa-rj-3344",
+        "name": "Sampaio Corrêa-RJ",
+        "short_name": "SCO",
+        "abbreviation": "SCO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/17/sampaio_correia_rj.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353715",
+        "date": "2026-08-05T15:00:00",
+        "status": "finished",
+        "venue": "Los Larios",
+        "phase": "Quartas de final",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3344",
+        "slug": "sampaio-correa-rj-3344",
+        "name": "Sampaio Corrêa-RJ",
+        "short_name": "SCO",
+        "abbreviation": "SCO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/17/sampaio_correia_rj.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3646",
+        "slug": "sao-goncalo-ec-3646",
+        "name": "São Gonçalo EC",
+        "short_name": "SGE",
+        "abbreviation": "SGE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/03/24/São_Gonçalo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353716",
+        "date": "2026-08-12T14:45:00",
+        "status": "finished",
+        "venue": "Lourivaldão",
+        "phase": "Quartas de final",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2195",
+        "slug": "boavista-2195",
+        "name": "Boavista",
+        "short_name": "BVT",
+        "abbreviation": "BVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Boavista-RJ-2024_mfHhZWb.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1318",
+        "slug": "madureira-1318",
+        "name": "Madureira",
+        "short_name": "MAD",
+        "abbreviation": "MAD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/madureira.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356286",
+        "date": "2026-08-26T16:00:00",
+        "status": "finished",
+        "venue": "Bacaxá",
+        "phase": "Semifinal",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1318",
+        "slug": "madureira-1318",
+        "name": "Madureira",
+        "short_name": "MAD",
+        "abbreviation": "MAD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/madureira.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2195",
+        "slug": "boavista-2195",
+        "name": "Boavista",
+        "short_name": "BVT",
+        "abbreviation": "BVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Boavista-RJ-2024_mfHhZWb.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356287",
+        "date": "2026-09-02T14:45:00",
+        "status": "finished",
+        "venue": "Conselheiro Galvão",
+        "phase": "Semifinal",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2192",
+        "slug": "nova-iguacu-2192",
+        "name": "Nova Iguaçu",
+        "short_name": "NIG",
+        "abbreviation": "NIG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Nova-Iguacu-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3344",
+        "slug": "sampaio-correa-rj-3344",
+        "name": "Sampaio Corrêa-RJ",
+        "short_name": "SCO",
+        "abbreviation": "SCO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/17/sampaio_correia_rj.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356288",
+        "date": "2026-08-26T14:45:00",
+        "status": "finished",
+        "venue": "Laranjão",
+        "phase": "Semifinal",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3344",
+        "slug": "sampaio-correa-rj-3344",
+        "name": "Sampaio Corrêa-RJ",
+        "short_name": "SCO",
+        "abbreviation": "SCO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/17/sampaio_correia_rj.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2192",
+        "slug": "nova-iguacu-2192",
+        "name": "Nova Iguaçu",
+        "short_name": "NIG",
+        "abbreviation": "NIG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Nova-Iguacu-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356289",
+        "date": "2026-09-02T14:45:00",
+        "status": "finished",
+        "venue": "Lourivaldão",
+        "phase": "Semifinal",
+        "round": "",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3344",
+        "slug": "sampaio-correa-rj-3344",
+        "name": "Sampaio Corrêa-RJ",
+        "short_name": "SCO",
+        "abbreviation": "SCO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/17/sampaio_correia_rj.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1318",
+        "slug": "madureira-1318",
+        "name": "Madureira",
+        "short_name": "MAD",
+        "abbreviation": "MAD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/madureira.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357061",
+        "date": "2026-09-16T14:45:00",
+        "status": "finished",
+        "venue": "Lourivaldão",
+        "phase": "Disputa do 3º lugar",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1318",
+        "slug": "madureira-1318",
+        "name": "Madureira",
+        "short_name": "MAD",
+        "abbreviation": "MAD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/madureira.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3344",
+        "slug": "sampaio-correa-rj-3344",
+        "name": "Sampaio Corrêa-RJ",
+        "short_name": "SCO",
+        "abbreviation": "SCO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/17/sampaio_correia_rj.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357062",
+        "date": "2026-09-23T14:45:00",
+        "status": "finished",
+        "venue": "Conselheiro Galvão",
+        "phase": "Disputa do 3º lugar",
+        "round": "",
+        "home_score": 0,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2192",
+        "slug": "nova-iguacu-2192",
+        "name": "Nova Iguaçu",
+        "short_name": "NIG",
+        "abbreviation": "NIG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Nova-Iguacu-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2195",
+        "slug": "boavista-2195",
+        "name": "Boavista",
+        "short_name": "BVT",
+        "abbreviation": "BVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Boavista-RJ-2024_mfHhZWb.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357054",
+        "date": "2026-09-19T15:00:00",
+        "status": "finished",
+        "venue": "Laranjão",
+        "phase": "Final",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2195",
+        "slug": "boavista-2195",
+        "name": "Boavista",
+        "short_name": "BVT",
+        "abbreviation": "BVT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Boavista-RJ-2024_mfHhZWb.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2192",
+        "slug": "nova-iguacu-2192",
+        "name": "Nova Iguaçu",
+        "short_name": "NIG",
+        "abbreviation": "NIG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Nova-Iguacu-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357055",
+        "date": "2026-09-26T19:00:00",
+        "status": "finished",
+        "venue": "Bacaxá",
+        "phase": "Final",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa rio 2026",
+        "slug": "copa-rio-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-rio-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/rj/futebol/copa-rio/"
+      }
+    }
+  ],
+  "standings": []
+}

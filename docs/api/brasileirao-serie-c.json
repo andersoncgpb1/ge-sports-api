@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Brasileirão Série C 2026",
+    "slug": "brasileirao-serie-c-2026",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "source_id": "ge-api-brasileirao-serie-c-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/brasileirao-serie-c/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 2,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-3929",
+      "slug": "maringa-3929",
+      "name": "Maringá",
+      "short_name": "MAR",
+      "abbreviation": "MAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/03/Maringá_MfSJ40V.svg"
+    },
+    {
+      "source_id": "ge-team-298",
+      "slug": "ferroviaria-298",
+      "name": "Ferroviária",
+      "short_name": "AFE",
+      "abbreviation": "AFE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Ferroviaria_Araraquara.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-3929",
+        "slug": "maringa-3929",
+        "name": "Maringá",
+        "short_name": "MAR",
+        "abbreviation": "MAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/03/Maringá_MfSJ40V.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-298",
+        "slug": "ferroviaria-298",
+        "name": "Ferroviária",
+        "short_name": "AFE",
+        "abbreviation": "AFE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Ferroviaria_Araraquara.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357978",
+        "date": "2026-10-17T17:00",
+        "status": "finished",
+        "venue": "Willie Davids",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/pr/futebol/brasileirao-serie-c/jogo/17-10-2026/maringa-ferroviaria.ghtml"
+      },
+      "competition": {
+        "name": "Brasileirão Série C 2026",
+        "slug": "brasileirao-serie-c-2026",
+        "season": "2026",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-brasileirao-serie-c-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/brasileirao-serie-c/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-298",
+        "slug": "ferroviaria-298",
+        "name": "Ferroviária",
+        "short_name": "AFE",
+        "abbreviation": "AFE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Ferroviaria_Araraquara.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3929",
+        "slug": "maringa-3929",
+        "name": "Maringá",
+        "short_name": "MAR",
+        "abbreviation": "MAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/03/Maringá_MfSJ40V.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357979",
+        "date": "2026-10-24T17:00",
+        "status": "finished",
+        "venue": "Fonte Luminosa",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/brasileirao-serie-c/jogo/24-10-2026/ferroviaria-maringa.ghtml"
+      },
+      "competition": {
+        "name": "Brasileirão Série C 2026",
+        "slug": "brasileirao-serie-c-2026",
+        "season": "2026",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-brasileirao-serie-c-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/brasileirao-serie-c/"
+      }
+    }
+  ],
+  "standings": []
+}

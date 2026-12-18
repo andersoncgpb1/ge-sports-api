@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Supercopa do Brasil Feminina 2026",
+    "slug": "supercopa-do-brasil-feminina-2026",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "source_id": "ge-api-supercopa-do-brasil-feminina-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/futebol-feminino/supercopa-do-brasil-feminina/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 1,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-4776",
+      "slug": "palmeiras-4776",
+      "name": "Palmeiras",
+      "short_name": "PAL",
+      "abbreviation": "PAL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
+    },
+    {
+      "source_id": "ge-team-4307",
+      "slug": "corinthians-4307",
+      "name": "Corinthians",
+      "short_name": "COR",
+      "abbreviation": "COR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-4776",
+        "slug": "palmeiras-4776",
+        "name": "Palmeiras",
+        "short_name": "PAL",
+        "abbreviation": "PAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4307",
+        "slug": "corinthians-4307",
+        "name": "Corinthians",
+        "short_name": "COR",
+        "abbreviation": "COR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
+      },
+      "match": {
+        "source_id": "ge-match-348199",
+        "date": "2026-02-07T16:00",
+        "status": "finished",
+        "venue": "Arena Barueri",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": 5,
+        "away_penalties": 4,
+        "ge_match_url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/futebol-feminino/supercopa-do-brasil-feminina/jogo/07-02-2026/palmeiras-corinthians-feminino.ghtml"
+      },
+      "competition": {
+        "name": "Supercopa do Brasil Feminina 2026",
+        "slug": "supercopa-do-brasil-feminina-2026",
+        "season": "2026",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-supercopa-do-brasil-feminina-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-feminino/supercopa-do-brasil-feminina/"
+      }
+    }
+  ],
+  "standings": []
+}

@@ -1,0 +1,1050 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Campeonato Francês 2026",
+    "slug": "campeonato-frances-2026",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "source_id": "ge-api-campeonato-frances-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 18,
+    "matches": 9,
+    "standings": 1
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-2703",
+      "slug": "brest-2703",
+      "name": "Brest",
+      "short_name": "BRE",
+      "abbreviation": "BRE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/25/Brest.svg"
+    },
+    {
+      "source_id": "ge-team-2710",
+      "slug": "olympique-de-marselha-2710",
+      "name": "Olympique de Marselha",
+      "short_name": "OLM",
+      "abbreviation": "OLM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/olympique-marselha-svg-81763.svg"
+    },
+    {
+      "source_id": "ge-team-2708",
+      "slug": "lorient-2708",
+      "name": "Lorient",
+      "short_name": "LOR",
+      "abbreviation": "LOR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Football_Club_Lorient-Bretagne_Sud.svg"
+    },
+    {
+      "source_id": "ge-team-2700",
+      "slug": "auxerre-2700",
+      "name": "Auxerre",
+      "short_name": "AUX",
+      "abbreviation": "AUX",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Association_de_la_Jeunesse_Auxerre.svg"
+    },
+    {
+      "source_id": "ge-team-3501",
+      "slug": "troyes-3501",
+      "name": "Troyes",
+      "short_name": "TRO",
+      "abbreviation": "TRO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/troyes-svg-81993.svg"
+    },
+    {
+      "source_id": "ge-team-2715",
+      "slug": "rennes-2715",
+      "name": "Rennes",
+      "short_name": "REN",
+      "abbreviation": "REN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Stade_Rennais_FC.svg"
+    },
+    {
+      "source_id": "ge-team-2711",
+      "slug": "monaco-2711",
+      "name": "Monaco",
+      "short_name": "MON",
+      "abbreviation": "MON",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/monaco.svg"
+    },
+    {
+      "source_id": "ge-team-2610",
+      "slug": "nice-2610",
+      "name": "Nice",
+      "short_name": "NIC",
+      "abbreviation": "NIC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/02/nice-svg.svg"
+    },
+    {
+      "source_id": "ge-team-2718",
+      "slug": "toulouse-2718",
+      "name": "Toulouse",
+      "short_name": "TOU",
+      "abbreviation": "TOU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Toulouse_Football_Club.svg"
+    },
+    {
+      "source_id": "ge-team-4227",
+      "slug": "angers-4227",
+      "name": "Angers",
+      "short_name": "ANG",
+      "abbreviation": "ANG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Angers_Sporting_Club_de_lOuest.svg"
+    },
+    {
+      "source_id": "ge-team-5001",
+      "slug": "le-mans-5001",
+      "name": "Le Mans",
+      "short_name": "LEM",
+      "abbreviation": "LEM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/le-mans-svg-81989.svg"
+    },
+    {
+      "source_id": "ge-team-2709",
+      "slug": "lyon-2709",
+      "name": "Lyon",
+      "short_name": "LYO",
+      "abbreviation": "LYO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/03/10/Olympique_Lyonnais-01.svg"
+    },
+    {
+      "source_id": "ge-team-6458",
+      "slug": "paris-fc-6458",
+      "name": "Paris FC",
+      "short_name": "PFC",
+      "abbreviation": "PFC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/30/paris-fc-58462.svg"
+    },
+    {
+      "source_id": "ge-team-4060",
+      "slug": "le-havre-4060",
+      "name": "Le Havre",
+      "short_name": "HAC",
+      "abbreviation": "HAC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Havre_Athletic_Club.svg"
+    },
+    {
+      "source_id": "ge-team-2707",
+      "slug": "lille-2707",
+      "name": "Lille",
+      "short_name": "LIL",
+      "abbreviation": "LIL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/11/19/escudo-lille-22117.svg"
+    },
+    {
+      "source_id": "ge-team-4482",
+      "slug": "strasbourg-4482",
+      "name": "Strasbourg",
+      "short_name": "STR",
+      "abbreviation": "STR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Racing_Club_de_Strasbourg_Alsace_RC_Strasbourg_-_RCS_-_RCSA_log_7BzXvWU.svg"
+    },
+    {
+      "source_id": "ge-team-2706",
+      "slug": "lens-2706",
+      "name": "Lens",
+      "short_name": "LEN",
+      "abbreviation": "LEN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/RC_Lens_logo.svg"
+    },
+    {
+      "source_id": "ge-team-2696",
+      "slug": "paris-saint-germain-2696",
+      "name": "Paris Saint-Germain",
+      "short_name": "PSG",
+      "abbreviation": "PSG",
+      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/12/paris-saint-germain.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-2703",
+        "slug": "brest-2703",
+        "name": "Brest",
+        "short_name": "BRE",
+        "abbreviation": "BRE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/25/Brest.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2710",
+        "slug": "olympique-de-marselha-2710",
+        "name": "Olympique de Marselha",
+        "short_name": "OLM",
+        "abbreviation": "OLM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/olympique-marselha-svg-81763.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355110",
+        "date": "2027-01-02T13:00",
+        "status": "scheduled",
+        "venue": "Francis-Le Blé",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Francês 2026",
+        "slug": "campeonato-frances-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-frances-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2708",
+        "slug": "lorient-2708",
+        "name": "Lorient",
+        "short_name": "LOR",
+        "abbreviation": "LOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Football_Club_Lorient-Bretagne_Sud.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2700",
+        "slug": "auxerre-2700",
+        "name": "Auxerre",
+        "short_name": "AUX",
+        "abbreviation": "AUX",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Association_de_la_Jeunesse_Auxerre.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355112",
+        "date": "2027-01-02T17:00",
+        "status": "scheduled",
+        "venue": "Stade Yves Allainmat",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Francês 2026",
+        "slug": "campeonato-frances-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-frances-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3501",
+        "slug": "troyes-3501",
+        "name": "Troyes",
+        "short_name": "TRO",
+        "abbreviation": "TRO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/troyes-svg-81993.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2715",
+        "slug": "rennes-2715",
+        "name": "Rennes",
+        "short_name": "REN",
+        "abbreviation": "REN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Stade_Rennais_FC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355114",
+        "date": "2027-01-02T17:00",
+        "status": "scheduled",
+        "venue": "Stade de L'aube",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Francês 2026",
+        "slug": "campeonato-frances-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-frances-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2711",
+        "slug": "monaco-2711",
+        "name": "Monaco",
+        "short_name": "MON",
+        "abbreviation": "MON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/monaco.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2610",
+        "slug": "nice-2610",
+        "name": "Nice",
+        "short_name": "NIC",
+        "abbreviation": "NIC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/02/nice-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355117",
+        "date": "2027-01-02T17:00",
+        "status": "scheduled",
+        "venue": "Louis II",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Francês 2026",
+        "slug": "campeonato-frances-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-frances-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2718",
+        "slug": "toulouse-2718",
+        "name": "Toulouse",
+        "short_name": "TOU",
+        "abbreviation": "TOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Toulouse_Football_Club.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4227",
+        "slug": "angers-4227",
+        "name": "Angers",
+        "short_name": "ANG",
+        "abbreviation": "ANG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Angers_Sporting_Club_de_lOuest.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355118",
+        "date": "2027-01-02T17:00",
+        "status": "scheduled",
+        "venue": "Municipal de Toulouse",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Francês 2026",
+        "slug": "campeonato-frances-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-frances-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5001",
+        "slug": "le-mans-5001",
+        "name": "Le Mans",
+        "short_name": "LEM",
+        "abbreviation": "LEM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/05/le-mans-svg-81989.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2709",
+        "slug": "lyon-2709",
+        "name": "Lyon",
+        "short_name": "LYO",
+        "abbreviation": "LYO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/03/10/Olympique_Lyonnais-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355115",
+        "date": "2027-01-03T11:00",
+        "status": "scheduled",
+        "venue": "Stade Marie-Marvingt",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Francês 2026",
+        "slug": "campeonato-frances-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-frances-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6458",
+        "slug": "paris-fc-6458",
+        "name": "Paris FC",
+        "short_name": "PFC",
+        "abbreviation": "PFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/01/30/paris-fc-58462.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4060",
+        "slug": "le-havre-4060",
+        "name": "Le Havre",
+        "short_name": "HAC",
+        "abbreviation": "HAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Havre_Athletic_Club.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355113",
+        "date": "2027-01-03T13:15",
+        "status": "scheduled",
+        "venue": "Jean-Bouin",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Francês 2026",
+        "slug": "campeonato-frances-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-frances-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2707",
+        "slug": "lille-2707",
+        "name": "Lille",
+        "short_name": "LIL",
+        "abbreviation": "LIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/11/19/escudo-lille-22117.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4482",
+        "slug": "strasbourg-4482",
+        "name": "Strasbourg",
+        "short_name": "STR",
+        "abbreviation": "STR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Racing_Club_de_Strasbourg_Alsace_RC_Strasbourg_-_RCS_-_RCSA_log_7BzXvWU.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355116",
+        "date": "2027-01-03T13:15",
+        "status": "scheduled",
+        "venue": "Pierre-Mauroy",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Francês 2026",
+        "slug": "campeonato-frances-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-frances-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2706",
+        "slug": "lens-2706",
+        "name": "Lens",
+        "short_name": "LEN",
+        "abbreviation": "LEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/RC_Lens_logo.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2696",
+        "slug": "paris-saint-germain-2696",
+        "name": "Paris Saint-Germain",
+        "short_name": "PSG",
+        "abbreviation": "PSG",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/12/paris-saint-germain.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355111",
+        "date": "2027-01-03T16:45",
+        "status": "scheduled",
+        "venue": "Stade Bollaert Delelis",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Francês 2026",
+        "slug": "campeonato-frances-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-frances-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/"
+      }
+    }
+  ],
+  "standings": [
+    {
+      "phase": "",
+      "season": "2026",
+      "name": "",
+      "rows": [
+        {
+          "aproveitamento": 83,
+          "derrotas": 1,
+          "empates": 2,
+          "equipe_id": 2696,
+          "escudo": "https://s.sde.globo.com/media/teams/2018/03/12/paris-saint-germain.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 12,
+          "gols_pro": 31,
+          "jogos": 14,
+          "nome_popular": "Paris Saint-Germain",
+          "ordem": 1,
+          "pontos": 35,
+          "saldo_gols": 19,
+          "sigla": "PSG",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "v",
+            "v",
+            "v"
+          ],
+          "variacao": 0,
+          "vitorias": 11
+        },
+        {
+          "aproveitamento": 64,
+          "derrotas": 5,
+          "empates": 0,
+          "equipe_id": 2710,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/07/21/olympique-marselha-svg-81763.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 18,
+          "gols_pro": 29,
+          "jogos": 14,
+          "nome_popular": "Olympique de Marselha",
+          "ordem": 2,
+          "pontos": 27,
+          "saldo_gols": 11,
+          "sigla": "OLM",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "v",
+            "v",
+            "v"
+          ],
+          "variacao": 1,
+          "vitorias": 9
+        },
+        {
+          "aproveitamento": 57,
+          "derrotas": 4,
+          "empates": 3,
+          "equipe_id": 6458,
+          "escudo": "https://s.sde.globo.com/media/organizations/2023/01/30/paris-fc-58462.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 13,
+          "gols_pro": 21,
+          "jogos": 14,
+          "nome_popular": "Paris FC",
+          "ordem": 3,
+          "pontos": 24,
+          "saldo_gols": 8,
+          "sigla": "PFC",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "d",
+            "e",
+            "d"
+          ],
+          "variacao": -1,
+          "vitorias": 7
+        },
+        {
+          "aproveitamento": 54,
+          "derrotas": 5,
+          "empates": 2,
+          "equipe_id": 2709,
+          "escudo": "https://s.sde.globo.com/media/organizations/2019/03/10/Olympique_Lyonnais-01.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 15,
+          "gols_pro": 20,
+          "jogos": 14,
+          "nome_popular": "Lyon",
+          "ordem": 4,
+          "pontos": 23,
+          "saldo_gols": 5,
+          "sigla": "LYO",
+          "ultimos_jogos": [
+            "d",
+            "v",
+            "d",
+            "v",
+            "d"
+          ],
+          "variacao": 0,
+          "vitorias": 7
+        },
+        {
+          "aproveitamento": 54,
+          "derrotas": 3,
+          "empates": 5,
+          "equipe_id": 2711,
+          "escudo": "https://s.sde.globo.com/media/organizations/2018/03/11/monaco.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 18,
+          "gols_pro": 21,
+          "jogos": 14,
+          "nome_popular": "Monaco",
+          "ordem": 5,
+          "pontos": 23,
+          "saldo_gols": 3,
+          "sigla": "MON",
+          "ultimos_jogos": [
+            "e",
+            "e",
+            "v",
+            "v",
+            "d"
+          ],
+          "variacao": 0,
+          "vitorias": 6
+        },
+        {
+          "aproveitamento": 54,
+          "derrotas": 5,
+          "empates": 2,
+          "equipe_id": 2715,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/11/Stade_Rennais_FC.svg",
+          "faixa_classificacao": {
+            "cor": "#008000"
+          },
+          "faixa_classificacao_cor": "#008000",
+          "gols_contra": 30,
+          "gols_pro": 32,
+          "jogos": 14,
+          "nome_popular": "Rennes",
+          "ordem": 6,
+          "pontos": 23,
+          "saldo_gols": 2,
+          "sigla": "REN",
+          "ultimos_jogos": [
+            "d",
+            "e",
+            "d",
+            "v",
+            "v"
+          ],
+          "variacao": 3,
+          "vitorias": 7
+        },
+        {
+          "aproveitamento": 52,
+          "derrotas": 4,
+          "empates": 4,
+          "equipe_id": 2708,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/11/Football_Club_Lorient-Bretagne_Sud.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 11,
+          "gols_pro": 14,
+          "jogos": 14,
+          "nome_popular": "Lorient",
+          "ordem": 7,
+          "pontos": 22,
+          "saldo_gols": 3,
+          "sigla": "LOR",
+          "ultimos_jogos": [
+            "v",
+            "e",
+            "d",
+            "v",
+            "v"
+          ],
+          "variacao": 3,
+          "vitorias": 6
+        },
+        {
+          "aproveitamento": 52,
+          "derrotas": 4,
+          "empates": 4,
+          "equipe_id": 2707,
+          "escudo": "https://s.sde.globo.com/media/organizations/2019/11/19/escudo-lille-22117.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 13,
+          "gols_pro": 16,
+          "jogos": 14,
+          "nome_popular": "Lille",
+          "ordem": 8,
+          "pontos": 22,
+          "saldo_gols": 3,
+          "sigla": "LIL",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "d",
+            "e",
+            "d"
+          ],
+          "variacao": -2,
+          "vitorias": 6
+        },
+        {
+          "aproveitamento": 50,
+          "derrotas": 5,
+          "empates": 3,
+          "equipe_id": 2703,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/11/25/Brest.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 17,
+          "gols_pro": 23,
+          "jogos": 14,
+          "nome_popular": "Brest",
+          "ordem": 9,
+          "pontos": 21,
+          "saldo_gols": 6,
+          "sigla": "BRE",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "v",
+            "d",
+            "d"
+          ],
+          "variacao": -2,
+          "vitorias": 6
+        },
+        {
+          "aproveitamento": 47,
+          "derrotas": 6,
+          "empates": 2,
+          "equipe_id": 2706,
+          "escudo": "https://s.sde.globo.com/media/organizations/2023/09/04/RC_Lens_logo.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 20,
+          "gols_pro": 25,
+          "jogos": 14,
+          "nome_popular": "Lens",
+          "ordem": 10,
+          "pontos": 20,
+          "saldo_gols": 5,
+          "sigla": "LEN",
+          "ultimos_jogos": [
+            "d",
+            "e",
+            "v",
+            "d",
+            "v"
+          ],
+          "variacao": 1,
+          "vitorias": 6
+        },
+        {
+          "aproveitamento": 47,
+          "derrotas": 6,
+          "empates": 2,
+          "equipe_id": 2610,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/09/02/nice-svg.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 19,
+          "gols_pro": 22,
+          "jogos": 14,
+          "nome_popular": "Nice",
+          "ordem": 11,
+          "pontos": 20,
+          "saldo_gols": 3,
+          "sigla": "NIC",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "v",
+            "d",
+            "d"
+          ],
+          "variacao": -3,
+          "vitorias": 6
+        },
+        {
+          "aproveitamento": 42,
+          "derrotas": 4,
+          "empates": 6,
+          "equipe_id": 2718,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/11/Toulouse_Football_Club.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 20,
+          "gols_pro": 20,
+          "jogos": 14,
+          "nome_popular": "Toulouse",
+          "ordem": 12,
+          "pontos": 18,
+          "saldo_gols": 0,
+          "sigla": "TOU",
+          "ultimos_jogos": [
+            "v",
+            "e",
+            "v",
+            "d",
+            "e"
+          ],
+          "variacao": 0,
+          "vitorias": 4
+        },
+        {
+          "aproveitamento": 35,
+          "derrotas": 5,
+          "empates": 6,
+          "equipe_id": 5001,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/05/le-mans-svg-81989.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 24,
+          "gols_pro": 17,
+          "jogos": 14,
+          "nome_popular": "Le Mans",
+          "ordem": 13,
+          "pontos": 15,
+          "saldo_gols": -7,
+          "sigla": "LEM",
+          "ultimos_jogos": [
+            "e",
+            "v",
+            "v",
+            "e",
+            "d"
+          ],
+          "variacao": 0,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 33,
+          "derrotas": 8,
+          "empates": 2,
+          "equipe_id": 3501,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/05/troyes-svg-81993.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 24,
+          "gols_pro": 13,
+          "jogos": 14,
+          "nome_popular": "Troyes",
+          "ordem": 14,
+          "pontos": 14,
+          "saldo_gols": -11,
+          "sigla": "TRO",
+          "ultimos_jogos": [
+            "d",
+            "v",
+            "d",
+            "d",
+            "v"
+          ],
+          "variacao": 2,
+          "vitorias": 4
+        },
+        {
+          "aproveitamento": 30,
+          "derrotas": 9,
+          "empates": 1,
+          "equipe_id": 4482,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/11/Racing_Club_de_Strasbourg_Alsace_RC_Strasbourg_-_RCS_-_RCSA_log_7BzXvWU.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 27,
+          "gols_pro": 21,
+          "jogos": 14,
+          "nome_popular": "Strasbourg",
+          "ordem": 15,
+          "pontos": 13,
+          "saldo_gols": -6,
+          "sigla": "STR",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "v",
+            "d",
+            "d"
+          ],
+          "variacao": -1,
+          "vitorias": 4
+        },
+        {
+          "aproveitamento": 30,
+          "derrotas": 7,
+          "empates": 4,
+          "equipe_id": 2700,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/11/Association_de_la_Jeunesse_Auxerre.svg",
+          "faixa_classificacao": {
+            "cor": "#ff8000"
+          },
+          "faixa_classificacao_cor": "#ff8000",
+          "gols_contra": 29,
+          "gols_pro": 16,
+          "jogos": 14,
+          "nome_popular": "Auxerre",
+          "ordem": 16,
+          "pontos": 13,
+          "saldo_gols": -13,
+          "sigla": "AUX",
+          "ultimos_jogos": [
+            "d",
+            "e",
+            "d",
+            "e",
+            "e"
+          ],
+          "variacao": -1,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 26,
+          "derrotas": 9,
+          "empates": 2,
+          "equipe_id": 4227,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/11/Angers_Sporting_Club_de_lOuest.svg",
+          "faixa_classificacao": {
+            "cor": "#ff0000"
+          },
+          "faixa_classificacao_cor": "#ff0000",
+          "gols_contra": 30,
+          "gols_pro": 13,
+          "jogos": 14,
+          "nome_popular": "Angers",
+          "ordem": 17,
+          "pontos": 11,
+          "saldo_gols": -17,
+          "sigla": "ANG",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "d",
+            "d",
+            "v"
+          ],
+          "variacao": 0,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 19,
+          "derrotas": 10,
+          "empates": 2,
+          "equipe_id": 4060,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/11/Havre_Athletic_Club.svg",
+          "faixa_classificacao": {
+            "cor": "#ff0000"
+          },
+          "faixa_classificacao_cor": "#ff0000",
+          "gols_contra": 28,
+          "gols_pro": 14,
+          "jogos": 14,
+          "nome_popular": "Le Havre",
+          "ordem": 18,
+          "pontos": 8,
+          "saldo_gols": -14,
+          "sigla": "HAC",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "d",
+            "v",
+            "v"
+          ],
+          "variacao": 0,
+          "vitorias": 2
+        }
+      ]
+    }
+  ]
+}

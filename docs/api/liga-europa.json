@@ -1,0 +1,2067 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Liga Europa 2026",
+    "slug": "liga-europa-2026",
+    "season": "2026",
+    "group": "Campeonatos internacionais 2026/2027",
+    "sport": "football",
+    "source_id": "ge-api-liga-europa-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 36,
+    "matches": 18,
+    "standings": 1
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-2933",
+      "slug": "olympiacos-2933",
+      "name": "Olympiacos",
+      "short_name": "OLY",
+      "abbreviation": "OLY",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/28/Olympiakos_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-2693",
+      "slug": "hoffenheim-2693",
+      "name": "Hoffenheim",
+      "short_name": "HFN",
+      "abbreviation": "HFN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Hoffenheim.svg"
+    },
+    {
+      "source_id": "ge-team-2653",
+      "slug": "real-sociedad-2653",
+      "name": "Real Sociedad",
+      "short_name": "RSO",
+      "abbreviation": "RSO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Real_Sociedad.svg"
+    },
+    {
+      "source_id": "ge-team-3169",
+      "slug": "viktoria-plzen-3169",
+      "name": "Viktoria Plzen",
+      "short_name": "VPZ",
+      "abbreviation": "VPZ",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Viktoria_Plzen.svg"
+    },
+    {
+      "source_id": "ge-team-3952",
+      "slug": "ferencvaros-3952",
+      "name": "Ferencváros",
+      "short_name": "FER",
+      "abbreviation": "FER",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Ferencvarosi.svg"
+    },
+    {
+      "source_id": "ge-team-2623",
+      "slug": "juventus-2623",
+      "name": "Juventus",
+      "short_name": "JUV",
+      "abbreviation": "JUV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/06/27/Juventus.svg"
+    },
+    {
+      "source_id": "ge-team-3170",
+      "slug": "sturm-graz-3170",
+      "name": "Sturm Graz",
+      "short_name": "STG",
+      "abbreviation": "STG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/sturm-graz.svg"
+    },
+    {
+      "source_id": "ge-team-9976",
+      "slug": "ofi-crete-9976",
+      "name": "OFI Crete",
+      "short_name": "OFI",
+      "abbreviation": "OFI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/28/ofi-crete-svg-82161.svg"
+    },
+    {
+      "source_id": "ge-team-8738",
+      "slug": "jagiellonia-8738",
+      "name": "Jagiellonia",
+      "short_name": "JAG",
+      "abbreviation": "JAG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/08/17/jagielonia-svg.svg"
+    },
+    {
+      "source_id": "ge-team-2709",
+      "slug": "lyon-2709",
+      "name": "Lyon",
+      "short_name": "LYO",
+      "abbreviation": "LYO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/03/10/Olympique_Lyonnais-01.svg"
+    },
+    {
+      "source_id": "ge-team-56",
+      "slug": "besiktas-56",
+      "name": "Besiktas",
+      "short_name": "BES",
+      "abbreviation": "BES",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/17/Besiktas.svg"
+    },
+    {
+      "source_id": "ge-team-6197",
+      "slug": "union-saint-gilloise-6197",
+      "name": "Union Saint-Gilloise",
+      "short_name": "USG",
+      "abbreviation": "USG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/01/union-saint-galloisesvg-77871.svg"
+    },
+    {
+      "source_id": "ge-team-2817",
+      "slug": "nec-nijmegen-2817",
+      "name": "NEC Nijmegen",
+      "short_name": "NEC",
+      "abbreviation": "NEC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/28/nec-nijmegen-svg-82165.svg"
+    },
+    {
+      "source_id": "ge-team-81",
+      "slug": "benfica-81",
+      "name": "Benfica",
+      "short_name": "BEN",
+      "abbreviation": "BEN",
+      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/benfica.svg"
+    },
+    {
+      "source_id": "ge-team-9977",
+      "slug": "lillestrom-9977",
+      "name": "Lilleström",
+      "short_name": "LIL",
+      "abbreviation": "LIL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/28/lillestrom-svg-82169.svg"
+    },
+    {
+      "source_id": "ge-team-4224",
+      "slug": "bournemouth-4224",
+      "name": "Bournemouth",
+      "short_name": "BOU",
+      "abbreviation": "BOU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/01/AFC_Bournemouth_2013_1.svg"
+    },
+    {
+      "source_id": "ge-team-4905",
+      "slug": "ararat-armenia-4905",
+      "name": "Ararat-Armenia",
+      "short_name": "ARA",
+      "abbreviation": "ARA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/ararat-armenia.svg"
+    },
+    {
+      "source_id": "ge-team-6664",
+      "slug": "celje-6664",
+      "name": "Celje",
+      "short_name": "CEL",
+      "abbreviation": "CEL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Celje.svg"
+    },
+    {
+      "source_id": "ge-team-2686",
+      "slug": "bayer-leverkusen-2686",
+      "name": "Bayer Leverkusen",
+      "short_name": "BYL",
+      "abbreviation": "BYL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/bayersvg.svg"
+    },
+    {
+      "source_id": "ge-team-2762",
+      "slug": "rb-salzburg-2762",
+      "name": "RB Salzburg",
+      "short_name": "SAL",
+      "abbreviation": "SAL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/20/RB_Salzburg_copy.svg"
+    },
+    {
+      "source_id": "ge-team-2809",
+      "slug": "az-alkmaar-2809",
+      "name": "AZ Alkmaar",
+      "short_name": "AZA",
+      "abbreviation": "AZA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/AZ_Alkmaar.svg"
+    },
+    {
+      "source_id": "ge-team-2763",
+      "slug": "dinamo-zagreb-2763",
+      "name": "Dínamo Zagreb",
+      "short_name": "ZAG",
+      "abbreviation": "ZAG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/25/svg-01_1.svg"
+    },
+    {
+      "source_id": "ge-team-2795",
+      "slug": "celtic-2795",
+      "name": "Celtic",
+      "short_name": "CEL",
+      "abbreviation": "CEL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Celtic_FC.svg"
+    },
+    {
+      "source_id": "ge-team-2710",
+      "slug": "olympique-de-marselha-2710",
+      "name": "Olympique de Marselha",
+      "short_name": "OLM",
+      "abbreviation": "OLM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/olympique-marselha-svg-81763.svg"
+    },
+    {
+      "source_id": "ge-team-2715",
+      "slug": "rennes-2715",
+      "name": "Rennes",
+      "short_name": "REN",
+      "abbreviation": "REN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Stade_Rennais_FC.svg"
+    },
+    {
+      "source_id": "ge-team-2770",
+      "slug": "omonia-nicosia-2770",
+      "name": "Omonia Nicósia",
+      "short_name": "OMO",
+      "abbreviation": "OMO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Omonia_Nicosia_8M1qZ7L.svg"
+    },
+    {
+      "source_id": "ge-team-2791",
+      "slug": "anderlecht-2791",
+      "name": "Anderlecht",
+      "short_name": "AND",
+      "abbreviation": "AND",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/anderlecht.football.svg"
+    },
+    {
+      "source_id": "ge-team-2674",
+      "slug": "sunderland-2674",
+      "name": "Sunderland",
+      "short_name": "SUN",
+      "abbreviation": "SUN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg"
+    },
+    {
+      "source_id": "ge-team-2766",
+      "slug": "lech-poznan-2766",
+      "name": "Lech Poznan",
+      "short_name": "LEC",
+      "abbreviation": "LEC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Lech_Poznan.svg"
+    },
+    {
+      "source_id": "ge-team-9877",
+      "slug": "torreense-9877",
+      "name": "Torreense",
+      "short_name": "SUT",
+      "abbreviation": "SUT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/28/torreense-svg-82157.svg"
+    },
+    {
+      "source_id": "ge-team-3675",
+      "slug": "crystal-palace-3675",
+      "name": "Crystal Palace",
+      "short_name": "CPA",
+      "abbreviation": "CPA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg"
+    },
+    {
+      "source_id": "ge-team-2760",
+      "slug": "sparta-praga-2760",
+      "name": "Sparta Praga",
+      "short_name": "SPR",
+      "abbreviation": "SPR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/22/AC-Sparta-LOGO2021.svg"
+    },
+    {
+      "source_id": "ge-team-3956",
+      "slug": "hapoel-be-er-sheva-3956",
+      "name": "Hapoel Be'er Sheva",
+      "short_name": "HPB",
+      "abbreviation": "HPB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/hapoel-beer-sheva.svg"
+    },
+    {
+      "source_id": "ge-team-3516",
+      "slug": "celta-3516",
+      "name": "Celta",
+      "short_name": "CVI",
+      "abbreviation": "CVI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/18/Celta_de_Vigo.svg"
+    },
+    {
+      "source_id": "ge-team-2848",
+      "slug": "levski-sofia-2848",
+      "name": "Levski Sofia",
+      "short_name": "LEV",
+      "abbreviation": "LEV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/levski_sofia.svg"
+    },
+    {
+      "source_id": "ge-team-2633",
+      "slug": "milan-2633",
+      "name": "Milan",
+      "short_name": "MIL",
+      "abbreviation": "MIL",
+      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/milan.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-2933",
+        "slug": "olympiacos-2933",
+        "name": "Olympiacos",
+        "short_name": "OLY",
+        "abbreviation": "OLY",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/28/Olympiakos_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2693",
+        "slug": "hoffenheim-2693",
+        "name": "Hoffenheim",
+        "short_name": "HFN",
+        "abbreviation": "HFN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Hoffenheim.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356851",
+        "date": "2027-01-21T14:45",
+        "status": "scheduled",
+        "venue": "Georgios Karaiskakis",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2653",
+        "slug": "real-sociedad-2653",
+        "name": "Real Sociedad",
+        "short_name": "RSO",
+        "abbreviation": "RSO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Real_Sociedad.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3169",
+        "slug": "viktoria-plzen-3169",
+        "name": "Viktoria Plzen",
+        "short_name": "VPZ",
+        "abbreviation": "VPZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Viktoria_Plzen.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356852",
+        "date": "2027-01-21T14:45",
+        "status": "scheduled",
+        "venue": "Anoeta",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3952",
+        "slug": "ferencvaros-3952",
+        "name": "Ferencváros",
+        "short_name": "FER",
+        "abbreviation": "FER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Ferencvarosi.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2623",
+        "slug": "juventus-2623",
+        "name": "Juventus",
+        "short_name": "JUV",
+        "abbreviation": "JUV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/06/27/Juventus.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356853",
+        "date": "2027-01-21T14:45",
+        "status": "scheduled",
+        "venue": "Ferencváros Stadion",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3170",
+        "slug": "sturm-graz-3170",
+        "name": "Sturm Graz",
+        "short_name": "STG",
+        "abbreviation": "STG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/sturm-graz.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9976",
+        "slug": "ofi-crete-9976",
+        "name": "OFI Crete",
+        "short_name": "OFI",
+        "abbreviation": "OFI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/28/ofi-crete-svg-82161.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356854",
+        "date": "2027-01-21T14:45",
+        "status": "scheduled",
+        "venue": "Liebenauer Stadium",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-8738",
+        "slug": "jagiellonia-8738",
+        "name": "Jagiellonia",
+        "short_name": "JAG",
+        "abbreviation": "JAG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/08/17/jagielonia-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2709",
+        "slug": "lyon-2709",
+        "name": "Lyon",
+        "short_name": "LYO",
+        "abbreviation": "LYO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/03/10/Olympique_Lyonnais-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356855",
+        "date": "2027-01-21T14:45",
+        "status": "scheduled",
+        "venue": "Municipal de Bialystok",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-56",
+        "slug": "besiktas-56",
+        "name": "Besiktas",
+        "short_name": "BES",
+        "abbreviation": "BES",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/17/Besiktas.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6197",
+        "slug": "union-saint-gilloise-6197",
+        "name": "Union Saint-Gilloise",
+        "short_name": "USG",
+        "abbreviation": "USG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/01/union-saint-galloisesvg-77871.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356856",
+        "date": "2027-01-21T14:45",
+        "status": "scheduled",
+        "venue": "Besiktas Park",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2817",
+        "slug": "nec-nijmegen-2817",
+        "name": "NEC Nijmegen",
+        "short_name": "NEC",
+        "abbreviation": "NEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/28/nec-nijmegen-svg-82165.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-81",
+        "slug": "benfica-81",
+        "name": "Benfica",
+        "short_name": "BEN",
+        "abbreviation": "BEN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/benfica.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356857",
+        "date": "2027-01-21T14:45",
+        "status": "scheduled",
+        "venue": "Goffertstadion",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9977",
+        "slug": "lillestrom-9977",
+        "name": "Lilleström",
+        "short_name": "LIL",
+        "abbreviation": "LIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/28/lillestrom-svg-82169.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4224",
+        "slug": "bournemouth-4224",
+        "name": "Bournemouth",
+        "short_name": "BOU",
+        "abbreviation": "BOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/01/AFC_Bournemouth_2013_1.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356858",
+        "date": "2027-01-21T14:45",
+        "status": "scheduled",
+        "venue": "Arasen Stadion",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4905",
+        "slug": "ararat-armenia-4905",
+        "name": "Ararat-Armenia",
+        "short_name": "ARA",
+        "abbreviation": "ARA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/ararat-armenia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6664",
+        "slug": "celje-6664",
+        "name": "Celje",
+        "short_name": "CEL",
+        "abbreviation": "CEL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Celje.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356859",
+        "date": "2027-01-21T14:45",
+        "status": "scheduled",
+        "venue": "Republicano da Armênia",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2686",
+        "slug": "bayer-leverkusen-2686",
+        "name": "Bayer Leverkusen",
+        "short_name": "BYL",
+        "abbreviation": "BYL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/bayersvg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2762",
+        "slug": "rb-salzburg-2762",
+        "name": "RB Salzburg",
+        "short_name": "SAL",
+        "abbreviation": "SAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/20/RB_Salzburg_copy.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356860",
+        "date": "2027-01-21T17:00",
+        "status": "scheduled",
+        "venue": "Leverkusen Arena",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2809",
+        "slug": "az-alkmaar-2809",
+        "name": "AZ Alkmaar",
+        "short_name": "AZA",
+        "abbreviation": "AZA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/AZ_Alkmaar.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2763",
+        "slug": "dinamo-zagreb-2763",
+        "name": "Dínamo Zagreb",
+        "short_name": "ZAG",
+        "abbreviation": "ZAG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/25/svg-01_1.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356861",
+        "date": "2027-01-21T17:00",
+        "status": "scheduled",
+        "venue": "AZ Stadion",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2795",
+        "slug": "celtic-2795",
+        "name": "Celtic",
+        "short_name": "CEL",
+        "abbreviation": "CEL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Celtic_FC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2710",
+        "slug": "olympique-de-marselha-2710",
+        "name": "Olympique de Marselha",
+        "short_name": "OLM",
+        "abbreviation": "OLM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/olympique-marselha-svg-81763.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356862",
+        "date": "2027-01-21T17:00",
+        "status": "scheduled",
+        "venue": "Celtic Park",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2715",
+        "slug": "rennes-2715",
+        "name": "Rennes",
+        "short_name": "REN",
+        "abbreviation": "REN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Stade_Rennais_FC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2770",
+        "slug": "omonia-nicosia-2770",
+        "name": "Omonia Nicósia",
+        "short_name": "OMO",
+        "abbreviation": "OMO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Omonia_Nicosia_8M1qZ7L.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356863",
+        "date": "2027-01-21T17:00",
+        "status": "scheduled",
+        "venue": "Rennes",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2791",
+        "slug": "anderlecht-2791",
+        "name": "Anderlecht",
+        "short_name": "AND",
+        "abbreviation": "AND",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/anderlecht.football.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2674",
+        "slug": "sunderland-2674",
+        "name": "Sunderland",
+        "short_name": "SUN",
+        "abbreviation": "SUN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356864",
+        "date": "2027-01-21T17:00",
+        "status": "scheduled",
+        "venue": "Constant Vanden Stock",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2766",
+        "slug": "lech-poznan-2766",
+        "name": "Lech Poznan",
+        "short_name": "LEC",
+        "abbreviation": "LEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/14/Lech_Poznan.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9877",
+        "slug": "torreense-9877",
+        "name": "Torreense",
+        "short_name": "SUT",
+        "abbreviation": "SUT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/28/torreense-svg-82157.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356865",
+        "date": "2027-01-21T17:00",
+        "status": "scheduled",
+        "venue": "Municipal de Poznan",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3675",
+        "slug": "crystal-palace-3675",
+        "name": "Crystal Palace",
+        "short_name": "CPA",
+        "abbreviation": "CPA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2760",
+        "slug": "sparta-praga-2760",
+        "name": "Sparta Praga",
+        "short_name": "SPR",
+        "abbreviation": "SPR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/22/AC-Sparta-LOGO2021.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356866",
+        "date": "2027-01-21T17:00",
+        "status": "scheduled",
+        "venue": "Selhurst Park ",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3956",
+        "slug": "hapoel-be-er-sheva-3956",
+        "name": "Hapoel Be'er Sheva",
+        "short_name": "HPB",
+        "abbreviation": "HPB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/hapoel-beer-sheva.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3516",
+        "slug": "celta-3516",
+        "name": "Celta",
+        "short_name": "CVI",
+        "abbreviation": "CVI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/18/Celta_de_Vigo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356867",
+        "date": "2027-01-21T17:00",
+        "status": "scheduled",
+        "venue": "Valentin Stanescu",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2848",
+        "slug": "levski-sofia-2848",
+        "name": "Levski Sofia",
+        "short_name": "LEV",
+        "abbreviation": "LEV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/29/levski_sofia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2633",
+        "slug": "milan-2633",
+        "name": "Milan",
+        "short_name": "MIL",
+        "abbreviation": "MIL",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/milan.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356868",
+        "date": "2027-01-21T17:00",
+        "status": "scheduled",
+        "venue": "Nacional Vasil Levski",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Liga Europa 2026",
+        "slug": "liga-europa-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-liga-europa-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/"
+      }
+    }
+  ],
+  "standings": [
+    {
+      "phase": "",
+      "season": "2026",
+      "name": "",
+      "rows": [
+        {
+          "aproveitamento": 88,
+          "derrotas": 0,
+          "empates": 1,
+          "equipe_id": 2623,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/06/27/Juventus.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 6,
+          "gols_pro": 20,
+          "jogos": 6,
+          "nome_popular": "Juventus",
+          "ordem": 1,
+          "pontos": 16,
+          "saldo_gols": 14,
+          "sigla": "JUV",
+          "ultimos_jogos": [
+            "v",
+            "e",
+            "v",
+            "v",
+            "v"
+          ],
+          "variacao": 1,
+          "vitorias": 5
+        },
+        {
+          "aproveitamento": 83,
+          "derrotas": 1,
+          "empates": 0,
+          "equipe_id": 2686,
+          "escudo": "https://s.sde.globo.com/media/organizations/2023/08/18/bayersvg.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 1,
+          "gols_pro": 14,
+          "jogos": 6,
+          "nome_popular": "Bayer Leverkusen",
+          "ordem": 2,
+          "pontos": 15,
+          "saldo_gols": 13,
+          "sigla": "BYL",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "d",
+            "v",
+            "v"
+          ],
+          "variacao": 2,
+          "vitorias": 5
+        },
+        {
+          "aproveitamento": 83,
+          "derrotas": 1,
+          "empates": 0,
+          "equipe_id": 81,
+          "escudo": "https://s.sde.globo.com/media/teams/2018/03/11/benfica.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 8,
+          "gols_pro": 19,
+          "jogos": 6,
+          "nome_popular": "Benfica",
+          "ordem": 3,
+          "pontos": 15,
+          "saldo_gols": 11,
+          "sigla": "BEN",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "v",
+            "d",
+            "v"
+          ],
+          "variacao": 2,
+          "vitorias": 5
+        },
+        {
+          "aproveitamento": 83,
+          "derrotas": 1,
+          "empates": 0,
+          "equipe_id": 4224,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/11/01/AFC_Bournemouth_2013_1.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 6,
+          "gols_pro": 15,
+          "jogos": 6,
+          "nome_popular": "Bournemouth",
+          "ordem": 4,
+          "pontos": 15,
+          "saldo_gols": 9,
+          "sigla": "BOU",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "v",
+            "v",
+            "d"
+          ],
+          "variacao": -3,
+          "vitorias": 5
+        },
+        {
+          "aproveitamento": 72,
+          "derrotas": 1,
+          "empates": 1,
+          "equipe_id": 3952,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/02/14/Ferencvarosi.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 5,
+          "gols_pro": 12,
+          "jogos": 6,
+          "nome_popular": "Ferencváros",
+          "ordem": 5,
+          "pontos": 13,
+          "saldo_gols": 7,
+          "sigla": "FER",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "v",
+            "e",
+            "d"
+          ],
+          "variacao": -2,
+          "vitorias": 4
+        },
+        {
+          "aproveitamento": 72,
+          "derrotas": 1,
+          "empates": 1,
+          "equipe_id": 2817,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/28/nec-nijmegen-svg-82165.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 12,
+          "gols_pro": 14,
+          "jogos": 6,
+          "nome_popular": "NEC Nijmegen",
+          "ordem": 6,
+          "pontos": 13,
+          "saldo_gols": 2,
+          "sigla": "NEC",
+          "ultimos_jogos": [
+            "e",
+            "v",
+            "v",
+            "v",
+            "v"
+          ],
+          "variacao": 2,
+          "vitorias": 4
+        },
+        {
+          "aproveitamento": 66,
+          "derrotas": 0,
+          "empates": 3,
+          "equipe_id": 6197,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/10/01/union-saint-galloisesvg-77871.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 6,
+          "gols_pro": 14,
+          "jogos": 6,
+          "nome_popular": "Union Saint-Gilloise",
+          "ordem": 7,
+          "pontos": 12,
+          "saldo_gols": 8,
+          "sigla": "USG",
+          "ultimos_jogos": [
+            "e",
+            "v",
+            "v",
+            "e",
+            "e"
+          ],
+          "variacao": -1,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 66,
+          "derrotas": 2,
+          "empates": 0,
+          "equipe_id": 2809,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/02/14/AZ_Alkmaar.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 6,
+          "gols_pro": 12,
+          "jogos": 6,
+          "nome_popular": "AZ Alkmaar",
+          "ordem": 8,
+          "pontos": 12,
+          "saldo_gols": 6,
+          "sigla": "AZA",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "d",
+            "v",
+            "v"
+          ],
+          "variacao": 2,
+          "vitorias": 4
+        },
+        {
+          "aproveitamento": 61,
+          "derrotas": 1,
+          "empates": 2,
+          "equipe_id": 2933,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/05/28/Olympiakos_SVG.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 6,
+          "gols_pro": 7,
+          "jogos": 6,
+          "nome_popular": "Olympiacos",
+          "ordem": 9,
+          "pontos": 11,
+          "saldo_gols": 1,
+          "sigla": "OLY",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "e",
+            "d",
+            "e"
+          ],
+          "variacao": 0,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 55,
+          "derrotas": 2,
+          "empates": 1,
+          "equipe_id": 2693,
+          "escudo": "https://s.sde.globo.com/media/organizations/2023/08/18/Hoffenheim.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 8,
+          "gols_pro": 13,
+          "jogos": 6,
+          "nome_popular": "Hoffenheim",
+          "ordem": 10,
+          "pontos": 10,
+          "saldo_gols": 5,
+          "sigla": "HFN",
+          "ultimos_jogos": [
+            "d",
+            "v",
+            "e",
+            "v",
+            "v"
+          ],
+          "variacao": 5,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 55,
+          "derrotas": 2,
+          "empates": 1,
+          "equipe_id": 56,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/07/17/Besiktas.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 13,
+          "gols_pro": 13,
+          "jogos": 6,
+          "nome_popular": "Besiktas",
+          "ordem": 11,
+          "pontos": 10,
+          "saldo_gols": 0,
+          "sigla": "BES",
+          "ultimos_jogos": [
+            "v",
+            "e",
+            "d",
+            "v",
+            "d"
+          ],
+          "variacao": -4,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 55,
+          "derrotas": 2,
+          "empates": 1,
+          "equipe_id": 2762,
+          "escudo": "https://s.sde.globo.com/media/organizations/2023/09/20/RB_Salzburg_copy.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 8,
+          "gols_pro": 6,
+          "jogos": 6,
+          "nome_popular": "RB Salzburg",
+          "ordem": 12,
+          "pontos": 10,
+          "saldo_gols": -2,
+          "sigla": "SAL",
+          "ultimos_jogos": [
+            "d",
+            "e",
+            "d",
+            "v",
+            "v"
+          ],
+          "variacao": 6,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 50,
+          "derrotas": 1,
+          "empates": 3,
+          "equipe_id": 3675,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 9,
+          "gols_pro": 13,
+          "jogos": 6,
+          "nome_popular": "Crystal Palace",
+          "ordem": 13,
+          "pontos": 9,
+          "saldo_gols": 4,
+          "sigla": "CPA",
+          "ultimos_jogos": [
+            "d",
+            "e",
+            "e",
+            "v",
+            "e"
+          ],
+          "variacao": -1,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 50,
+          "derrotas": 3,
+          "empates": 0,
+          "equipe_id": 2633,
+          "escudo": "https://s.sde.globo.com/media/teams/2018/03/11/milan.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 9,
+          "gols_pro": 11,
+          "jogos": 6,
+          "nome_popular": "Milan",
+          "ordem": 14,
+          "pontos": 9,
+          "saldo_gols": 2,
+          "sigla": "MIL",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "d",
+            "v",
+            "v"
+          ],
+          "variacao": 6,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 50,
+          "derrotas": 3,
+          "empates": 0,
+          "equipe_id": 2791,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/29/anderlecht.football.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 8,
+          "gols_pro": 10,
+          "jogos": 6,
+          "nome_popular": "Anderlecht",
+          "ordem": 15,
+          "pontos": 9,
+          "saldo_gols": 2,
+          "sigla": "AND",
+          "ultimos_jogos": [
+            "d",
+            "v",
+            "v",
+            "v",
+            "d"
+          ],
+          "variacao": -4,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 50,
+          "derrotas": 3,
+          "empates": 0,
+          "equipe_id": 3169,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/02/14/Viktoria_Plzen.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 9,
+          "gols_pro": 10,
+          "jogos": 6,
+          "nome_popular": "Viktoria Plzen",
+          "ordem": 16,
+          "pontos": 9,
+          "saldo_gols": 1,
+          "sigla": "VPZ",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "v",
+            "v",
+            "v"
+          ],
+          "variacao": 3,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 50,
+          "derrotas": 1,
+          "empates": 3,
+          "equipe_id": 2715,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/11/Stade_Rennais_FC.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 7,
+          "gols_pro": 7,
+          "jogos": 6,
+          "nome_popular": "Rennes",
+          "ordem": 17,
+          "pontos": 9,
+          "saldo_gols": 0,
+          "sigla": "REN",
+          "ultimos_jogos": [
+            "v",
+            "e",
+            "e",
+            "d",
+            "v"
+          ],
+          "variacao": 5,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 50,
+          "derrotas": 1,
+          "empates": 3,
+          "equipe_id": 2709,
+          "escudo": "https://s.sde.globo.com/media/organizations/2019/03/10/Olympique_Lyonnais-01.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 9,
+          "gols_pro": 8,
+          "jogos": 6,
+          "nome_popular": "Lyon",
+          "ordem": 18,
+          "pontos": 9,
+          "saldo_gols": -1,
+          "sigla": "LYO",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "e",
+            "e",
+            "e"
+          ],
+          "variacao": -4,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 50,
+          "derrotas": 3,
+          "empates": 0,
+          "equipe_id": 2795,
+          "escudo": "https://s.sde.globo.com/media/organizations/2023/09/04/Celtic_FC.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 14,
+          "gols_pro": 11,
+          "jogos": 6,
+          "nome_popular": "Celtic",
+          "ordem": 19,
+          "pontos": 9,
+          "saldo_gols": -3,
+          "sigla": "CEL",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "v",
+            "v",
+            "v"
+          ],
+          "variacao": 6,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 44,
+          "derrotas": 2,
+          "empates": 2,
+          "equipe_id": 2653,
+          "escudo": "https://s.sde.globo.com/media/organizations/2023/09/04/Real_Sociedad.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 8,
+          "gols_pro": 13,
+          "jogos": 6,
+          "nome_popular": "Real Sociedad",
+          "ordem": 20,
+          "pontos": 8,
+          "saldo_gols": 5,
+          "sigla": "RSO",
+          "ultimos_jogos": [
+            "e",
+            "v",
+            "e",
+            "d",
+            "v"
+          ],
+          "variacao": 7,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 44,
+          "derrotas": 2,
+          "empates": 2,
+          "equipe_id": 2848,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/29/levski_sofia.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 7,
+          "gols_pro": 7,
+          "jogos": 6,
+          "nome_popular": "Levski Sofia",
+          "ordem": 21,
+          "pontos": 8,
+          "saldo_gols": 0,
+          "sigla": "LEV",
+          "ultimos_jogos": [
+            "e",
+            "v",
+            "v",
+            "d",
+            "e"
+          ],
+          "variacao": -5,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 44,
+          "derrotas": 2,
+          "empates": 2,
+          "equipe_id": 2674,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 8,
+          "gols_pro": 5,
+          "jogos": 6,
+          "nome_popular": "Sunderland",
+          "ordem": 22,
+          "pontos": 8,
+          "saldo_gols": -3,
+          "sigla": "SUN",
+          "ultimos_jogos": [
+            "v",
+            "e",
+            "d",
+            "e",
+            "d"
+          ],
+          "variacao": -9,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 38,
+          "derrotas": 3,
+          "empates": 1,
+          "equipe_id": 2763,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/02/25/svg-01_1.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 8,
+          "gols_pro": 6,
+          "jogos": 6,
+          "nome_popular": "Dínamo Zagreb",
+          "ordem": 23,
+          "pontos": 7,
+          "saldo_gols": -2,
+          "sigla": "ZAG",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "v",
+            "d",
+            "d"
+          ],
+          "variacao": -6,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 38,
+          "derrotas": 3,
+          "empates": 1,
+          "equipe_id": 2710,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/07/21/olympique-marselha-svg-81763.svg",
+          "faixa_classificacao": {
+            "cor": "#00ffff"
+          },
+          "faixa_classificacao_cor": "#00ffff",
+          "gols_contra": 7,
+          "gols_pro": 4,
+          "jogos": 6,
+          "nome_popular": "Olympique de Marselha",
+          "ordem": 24,
+          "pontos": 7,
+          "saldo_gols": -3,
+          "sigla": "OLM",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "v",
+            "v",
+            "e"
+          ],
+          "variacao": 0,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 33,
+          "derrotas": 4,
+          "empates": 0,
+          "equipe_id": 9877,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/28/torreense-svg-82157.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 14,
+          "gols_pro": 10,
+          "jogos": 6,
+          "nome_popular": "Torreense",
+          "ordem": 25,
+          "pontos": 6,
+          "saldo_gols": -4,
+          "sigla": "SUT",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "v",
+            "d",
+            "d"
+          ],
+          "variacao": -2,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 33,
+          "derrotas": 2,
+          "empates": 3,
+          "equipe_id": 6664,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/02/14/Celje.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 10,
+          "gols_pro": 6,
+          "jogos": 6,
+          "nome_popular": "Celje",
+          "ordem": 26,
+          "pontos": 6,
+          "saldo_gols": -4,
+          "sigla": "CEL",
+          "ultimos_jogos": [
+            "d",
+            "e",
+            "v",
+            "e",
+            "e"
+          ],
+          "variacao": 2,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 33,
+          "derrotas": 4,
+          "empates": 0,
+          "equipe_id": 2770,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/02/14/Omonia_Nicosia_8M1qZ7L.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 14,
+          "gols_pro": 9,
+          "jogos": 6,
+          "nome_popular": "Omonia Nicósia",
+          "ordem": 27,
+          "pontos": 6,
+          "saldo_gols": -5,
+          "sigla": "OMO",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "d",
+            "d",
+            "d"
+          ],
+          "variacao": -1,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 33,
+          "derrotas": 4,
+          "empates": 0,
+          "equipe_id": 9976,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/28/ofi-crete-svg-82161.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 13,
+          "gols_pro": 7,
+          "jogos": 6,
+          "nome_popular": "OFI Crete",
+          "ordem": 28,
+          "pontos": 6,
+          "saldo_gols": -6,
+          "sigla": "OFI",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "v",
+            "d",
+            "d"
+          ],
+          "variacao": -7,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 27,
+          "derrotas": 3,
+          "empates": 2,
+          "equipe_id": 8738,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/08/17/jagielonia-svg.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 10,
+          "gols_pro": 7,
+          "jogos": 6,
+          "nome_popular": "Jagiellonia",
+          "ordem": 29,
+          "pontos": 5,
+          "saldo_gols": -3,
+          "sigla": "JAG",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "d",
+            "e",
+            "e"
+          ],
+          "variacao": 1,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 27,
+          "derrotas": 3,
+          "empates": 2,
+          "equipe_id": 2766,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/02/14/Lech_Poznan.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 15,
+          "gols_pro": 6,
+          "jogos": 6,
+          "nome_popular": "Lech Poznan",
+          "ordem": 30,
+          "pontos": 5,
+          "saldo_gols": -9,
+          "sigla": "LEC",
+          "ultimos_jogos": [
+            "d",
+            "e",
+            "d",
+            "e",
+            "v"
+          ],
+          "variacao": 4,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 22,
+          "derrotas": 4,
+          "empates": 1,
+          "equipe_id": 2760,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/10/22/AC-Sparta-LOGO2021.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 11,
+          "gols_pro": 8,
+          "jogos": 6,
+          "nome_popular": "Sparta Praga",
+          "ordem": 31,
+          "pontos": 4,
+          "saldo_gols": -3,
+          "sigla": "SPR",
+          "ultimos_jogos": [
+            "e",
+            "d",
+            "d",
+            "d",
+            "d"
+          ],
+          "variacao": -2,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 22,
+          "derrotas": 4,
+          "empates": 1,
+          "equipe_id": 3516,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/10/18/Celta_de_Vigo.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 9,
+          "gols_pro": 6,
+          "jogos": 6,
+          "nome_popular": "Celta",
+          "ordem": 32,
+          "pontos": 4,
+          "saldo_gols": -3,
+          "sigla": "CVI",
+          "ultimos_jogos": [
+            "d",
+            "v",
+            "d",
+            "d",
+            "e"
+          ],
+          "variacao": 0,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 22,
+          "derrotas": 4,
+          "empates": 1,
+          "equipe_id": 3170,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/29/sturm-graz.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 10,
+          "gols_pro": 4,
+          "jogos": 6,
+          "nome_popular": "Sturm Graz",
+          "ordem": 33,
+          "pontos": 4,
+          "saldo_gols": -6,
+          "sigla": "STG",
+          "ultimos_jogos": [
+            "d",
+            "v",
+            "d",
+            "d",
+            "d"
+          ],
+          "variacao": -2,
+          "vitorias": 1
+        },
+        {
+          "aproveitamento": 16,
+          "derrotas": 3,
+          "empates": 3,
+          "equipe_id": 9977,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/28/lillestrom-svg-82169.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 13,
+          "gols_pro": 5,
+          "jogos": 6,
+          "nome_popular": "Lilleström",
+          "ordem": 34,
+          "pontos": 3,
+          "saldo_gols": -8,
+          "sigla": "LIL",
+          "ultimos_jogos": [
+            "e",
+            "d",
+            "d",
+            "e",
+            "e"
+          ],
+          "variacao": -1,
+          "vitorias": 0
+        },
+        {
+          "aproveitamento": 5,
+          "derrotas": 5,
+          "empates": 1,
+          "equipe_id": 3956,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/29/hapoel-beer-sheva.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 15,
+          "gols_pro": 3,
+          "jogos": 6,
+          "nome_popular": "Hapoel Be'er Sheva",
+          "ordem": 35,
+          "pontos": 1,
+          "saldo_gols": -12,
+          "sigla": "HPB",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "d",
+            "d",
+            "d"
+          ],
+          "variacao": 0,
+          "vitorias": 0
+        },
+        {
+          "aproveitamento": 0,
+          "derrotas": 6,
+          "empates": 0,
+          "equipe_id": 4905,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/29/ararat-armenia.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 19,
+          "gols_pro": 6,
+          "jogos": 6,
+          "nome_popular": "Ararat-Armenia",
+          "ordem": 36,
+          "pontos": 0,
+          "saldo_gols": -13,
+          "sigla": "ARA",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "d",
+            "d",
+            "d"
+          ],
+          "variacao": 0,
+          "vitorias": 0
+        }
+      ]
+    }
+  ]
+}

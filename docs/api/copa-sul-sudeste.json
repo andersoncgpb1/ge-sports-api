@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Copa Sul-Sudeste 2026",
+    "slug": "copa-sul-sudeste-2026",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "source_id": "ge-api-copa-sul-sudeste-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/copa-sul-sudeste/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 2,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-314",
+      "slug": "avai-314",
+      "name": "Avaí",
+      "short_name": "AVA",
+      "abbreviation": "AVA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/12/avaí.svg"
+    },
+    {
+      "source_id": "ge-team-315",
+      "slug": "chapecoense-315",
+      "name": "Chapecoense",
+      "short_name": "CHA",
+      "abbreviation": "CHA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-314",
+        "slug": "avai-314",
+        "name": "Avaí",
+        "short_name": "AVA",
+        "abbreviation": "AVA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/12/avaí.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-315",
+        "slug": "chapecoense-315",
+        "name": "Chapecoense",
+        "short_name": "CHA",
+        "abbreviation": "CHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353183",
+        "date": "2026-06-03T20:00",
+        "status": "finished",
+        "venue": "Ressacada",
+        "phase": "",
+        "round": "",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/sc/futebol/copa-sul-sudeste/jogo/03-06-2026/avai-chapecoense.ghtml"
+      },
+      "competition": {
+        "name": "Copa Sul-Sudeste 2026",
+        "slug": "copa-sul-sudeste-2026",
+        "season": "2026",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-copa-sul-sudeste-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-sul-sudeste/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-315",
+        "slug": "chapecoense-315",
+        "name": "Chapecoense",
+        "short_name": "CHA",
+        "abbreviation": "CHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-314",
+        "slug": "avai-314",
+        "name": "Avaí",
+        "short_name": "AVA",
+        "abbreviation": "AVA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/12/avaí.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353184",
+        "date": "2026-06-07T11:00",
+        "status": "finished",
+        "venue": "Arena Condá",
+        "phase": "",
+        "round": "",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": 4,
+        "away_penalties": 5,
+        "ge_match_url": "https://ge.globo.com/sc/futebol/copa-sul-sudeste/jogo/07-06-2026/chapecoense-avai.ghtml"
+      },
+      "competition": {
+        "name": "Copa Sul-Sudeste 2026",
+        "slug": "copa-sul-sudeste-2026",
+        "season": "2026",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-copa-sul-sudeste-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/copa-sul-sudeste/"
+      }
+    }
+  ],
+  "standings": []
+}

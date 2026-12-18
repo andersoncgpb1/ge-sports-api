@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "copa do mundo masculina 2023",
+    "slug": "copa-do-mundo-masculina-2023",
+    "season": "2023",
+    "group": "Descobertas no GE",
+    "sport": "basketball",
+    "source_id": "ge-api-copa-do-mundo-masculina-2023",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/basquete/copa-do-mundo-de-basquete-masculino/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 1,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-5873",
+      "slug": "alemanha-5873",
+      "name": "Alemanha",
+      "short_name": "ALE",
+      "abbreviation": "ALE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/06/Alemanha.svg"
+    },
+    {
+      "source_id": "ge-team-6559",
+      "slug": "servia-6559",
+      "name": "Sérvia",
+      "short_name": "SER",
+      "abbreviation": "SER",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/06/Sérvia.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-5873",
+        "slug": "alemanha-5873",
+        "name": "Alemanha",
+        "short_name": "ALE",
+        "abbreviation": "ALE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/06/Alemanha.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6559",
+        "slug": "servia-6559",
+        "name": "Sérvia",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/06/Sérvia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-311862",
+        "date": "2023-09-10T09:40",
+        "status": "finished",
+        "venue": "Mall of Asia Arena",
+        "phase": "",
+        "round": "",
+        "home_score": 83,
+        "away_score": 77,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa do mundo masculina 2023",
+        "slug": "copa-do-mundo-masculina-2023",
+        "season": "2023",
+        "group": "Descobertas no GE",
+        "sport": "basketball",
+        "source_id": "ge-api-copa-do-mundo-masculina-2023",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/copa-do-mundo-de-basquete-masculino/"
+      }
+    }
+  ],
+  "standings": []
+}

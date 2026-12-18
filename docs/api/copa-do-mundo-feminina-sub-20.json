@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
+  "competition": {
+    "name": "Copa do Mundo Feminina Sub-20 2026",
+    "slug": "copa-do-mundo-feminina-sub-20-2026",
+    "season": "2026",
+    "group": "Campeonatos encerrados",
+    "sport": "football",
+    "source_id": "ge-api-copa-do-mundo-feminina-sub-20-2026",
+    "provider": "ge-github-api",
+    "source_url": "https://ge.globo.com/futebol/futebol-internacional/copa-do-mundo-feminina-sub-20/"
+  },
+  "phase": "",
+  "counts": {
+    "teams": 2,
+    "matches": 1,
+    "standings": 0
+  },
+  "captured_endpoints": [],
+  "teams": [
+    {
+      "source_id": "ge-team-8833",
+      "slug": "espanha-8833",
+      "name": "Espanha",
+      "short_name": "ESP",
+      "abbreviation": "ESP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Espanha.svg"
+    },
+    {
+      "source_id": "ge-team-8847",
+      "slug": "coreia-do-norte-8847",
+      "name": "Coreia do Norte",
+      "short_name": "CNO",
+      "abbreviation": "CNO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/05/Coreia_do_Norte.svg"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-8833",
+        "slug": "espanha-8833",
+        "name": "Espanha",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/03/Espanha.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-8847",
+        "slug": "coreia-do-norte-8847",
+        "name": "Coreia do Norte",
+        "short_name": "CNO",
+        "abbreviation": "CNO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/05/Coreia_do_Norte.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357356",
+        "date": "2026-09-27T13:00",
+        "status": "finished",
+        "venue": "Władysław Król",
+        "phase": "",
+        "round": "",
+        "home_score": 0,
+        "away_score": 0,
+        "home_penalties": 4,
+        "away_penalties": 3,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Copa do Mundo Feminina Sub-20 2026",
+        "slug": "copa-do-mundo-feminina-sub-20-2026",
+        "season": "2026",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-copa-do-mundo-feminina-sub-20-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/copa-do-mundo-feminina-sub-20/"
+      }
+    }
+  ],
+  "standings": []
+}

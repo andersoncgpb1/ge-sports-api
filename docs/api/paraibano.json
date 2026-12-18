@@ -1,9 +1,11 @@
 {
-  "generated_at": "2026-12-18T00:43:10.291371+00:00",
+  "generated_at": "2026-12-18T02:00:29.206146+00:00",
   "competition": {
-    "name": "Campeonato Paraibano 2027",
+    "name": "paraibano 2027",
     "slug": "paraibano-2027",
     "season": "2027",
+    "group": "Regionais e estaduais",
+    "sport": "football",
     "source_id": "ge-api-paraibano-2027",
     "provider": "ge-github-api",
     "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
@@ -11,9 +13,19 @@
   "phase": "Primeira fase",
   "counts": {
     "teams": 10,
-    "matches": 5
+    "matches": 45,
+    "standings": 1
   },
-  "captured_endpoints": [],
+  "captured_endpoints": [
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-paraibano-2027%22%2C%22championshipSlug%22%3A%22campeonato-paraibano%22%2C%22championshipEditionSlug%22%3A%22paraibano-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A2%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-paraibano-2027%22%2C%22championshipSlug%22%3A%22campeonato-paraibano%22%2C%22championshipEditionSlug%22%3A%22paraibano-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A3%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-paraibano-2027%22%2C%22championshipSlug%22%3A%22campeonato-paraibano%22%2C%22championshipEditionSlug%22%3A%22paraibano-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A4%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-paraibano-2027%22%2C%22championshipSlug%22%3A%22campeonato-paraibano%22%2C%22championshipEditionSlug%22%3A%22paraibano-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A5%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-paraibano-2027%22%2C%22championshipSlug%22%3A%22campeonato-paraibano%22%2C%22championshipEditionSlug%22%3A%22paraibano-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A6%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-paraibano-2027%22%2C%22championshipSlug%22%3A%22campeonato-paraibano%22%2C%22championshipEditionSlug%22%3A%22paraibano-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A7%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-paraibano-2027%22%2C%22championshipSlug%22%3A%22campeonato-paraibano%22%2C%22championshipEditionSlug%22%3A%22paraibano-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A8%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-paraibano-2027%22%2C%22championshipSlug%22%3A%22campeonato-paraibano%22%2C%22championshipEditionSlug%22%3A%22paraibano-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22profissional%22%2C%22round%22%3A9%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
+  ],
   "teams": [
     {
       "source_id": "ge-team-349",
@@ -81,7 +93,7 @@
     },
     {
       "source_id": "ge-team-9924",
-      "slug": "atl-tico-santa-rita-9924",
+      "slug": "atletico-santa-rita-9924",
       "name": "Atlético Santa Rita",
       "short_name": "ASR",
       "abbreviation": "ASR",
@@ -89,7 +101,7 @@
     },
     {
       "source_id": "ge-team-1363",
-      "slug": "atl-tico-pb-1363",
+      "slug": "atletico-pb-1363",
       "name": "Atlético-PB",
       "short_name": "ATL",
       "abbreviation": "ATL",
@@ -128,9 +140,11 @@
         "ge_match_url": ""
       },
       "competition": {
-        "name": "Campeonato Paraibano 2027",
+        "name": "paraibano 2027",
         "slug": "paraibano-2027",
         "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
         "source_id": "ge-api-paraibano-2027",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
@@ -167,9 +181,11 @@
         "ge_match_url": ""
       },
       "competition": {
-        "name": "Campeonato Paraibano 2027",
+        "name": "paraibano 2027",
         "slug": "paraibano-2027",
         "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
         "source_id": "ge-api-paraibano-2027",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
@@ -206,9 +222,11 @@
         "ge_match_url": ""
       },
       "competition": {
-        "name": "Campeonato Paraibano 2027",
+        "name": "paraibano 2027",
         "slug": "paraibano-2027",
         "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
         "source_id": "ge-api-paraibano-2027",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
@@ -245,9 +263,11 @@
         "ge_match_url": ""
       },
       "competition": {
-        "name": "Campeonato Paraibano 2027",
+        "name": "paraibano 2027",
         "slug": "paraibano-2027",
         "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
         "source_id": "ge-api-paraibano-2027",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
@@ -256,7 +276,7 @@
     {
       "home_team": {
         "source_id": "ge-team-9924",
-        "slug": "atl-tico-santa-rita-9924",
+        "slug": "atletico-santa-rita-9924",
         "name": "Atlético Santa Rita",
         "short_name": "ASR",
         "abbreviation": "ASR",
@@ -264,7 +284,7 @@
       },
       "away_team": {
         "source_id": "ge-team-1363",
-        "slug": "atl-tico-pb-1363",
+        "slug": "atletico-pb-1363",
         "name": "Atlético-PB",
         "short_name": "ATL",
         "abbreviation": "ATL",
@@ -284,14 +304,1870 @@
         "ge_match_url": ""
       },
       "competition": {
-        "name": "Campeonato Paraibano 2027",
+        "name": "paraibano 2027",
         "slug": "paraibano-2027",
         "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5679",
+        "slug": "serra-branca-5679",
+        "name": "Serra Branca",
+        "short_name": "SEB",
+        "abbreviation": "SEB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/03/serra-branca-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-349",
+        "slug": "botafogo-pb-349",
+        "name": "Botafogo-PB",
+        "short_name": "BOT",
+        "abbreviation": "BOT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/02/12/botsvg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359732",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2988",
+        "slug": "nacional-de-patos-2988",
+        "name": "Nacional de Patos",
+        "short_name": "NAP",
+        "abbreviation": "NAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/NacionalPatos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-347",
+        "slug": "campinense-347",
+        "name": "Campinense",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/teams/2020/01/14/Campinense-PB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359733",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-346",
+        "slug": "treze-346",
+        "name": "Treze",
+        "short_name": "TRZ",
+        "abbreviation": "TRZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/04/18/Treze.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1305",
+        "slug": "sousa-1305",
+        "name": "Sousa",
+        "short_name": "SOU",
+        "abbreviation": "SOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Sousa.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359734",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1363",
+        "slug": "atletico-pb-1363",
+        "name": "Atlético-PB",
+        "short_name": "ATL",
+        "abbreviation": "ATL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/18/Atlético_de_Cajazeiras-PB.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3441",
+        "slug": "cruzeiro-pb-3441",
+        "name": "Cruzeiro-PB",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/09/Cruzeiro_PB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359735",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2943",
+        "slug": "esporte-de-patos-2943",
+        "name": "Esporte de Patos",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/10/Esporte_de_Patos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9924",
+        "slug": "atletico-santa-rita-9924",
+        "name": "Atlético Santa Rita",
+        "short_name": "ASR",
+        "abbreviation": "ASR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/Atlético_Santa_Rita_LsZEWB9.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359736",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-346",
+        "slug": "treze-346",
+        "name": "Treze",
+        "short_name": "TRZ",
+        "abbreviation": "TRZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/04/18/Treze.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-349",
+        "slug": "botafogo-pb-349",
+        "name": "Botafogo-PB",
+        "short_name": "BOT",
+        "abbreviation": "BOT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/02/12/botsvg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359737",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-347",
+        "slug": "campinense-347",
+        "name": "Campinense",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/teams/2020/01/14/Campinense-PB.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1363",
+        "slug": "atletico-pb-1363",
+        "name": "Atlético-PB",
+        "short_name": "ATL",
+        "abbreviation": "ATL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/18/Atlético_de_Cajazeiras-PB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359738",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1305",
+        "slug": "sousa-1305",
+        "name": "Sousa",
+        "short_name": "SOU",
+        "abbreviation": "SOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Sousa.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9924",
+        "slug": "atletico-santa-rita-9924",
+        "name": "Atlético Santa Rita",
+        "short_name": "ASR",
+        "abbreviation": "ASR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/Atlético_Santa_Rita_LsZEWB9.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359739",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2988",
+        "slug": "nacional-de-patos-2988",
+        "name": "Nacional de Patos",
+        "short_name": "NAP",
+        "abbreviation": "NAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/NacionalPatos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2943",
+        "slug": "esporte-de-patos-2943",
+        "name": "Esporte de Patos",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/10/Esporte_de_Patos.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359740",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3441",
+        "slug": "cruzeiro-pb-3441",
+        "name": "Cruzeiro-PB",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/09/Cruzeiro_PB.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5679",
+        "slug": "serra-branca-5679",
+        "name": "Serra Branca",
+        "short_name": "SEB",
+        "abbreviation": "SEB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/03/serra-branca-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359741",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-349",
+        "slug": "botafogo-pb-349",
+        "name": "Botafogo-PB",
+        "short_name": "BOT",
+        "abbreviation": "BOT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/02/12/botsvg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3441",
+        "slug": "cruzeiro-pb-3441",
+        "name": "Cruzeiro-PB",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/09/Cruzeiro_PB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359742",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5679",
+        "slug": "serra-branca-5679",
+        "name": "Serra Branca",
+        "short_name": "SEB",
+        "abbreviation": "SEB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/03/serra-branca-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-347",
+        "slug": "campinense-347",
+        "name": "Campinense",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/teams/2020/01/14/Campinense-PB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359743",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1363",
+        "slug": "atletico-pb-1363",
+        "name": "Atlético-PB",
+        "short_name": "ATL",
+        "abbreviation": "ATL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/18/Atlético_de_Cajazeiras-PB.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-346",
+        "slug": "treze-346",
+        "name": "Treze",
+        "short_name": "TRZ",
+        "abbreviation": "TRZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/04/18/Treze.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359744",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9924",
+        "slug": "atletico-santa-rita-9924",
+        "name": "Atlético Santa Rita",
+        "short_name": "ASR",
+        "abbreviation": "ASR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/Atlético_Santa_Rita_LsZEWB9.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2988",
+        "slug": "nacional-de-patos-2988",
+        "name": "Nacional de Patos",
+        "short_name": "NAP",
+        "abbreviation": "NAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/NacionalPatos.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359745",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2943",
+        "slug": "esporte-de-patos-2943",
+        "name": "Esporte de Patos",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/10/Esporte_de_Patos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1305",
+        "slug": "sousa-1305",
+        "name": "Sousa",
+        "short_name": "SOU",
+        "abbreviation": "SOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Sousa.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359746",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-347",
+        "slug": "campinense-347",
+        "name": "Campinense",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/teams/2020/01/14/Campinense-PB.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3441",
+        "slug": "cruzeiro-pb-3441",
+        "name": "Cruzeiro-PB",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/09/Cruzeiro_PB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359747",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2988",
+        "slug": "nacional-de-patos-2988",
+        "name": "Nacional de Patos",
+        "short_name": "NAP",
+        "abbreviation": "NAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/NacionalPatos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1363",
+        "slug": "atletico-pb-1363",
+        "name": "Atlético-PB",
+        "short_name": "ATL",
+        "abbreviation": "ATL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/18/Atlético_de_Cajazeiras-PB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359748",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-346",
+        "slug": "treze-346",
+        "name": "Treze",
+        "short_name": "TRZ",
+        "abbreviation": "TRZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/04/18/Treze.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2943",
+        "slug": "esporte-de-patos-2943",
+        "name": "Esporte de Patos",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/10/Esporte_de_Patos.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359749",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1305",
+        "slug": "sousa-1305",
+        "name": "Sousa",
+        "short_name": "SOU",
+        "abbreviation": "SOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Sousa.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-349",
+        "slug": "botafogo-pb-349",
+        "name": "Botafogo-PB",
+        "short_name": "BOT",
+        "abbreviation": "BOT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/02/12/botsvg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359750",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5679",
+        "slug": "serra-branca-5679",
+        "name": "Serra Branca",
+        "short_name": "SEB",
+        "abbreviation": "SEB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/03/serra-branca-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9924",
+        "slug": "atletico-santa-rita-9924",
+        "name": "Atlético Santa Rita",
+        "short_name": "ASR",
+        "abbreviation": "ASR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/Atlético_Santa_Rita_LsZEWB9.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359751",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-347",
+        "slug": "campinense-347",
+        "name": "Campinense",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/teams/2020/01/14/Campinense-PB.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-346",
+        "slug": "treze-346",
+        "name": "Treze",
+        "short_name": "TRZ",
+        "abbreviation": "TRZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/04/18/Treze.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359752",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-349",
+        "slug": "botafogo-pb-349",
+        "name": "Botafogo-PB",
+        "short_name": "BOT",
+        "abbreviation": "BOT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/02/12/botsvg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9924",
+        "slug": "atletico-santa-rita-9924",
+        "name": "Atlético Santa Rita",
+        "short_name": "ASR",
+        "abbreviation": "ASR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/Atlético_Santa_Rita_LsZEWB9.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359753",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2988",
+        "slug": "nacional-de-patos-2988",
+        "name": "Nacional de Patos",
+        "short_name": "NAP",
+        "abbreviation": "NAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/NacionalPatos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5679",
+        "slug": "serra-branca-5679",
+        "name": "Serra Branca",
+        "short_name": "SEB",
+        "abbreviation": "SEB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/03/serra-branca-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359754",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1363",
+        "slug": "atletico-pb-1363",
+        "name": "Atlético-PB",
+        "short_name": "ATL",
+        "abbreviation": "ATL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/18/Atlético_de_Cajazeiras-PB.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2943",
+        "slug": "esporte-de-patos-2943",
+        "name": "Esporte de Patos",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/10/Esporte_de_Patos.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359755",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3441",
+        "slug": "cruzeiro-pb-3441",
+        "name": "Cruzeiro-PB",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/09/Cruzeiro_PB.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1305",
+        "slug": "sousa-1305",
+        "name": "Sousa",
+        "short_name": "SOU",
+        "abbreviation": "SOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Sousa.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359756",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2943",
+        "slug": "esporte-de-patos-2943",
+        "name": "Esporte de Patos",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/10/Esporte_de_Patos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3441",
+        "slug": "cruzeiro-pb-3441",
+        "name": "Cruzeiro-PB",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/09/Cruzeiro_PB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359757",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5679",
+        "slug": "serra-branca-5679",
+        "name": "Serra Branca",
+        "short_name": "SEB",
+        "abbreviation": "SEB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/03/serra-branca-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1363",
+        "slug": "atletico-pb-1363",
+        "name": "Atlético-PB",
+        "short_name": "ATL",
+        "abbreviation": "ATL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/18/Atlético_de_Cajazeiras-PB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359758",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-349",
+        "slug": "botafogo-pb-349",
+        "name": "Botafogo-PB",
+        "short_name": "BOT",
+        "abbreviation": "BOT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/02/12/botsvg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-347",
+        "slug": "campinense-347",
+        "name": "Campinense",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/teams/2020/01/14/Campinense-PB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359759",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1305",
+        "slug": "sousa-1305",
+        "name": "Sousa",
+        "short_name": "SOU",
+        "abbreviation": "SOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Sousa.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2988",
+        "slug": "nacional-de-patos-2988",
+        "name": "Nacional de Patos",
+        "short_name": "NAP",
+        "abbreviation": "NAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/NacionalPatos.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359760",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9924",
+        "slug": "atletico-santa-rita-9924",
+        "name": "Atlético Santa Rita",
+        "short_name": "ASR",
+        "abbreviation": "ASR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/Atlético_Santa_Rita_LsZEWB9.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-346",
+        "slug": "treze-346",
+        "name": "Treze",
+        "short_name": "TRZ",
+        "abbreviation": "TRZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/04/18/Treze.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359761",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-346",
+        "slug": "treze-346",
+        "name": "Treze",
+        "short_name": "TRZ",
+        "abbreviation": "TRZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/04/18/Treze.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5679",
+        "slug": "serra-branca-5679",
+        "name": "Serra Branca",
+        "short_name": "SEB",
+        "abbreviation": "SEB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/03/serra-branca-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359762",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2943",
+        "slug": "esporte-de-patos-2943",
+        "name": "Esporte de Patos",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/10/Esporte_de_Patos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-349",
+        "slug": "botafogo-pb-349",
+        "name": "Botafogo-PB",
+        "short_name": "BOT",
+        "abbreviation": "BOT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/02/12/botsvg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359763",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3441",
+        "slug": "cruzeiro-pb-3441",
+        "name": "Cruzeiro-PB",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/09/Cruzeiro_PB.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2988",
+        "slug": "nacional-de-patos-2988",
+        "name": "Nacional de Patos",
+        "short_name": "NAP",
+        "abbreviation": "NAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/NacionalPatos.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359764",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1363",
+        "slug": "atletico-pb-1363",
+        "name": "Atlético-PB",
+        "short_name": "ATL",
+        "abbreviation": "ATL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/18/Atlético_de_Cajazeiras-PB.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1305",
+        "slug": "sousa-1305",
+        "name": "Sousa",
+        "short_name": "SOU",
+        "abbreviation": "SOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Sousa.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359765",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-347",
+        "slug": "campinense-347",
+        "name": "Campinense",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/teams/2020/01/14/Campinense-PB.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9924",
+        "slug": "atletico-santa-rita-9924",
+        "name": "Atlético Santa Rita",
+        "short_name": "ASR",
+        "abbreviation": "ASR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/Atlético_Santa_Rita_LsZEWB9.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359766",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-349",
+        "slug": "botafogo-pb-349",
+        "name": "Botafogo-PB",
+        "short_name": "BOT",
+        "abbreviation": "BOT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2020/02/12/botsvg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1363",
+        "slug": "atletico-pb-1363",
+        "name": "Atlético-PB",
+        "short_name": "ATL",
+        "abbreviation": "ATL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/18/Atlético_de_Cajazeiras-PB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359767",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2988",
+        "slug": "nacional-de-patos-2988",
+        "name": "Nacional de Patos",
+        "short_name": "NAP",
+        "abbreviation": "NAP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/NacionalPatos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-346",
+        "slug": "treze-346",
+        "name": "Treze",
+        "short_name": "TRZ",
+        "abbreviation": "TRZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/04/18/Treze.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359768",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1305",
+        "slug": "sousa-1305",
+        "name": "Sousa",
+        "short_name": "SOU",
+        "abbreviation": "SOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Sousa.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-347",
+        "slug": "campinense-347",
+        "name": "Campinense",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/teams/2020/01/14/Campinense-PB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359769",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9924",
+        "slug": "atletico-santa-rita-9924",
+        "name": "Atlético Santa Rita",
+        "short_name": "ASR",
+        "abbreviation": "ASR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/Atlético_Santa_Rita_LsZEWB9.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3441",
+        "slug": "cruzeiro-pb-3441",
+        "name": "Cruzeiro-PB",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/09/Cruzeiro_PB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359770",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-paraibano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5679",
+        "slug": "serra-branca-5679",
+        "name": "Serra Branca",
+        "short_name": "SEB",
+        "abbreviation": "SEB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/03/serra-branca-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2943",
+        "slug": "esporte-de-patos-2943",
+        "name": "Esporte de Patos",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/10/Esporte_de_Patos.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359771",
+        "date": "",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "paraibano 2027",
+        "slug": "paraibano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
         "source_id": "ge-api-paraibano-2027",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/"
       }
     }
   ],
-  "standings": []
+  "standings": [
+    {
+      "phase": "Primeira fase",
+      "season": "2027",
+      "name": "",
+      "columns": [
+        {
+          "slug": "pontos",
+          "name": "Pontos",
+          "shortname": "P",
+          "order": 1
+        },
+        {
+          "slug": "jogos",
+          "name": "Jogos",
+          "shortname": "J",
+          "order": 2
+        },
+        {
+          "slug": "vitorias",
+          "name": "Vitórias",
+          "shortname": "V",
+          "order": 3
+        },
+        {
+          "slug": "empates",
+          "name": "Empates",
+          "shortname": "E",
+          "order": 4
+        },
+        {
+          "slug": "derrotas",
+          "name": "Derrotas",
+          "shortname": "D",
+          "order": 5
+        },
+        {
+          "slug": "gols-pro",
+          "name": "Gols pró",
+          "shortname": "GP",
+          "order": 6
+        },
+        {
+          "slug": "gols-contra",
+          "name": "Gols contra",
+          "shortname": "GC",
+          "order": 7
+        },
+        {
+          "slug": "saldo-de-gols",
+          "name": "Saldo de gols",
+          "shortname": "SG",
+          "order": 8
+        },
+        {
+          "slug": "aproveitamento",
+          "name": "Aproveitamento",
+          "shortname": "%",
+          "order": 9
+        }
+      ],
+      "rows": [
+        {
+          "position": 1,
+          "team": "Atlético Santa Rita",
+          "values": {
+            "gols-contra": 0,
+            "jogos": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "gols-pro": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Atlético-PB",
+          "values": {
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Botafogo-PB",
+          "values": {
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "derrotas": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Campinense",
+          "values": {
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Cruzeiro-PB",
+          "values": {
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "gols-pro": 0,
+            "jogos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Esporte de Patos",
+          "values": {
+            "derrotas": 0,
+            "empates": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Nacional de Patos",
+          "values": {
+            "derrotas": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Serra Branca",
+          "values": {
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "gols-pro": 0,
+            "pontos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Sousa",
+          "values": {
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Treze",
+          "values": {
+            "vitorias": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
+            "derrotas": 0
+          }
+        }
+      ]
+    }
+  ]
 }
