@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:29:41.855832+00:00",
+  "generated_at": "2026-12-18T17:52:35.805227+00:00",
   "competition": {
     "name": "Campeonato Saudita 2026",
     "slug": "campeonato-saudita-2026",
@@ -471,12 +471,12 @@
       "match": {
         "source_id": "ge-match-355962",
         "date": "2026-12-18T10:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Prince Mohamed bin Fahd",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 5,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -793,7 +793,7 @@
           "vitorias": 6
         },
         {
-          "aproveitamento": 37,
+          "aproveitamento": 41,
           "derrotas": 6,
           "empates": 5,
           "equipe_id": 9933,
@@ -802,27 +802,27 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 19,
-          "gols_pro": 13,
-          "jogos": 15,
+          "gols_contra": 20,
+          "gols_pro": 18,
+          "jogos": 16,
           "nome_popular": "Diriyah",
           "ordem": 10,
-          "pontos": 17,
-          "saldo_gols": -6,
+          "pontos": 20,
+          "saldo_gols": -2,
           "sigla": "DIR",
           "ultimos_jogos": [
             "d",
-            "d",
             "e",
             "d",
-            "e"
+            "e",
+            "v"
           ],
           "variacao": 0,
-          "vitorias": 4
+          "vitorias": 5
         },
         {
-          "aproveitamento": 35,
-          "derrotas": 5,
+          "aproveitamento": 33,
+          "derrotas": 6,
           "empates": 7,
           "equipe_id": 6601,
           "escudo": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Khaleej_FC_Logo.svg.svg",
@@ -830,19 +830,19 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 26,
-          "gols_pro": 18,
-          "jogos": 15,
+          "gols_contra": 31,
+          "gols_pro": 19,
+          "jogos": 16,
           "nome_popular": "Al-Khaleej",
           "ordem": 11,
           "pontos": 16,
-          "saldo_gols": -8,
+          "saldo_gols": -12,
           "sigla": "KHA",
           "ultimos_jogos": [
-            "d",
             "v",
             "d",
             "e",
+            "d",
             "d"
           ],
           "variacao": 0,
