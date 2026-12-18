@@ -22,11 +22,9 @@ jobs:
           cache: "pip"
 
       - name: Install dependencies
-        run: |
-          pip install -r requirements.txt
-          playwright install chromium --with-deps
+        run: pip install -r requirements.txt
 
-      - name: Run GE sync
+      - name: Run GE sync (all competitions)
         run: python sync.py
 
       - name: Commit updated JSON feeds
@@ -37,6 +35,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Sem alterações nos JSONs."
           else
-            git commit -m "chore: update GE sports JSON feeds"
+            git commit -m "chore: update all GE sports JSON feeds"
             git push
           fi
