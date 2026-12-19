@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 14:36:07",
+  "generated_at": "19-12-2026 14:39:28",
   "timezone": "UTC-3",
   "date": "19-12-2026",
   "total": 32,
@@ -1113,47 +1113,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-6751",
-        "slug": "paulistano-barueri-6751",
-        "name": "Paulistano Barueri",
-        "short_name": "PBR",
-        "abbreviation": "PBR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/barueri-svg-65064.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6750",
-        "slug": "osasco-6750",
-        "name": "Osasco",
-        "short_name": "OSA",
-        "abbreviation": "OSA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/Osasco.svg"
-      },
-      "match": {
-        "source_id": "ge-match-357557",
-        "date": "19-12-2026 21:00",
-        "status": "scheduled",
-        "venue": "Ginásio Sportville",
-        "phase": "Primeira fase",
-        "round": "11ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Superliga Feminina de Vôlei 2026",
-        "slug": "superliga-feminina-de-volei-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "volleyball",
-        "source_id": "ge-api-superliga-feminina-de-volei-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-4660",
         "slug": "atlanta-hawks-4660",
         "name": "Atlanta Hawks",
@@ -1191,6 +1150,47 @@
         "source_id": "ge-api-nba-2026-27-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6751",
+        "slug": "paulistano-barueri-6751",
+        "name": "Paulistano Barueri",
+        "short_name": "PBR",
+        "abbreviation": "PBR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/barueri-svg-65064.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6750",
+        "slug": "osasco-6750",
+        "name": "Osasco",
+        "short_name": "OSA",
+        "abbreviation": "OSA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/Osasco.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357557",
+        "date": "19-12-2026 21:00",
+        "status": "scheduled",
+        "venue": "Ginásio Sportville",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Feminina de Vôlei 2026",
+        "slug": "superliga-feminina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-feminina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
       }
     },
     {
