@@ -1,6 +1,6 @@
 {
   "api_version": "2.0",
-  "generated_at": "2026-12-19T06:20:12.507970+00:00",
+  "generated_at": "2026-12-19T12:40:50.448670+00:00",
   "date_brt": "2026-12-19",
   "total": 28,
   "matches": [
@@ -307,49 +307,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-6618",
-        "slug": "elversberg-6618",
-        "name": "Elversberg",
-        "short_name": "ELV",
-        "abbreviation": "ELV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/10/sv-elversberg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2689",
-        "slug": "hamburgo-2689",
-        "name": "Hamburgo",
-        "short_name": "HSV",
-        "abbreviation": "HSV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Hamburger_SV_1.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354195",
-        "date": "2026-12-19T12:00",
-        "status": "scheduled",
-        "venue": "Waldstadion an der Kaiserlinde",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-4224",
         "slug": "bournemouth-4224",
         "name": "Bournemouth",
@@ -522,6 +479,49 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-6618",
+        "slug": "elversberg-6618",
+        "name": "Elversberg",
+        "short_name": "ELV",
+        "abbreviation": "ELV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/10/sv-elversberg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2689",
+        "slug": "hamburgo-2689",
+        "name": "Hamburgo",
+        "short_name": "HSV",
+        "abbreviation": "HSV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Hamburger_SV_1.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354195",
+        "date": "2026-12-19T12:00",
+        "status": "scheduled",
+        "venue": "Waldstadion an der Kaiserlinde",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "category": "nacionais",
+        "category_label": "Nacionais",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-2638",
         "slug": "valencia-2638",
         "name": "Valencia",
@@ -608,49 +608,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-4352",
-        "slug": "rb-leipzig-4352",
-        "name": "RB Leipzig",
-        "short_name": "RBL",
-        "abbreviation": "RBL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/rbsvg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2687",
-        "slug": "borussia-dortmund-2687",
-        "name": "Borussia Dortmund",
-        "short_name": "BRD",
-        "abbreviation": "BRD",
-        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/borussia-dortmund.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354188",
-        "date": "2026-12-19T14:30",
-        "status": "scheduled",
-        "venue": "Arena Leipzig",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-2667",
         "slug": "liverpool-2667",
         "name": "Liverpool",
@@ -733,6 +690,49 @@
         "source_id": "ge-api-la-liga-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4352",
+        "slug": "rb-leipzig-4352",
+        "name": "RB Leipzig",
+        "short_name": "RBL",
+        "abbreviation": "RBL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/rbsvg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2687",
+        "slug": "borussia-dortmund-2687",
+        "name": "Borussia Dortmund",
+        "short_name": "BRD",
+        "abbreviation": "BRD",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/borussia-dortmund.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354188",
+        "date": "2026-12-19T14:30",
+        "status": "scheduled",
+        "venue": "Arena Leipzig",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "category": "nacionais",
+        "category_label": "Nacionais",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
       }
     },
     {
