@@ -3,47 +3,970 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GE Sports API — Todas as Competições</title>
+  <title>GE Sports API — Central Moderna de Dados Esportivos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 980px; margin: 32px auto; padding: 0 20px; color: #111827; background: #fff; }
-    h1 { font-size: 1.6rem; margin: 0 0 0.25rem; }
-    .meta { color: #6b7280; font-size: 0.92rem; margin-bottom: 1rem; }
-    input[type="search"] { width: 100%; max-width: 420px; padding: 9px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 0.95rem; margin-bottom: 1rem; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
-    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #e5e7eb; }
-    th { background: #f9fafb; font-weight: 600; }
-    a { color: #0f766e; text-decoration: none; font-weight: 600; }
-    a:hover { text-decoration: underline; }
-    .badge { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 0.78rem; background: #f3f4f6; color: #374151; }
+    :root {
+      --navy: #071242;
+      --navy-2: #0d1d61;
+      --blue: #0000dc;
+      --red: #fa1414;
+      --green: #008037;
+      --ink: #0f172a;
+      --muted: #475569;
+      --soft: #f3f6fc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background: var(--soft);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+    /* HERO */
+    .hero {
+      background:
+        radial-gradient(circle at 88% 12%, rgba(250, 20, 20, 0.28), transparent 44%),
+        radial-gradient(circle at 12% 86%, rgba(0, 0, 220, 0.42), transparent 50%),
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(135deg, #071242 0%, #0d1d61 58%, #102578 100%);
+      background-size: auto, auto, 42px 42px, 42px 42px, auto;
+      color: #ffffff;
+      padding: 46px 0 38px;
+      border-bottom: 3px solid var(--green);
+    }
+    .hero-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .eyebrow-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+    .pill-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.2);
+      border: 1px solid rgba(134, 239, 172, 0.35);
+      color: #86efac;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .dot {
+      width: 8px; height: 8px; border-radius: 50%; background: #22c55e;
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.28);
+      animation: pulse 1.6s infinite ease-in-out;
+    }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.45;transform:scale(.8)} }
+    .pill-ver {
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #e2e8f0;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      color: #ffffff;
+    }
+    .hero-sub {
+      margin: 0;
+      font-size: 15.5px;
+      color: rgba(255, 255, 255, 0.82);
+      max-width: 620px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      border: 0;
+      cursor: pointer;
+      transition: transform .16s ease, box-shadow .16s ease, background .16s ease;
+    }
+    .btn-primary { background: var(--red); color: #ffffff; box-shadow: 0 8px 20px rgba(250, 20, 20, 0.35); }
+    .btn-primary:hover { transform: translateY(-2px); background: #dc2626; }
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.26);
+    }
+    .btn-glass:hover { background: rgba(255, 255, 255, 0.2); transform: translateY(-2px); }
+
+    /* KPI GRID */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 28px;
+    }
+    .kpi-card {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-top: 2px solid rgba(255, 255, 255, 0.35);
+      border-radius: 16px;
+      padding: 16px 18px;
+      backdrop-filter: blur(8px);
+    }
+    .kpi-label { font-size: 11.5px; font-weight: 700; color: rgba(255, 255, 255, 0.74); text-transform: uppercase; letter-spacing: 0.06em; }
+    .kpi-val { display: block; margin-top: 4px; font-size: 26px; font-weight: 800; color: #ffffff; font-variant-numeric: tabular-nums; line-height: 1.15; }
+    .kpi-sub { font-size: 12px; color: rgba(255, 255, 255, 0.7); }
+
+    /* QUICK ENDPOINTS STRIP */
+    .quick-bar {
+      margin: -18px auto 22px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      box-shadow: 0 12px 30px rgba(7, 18, 66, 0.08);
+    }
+    .quick-endpoints { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .ep-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--soft);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+      transition: all .15s ease;
+    }
+    .ep-chip:hover { border-color: var(--blue); color: var(--blue); background: #eef2ff; }
+    .ep-chip code { font-family: ui-monospace, SFMono-Regular, monospace; font-size: 11.5px; }
+
+    /* TODAY STRIP */
+    .today-section { margin-bottom: 24px; display: none; }
+    .today-section.is-visible { display: block; }
+    .sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .sec-head h2 { margin: 0; font-size: 17px; font-weight: 800; color: var(--navy); letter-spacing: -0.015em; }
+    .today-track {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(250px, 280px);
+      gap: 12px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      scrollbar-width: thin;
+    }
+    .m-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 6px 18px rgba(7, 18, 66, 0.045);
+    }
+    .m-card.is-live { border-color: rgba(250, 20, 20, 0.45); box-shadow: 0 8px 20px rgba(250, 20, 20, 0.1); }
+    .m-meta { display: flex; justify-content: space-between; align-items: center; font-size: 11px; font-weight: 700; color: var(--muted); margin-bottom: 10px; gap: 6px; }
+    .m-status { padding: 2px 8px; border-radius: 999px; background: var(--soft); color: var(--navy); white-space: nowrap; }
+    .m-status.is-live { background: var(--red); color: #ffffff; }
+    .m-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 3px 0; font-size: 13.5px; font-weight: 700; color: var(--ink); }
+    .m-team { display: flex; align-items: center; gap: 7px; min-width: 0; }
+    .m-team img { width: 20px; height: 20px; object-fit: contain; flex-shrink: 0; }
+    .m-team span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .m-score { font-size: 15px; font-weight: 800; color: var(--navy); font-variant-numeric: tabular-nums; }
+
+    /* CONTROLS */
+    .controls {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 24px rgba(7, 18, 66, 0.045);
+    }
+    .controls-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .search-box {
+      flex: 1 1 300px;
+      position: relative;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 11px 14px 11px 38px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      background: var(--soft);
+      outline: none;
+      transition: border-color .15s ease, background .15s ease;
+    }
+    .search-box input:focus { border-color: var(--blue); background: #ffffff; }
+    .search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+    .select-sort {
+      padding: 10px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      background: #ffffff;
+      cursor: pointer;
+    }
+    .view-toggle {
+      display: inline-flex;
+      background: var(--soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 3px;
+    }
+    .view-toggle button {
+      border: 0;
+      background: transparent;
+      padding: 7px 12px;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .view-toggle button.is-active { background: var(--navy); color: #ffffff; }
+
+    /* CATEGORY PILLS */
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .cat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--navy);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all .15s ease;
+    }
+    .cat-pill span {
+      background: var(--soft);
+      color: var(--muted);
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+    }
+    .cat-pill:hover { border-color: var(--blue); color: var(--blue); }
+    .cat-pill.is-active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+      box-shadow: 0 6px 14px rgba(7, 18, 66, 0.2);
+    }
+    .cat-pill.is-active span { background: rgba(255, 255, 255, 0.2); color: #ffffff; }
+
+    /* CARDS GRID */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+    .comp-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--blue);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 8px 22px rgba(7, 18, 66, 0.045);
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    .comp-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 34px rgba(7, 18, 66, 0.1);
+    }
+    .comp-card[data-cat="estaduais"] { border-top-color: var(--green); }
+    .comp-card[data-cat="internacionais"] { border-top-color: var(--red); }
+    .comp-card[data-cat="selecoes"] { border-top-color: #d97706; }
+    .comp-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .badge-cat {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--soft);
+      color: var(--navy);
+      letter-spacing: 0.03em;
+    }
+    .badge-season { font-size: 11.5px; font-weight: 800; color: var(--muted); }
+    .comp-title { margin: 0; font-size: 16.5px; font-weight: 800; color: var(--navy); letter-spacing: -0.015em; line-height: 1.25; }
+    .comp-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      background: var(--soft);
+      border-radius: 12px;
+      padding: 10px;
+      text-align: center;
+    }
+    .comp-stats strong { display: block; font-size: 16px; font-weight: 800; color: var(--navy); font-variant-numeric: tabular-nums; }
+    .comp-stats small { font-size: 11px; font-weight: 700; color: var(--muted); }
+    .comp-actions { display: flex; gap: 8px; margin-top: auto; flex-wrap: wrap; }
+    .btn-sm {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 9px 11px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 800;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--navy);
+      cursor: pointer;
+      transition: all .15s ease;
+      text-decoration: none;
+    }
+    .btn-sm:hover { border-color: var(--blue); color: var(--blue); background: #eef2ff; }
+    .btn-sm-dark { background: var(--navy); border-color: var(--navy); color: #ffffff; }
+    .btn-sm-dark:hover { background: var(--blue); border-color: var(--blue); color: #ffffff; }
+
+    /* TABLE VIEW */
+    .table-wrap {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      box-shadow: 0 8px 24px rgba(7, 18, 66, 0.05);
+      margin-bottom: 48px;
+      display: none;
+    }
+    .table-wrap.is-active { display: block; }
+    .cards-grid.is-hidden { display: none; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid #f1f5f9; }
+    th { background: #f8fafd; color: var(--muted); font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; }
+    tbody tr:hover { background: #f5f8ff; }
+
+    /* EXPLORER MODAL */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 18, 66, 0.65);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 999;
+    }
+    .modal-backdrop.is-open { display: flex; }
+    .modal {
+      background: #ffffff;
+      border-radius: 22px;
+      width: 100%;
+      max-width: 920px;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 28px 70px rgba(7, 18, 66, 0.35);
+    }
+    .modal-head {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+      color: #ffffff;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .modal-head h3 { margin: 0; font-size: 19px; font-weight: 800; }
+    .modal-close {
+      width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,.25);
+      background: rgba(255,255,255,.12); color: #ffffff; font-size: 18px; cursor: pointer;
+    }
+    .modal-tabs {
+      display: flex;
+      gap: 8px;
+      padding: 12px 24px;
+      background: var(--soft);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .modal-tabs button {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--navy);
+      padding: 8px 15px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .modal-tabs button.is-active { background: var(--navy); border-color: var(--navy); color: #ffffff; }
+    .modal-body { padding: 20px 24px; overflow-y: auto; flex: 1; }
+    .code-box {
+      background: var(--navy);
+      color: #f8fafc;
+      border-radius: 14px;
+      padding: 16px;
+      font-family: ui-monospace, SFMono-Regular, monospace;
+      font-size: 12px;
+      overflow: auto;
+      max-height: 360px;
+      white-space: pre-wrap;
+      line-height: 1.5;
+    }
+    .snippet-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-bottom: 14px; }
+    .snippet-card { background: var(--soft); border: 1px solid var(--border); border-radius: 12px; padding: 12px; }
+    .snippet-card strong { display: block; font-size: 12px; color: var(--navy); margin-bottom: 6px; }
+    .snippet-card code { display: block; font-size: 11.5px; color: var(--muted); word-break: break-all; }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: var(--navy);
+      color: #ffffff;
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 800;
+      box-shadow: 0 14px 30px rgba(7, 18, 66, 0.28);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all .2s ease;
+      z-index: 1200;
+    }
+    .toast.is-show { opacity: 1; transform: translateY(0); }
+
+    footer {
+      text-align: center;
+      padding: 24px 0 38px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 820px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 520px) {
+      .kpi-grid { grid-template-columns: 1fr; }
+      .cards-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
-  <h1>GE Sports API</h1>
-  <p class="meta" id="updated">Carregando catálogo completo...</p>
-  <input type="search" id="q" placeholder="Filtrar campeonato ou grupo (ex.: Paraibano, Copa do Brasil, Libertadores)...">
-  <table>
-    <thead><tr><th>Campeonato</th><th>Grupo</th><th>Jogos</th><th>Times</th><th>Tabelas</th><th>Endpoint JSON</th></tr></thead>
-    <tbody id="rows"></tbody>
-  </table>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <div class="eyebrow-row">
+            <span class="pill-live"><span class="dot"></span> API Online · Sync a cada 15 min</span>
+            <span class="pill-ver" id="api-ver">REST JSON v2.0</span>
+          </div>
+          <h1>GE Sports API</h1>
+          <p class="hero-sub">Central moderna de dados esportivos em JSON estático: tabelas, rodadas, jogos do dia e placares em tempo real prontos para WordPress, apps e painéis.</p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="btn-copy-index">Copiar URL do Catálogo (index.json)</button>
+            <button type="button" class="btn btn-glass" id="btn-open-today">Ver JSON Jogos de Hoje</button>
+            <button type="button" class="btn btn-glass" id="btn-open-status">Status da API</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">Competições ativas</span>
+          <strong class="kpi-val" id="kpi-comps">—</strong>
+          <span class="kpi-sub">Catálogo sincronizado</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Jogos indexados</span>
+          <strong class="kpi-val" id="kpi-matches">—</strong>
+          <span class="kpi-sub">Rodadas e mata-matas</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Jogos de hoje</span>
+          <strong class="kpi-val" id="kpi-today">—</strong>
+          <span class="kpi-sub" id="kpi-live-sub">Em tempo real: 0</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Última atualização</span>
+          <strong class="kpi-val" id="kpi-updated" style="font-size:19px;">—</strong>
+          <span class="kpi-sub">Horário de Brasília</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="quick-bar">
+      <strong style="font-size:13px;color:var(--navy);">Endpoints Globais:</strong>
+      <div class="quick-endpoints">
+        <button type="button" class="ep-chip" data-copy="./api/index.json"><code>api/index.json</code> · Catálogo</button>
+        <button type="button" class="ep-chip" data-copy="./api/today.json"><code>api/today.json</code> · Hoje</button>
+        <button type="button" class="ep-chip" data-copy="./api/live.json"><code>api/live.json</code> · Em tempo real</button>
+        <button type="button" class="ep-chip" data-copy="./api/status.json"><code>api/status.json</code> · Status</button>
+      </div>
+    </div>
+
+    <section class="today-section" id="today-section">
+      <div class="sec-head">
+        <h2>Jogos de Hoje · Em tempo real</h2>
+        <a href="./api/today.json" target="_blank" rel="noopener" style="font-size:13px;font-weight:800;">Abrir today.json →</a>
+      </div>
+      <div class="today-track" id="today-track"></div>
+    </section>
+
+    <section class="controls">
+      <div class="controls-top">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="search" id="q" placeholder="Buscar campeonato, estado, grupo ou slug (ex.: Paraibano, Copa do Brasil, Libertadores)...">
+        </div>
+        <select class="select-sort" id="sort">
+          <option value="matches">Ordenar: Mais jogos</option>
+          <option value="name">Ordenar: Nome (A–Z)</option>
+          <option value="standings">Ordenar: Mais tabelas</option>
+        </select>
+        <div class="view-toggle" role="group" aria-label="Modo de visualização">
+          <button type="button" class="is-active" data-view="cards">Cards</button>
+          <button type="button" data-view="table">Tabela</button>
+        </div>
+      </div>
+      <div class="cat-pills" id="cat-pills"></div>
+    </section>
+
+    <div class="cards-grid" id="cards-grid"></div>
+
+    <div class="table-wrap" id="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Campeonato</th>
+            <th>Categoria</th>
+            <th>Jogos</th>
+            <th>Times</th>
+            <th>Tabelas</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <div>
+          <h3 id="modal-title">Explorador da API</h3>
+          <small id="modal-sub" style="color:rgba(255,255,255,.78);font-size:12.5px;"></small>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Fechar">×</button>
+      </div>
+      <div class="modal-tabs" id="modal-tabs">
+        <button type="button" class="is-active" data-tab="standings">Classificação</button>
+        <button type="button" data-tab="matches">Jogos</button>
+        <button type="button" data-tab="json">JSON &amp; Integração</button>
+      </div>
+      <div class="modal-body" id="modal-body">Carregando...</div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">URL copiada!</div>
+
+  <footer>
+    GE Sports API · Feeds JSON públicos servidos via GitHub Pages &amp; GitHub Actions.
+  </footer>
+
   <script>
+    const CAT_LABELS = {
+      all: 'Todos',
+      estaduais: 'Estaduais',
+      nacionais: 'Nacionais',
+      regionais: 'Regionais',
+      base_feminino: 'Base & Feminino',
+      internacionais: 'Internacionais',
+      selecoes: 'Seleções',
+      outros: 'Outros Esportes'
+    };
+
     let allRows = [];
-    function render(filter) {
-      const f = (filter || '').toLowerCase().trim();
-      const list = f ? allRows.filter(c => (c.name + ' ' + (c.group || '') + ' ' + c.key).toLowerCase().includes(f)) : allRows;
-      document.getElementById('rows').innerHTML = list.map(c =>
-        `<tr><td>${c.name}</td><td><span class="badge">${c.group || 'GE'}</span></td><td>${c.matches}</td><td>${c.teams}</td><td>${c.standings || 0}</td><td><a href="./api/${c.key}.json">api/${c.key}.json</a></td></tr>`
-      ).join('') || '<tr><td colspan="6">Nenhum campeonato encontrado.</td></tr>';
+    let activeCat = 'all';
+    let activeView = 'cards';
+    let modalPayload = null;
+    let modalEndpoint = '';
+    let modalTab = 'standings';
+
+    function absUrl(rel) {
+      try { return new URL(rel, window.location.href).href; } catch { return rel; }
     }
-    document.getElementById('q').addEventListener('input', e => render(e.target.value));
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('is-show');
+      clearTimeout(t._timer);
+      t._timer = setTimeout(() => t.classList.remove('is-show'), 2000);
+    }
+
+    function copyText(text, label) {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(text).then(() => showToast(label || 'URL copiada!'));
+      }
+    }
+
+    function inferCategory(c) {
+      if (c.category && CAT_LABELS[c.category]) return c.category;
+      const hay = ((c.key || '') + ' ' + (c.name || '') + ' ' + (c.group || '')).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      if (/femin|sub-?20|sub-?17|copinha|junior/.test(hay)) return 'base_feminino';
+      if (/copa do mundo|eliminat|copa america|eurocopa|selecao/.test(hay)) return 'selecoes';
+      if (/nordeste|copa verde|regional/.test(hay)) return 'regionais';
+      if (/estadual|paraibano|paulista|carioca|mineiro|gaucho|baiano|pernambucano|cearense|paranaense|catarinense|goiano|potiguar|alagoano|sergipano/.test(hay)) return 'estaduais';
+      if (/libertadores|sul-americana|champions|premier|la liga|bundesliga|italiano|espanhol|ingles|frances|argentino|saudita/.test(hay)) return 'internacionais';
+      if (/volei|basquete|nba|nbb|tenis|f1|futsal/.test(hay)) return 'outros';
+      return 'nacionais';
+    }
+
+    function fmtDateBRT(iso) {
+      if (!iso) return '—';
+      try {
+        return new Intl.DateTimeFormat('pt-BR', {
+          day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit',
+          timeZone: 'America/Sao_Paulo'
+        }).format(new Date(iso));
+      } catch { return iso; }
+    }
+
+    function renderCatPills() {
+      const counts = { all: allRows.length };
+      allRows.forEach(c => {
+        const cat = inferCategory(c);
+        counts[cat] = (counts[cat] || 0) + 1;
+      });
+      const order = ['all', 'estaduais', 'nacionais', 'regionais', 'base_feminino', 'internacionais', 'selecoes', 'outros'];
+      document.getElementById('cat-pills').innerHTML = order
+        .filter(k => k === 'all' || counts[k] > 0)
+        .map(k => `<button type="button" class="cat-pill ${activeCat === k ? 'is-active' : ''}" data-cat="${k}">${CAT_LABELS[k]} <span>${counts[k] || 0}</span></button>`)
+        .join('');
+      document.querySelectorAll('.cat-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCat = btn.dataset.cat;
+          renderCatPills();
+          renderList();
+        });
+      });
+    }
+
+    function renderList() {
+      const q = (document.getElementById('q').value || '').toLowerCase().trim();
+      const sortBy = document.getElementById('sort').value;
+      let list = allRows.filter(c => {
+        const cat = inferCategory(c);
+        if (activeCat !== 'all' && cat !== activeCat) return false;
+        if (!q) return true;
+        return (c.name + ' ' + (c.group || '') + ' ' + c.key + ' ' + (CAT_LABELS[cat] || '')).toLowerCase().includes(q);
+      });
+
+      list.sort((a, b) => {
+        if (sortBy === 'name') return a.name.localeCompare(b.name, 'pt-BR');
+        if (sortBy === 'standings') return (b.standings || 0) - (a.standings || 0) || b.matches - a.matches;
+        return (b.matches || 0) - (a.matches || 0) || a.name.localeCompare(b.name, 'pt-BR');
+      });
+
+      const cardsEl = document.getElementById('cards-grid');
+      const rowsEl = document.getElementById('rows');
+
+      if (!list.length) {
+        cardsEl.innerHTML = '<div style="grid-column:1/-1;background:#fff;border:1px solid var(--border);border-radius:16px;padding:28px;text-align:center;color:var(--muted);font-weight:700;">Nenhum campeonato encontrado para esse filtro.</div>';
+        rowsEl.innerHTML = '<tr><td colspan="6" style="text-align:center;color:var(--muted);">Nenhum campeonato encontrado.</td></tr>';
+        return;
+      }
+
+      cardsEl.innerHTML = list.map(c => {
+        const cat = inferCategory(c);
+        const ep = `./api/${c.key}.json`;
+        return `
+          <article class="comp-card" data-cat="${cat}">
+            <div class="comp-card-top">
+              <span class="badge-cat">${CAT_LABELS[cat] || c.group || 'GE'}</span>
+              <span class="badge-season">${c.season || ''}</span>
+            </div>
+            <h3 class="comp-title">${c.name}</h3>
+            <div class="comp-stats">
+              <div><strong>${c.matches || 0}</strong><small>Jogos</small></div>
+              <div><strong>${c.teams || 0}</strong><small>Times</small></div>
+              <div><strong>${c.standings || 0}</strong><small>Tabelas</small></div>
+            </div>
+            <div class="comp-actions">
+              <button type="button" class="btn-sm btn-sm-dark" data-explore="${ep}" data-name="${c.name.replace(/"/g,'&quot;')}">Explorar dados</button>
+              <button type="button" class="btn-sm" data-copy-ep="${ep}">Copiar JSON</button>
+              <a class="btn-sm" href="${ep}" target="_blank" rel="noopener">Abrir ↗</a>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      rowsEl.innerHTML = list.map(c => {
+        const cat = inferCategory(c);
+        const ep = `./api/${c.key}.json`;
+        return `
+          <tr>
+            <td><strong>${c.name}</strong></td>
+            <td><span class="badge-cat">${CAT_LABELS[cat]}</span></td>
+            <td>${c.matches || 0}</td>
+            <td>${c.teams || 0}</td>
+            <td>${c.standings || 0}</td>
+            <td style="white-space:nowrap;">
+              <button type="button" class="ep-chip" data-explore="${ep}" data-name="${c.name.replace(/"/g,'&quot;')}">Explorar</button>
+              <button type="button" class="ep-chip" data-copy-ep="${ep}">Copiar</button>
+              <a class="ep-chip" href="${ep}" target="_blank" rel="noopener">JSON ↗</a>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      document.querySelectorAll('[data-copy-ep]').forEach(b => {
+        b.addEventListener('click', () => copyText(absUrl(b.dataset.copyEp), 'Endpoint copiado!'));
+      });
+      document.querySelectorAll('[data-explore]').forEach(b => {
+        b.addEventListener('click', () => openExplorer(b.dataset.explore, b.dataset.name));
+      });
+    }
+
+    function openExplorer(endpoint, title) {
+      modalEndpoint = endpoint;
+      modalPayload = null;
+      modalTab = 'standings';
+      document.getElementById('modal-title').textContent = title || endpoint;
+      document.getElementById('modal-sub').textContent = absUrl(endpoint);
+      document.getElementById('modal-body').innerHTML = '<p style="color:var(--muted);font-weight:700;">Carregando JSON da competição...</p>';
+      document.getElementById('modal-backdrop').classList.add('is-open');
+      document.querySelectorAll('#modal-tabs button').forEach(b => b.classList.toggle('is-active', b.dataset.tab === modalTab));
+
+      fetch(endpoint)
+        .then(r => r.json())
+        .then(data => {
+          modalPayload = data;
+          if ((!data.standings || !data.standings.length) && data.matches && data.matches.length) {
+            modalTab = 'matches';
+            document.querySelectorAll('#modal-tabs button').forEach(b => b.classList.toggle('is-active', b.dataset.tab === modalTab));
+          } else if (!data.standings && !data.matches) {
+            modalTab = 'json';
+            document.querySelectorAll('#modal-tabs button').forEach(b => b.classList.toggle('is-active', b.dataset.tab === modalTab));
+          }
+          renderModalTab();
+        })
+        .catch(() => {
+          document.getElementById('modal-body').innerHTML = '<p style="color:var(--red);font-weight:700;">Não foi possível carregar este JSON ainda. Execute o workflow no GitHub Actions.</p>';
+        });
+    }
+
+    function renderModalTab() {
+      const body = document.getElementById('modal-body');
+      if (!modalPayload) return;
+
+      if (modalTab === 'standings') {
+        const tables = modalPayload.standings || [];
+        if (!tables.length) {
+          body.innerHTML = '<p style="color:var(--muted);font-weight:700;">Esta competição não possui tabela de classificação publicada neste momento.</p>';
+          return;
+        }
+        body.innerHTML = tables.map(t => {
+          const rows = t.rows || [];
+          const label = t.group || t.name || t.phase || 'Classificação';
+          return `
+            <div style="margin-bottom:18px;border:1px solid var(--border);border-radius:14px;overflow:hidden;">
+              <div style="background:var(--soft);padding:10px 14px;font-weight:800;color:var(--navy);font-size:13px;">${label}</div>
+              <div style="overflow-x:auto;">
+                <table>
+                  <thead><tr><th>#</th><th>Time</th><th>P</th><th>J</th><th>V</th><th>E</th><th>D</th><th>SG</th></tr></thead>
+                  <tbody>
+                    ${rows.map(r => {
+                      const v = r.values || {};
+                      return `<tr>
+                        <td><strong>${r.position || ''}</strong></td>
+                        <td><strong>${r.team || ''}</strong></td>
+                        <td><strong>${v.pontos ?? v.P ?? '—'}</strong></td>
+                        <td>${v.jogos ?? v.J ?? '—'}</td>
+                        <td>${v.vitorias ?? v.V ?? '—'}</td>
+                        <td>${v.empates ?? v.E ?? '—'}</td>
+                        <td>${v.derrotas ?? v.D ?? '—'}</td>
+                        <td>${v.saldo_gols ?? v.SG ?? '—'}</td>
+                      </tr>`;
+                    }).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          `;
+        }).join('');
+        return;
+      }
+
+      if (modalTab === 'matches') {
+        const matches = (modalPayload.matches || []).slice(0, 60);
+        if (!matches.length) {
+          body.innerHTML = '<p style="color:var(--muted);font-weight:700;">Nenhum jogo disponível neste endpoint.</p>';
+          return;
+        }
+        body.innerHTML = `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;">
+          ${matches.map(item => {
+            const m = item.match || item;
+            const h = item.home_team || {};
+            const a = item.away_team || {};
+            const live = ['live','in_play'].includes((m.status || '').toLowerCase());
+            return `<div class="m-card ${live ? 'is-live' : ''}">
+              <div class="m-meta"><span>${m.round || m.phase || 'Partida'}</span><span class="m-status ${live ? 'is-live' : ''}">${live ? 'Em tempo real' : (m.status === 'finished' ? 'Encerrado' : fmtDateBRT(m.date))}</span></div>
+              <div class="m-row"><span class="m-team">${h.crest_url ? `<img src="${h.crest_url}" alt="">` : ''}<span>${h.name || 'Mandante'}</span></span><span class="m-score">${m.home_score ?? '-'}</span></div>
+              <div class="m-row"><span class="m-team">${a.crest_url ? `<img src="${a.crest_url}" alt="">` : ''}<span>${a.name || 'Visitante'}</span></span><span class="m-score">${m.away_score ?? '-'}</span></div>
+            </div>`;
+          }).join('')}
+        </div>`;
+        return;
+      }
+
+      const full = absUrl(modalEndpoint);
+      body.innerHTML = `
+        <div class="snippet-grid">
+          <div class="snippet-card"><strong>JavaScript (fetch)</strong><code>fetch("${full}").then(r => r.json())</code></div>
+          <div class="snippet-card"><strong>WordPress (PHP)</strong><code>wp_remote_get("${full}");</code></div>
+        </div>
+        <div style="display:flex;justify-content:flex-end;margin-bottom:8px;">
+          <button type="button" class="ep-chip" onclick="copyText('${full}', 'URL copiada!')">Copiar URL completa</button>
+        </div>
+        <pre class="code-box">${JSON.stringify(modalPayload, null, 2).slice(0, 18000)}</pre>
+      `;
+    }
+
+    document.querySelectorAll('#modal-tabs button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        modalTab = btn.dataset.tab;
+        document.querySelectorAll('#modal-tabs button').forEach(b => b.classList.toggle('is-active', b === btn));
+        renderModalTab();
+      });
+    });
+    document.getElementById('modal-close').addEventListener('click', () => document.getElementById('modal-backdrop').classList.remove('is-open'));
+    document.getElementById('modal-backdrop').addEventListener('click', e => {
+      if (e.target.id === 'modal-backdrop') document.getElementById('modal-backdrop').classList.remove('is-open');
+    });
+
+    document.getElementById('q').addEventListener('input', renderList);
+    document.getElementById('sort').addEventListener('change', renderList);
+    document.querySelectorAll('.view-toggle button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeView = btn.dataset.view;
+        document.querySelectorAll('.view-toggle button').forEach(b => b.classList.toggle('is-active', b === btn));
+        document.getElementById('cards-grid').classList.toggle('is-hidden', activeView === 'table');
+        document.getElementById('table-wrap').classList.toggle('is-active', activeView === 'table');
+      });
+    });
+
+    document.getElementById('btn-copy-index').addEventListener('click', () => copyText(absUrl('./api/index.json'), 'URL do catálogo copiada!'));
+    document.getElementById('btn-open-today').addEventListener('click', () => openExplorer('./api/today.json', 'Jogos de Hoje'));
+    document.getElementById('btn-open-status').addEventListener('click', () => openExplorer('./api/status.json', 'Status da API'));
+    document.querySelectorAll('.ep-chip[data-copy]').forEach(btn => {
+      btn.addEventListener('click', () => copyText(absUrl(btn.dataset.copy), 'Endpoint copiado!'));
+    });
+
     fetch('./api/index.json')
       .then(r => r.json())
       .then(data => {
         allRows = data.competitions || [];
-        document.getElementById('updated').textContent =
-          `${data.total_competitions || allRows.length} competições · ${data.total_matches || 0} jogos · Atualizado (UTC): ${data.generated_at || '—'}`;
-        render('');
+        document.getElementById('kpi-comps').textContent = (data.total_competitions || allRows.length).toLocaleString('pt-BR');
+        document.getElementById('kpi-matches').textContent = (data.total_matches || 0).toLocaleString('pt-BR');
+        document.getElementById('kpi-today').textContent = (data.today_matches ?? 0).toLocaleString('pt-BR');
+        document.getElementById('kpi-live-sub').textContent = `Em tempo real: ${data.live_matches ?? 0}`;
+        document.getElementById('kpi-updated').textContent = fmtDateBRT(data.generated_at);
+        if (data.api_version) document.getElementById('api-ver').textContent = `REST JSON v${data.api_version}`;
+        renderCatPills();
+        renderList();
       })
-      .catch(() => { document.getElementById('updated').textContent = 'Execute o workflow Sync GE Sports API no GitHub Actions para gerar os JSONs.'; });
+      .catch(() => {
+        document.getElementById('kpi-updated').textContent = 'Aguardando sync';
+        document.getElementById('cards-grid').innerHTML = '<div style="grid-column:1/-1;background:#fff;border:1px solid var(--border);border-radius:16px;padding:28px;text-align:center;color:var(--muted);font-weight:700;">Execute o workflow <strong>Sync GE Sports API</strong> na aba Actions do GitHub para gerar os JSONs em <code>docs/api/</code>.</div>';
+      });
+
+    fetch('./api/today.json')
+      .then(r => r.ok ? r.json() : null)
+      .then(data => {
+        if (!data || !data.matches || !data.matches.length) return;
+        document.getElementById('today-section').classList.add('is-visible');
+        document.getElementById('today-track').innerHTML = data.matches.slice(0, 16).map(item => {
+          const m = item.match || item;
+          const h = item.home_team || {};
+          const a = item.away_team || {};
+          const comp = item.competition || {};
+          const live = ['live','in_play'].includes((m.status || '').toLowerCase());
+          return `<div class="m-card ${live ? 'is-live' : ''}">
+            <div class="m-meta"><span>${comp.name || 'Esportes'}</span><span class="m-status ${live ? 'is-live' : ''}">${live ? 'Em tempo real' : (m.status === 'finished' ? 'Encerrado' : fmtDateBRT(m.date))}</span></div>
+            <div class="m-row"><span class="m-team">${h.crest_url ? `<img src="${h.crest_url}" alt="">` : ''}<span>${h.name || 'Mandante'}</span></span><span class="m-score">${m.home_score ?? '-'}</span></div>
+            <div class="m-row"><span class="m-team">${a.crest_url ? `<img src="${a.crest_url}" alt="">` : ''}<span>${a.name || 'Visitante'}</span></span><span class="m-score">${m.away_score ?? '-'}</span></div>
+          </div>`;
+        }).join('');
+      })
+      .catch(() => {});
   </script>
 </body>
 </html>
