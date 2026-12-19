@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -19,6 +20,38 @@ COMPETITIONS_FILE = ROOT / "competitions.json"
 OUT_DIR = ROOT / "docs" / "api"
 VMIX_DIR = OUT_DIR / "vmix"
 BR_TZ = dt.timezone(dt.timedelta(hours=-3))
+
+
+def format_date_br(raw: str) -> str:
+    s = str(raw or "").strip()
+    if not s:
+        return ""
+    m_br = re.match(r"^(\d{2})-(\d{2})-(\d{4})(?:[ T](\d{2}:\d{2})(?::\d{2})?)?$", s)
+    if m_br:
+        d, mo, y, hm = m_br.groups()
+        return f"{d}-{mo}-{y} {hm}".strip() if hm else f"{d}-{mo}-{y}"
+    try:
+        iso = s[:-1] + "+00:00" if s.endswith("Z") else s
+        parsed = dt.datetime.fromisoformat(iso)
+        if parsed.tzinfo is not None:
+            parsed = parsed.astimezone(BR_TZ)
+        return parsed.strftime("%d-%m-%Y %H:%M") if ("T" in s or " " in s) else parsed.strftime("%d-%m-%Y")
+    except Exception:
+        pass
+    m_iso = re.match(r"^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}:\d{2}))?", s)
+    if m_iso:
+        y, mo, d, hm = m_iso.groups()
+        return f"{d}-{mo}-{y} {hm}".strip() if hm else f"{d}-{mo}-{y}"
+    return s
+
+
+def date_sort_key(raw: str) -> str:
+    s = format_date_br(raw)
+    m = re.match(r"^(\d{2})-(\d{2})-(\d{4})(?: (\d{2}:\d{2}))?", s)
+    if m:
+        d, mo, y, hm = m.groups()
+        return f"{y}-{mo}-{d} {hm or '00:00'}"
+    return s
 
 
 
@@ -95,7 +128,9 @@ def build_vmix_live_rows(live_items: List[Dict[str, Any]]) -> List[Dict[str, Any
             "campeonato": str(comp.get("name") or ""),
             "rodada": str(m.get("round") or ""),
             "status": str(m.get("status") or ""),
-            "data": str(m.get("date") or ""),
+            "data": format_date_br(str(m.get("date") or ""))[:10],
+            "hora": format_date_br(str(m.get("date") or ""))[11:16],
+            "data_hora": format_date_br(str(m.get("date") or "")),
             "estadio": str(m.get("venue") or ""),
             "mandante": str(ht.get("name") or ""),
             "mandante_sigla": str(ht.get("abbreviation") or "").upper(),
@@ -131,7 +166,8 @@ def sync_one(comp: Dict[str, Any], now_iso: str, today_ymd: str) -> Optional[Tup
             item["competition"] = comp_payload
             m = item.get("match") or {}
             st = str(m.get("status") or "").lower()
-            mdate = str(m.get("date") or "")
+            mdate = format_date_br(str(m.get("date") or ""))
+            m["date"] = mdate
             if st in ("live", "halftime"):
                 live_rows.append(item)
             if mdate.startswith(today_ymd) or st in ("live", "halftime"):
@@ -139,6 +175,7 @@ def sync_one(comp: Dict[str, Any], now_iso: str, today_ymd: str) -> Optional[Tup
 
         out_payload = {
             "generated_at": now_iso,
+            "timezone": "UTC-3",
             "competition": comp_payload,
             "phase": res.phase,
             "counts": {
@@ -186,9 +223,9 @@ def main() -> None:
     live_only = "--live-only" in sys.argv
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     seed: List[Dict[str, Any]] = json.loads(COMPETITIONS_FILE.read_text(encoding="utf-8"))
-    now_utc = dt.datetime.now(dt.timezone.utc)
-    now_iso = now_utc.isoformat()
-    today_ymd = now_utc.astimezone(BR_TZ).strftime("%Y-%m-%d")
+    now_br = dt.datetime.now(BR_TZ)
+    now_iso = now_br.strftime("%d-%m-%Y %H:%M:%S")
+    today_ymd = now_br.strftime("%d-%m-%Y")
 
     existing_index_by_key: Dict[str, Dict[str, Any]] = {}
     existing_idx_file = OUT_DIR / "index.json"
@@ -261,18 +298,18 @@ def main() -> None:
         for k, old_it in existing_index_by_key.items():
             if k not in updated_keys:
                 index_items.append(old_it)
-    all_live.sort(key=lambda x: str((x.get("match") or {}).get("date") or ""))
+    all_live.sort(key=lambda x: date_sort_key(str((x.get("match") or {}).get("date") or "")))
     all_today.sort(key=lambda x: (
         0 if str((x.get("match") or {}).get("status") or "") in ("live", "halftime") else 1,
-        str((x.get("match") or {}).get("date") or ""),
+        date_sort_key(str((x.get("match") or {}).get("date") or "")),
     ))
 
     (OUT_DIR / "live.json").write_text(
-        json.dumps({"generated_at": now_iso, "total": len(all_live), "matches": all_live}, ensure_ascii=False, indent=2) + "\n",
+        json.dumps({"generated_at": now_iso, "timezone": "UTC-3", "total": len(all_live), "matches": all_live}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     (OUT_DIR / "today.json").write_text(
-        json.dumps({"generated_at": now_iso, "date": today_ymd, "total": len(all_today), "matches": all_today}, ensure_ascii=False, indent=2) + "\n",
+        json.dumps({"generated_at": now_iso, "timezone": "UTC-3", "date": today_ymd, "total": len(all_today), "matches": all_today}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
 
@@ -282,6 +319,7 @@ def main() -> None:
         json.dumps(
             {
                 "generated_at": now_iso,
+                "timezone": "UTC-3",
                 "total_competitions": len(index_items),
                 "total_matches": total_matches,
                 "live_matches": len(all_live),

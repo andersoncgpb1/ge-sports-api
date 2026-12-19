@@ -266,7 +266,7 @@ class GeSportsApiClient:
                 mid = node.get("id") or node.get("matchId") or node.get("jogo_id") or ""
                 raw_date = str(node.get("startDate") or node.get("matchDate") or node.get("date") or node.get("data_realizacao") or "").strip()
                 raw_hour = str(node.get("startHour") or node.get("matchHour") or node.get("hora_realizacao") or "").strip()
-                date_iso = f"{raw_date}T{raw_hour}" if (len(raw_date) == 10 and raw_hour) else raw_date
+                date_iso = self._format_br_datetime(raw_date, raw_hour)
 
                 if schema == "legacy":
                     hs = node.get("placar_oficial_mandante")
@@ -339,8 +339,63 @@ class GeSportsApiClient:
             if isinstance(v, (dict, list)):
                 self._collect_matches_recursive(v, found, teams, phase, round_label, depth + 1)
 
-    @staticmethod
-    def _detect_match_status(node: Dict[str, Any], has_score: bool, date_iso: str) -> str:
+    BR_TZ = dt.timezone(dt.timedelta(hours=-3))
+
+    @classmethod
+    def _format_br_datetime(cls, raw_date: str, raw_hour: str = "") -> str:
+        """Normalize GE date/time to dd-mm-aaaa HH:MM (or dd-mm-aaaa) in UTC-3."""
+        ds = (raw_date or "").strip()
+        hs = (raw_hour or "").strip()
+        if not ds:
+            return ""
+        # Already dd-mm-aaaa...
+        m_br = re.match(r"^(\d{2})-(\d{2})-(\d{4})(?:[ T](\d{2}:\d{2})(?::\d{2})?)?$", ds)
+        if m_br:
+            d, mo, y, hm = m_br.groups()
+            hm = hm or (hs[:5] if len(hs) >= 5 else "")
+            return f"{d}-{mo}-{y} {hm}".strip()
+        # Combine YYYY-MM-DD + HH:MM
+        if len(ds) == 10 and re.match(r"^\d{4}-\d{2}-\d{2}$", ds):
+            y, mo, d = ds.split("-")
+            hm = hs[:5] if len(hs) >= 5 else ""
+            return f"{d}-{mo}-{y} {hm}".strip()
+        # Full ISO timestamp (with or without Z / offset)
+        try:
+            iso = ds[:-1] + "+00:00" if ds.endswith("Z") else ds
+            parsed = dt.datetime.fromisoformat(iso)
+            if parsed.tzinfo is not None:
+                parsed = parsed.astimezone(cls.BR_TZ)
+            return parsed.strftime("%d-%m-%Y %H:%M")
+        except Exception:
+            pass
+        # Fallback YYYY-MM-DD... prefix
+        m_iso = re.match(r"^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}:\d{2}))?", ds)
+        if m_iso:
+            y, mo, d, hm = m_iso.groups()
+            hm = hm or (hs[:5] if len(hs) >= 5 else "")
+            return f"{d}-{mo}-{y} {hm}".strip()
+        return ds
+
+    @classmethod
+    def _parse_br_datetime(cls, value: str) -> Optional[dt.datetime]:
+        ds = (value or "").strip()
+        if not ds:
+            return None
+        m_br = re.match(r"^(\d{2})-(\d{2})-(\d{4})(?:[ T](\d{2}):(\d{2})(?::(\d{2}))?)?$", ds)
+        if m_br:
+            d, mo, y, hh, mm, ss = m_br.groups()
+            return dt.datetime(int(y), int(mo), int(d), int(hh or 0), int(mm or 0), int(ss or 0), tzinfo=cls.BR_TZ)
+        try:
+            iso = ds[:-1] + "+00:00" if ds.endswith("Z") else ds
+            parsed = dt.datetime.fromisoformat(iso)
+            if parsed.tzinfo is None:
+                return parsed.replace(tzinfo=cls.BR_TZ)
+            return parsed.astimezone(cls.BR_TZ)
+        except Exception:
+            return None
+
+    @classmethod
+    def _detect_match_status(cls, node: Dict[str, Any], has_score: bool, date_iso: str) -> str:
         """Detect live, halftime, finished, postponed, cancelled or scheduled from GE payload + kickoff time."""
         tokens = []
         for k in ("status", "matchStatus", "situation", "situacao", "estado", "period", "periodo", "status_jogo", "phase_status"):
@@ -408,16 +463,10 @@ class GeSportsApiClient:
         # Time-window inference in Brasília time (UTC-3) when GE omits explicit status string
         if date_iso:
             try:
-                br_tz = dt.timezone(dt.timedelta(hours=-3))
-                now_br = dt.datetime.now(br_tz)
-                ds = date_iso.strip()
-                if ds.endswith("Z"):
-                    ds = ds[:-1] + "+00:00"
-                parsed_dt = dt.datetime.fromisoformat(ds)
-                if parsed_dt.tzinfo is None:
-                    parsed_dt = parsed_dt.replace(tzinfo=br_tz)
-                else:
-                    parsed_dt = parsed_dt.astimezone(br_tz)
+                now_br = dt.datetime.now(cls.BR_TZ)
+                parsed_dt = cls._parse_br_datetime(date_iso)
+                if parsed_dt is None:
+                    return "scheduled"
                 diff_min = (now_br - parsed_dt).total_seconds() / 60.0
                 if has_score:
                     # Started between 0 and 115 minutes ago with a live score and no "finished" flag -> live!
