@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 16:22:46",
+  "generated_at": "19-12-2026 16:26:48",
   "timezone": "UTC-3",
   "competition": {
     "name": "Premier League 2026",
@@ -16,7 +16,7 @@
     "teams": 20,
     "matches": 10,
     "standings": 1,
-    "live": 1
+    "live": 0
   },
   "captured_endpoints": [],
   "teams": [
@@ -407,7 +407,7 @@
       "match": {
         "source_id": "ge-match-354589",
         "date": "19-12-2026 14:30",
-        "status": "live",
+        "status": "finished",
         "venue": "Anfield",
         "phase": "",
         "round": "",
