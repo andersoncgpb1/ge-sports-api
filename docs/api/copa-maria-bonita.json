@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 14:29:37",
+  "generated_at": "19-12-2026 14:32:56",
   "timezone": "UTC-3",
   "competition": {
     "name": "copa maria bonita 2026",
@@ -533,41 +533,41 @@
           "position": 1,
           "team": "Sport",
           "values": {
-            "pontos": 6,
-            "gols-pro": 10,
-            "derrotas": 0,
+            "saldo-de-gols": 10,
             "empates": 0,
             "gols-contra": 0,
+            "gols-pro": 10,
+            "pontos": 6,
+            "aproveitamento": 100,
+            "derrotas": 0,
             "jogos": 2,
-            "saldo-de-gols": 10,
-            "vitorias": 2,
-            "aproveitamento": 100
+            "vitorias": 2
           }
         },
         {
           "position": 2,
           "team": "Mixto-PB",
           "values": {
-            "gols-pro": 1,
-            "pontos": 3,
-            "vitorias": 1,
-            "aproveitamento": 50,
             "derrotas": 1,
-            "gols-contra": 4,
             "empates": 0,
+            "gols-contra": 4,
+            "gols-pro": 1,
             "jogos": 2,
-            "saldo-de-gols": -3
+            "pontos": 3,
+            "saldo-de-gols": -3,
+            "aproveitamento": 50,
+            "vitorias": 1
           }
         },
         {
           "position": 3,
           "team": "CRB",
           "values": {
+            "aproveitamento": 0,
             "derrotas": 2,
             "empates": 0,
-            "gols-pro": 0,
-            "aproveitamento": 0,
             "gols-contra": 7,
+            "gols-pro": 0,
             "jogos": 2,
             "pontos": 0,
             "saldo-de-gols": -7,
@@ -644,42 +644,42 @@
             "empates": 1,
             "gols-contra": 1,
             "gols-pro": 2,
-            "vitorias": 1,
-            "aproveitamento": 66.67,
-            "derrotas": 0,
             "jogos": 2,
             "pontos": 4,
-            "saldo-de-gols": 1
+            "aproveitamento": 66.67,
+            "derrotas": 0,
+            "saldo-de-gols": 1,
+            "vitorias": 1
           }
         },
         {
           "position": 2,
           "team": "Vitória",
           "values": {
-            "empates": 1,
-            "gols-contra": 1,
-            "gols-pro": 1,
             "pontos": 1,
-            "aproveitamento": 33.33,
-            "jogos": 1,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "derrotas": 0
+            "aproveitamento": 33.33,
+            "gols-pro": 1,
+            "gols-contra": 1,
+            "jogos": 1,
+            "derrotas": 0,
+            "empates": 1
           }
         },
         {
           "position": 3,
           "team": "Sampaio Corrêa",
           "values": {
-            "aproveitamento": 0,
-            "empates": 0,
+            "pontos": 0,
+            "vitorias": 0,
             "gols-contra": 1,
+            "derrotas": 1,
+            "empates": 0,
             "gols-pro": 0,
             "jogos": 1,
-            "pontos": 0,
             "saldo-de-gols": -1,
-            "derrotas": 1,
-            "vitorias": 0
+            "aproveitamento": 0
           }
         }
       ]
@@ -749,15 +749,15 @@
           "position": 1,
           "team": "ABC",
           "values": {
+            "pontos": 4,
+            "saldo-de-gols": 1,
+            "vitorias": 1,
+            "derrotas": 0,
             "gols-contra": 1,
             "gols-pro": 2,
             "jogos": 2,
             "aproveitamento": 66.67,
-            "derrotas": 0,
-            "saldo-de-gols": 1,
-            "vitorias": 1,
-            "empates": 1,
-            "pontos": 4
+            "empates": 1
           }
         },
         {
@@ -765,29 +765,29 @@
           "team": "Ceará",
           "values": {
             "gols-pro": 1,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 33.33,
-            "empates": 1,
-            "gols-contra": 1,
             "jogos": 1,
             "pontos": 1,
-            "derrotas": 0
+            "aproveitamento": 33.33,
+            "gols-contra": 1,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 1
           }
         },
         {
           "position": 3,
           "team": "Juventude-SE",
           "values": {
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "empates": 0,
+            "pontos": 0,
+            "saldo-de-gols": -1,
+            "derrotas": 1,
+            "jogos": 1,
             "gols-contra": 1,
             "gols-pro": 0,
-            "jogos": 1,
-            "derrotas": 1,
-            "pontos": 0,
-            "saldo-de-gols": -1
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0
           }
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 14:29:37",
+  "generated_at": "19-12-2026 14:32:56",
   "timezone": "UTC-3",
   "competition": {
     "name": "La Liga 2026",
@@ -16,7 +16,7 @@
     "teams": 20,
     "matches": 10,
     "standings": 1,
-    "live": 0
+    "live": 1
   },
   "captured_endpoints": [],
   "teams": [
@@ -284,7 +284,7 @@
       "match": {
         "source_id": "ge-match-353843",
         "date": "19-12-2026 14:30",
-        "status": "scheduled",
+        "status": "live",
         "venue": "Reyno de Navarra",
         "phase": "",
         "round": "",
