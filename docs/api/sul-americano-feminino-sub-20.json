@@ -1,10 +1,13 @@
 {
-  "generated_at": "2026-12-18T21:48:40.890708+00:00",
+  "api_version": "2.0",
+  "generated_at": "2026-12-19T00:44:24.106110+00:00",
   "competition": {
     "name": "Sul-Americano Feminino Sub-20 2026",
     "slug": "sul-americano-feminino-sub-20-2026",
     "season": "2026",
     "group": "Campeonatos encerrados",
+    "category": "base_feminino",
+    "category_label": "Base & Feminino",
     "sport": "football",
     "source_id": "ge-api-sul-americano-feminino-sub-20-2026",
     "provider": "ge-github-api",
@@ -14,7 +17,9 @@
   "counts": {
     "teams": 6,
     "matches": 3,
-    "standings": 0
+    "standings": 0,
+    "live": 0,
+    "today": 0
   },
   "captured_endpoints": [],
   "teams": [
@@ -103,6 +108,8 @@
         "slug": "sul-americano-feminino-sub-20-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-sul-americano-feminino-sub-20-2026",
         "provider": "ge-github-api",
@@ -144,6 +151,8 @@
         "slug": "sul-americano-feminino-sub-20-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-sul-americano-feminino-sub-20-2026",
         "provider": "ge-github-api",
@@ -185,6 +194,8 @@
         "slug": "sul-americano-feminino-sub-20-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-sul-americano-feminino-sub-20-2026",
         "provider": "ge-github-api",

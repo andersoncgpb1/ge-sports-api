@@ -1,10 +1,13 @@
 {
-  "generated_at": "2026-12-18T21:48:40.890708+00:00",
+  "api_version": "2.0",
+  "generated_at": "2026-12-19T00:44:24.106110+00:00",
   "competition": {
     "name": "copa maria bonita 2026",
     "slug": "copa-maria-bonita-2026",
     "season": "2026",
     "group": "Regionais e estaduais",
+    "category": "regionais",
+    "category_label": "Regionais",
     "sport": "football",
     "source_id": "ge-api-copa-maria-bonita-2026",
     "provider": "ge-github-api",
@@ -14,7 +17,9 @@
   "counts": {
     "teams": 9,
     "matches": 9,
-    "standings": 3
+    "standings": 3,
+    "live": 0,
+    "today": 1
   },
   "captured_endpoints": [
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-copa-maria-bonita-2026%22%2C%22championshipSlug%22%3A%22copa-maria-bonita%22%2C%22championshipEditionSlug%22%3A%22copa-maria-bonita-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22futebol-feminino%22%2C%22round%22%3A1%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
@@ -130,6 +135,8 @@
         "slug": "copa-maria-bonita-2026",
         "season": "2026",
         "group": "Regionais e estaduais",
+        "category": "regionais",
+        "category_label": "Regionais",
         "sport": "football",
         "source_id": "ge-api-copa-maria-bonita-2026",
         "provider": "ge-github-api",
@@ -171,6 +178,8 @@
         "slug": "copa-maria-bonita-2026",
         "season": "2026",
         "group": "Regionais e estaduais",
+        "category": "regionais",
+        "category_label": "Regionais",
         "sport": "football",
         "source_id": "ge-api-copa-maria-bonita-2026",
         "provider": "ge-github-api",
@@ -212,6 +221,8 @@
         "slug": "copa-maria-bonita-2026",
         "season": "2026",
         "group": "Regionais e estaduais",
+        "category": "regionais",
+        "category_label": "Regionais",
         "sport": "football",
         "source_id": "ge-api-copa-maria-bonita-2026",
         "provider": "ge-github-api",
@@ -253,6 +264,8 @@
         "slug": "copa-maria-bonita-2026",
         "season": "2026",
         "group": "Regionais e estaduais",
+        "category": "regionais",
+        "category_label": "Regionais",
         "sport": "football",
         "source_id": "ge-api-copa-maria-bonita-2026",
         "provider": "ge-github-api",
@@ -294,6 +307,8 @@
         "slug": "copa-maria-bonita-2026",
         "season": "2026",
         "group": "Regionais e estaduais",
+        "category": "regionais",
+        "category_label": "Regionais",
         "sport": "football",
         "source_id": "ge-api-copa-maria-bonita-2026",
         "provider": "ge-github-api",
@@ -335,6 +350,8 @@
         "slug": "copa-maria-bonita-2026",
         "season": "2026",
         "group": "Regionais e estaduais",
+        "category": "regionais",
+        "category_label": "Regionais",
         "sport": "football",
         "source_id": "ge-api-copa-maria-bonita-2026",
         "provider": "ge-github-api",
@@ -376,6 +393,8 @@
         "slug": "copa-maria-bonita-2026",
         "season": "2026",
         "group": "Regionais e estaduais",
+        "category": "regionais",
+        "category_label": "Regionais",
         "sport": "football",
         "source_id": "ge-api-copa-maria-bonita-2026",
         "provider": "ge-github-api",
@@ -417,6 +436,8 @@
         "slug": "copa-maria-bonita-2026",
         "season": "2026",
         "group": "Regionais e estaduais",
+        "category": "regionais",
+        "category_label": "Regionais",
         "sport": "football",
         "source_id": "ge-api-copa-maria-bonita-2026",
         "provider": "ge-github-api",
@@ -458,6 +479,8 @@
         "slug": "copa-maria-bonita-2026",
         "season": "2026",
         "group": "Regionais e estaduais",
+        "category": "regionais",
+        "category_label": "Regionais",
         "sport": "football",
         "source_id": "ge-api-copa-maria-bonita-2026",
         "provider": "ge-github-api",
@@ -531,15 +554,15 @@
           "position": 1,
           "team": "Sport",
           "values": {
+            "aproveitamento": 100,
+            "empates": 0,
             "jogos": 2,
             "pontos": 6,
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 10,
+            "saldo-de-gols": 10,
             "vitorias": 2,
-            "aproveitamento": 100,
             "derrotas": 0,
-            "saldo-de-gols": 10
+            "gols-contra": 0,
+            "gols-pro": 10
           }
         },
         {
@@ -547,29 +570,29 @@
           "team": "Mixto-PB",
           "values": {
             "aproveitamento": 50,
-            "gols-contra": 4,
-            "gols-pro": 1,
-            "pontos": 3,
-            "saldo-de-gols": -3,
             "derrotas": 1,
-            "empates": 0,
+            "pontos": 3,
             "jogos": 2,
-            "vitorias": 1
+            "saldo-de-gols": -3,
+            "vitorias": 1,
+            "empates": 0,
+            "gols-contra": 4,
+            "gols-pro": 1
           }
         },
         {
           "position": 3,
           "team": "CRB",
           "values": {
+            "empates": 0,
             "gols-contra": 7,
             "gols-pro": 0,
-            "jogos": 2,
             "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
+            "saldo-de-gols": -7,
             "derrotas": 2,
-            "empates": 0,
-            "saldo-de-gols": -7
+            "jogos": 2,
+            "vitorias": 0,
+            "aproveitamento": 0
           }
         }
       ]
@@ -639,13 +662,13 @@
           "position": 1,
           "team": "Piripiri",
           "values": {
-            "pontos": 4,
-            "vitorias": 1,
             "derrotas": 0,
+            "saldo-de-gols": 1,
+            "vitorias": 1,
+            "pontos": 4,
+            "aproveitamento": 66.67,
             "empates": 1,
             "gols-contra": 1,
-            "saldo-de-gols": 1,
-            "aproveitamento": 66.67,
             "gols-pro": 2,
             "jogos": 2
           }
@@ -654,30 +677,30 @@
           "position": 2,
           "team": "Vitória",
           "values": {
-            "derrotas": 0,
             "empates": 1,
-            "jogos": 1,
-            "aproveitamento": 33.33,
-            "gols-contra": 1,
-            "gols-pro": 1,
             "pontos": 1,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "derrotas": 0,
+            "gols-contra": 1,
+            "gols-pro": 1,
+            "jogos": 1,
+            "vitorias": 0,
+            "aproveitamento": 33.33
           }
         },
         {
           "position": 3,
           "team": "Sampaio Corrêa",
           "values": {
+            "jogos": 1,
+            "saldo-de-gols": -1,
             "gols-contra": 1,
             "gols-pro": 0,
-            "vitorias": 0,
             "pontos": 0,
-            "saldo-de-gols": -1,
+            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 1,
-            "empates": 0,
-            "jogos": 1
+            "empates": 0
           }
         }
       ]
@@ -747,14 +770,14 @@
           "position": 1,
           "team": "ABC",
           "values": {
-            "aproveitamento": 66.67,
-            "gols-pro": 2,
-            "saldo-de-gols": 1,
+            "derrotas": 0,
+            "gols-contra": 1,
             "vitorias": 1,
             "pontos": 4,
-            "derrotas": 0,
+            "saldo-de-gols": 1,
+            "aproveitamento": 66.67,
             "empates": 1,
-            "gols-contra": 1,
+            "gols-pro": 2,
             "jogos": 2
           }
         },
@@ -762,30 +785,30 @@
           "position": 2,
           "team": "Ceará",
           "values": {
-            "pontos": 1,
+            "derrotas": 0,
             "saldo-de-gols": 0,
+            "gols-contra": 1,
+            "gols-pro": 1,
+            "jogos": 1,
+            "pontos": 1,
             "vitorias": 0,
             "aproveitamento": 33.33,
-            "empates": 1,
-            "gols-pro": 1,
-            "derrotas": 0,
-            "gols-contra": 1,
-            "jogos": 1
+            "empates": 1
           }
         },
         {
           "position": 3,
           "team": "Juventude-SE",
           "values": {
-            "jogos": 1,
-            "saldo-de-gols": -1,
-            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 1,
             "empates": 0,
-            "gols-contra": 1,
             "gols-pro": 0,
-            "pontos": 0
+            "vitorias": 0,
+            "gols-contra": 1,
+            "jogos": 1,
+            "pontos": 0,
+            "saldo-de-gols": -1
           }
         }
       ]

@@ -1,10 +1,13 @@
 {
-  "generated_at": "2026-12-18T21:48:40.890708+00:00",
+  "api_version": "2.0",
+  "generated_at": "2026-12-19T00:44:24.106110+00:00",
   "competition": {
     "name": "Copa SP de Futebol Júnior 2027",
     "slug": "copa-sp-de-futebol-junior-2027",
     "season": "2027",
     "group": "Campeonatos encerrados",
+    "category": "base_feminino",
+    "category_label": "Base & Feminino",
     "sport": "football",
     "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
     "provider": "ge-github-api",
@@ -14,7 +17,9 @@
   "counts": {
     "teams": 128,
     "matches": 192,
-    "standings": 32
+    "standings": 32,
+    "live": 0,
+    "today": 0
   },
   "captured_endpoints": [
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22fase-de-grupos-copa-sp-2027%22%2C%22championshipSlug%22%3A%22copasaopaulo%22%2C%22championshipEditionSlug%22%3A%22copa-sp-futebol-junior-2027%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22junior%22%2C%22round%22%3A2%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
@@ -1082,6 +1087,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1123,6 +1130,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1164,6 +1173,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1205,6 +1216,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1246,6 +1259,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1287,6 +1302,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1328,6 +1345,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1369,6 +1388,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1410,6 +1431,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1451,6 +1474,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1492,6 +1517,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1533,6 +1560,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1574,6 +1603,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1615,6 +1646,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1656,6 +1689,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1697,6 +1732,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1738,6 +1775,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1779,6 +1818,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1820,6 +1861,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1861,6 +1904,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1902,6 +1947,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1943,6 +1990,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -1984,6 +2033,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2025,6 +2076,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2066,6 +2119,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2107,6 +2162,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2148,6 +2205,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2189,6 +2248,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2230,6 +2291,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2271,6 +2334,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2312,6 +2377,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2353,6 +2420,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2394,6 +2463,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2435,6 +2506,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2476,6 +2549,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2517,6 +2592,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2558,6 +2635,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2599,6 +2678,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2640,6 +2721,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2681,6 +2764,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2722,6 +2807,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2763,6 +2850,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2804,6 +2893,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2845,6 +2936,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2886,6 +2979,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2927,6 +3022,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -2968,6 +3065,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3009,6 +3108,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3050,6 +3151,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3091,6 +3194,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3132,6 +3237,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3173,6 +3280,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3214,6 +3323,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3255,6 +3366,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3296,6 +3409,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3337,6 +3452,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3378,6 +3495,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3419,6 +3538,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3460,6 +3581,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3501,6 +3624,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3542,6 +3667,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3583,6 +3710,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3624,6 +3753,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3665,6 +3796,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3706,6 +3839,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3747,6 +3882,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3788,6 +3925,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3829,6 +3968,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3870,6 +4011,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3911,6 +4054,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3952,6 +4097,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -3993,6 +4140,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4034,6 +4183,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4075,6 +4226,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4116,6 +4269,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4157,6 +4312,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4198,6 +4355,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4239,6 +4398,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4280,6 +4441,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4321,6 +4484,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4362,6 +4527,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4403,6 +4570,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4444,6 +4613,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4485,6 +4656,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4526,6 +4699,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4567,6 +4742,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4608,6 +4785,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4649,6 +4828,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4690,6 +4871,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4731,6 +4914,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4772,6 +4957,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4813,6 +5000,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4854,6 +5043,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4895,6 +5086,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4936,6 +5129,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -4977,6 +5172,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5018,6 +5215,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5059,6 +5258,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5100,6 +5301,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5141,6 +5344,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5182,6 +5387,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5223,6 +5430,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5264,6 +5473,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5305,6 +5516,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5346,6 +5559,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5387,6 +5602,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5428,6 +5645,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5469,6 +5688,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5510,6 +5731,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5551,6 +5774,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5592,6 +5817,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5633,6 +5860,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5674,6 +5903,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5715,6 +5946,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5756,6 +5989,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5797,6 +6032,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5838,6 +6075,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5879,6 +6118,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5920,6 +6161,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -5961,6 +6204,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6002,6 +6247,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6043,6 +6290,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6084,6 +6333,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6125,6 +6376,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6166,6 +6419,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6207,6 +6462,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6248,6 +6505,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6289,6 +6548,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6330,6 +6591,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6371,6 +6634,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6412,6 +6677,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6453,6 +6720,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6494,6 +6763,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6535,6 +6806,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6576,6 +6849,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6617,6 +6892,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6658,6 +6935,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6699,6 +6978,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6740,6 +7021,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6781,6 +7064,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6822,6 +7107,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6863,6 +7150,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6904,6 +7193,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6945,6 +7236,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -6986,6 +7279,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7027,6 +7322,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7068,6 +7365,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7109,6 +7408,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7150,6 +7451,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7191,6 +7494,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7232,6 +7537,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7273,6 +7580,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7314,6 +7623,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7355,6 +7666,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7396,6 +7709,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7437,6 +7752,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7478,6 +7795,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7519,6 +7838,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7560,6 +7881,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7601,6 +7924,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7642,6 +7967,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7683,6 +8010,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7724,6 +8053,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7765,6 +8096,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7806,6 +8139,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7847,6 +8182,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7888,6 +8225,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7929,6 +8268,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -7970,6 +8311,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8011,6 +8354,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8052,6 +8397,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8093,6 +8440,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8134,6 +8483,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8175,6 +8526,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8216,6 +8569,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8257,6 +8612,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8298,6 +8655,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8339,6 +8698,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8380,6 +8741,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8421,6 +8784,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8462,6 +8827,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8503,6 +8870,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8544,6 +8913,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8585,6 +8956,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8626,6 +8999,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8667,6 +9042,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8708,6 +9085,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8749,6 +9128,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8790,6 +9171,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8831,6 +9214,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8872,6 +9257,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8913,6 +9300,8 @@
         "slug": "copa-sp-de-futebol-junior-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-sp-de-futebol-junior-2027",
         "provider": "ge-github-api",
@@ -8987,59 +9376,59 @@
           "team": "Fortaleza",
           "values": {
             "aproveitamento": 0,
-            "vitorias": 0,
-            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
+            "derrotas": 0,
             "pontos": 0,
-            "saldo-de-gols": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Mirassol",
           "values": {
-            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Paulistano-MT",
           "values": {
-            "aproveitamento": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "gols-pro": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
-            "derrotas": 0,
-            "vitorias": 0
+            "aproveitamento": 0
           }
         },
         {
           "position": 1,
           "team": "Votuporanguense",
           "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "empates": 0,
             "gols-contra": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0
+            "saldo-de-gols": 0,
+            "derrotas": 0
           }
         }
       ]
@@ -9109,30 +9498,30 @@
           "position": 1,
           "team": "America-RJ",
           "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "derrotas": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Guarani",
           "values": {
-            "derrotas": 0,
+            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "vitorias": 0
           }
         },
         {
@@ -9140,28 +9529,28 @@
           "team": "José Bonifácio",
           "values": {
             "derrotas": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Olímpico-SE",
           "values": {
+            "aproveitamento": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
             "jogos": 0
           }
         }
@@ -9234,11 +9623,11 @@
           "values": {
             "aproveitamento": 0,
             "derrotas": 0,
-            "jogos": 0,
+            "gols-contra": 0,
             "saldo-de-gols": 0,
             "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
+            "jogos": 0,
             "pontos": 0,
             "vitorias": 0
           }
@@ -9247,12 +9636,12 @@
           "position": 1,
           "team": "Araucária",
           "values": {
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
+            "gols-contra": 0,
+            "pontos": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-pro": 0
@@ -9263,29 +9652,29 @@
           "team": "Athletic Club",
           "values": {
             "aproveitamento": 0,
-            "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "pontos": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "derrotas": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Grêmio",
           "values": {
-            "gols-contra": 0,
+            "derrotas": 0,
             "jogos": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0
+            "empates": 0
           }
         }
       ]
@@ -9356,14 +9745,14 @@
           "team": "Bragantino",
           "values": {
             "aproveitamento": 0,
-            "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "vitorias": 0,
-            "empates": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
             "pontos": 0,
-            "saldo-de-gols": 0
+            "vitorias": 0
           }
         },
         {
@@ -9371,13 +9760,13 @@
           "team": "Goiás",
           "values": {
             "aproveitamento": 0,
+            "empates": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0,
             "saldo-de-gols": 0,
+            "derrotas": 0,
             "vitorias": 0
           }
         },
@@ -9385,30 +9774,30 @@
           "position": 1,
           "team": "Juventude Samas",
           "values": {
-            "derrotas": 0,
-            "jogos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "empates": 0
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Olímpia-SP",
           "values": {
-            "empates": 0,
-            "gols-contra": 0,
-            "pontos": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "gols-pro": 0,
-            "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0
           }
         }
       ]
@@ -9478,30 +9867,30 @@
           "position": 1,
           "team": "CSA",
           "values": {
-            "derrotas": 0,
+            "gols-pro": 0,
+            "vitorias": 0,
             "empates": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "vitorias": 0
+            "aproveitamento": 0
           }
         },
         {
           "position": 1,
           "team": "Fluminense-PI",
           "values": {
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0
+            "gols-contra": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0
           }
         },
         {
@@ -9509,11 +9898,11 @@
           "team": "Vitória",
           "values": {
             "pontos": 0,
-            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "gols-pro": 0,
             "jogos": 0
@@ -9523,15 +9912,15 @@
           "position": 1,
           "team": "Vocem",
           "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0,
+            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
-            "vitorias": 0
+            "gols-contra": 0,
+            "jogos": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0
           }
         }
       ]
@@ -9601,30 +9990,30 @@
           "position": 1,
           "team": "Bangu",
           "values": {
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
             "pontos": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "empates": 0
+            "empates": 0,
+            "gols-contra": 0,
+            "derrotas": 0,
+            "jogos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Chapecoense",
           "values": {
+            "aproveitamento": 0,
             "empates": 0,
+            "gols-contra": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
+            "derrotas": 0,
             "gols-pro": 0,
             "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-contra": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
@@ -9637,23 +10026,23 @@
             "jogos": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
             "pontos": 0,
-            "saldo-de-gols": 0
+            "saldo-de-gols": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Rio Branco-ES",
           "values": {
-            "aproveitamento": 0,
-            "gols-pro": 0,
+            "derrotas": 0,
             "jogos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "derrotas": 0,
+            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
             "pontos": 0
           }
         }
@@ -9724,60 +10113,60 @@
           "position": 1,
           "team": "América-RN",
           "values": {
-            "derrotas": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
-            "empates": 0
+            "pontos": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Monte Roraima",
           "values": {
-            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "jogos": 0,
-            "vitorias": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
+            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Referência",
           "values": {
+            "gols-pro": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0
+            "aproveitamento": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Sertãozinho",
           "values": {
-            "vitorias": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "gols-contra": 0,
+            "derrotas": 0,
             "jogos": 0,
-            "pontos": 0
+            "pontos": 0,
+            "vitorias": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0
           }
         }
       ]
@@ -9848,43 +10237,43 @@
           "team": "Cerrado",
           "values": {
             "aproveitamento": 0,
-            "gols-pro": 0,
+            "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0
+            "gols-pro": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Corinthians",
           "values": {
-            "gols-contra": 0,
+            "empates": 0,
             "gols-pro": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
-            "empates": 0,
-            "derrotas": 0,
-            "aproveitamento": 0
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Real Soccer",
           "values": {
-            "empates": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
             "pontos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "saldo-de-gols": 0,
-            "gols-pro": 0,
+            "empates": 0,
             "jogos": 0
           }
         },
@@ -9895,12 +10284,12 @@
             "vitorias": 0,
             "aproveitamento": 0,
             "empates": 0,
-            "gols-contra": 0,
+            "gols-pro": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "derrotas": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0
+            "gols-contra": 0,
+            "jogos": 0
           }
         }
       ]
@@ -9970,60 +10359,60 @@
           "position": 1,
           "team": "Atlético-MG",
           "values": {
-            "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "derrotas": 0
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Francana",
           "values": {
-            "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
-            "derrotas": 0,
-            "empates": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
-            "gols-pro": 0
+            "gols-contra": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "aproveitamento": 0
           }
         },
         {
           "position": 1,
           "team": "Ponte Preta",
           "values": {
-            "derrotas": 0,
-            "empates": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
+            "pontos": 0,
             "aproveitamento": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0
+            "derrotas": 0,
+            "empates": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "União-TO",
           "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
+            "vitorias": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
-            "aproveitamento": 0
+            "pontos": 0
           }
         }
       ]
@@ -10093,59 +10482,59 @@
           "position": 1,
           "team": "CSE",
           "values": {
-            "empates": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0
+            "saldo-de-gols": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Coimbra",
           "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
             "pontos": 0,
-            "derrotas": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "empates": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0
+            "derrotas": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Cuiabá",
           "values": {
-            "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
             "vitorias": 0,
+            "empates": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "gols-pro": 0,
+            "pontos": 0,
             "aproveitamento": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0
+            "derrotas": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Meia Noite",
           "values": {
-            "derrotas": 0,
-            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "jogos": 0,
             "pontos": 0
           }
         }
@@ -10216,29 +10605,29 @@
           "position": 1,
           "team": "Bahia",
           "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
-            "gols-contra": 0,
+            "aproveitamento": 0,
+            "empates": 0,
             "gols-pro": 0,
             "pontos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Ji-Paraná",
           "values": {
-            "empates": 0,
-            "jogos": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
             "gols-pro": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0
           }
         },
@@ -10246,30 +10635,30 @@
           "position": 1,
           "team": "Novorizontino",
           "values": {
-            "derrotas": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "XV de Jaú",
           "values": {
-            "aproveitamento": 0,
             "derrotas": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "gols-contra": 0,
+            "jogos": 0,
             "pontos": 0,
             "vitorias": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0
+            "empates": 0
           }
         }
       ]
@@ -10339,60 +10728,60 @@
           "position": 1,
           "team": "Comercial de Tietê",
           "values": {
+            "pontos": 0,
+            "vitorias": 0,
             "empates": 0,
-            "gols-contra": 0,
             "jogos": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "vitorias": 0
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Ituano",
           "values": {
+            "derrotas": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "jogos": 0,
+            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
-            "derrotas": 0
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "Macapá",
           "values": {
-            "aproveitamento": 0,
-            "gols-pro": 0,
-            "jogos": 0,
             "vitorias": 0,
+            "gols-pro": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "derrotas": 0,
-            "empates": 0,
             "gols-contra": 0,
-            "pontos": 0
+            "jogos": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Náutico",
           "values": {
+            "empates": 0,
             "gols-contra": 0,
+            "pontos": 0,
             "jogos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0
+            "gols-pro": 0
           }
         }
       ]
@@ -10463,14 +10852,14 @@
           "team": "Botafogo",
           "values": {
             "aproveitamento": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "derrotas": 0,
             "empates": 0,
+            "jogos": 0,
+            "vitorias": 0,
+            "derrotas": 0,
             "gols-contra": 0,
-            "gols-pro": 0
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
@@ -10478,44 +10867,44 @@
           "team": "Capivariano",
           "values": {
             "jogos": 0,
-            "saldo-de-gols": 0,
+            "pontos": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "pontos": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Comercial-SP",
           "values": {
-            "gols-pro": 0,
-            "jogos": 0,
             "aproveitamento": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
             "derrotas": 0,
-            "empates": 0
+            "empates": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "QFC",
           "values": {
-            "pontos": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "vitorias": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
-            "vitorias": 0,
-            "derrotas": 0
+            "saldo-de-gols": 0
           }
         }
       ]
@@ -10585,15 +10974,15 @@
           "position": 1,
           "team": "Botafogo-SP",
           "values": {
-            "vitorias": 0,
             "aproveitamento": 0,
-            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "derrotas": 0,
-            "empates": 0
+            "jogos": 0,
+            "pontos": 0
           }
         },
         {
@@ -10601,14 +10990,14 @@
           "team": "Coritiba",
           "values": {
             "saldo-de-gols": 0,
-            "derrotas": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
             "jogos": 0,
-            "vitorias": 0
+            "pontos": 0,
+            "derrotas": 0
           }
         },
         {
@@ -10616,28 +11005,28 @@
           "team": "I9",
           "values": {
             "aproveitamento": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
-            "pontos": 0
+            "gols-contra": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "União ABC",
           "values": {
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
+            "pontos": 0,
             "aproveitamento": 0,
             "derrotas": 0,
+            "empates": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0
           }
         }
@@ -10708,60 +11097,60 @@
           "position": 1,
           "team": "Capitão Poço",
           "values": {
-            "derrotas": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
+            "gols-contra": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "vitorias": 0
+            "jogos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Quixadá",
           "values": {
-            "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0,
             "empates": 0,
             "jogos": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "gols-contra": 0
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "São Paulo",
           "values": {
-            "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
-            "gols-contra": 0,
+            "empates": 0,
             "pontos": 0,
-            "derrotas": 0
+            "vitorias": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "São-Carlense",
           "values": {
-            "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
             "pontos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "jogos": 0,
+            "derrotas": 0
           }
         }
       ]
@@ -10831,14 +11220,14 @@
           "position": 1,
           "team": "Avaí",
           "values": {
-            "derrotas": 0,
-            "gols-contra": 0,
+            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "empates": 0,
-            "pontos": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
             "vitorias": 0
           }
         },
@@ -10846,13 +11235,13 @@
           "position": 1,
           "team": "Noroeste",
           "values": {
-            "empates": 0,
-            "gols-contra": 0,
-            "pontos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "gols-pro": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "empates": 0,
+            "gols-contra": 0,
             "jogos": 0,
             "saldo-de-gols": 0
           }
@@ -10861,30 +11250,30 @@
           "position": 1,
           "team": "Paulinense",
           "values": {
-            "gols-pro": 0,
-            "jogos": 0,
             "derrotas": 0,
-            "empates": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "gols-contra": 0
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "São José-RS",
           "values": {
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "empates": 0,
-            "jogos": 0,
             "pontos": 0,
-            "gols-pro": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "gols-contra": 0
+            "empates": 0,
+            "gols-pro": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         }
       ]
@@ -10954,60 +11343,60 @@
           "position": 1,
           "team": "Cosmopolitano",
           "values": {
-            "derrotas": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "empates": 0,
-            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0
+            "vitorias": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Madureira",
           "values": {
+            "derrotas": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Remo",
           "values": {
-            "gols-pro": 0,
-            "vitorias": 0,
+            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
+            "vitorias": 0,
             "derrotas": 0,
-            "empates": 0,
             "gols-contra": 0,
-            "jogos": 0
+            "gols-pro": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Água Santa",
           "values": {
-            "vitorias": 0,
+            "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0,
+            "vitorias": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
             "gols-contra": 0,
-            "pontos": 0
+            "gols-pro": 0,
+            "jogos": 0
           }
         }
       ]
@@ -11079,12 +11468,12 @@
           "values": {
             "aproveitamento": 0,
             "derrotas": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "vitorias": 0,
             "empates": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
+            "vitorias": 0,
             "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0
           }
         },
@@ -11092,45 +11481,45 @@
           "position": 1,
           "team": "Porto Vitória",
           "values": {
-            "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "gols-contra": 0,
-            "derrotas": 0
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Santos",
           "values": {
+            "pontos": 0,
+            "aproveitamento": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "pontos": 0,
             "vitorias": 0,
-            "empates": 0,
-            "gols-pro": 0
+            "derrotas": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "União São João",
           "values": {
-            "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
-            "jogos": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0
+            "vitorias": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-pro": 0
           }
         }
       ]
@@ -11200,30 +11589,30 @@
           "position": 1,
           "team": "Campo Grande-MS",
           "values": {
-            "aproveitamento": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Ceará",
           "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "pontos": 0,
             "derrotas": 0,
             "empates": 0,
+            "gols-pro": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
             "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0
+            "vitorias": 0
           }
         },
         {
@@ -11231,14 +11620,14 @@
           "team": "Flamengo-SP",
           "values": {
             "aproveitamento": 0,
-            "derrotas": 0,
             "gols-contra": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-pro": 0,
-            "jogos": 0
+            "jogos": 0,
+            "vitorias": 0
           }
         },
         {
@@ -11246,14 +11635,14 @@
           "team": "XV de Piracicaba",
           "values": {
             "pontos": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "jogos": 0
+            "empates": 0,
+            "jogos": 0,
+            "gols-contra": 0,
+            "gols-pro": 0
           }
         }
       ]
@@ -11323,14 +11712,14 @@
           "position": 1,
           "team": "Portuguesa",
           "values": {
-            "aproveitamento": 0,
+            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "gols-pro": 0,
             "jogos": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "pontos": 0,
             "saldo-de-gols": 0
           }
         },
@@ -11338,28 +11727,28 @@
           "position": 1,
           "team": "Retrô",
           "values": {
+            "aproveitamento": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0,
-            "pontos": 0
+            "pontos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Tailândia-PA",
           "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
+            "aproveitamento": 0,
+            "empates": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
+            "derrotas": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0
           }
@@ -11368,15 +11757,15 @@
           "position": 1,
           "team": "Terceiro Milênio",
           "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
+            "pontos": 0,
             "derrotas": 0,
             "empates": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0
           }
         }
       ]
@@ -11446,60 +11835,60 @@
           "position": 1,
           "team": "Barra-SC",
           "values": {
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
             "derrotas": 0,
-            "empates": 0
+            "empates": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Camaçariense",
           "values": {
-            "derrotas": 0,
+            "aproveitamento": 0,
             "empates": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
             "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
-            "gols-contra": 0
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "União Mogi",
           "values": {
+            "jogos": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "vitorias": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0
+            "gols-pro": 0,
+            "derrotas": 0,
+            "pontos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Vasco",
           "values": {
-            "derrotas": 0,
-            "empates": 0,
-            "pontos": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
             "gols-contra": 0,
+            "vitorias": 0,
+            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         }
       ]
@@ -11569,59 +11958,59 @@
           "position": 1,
           "team": "América-MG",
           "values": {
-            "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "derrotas": 0,
-            "saldo-de-gols": 0
+            "pontos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Ferroviária",
           "values": {
-            "derrotas": 0,
             "gols-contra": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-pro": 0,
-            "jogos": 0
+            "jogos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "IAC",
           "values": {
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
             "gols-contra": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "jogos": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Sobradinho",
           "values": {
-            "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "pontos": 0,
-            "gols-pro": 0,
             "jogos": 0,
             "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "pontos": 0,
             "vitorias": 0
           }
         }
@@ -11695,57 +12084,57 @@
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
             "gols-pro": 0,
+            "jogos": 0,
+            "aproveitamento": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Independência-AC",
           "values": {
+            "aproveitamento": 0,
             "derrotas": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "empates": 0,
             "gols-contra": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "vitorias": 0
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Internacional",
           "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
             "jogos": 0,
-            "gols-pro": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "derrotas": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Taubaté",
           "values": {
+            "saldo-de-gols": 0,
+            "derrotas": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "vitorias": 0,
+            "pontos": 0,
             "aproveitamento": 0,
             "empates": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "derrotas": 0
+            "vitorias": 0
           }
         }
       ]
@@ -11816,14 +12205,14 @@
           "team": "Atlético Guaratinguetá",
           "values": {
             "saldo-de-gols": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
             "gols-pro": 0,
+            "pontos": 0,
             "gols-contra": 0,
             "jogos": 0,
-            "pontos": 0,
-            "derrotas": 0,
-            "empates": 0
+            "vitorias": 0
           }
         },
         {
@@ -11831,14 +12220,14 @@
           "team": "Rio Grande-RN",
           "values": {
             "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "gols-pro": 0,
-            "pontos": 0
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
@@ -11847,28 +12236,28 @@
           "values": {
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-pro": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Vila Nova",
           "values": {
-            "jogos": 0,
             "pontos": 0,
-            "derrotas": 0,
-            "gols-pro": 0,
+            "empates": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "empates": 0
+            "derrotas": 0,
+            "jogos": 0
           }
         }
       ]
@@ -11941,57 +12330,57 @@
             "derrotas": 0,
             "gols-contra": 0,
             "gols-pro": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
+            "empates": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "empates": 0
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Palmeiras",
           "values": {
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "empates": 0,
-            "gols-contra": 0,
-            "jogos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
-            "vitorias": 0
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Pinheiro-MA",
           "values": {
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "empates": 0,
+            "derrotas": 0,
             "jogos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "aproveitamento": 0,
-            "derrotas": 0
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Santa Cruz",
           "values": {
-            "vitorias": 0,
-            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "jogos": 0,
+            "vitorias": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0
+            "pontos": 0
           }
         }
       ]
@@ -12061,60 +12450,60 @@
           "position": 1,
           "team": "Fluminense de Feira",
           "values": {
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
+            "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
             "pontos": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Juventude",
           "values": {
-            "derrotas": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
+            "empates": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
-            "empates": 0
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Sfera",
           "values": {
-            "derrotas": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
-            "empates": 0
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "São Paulo-AP",
           "values": {
-            "empates": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "empates": 0,
             "gols-pro": 0,
-            "pontos": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         }
       ]
@@ -12184,44 +12573,44 @@
           "position": 1,
           "team": "Batalhão",
           "values": {
-            "aproveitamento": 0,
-            "gols-contra": 0,
-            "vitorias": 0,
-            "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
+            "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "Fast",
           "values": {
-            "pontos": 0,
-            "vitorias": 0,
-            "gols-pro": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Fluminense",
           "values": {
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0
           }
         },
@@ -12229,15 +12618,15 @@
           "position": 1,
           "team": "Osasco Sporting",
           "values": {
+            "vitorias": 0,
             "derrotas": 0,
-            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
-            "aproveitamento": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "aproveitamento": 0,
+            "empates": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0
           }
         }
       ]
@@ -12311,56 +12700,56 @@
             "gols-contra": 0,
             "gols-pro": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
+            "empates": 0,
             "jogos": 0,
-            "empates": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Centro Olímpico",
           "values": {
-            "vitorias": 0,
-            "gols-pro": 0,
+            "empates": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Portuguesa Santista",
           "values": {
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "jogos": 0,
-            "saldo-de-gols": 0
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Sampaio Corrêa-RJ",
           "values": {
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
-            "derrotas": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "vitorias": 0
+            "derrotas": 0,
+            "jogos": 0,
+            "pontos": 0
           }
         }
       ]
@@ -12430,15 +12819,15 @@
           "position": 1,
           "team": "Nacional-SP",
           "values": {
-            "derrotas": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
-            "empates": 0
+            "vitorias": 0,
+            "pontos": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0
           }
         },
         {
@@ -12446,29 +12835,29 @@
           "team": "Patriotas",
           "values": {
             "aproveitamento": 0,
-            "derrotas": 0,
             "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Sport",
           "values": {
-            "vitorias": 0,
             "aproveitamento": 0,
+            "jogos": 0,
+            "pontos": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "pontos": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
@@ -12476,14 +12865,14 @@
           "team": "São Bernardo",
           "values": {
             "derrotas": 0,
-            "vitorias": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "empates": 0,
-            "gols-contra": 0
+            "gols-contra": 0,
+            "jogos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         }
       ]
@@ -12554,59 +12943,59 @@
           "team": "Canaã-DF",
           "values": {
             "aproveitamento": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
-            "derrotas": 0,
             "gols-pro": 0,
-            "pontos": 0
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Criciúma",
           "values": {
+            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
+            "jogos": 0,
             "pontos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "EC São Bernardo",
           "values": {
-            "empates": 0,
-            "gols-contra": 0,
-            "derrotas": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Juventus-SP",
-          "values": {
             "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
             "aproveitamento": 0,
             "derrotas": 0,
+            "vitorias": 0,
             "empates": 0,
+            "saldo-de-gols": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Juventus-SP",
+          "values": {
+            "empates": 0,
+            "jogos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "pontos": 0
           }
         }
       ]
@@ -12676,30 +13065,30 @@
           "position": 1,
           "team": "Amadense",
           "values": {
+            "gols-pro": 0,
+            "vitorias": 0,
             "empates": 0,
+            "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
             "saldo-de-gols": 0,
-            "gols-contra": 0,
-            "gols-pro": 0
+            "aproveitamento": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Cruzeiro",
           "values": {
-            "derrotas": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
             "empates": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
@@ -12707,13 +13096,13 @@
           "team": "Santo André",
           "values": {
             "aproveitamento": 0,
-            "pontos": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
             "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0
           }
         },
@@ -12721,15 +13110,15 @@
           "position": 1,
           "team": "Treze",
           "values": {
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
             "gols-pro": 0,
-            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
             "derrotas": 0,
             "gols-contra": 0,
-            "aproveitamento": 0,
-            "empates": 0
+            "jogos": 0
           }
         }
       ]
@@ -12799,45 +13188,45 @@
           "position": 1,
           "team": "Atlético-GO",
           "values": {
-            "derrotas": 0,
-            "jogos": 0,
             "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "jogos": 0,
+            "derrotas": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Brasiliense",
           "values": {
-            "derrotas": 0,
             "gols-contra": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
-            "saldo-de-gols": 0,
-            "empates": 0
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Ibrachina",
           "values": {
-            "pontos": 0,
-            "vitorias": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "empates": 0,
             "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0
           }
         },
         {
@@ -12845,13 +13234,13 @@
           "team": "Paysandu",
           "values": {
             "derrotas": 0,
-            "empates": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
             "gols-contra": 0
           }
         }

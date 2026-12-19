@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "api_version": "2.0",
+  "generated_at": "2026-12-19T00:44:24.106110+00:00",
+  "date_brt": "2026-12-18",
+  "total_competitions": 137,
+  "total_matches": 3134,
+  "live_matches": 0,
+  "today_matches": 23,
+  "categories": {
+    "outros": 19,
+    "base_feminino": 29,
+    "regionais": 37,
+    "estaduais": 10,
+    "nacionais": 23,
+    "internacionais": 6,
+    "selecoes": 13
+  },
+  "endpoints": {
+    "index": "./index.json",
+    "today": "./today.json",
+    "live": "./live.json",
+    "status": "./status.json"
+  }
+}

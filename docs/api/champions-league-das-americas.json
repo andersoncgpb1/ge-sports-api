@@ -1,10 +1,13 @@
 {
-  "generated_at": "2026-12-18T21:48:40.890708+00:00",
+  "api_version": "2.0",
+  "generated_at": "2026-12-19T00:44:24.106110+00:00",
   "competition": {
     "name": "champions league das américas 2026",
     "slug": "champions-league-das-americas-2026",
     "season": "2026",
     "group": "Descobertas no GE",
+    "category": "outros",
+    "category_label": "Outros Esportes",
     "sport": "basketball",
     "source_id": "ge-api-champions-league-das-americas-2026",
     "provider": "ge-github-api",
@@ -14,7 +17,9 @@
   "counts": {
     "teams": 12,
     "matches": 33,
-    "standings": 4
+    "standings": 4,
+    "live": 0,
+    "today": 0
   },
   "captured_endpoints": [
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22fase-de-grupos-champions-league-americas-2026-27%22%2C%22championshipSlug%22%3A%22champions-league-americas%22%2C%22championshipEditionSlug%22%3A%22champions-league-das-americas-2026-27%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A2%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
@@ -160,6 +165,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -201,6 +208,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -242,6 +251,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -283,6 +294,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -324,6 +337,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -365,6 +380,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -406,6 +423,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -447,6 +466,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -488,6 +509,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -529,6 +552,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -570,6 +595,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -611,6 +638,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -652,6 +681,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -693,6 +724,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -734,6 +767,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -775,6 +810,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -816,6 +853,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -857,6 +896,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -898,6 +939,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -939,6 +982,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -980,6 +1025,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -1021,6 +1068,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -1062,6 +1111,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -1103,6 +1154,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -1144,6 +1197,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -1185,6 +1240,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -1226,6 +1283,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -1267,6 +1326,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -1308,6 +1369,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -1349,6 +1412,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -1390,6 +1455,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -1431,6 +1498,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -1472,6 +1541,8 @@
         "slug": "champions-league-das-americas-2026",
         "season": "2026",
         "group": "Descobertas no GE",
+        "category": "outros",
+        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-champions-league-das-americas-2026",
         "provider": "ge-github-api",
@@ -1539,6 +1610,34 @@
           "position": 1,
           "team": "Astros de Jalisco",
           "values": {
+            "aproveitamento": 0,
+            "cestas-contra": 0,
+            "cestas-pro": 0,
+            "derrotas": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-cestas": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Guaiqueríes",
+          "values": {
+            "aproveitamento": 0,
+            "cestas-contra": 0,
+            "cestas-pro": 0,
+            "derrotas": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-cestas": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Real Estelí",
+          "values": {
             "vitorias": 0,
             "aproveitamento": 0,
             "cestas-contra": 0,
@@ -1547,34 +1646,6 @@
             "jogos": 0,
             "pontos": 0,
             "saldo-cestas": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Guaiqueríes",
-          "values": {
-            "saldo-cestas": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "cestas-contra": 0,
-            "cestas-pro": 0,
-            "derrotas": 0,
-            "jogos": 0,
-            "pontos": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Real Estelí",
-          "values": {
-            "cestas-pro": 0,
-            "derrotas": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-cestas": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "cestas-contra": 0
           }
         }
       ]
@@ -1638,42 +1709,42 @@
           "position": 1,
           "team": "Peñarol",
           "values": {
+            "jogos": 2,
             "pontos": 4,
             "saldo-cestas": 20,
             "vitorias": 2,
             "aproveitamento": 100,
             "cestas-contra": 151,
             "cestas-pro": 171,
-            "derrotas": 0,
-            "jogos": 2
+            "derrotas": 0
           }
         },
         {
           "position": 2,
           "team": "Minas",
           "values": {
-            "cestas-pro": 154,
-            "derrotas": 1,
-            "jogos": 2,
             "pontos": 3,
             "saldo-cestas": -11,
             "vitorias": 1,
             "aproveitamento": 75,
-            "cestas-contra": 165
+            "cestas-contra": 165,
+            "cestas-pro": 154,
+            "derrotas": 1,
+            "jogos": 2
           }
         },
         {
           "position": 3,
           "team": "Ferro Carril",
           "values": {
+            "pontos": 2,
+            "saldo-cestas": -9,
             "vitorias": 0,
             "aproveitamento": 50,
             "cestas-contra": 157,
             "cestas-pro": 148,
             "derrotas": 2,
-            "jogos": 2,
-            "pontos": 2,
-            "saldo-cestas": -9
+            "jogos": 2
           }
         }
       ]
@@ -1737,42 +1808,42 @@
           "position": 1,
           "team": "Gimnasia de Comodoro",
           "values": {
-            "cestas-pro": 156,
             "derrotas": 0,
             "jogos": 2,
             "pontos": 4,
             "saldo-cestas": 28,
             "vitorias": 2,
             "aproveitamento": 100,
-            "cestas-contra": 128
+            "cestas-contra": 128,
+            "cestas-pro": 156
           }
         },
         {
           "position": 2,
           "team": "Pinheiros",
           "values": {
+            "jogos": 2,
             "pontos": 3,
             "saldo-cestas": -12,
             "vitorias": 1,
             "aproveitamento": 75,
             "cestas-contra": 168,
             "cestas-pro": 156,
-            "derrotas": 1,
-            "jogos": 2
+            "derrotas": 1
           }
         },
         {
           "position": 3,
           "team": "Biguá",
           "values": {
-            "jogos": 2,
-            "pontos": 2,
-            "saldo-cestas": -16,
-            "vitorias": 0,
             "aproveitamento": 50,
             "cestas-contra": 171,
             "cestas-pro": 155,
-            "derrotas": 2
+            "derrotas": 2,
+            "jogos": 2,
+            "pontos": 2,
+            "saldo-cestas": -16,
+            "vitorias": 0
           }
         }
       ]
@@ -1836,42 +1907,42 @@
           "position": 1,
           "team": "Quimsa",
           "values": {
+            "pontos": 4,
+            "saldo-cestas": 43,
             "vitorias": 2,
             "aproveitamento": 100,
             "cestas-contra": 128,
             "cestas-pro": 171,
             "derrotas": 0,
-            "jogos": 2,
-            "pontos": 4,
-            "saldo-cestas": 43
+            "jogos": 2
           }
         },
         {
           "position": 2,
           "team": "Franca",
           "values": {
+            "pontos": 3,
+            "saldo-cestas": 1,
+            "vitorias": 1,
             "aproveitamento": 75,
             "cestas-contra": 149,
             "cestas-pro": 150,
             "derrotas": 1,
-            "jogos": 2,
-            "pontos": 3,
-            "saldo-cestas": 1,
-            "vitorias": 1
+            "jogos": 2
           }
         },
         {
           "position": 3,
           "team": "Aguada",
           "values": {
-            "cestas-contra": 183,
             "cestas-pro": 139,
             "derrotas": 2,
             "jogos": 2,
             "pontos": 2,
             "saldo-cestas": -44,
             "vitorias": 0,
-            "aproveitamento": 50
+            "aproveitamento": 50,
+            "cestas-contra": 183
           }
         }
       ]

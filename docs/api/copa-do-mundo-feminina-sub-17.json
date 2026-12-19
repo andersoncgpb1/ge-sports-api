@@ -1,10 +1,13 @@
 {
-  "generated_at": "2026-12-18T21:48:40.890708+00:00",
+  "api_version": "2.0",
+  "generated_at": "2026-12-19T00:44:24.106110+00:00",
   "competition": {
     "name": "Copa do Mundo Feminina Sub-17 2026",
     "slug": "copa-do-mundo-feminina-sub-17-2026",
     "season": "2026",
     "group": "Campeonatos encerrados",
+    "category": "base_feminino",
+    "category_label": "Base & Feminino",
     "sport": "football",
     "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
     "provider": "ge-github-api",
@@ -14,7 +17,9 @@
   "counts": {
     "teams": 24,
     "matches": 40,
-    "standings": 6
+    "standings": 6,
+    "live": 0,
+    "today": 0
   },
   "captured_endpoints": [
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22fase-de-grupos-copa-do-mundo-feminina-sub-17%22%2C%22championshipSlug%22%3A%22copa-do-mundo-feminina-sub-17%22%2C%22championshipEditionSlug%22%3A%22copa-do-mundo-feminina-sub-17-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22futebol-feminino-sub-17%22%2C%22round%22%3A2%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
@@ -249,6 +254,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -290,6 +297,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -331,6 +340,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -372,6 +383,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -413,6 +426,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -454,6 +469,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -495,6 +512,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -536,6 +555,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -577,6 +598,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -618,6 +641,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -659,6 +684,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -700,6 +727,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -741,6 +770,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -782,6 +813,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -823,6 +856,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -864,6 +899,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -905,6 +942,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -946,6 +985,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -987,6 +1028,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1028,6 +1071,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1069,6 +1114,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1110,6 +1157,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1151,6 +1200,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1192,6 +1243,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1233,6 +1286,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1274,6 +1329,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1315,6 +1372,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1356,6 +1415,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1397,6 +1458,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1438,6 +1501,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1479,6 +1544,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1520,6 +1587,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1561,6 +1630,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1602,6 +1673,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1643,6 +1716,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1684,6 +1759,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1725,6 +1802,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1766,6 +1845,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1807,6 +1888,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1848,6 +1931,8 @@
         "slug": "copa-do-mundo-feminina-sub-17-2026",
         "season": "2026",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-copa-do-mundo-feminina-sub-17-2026",
         "provider": "ge-github-api",
@@ -1921,13 +2006,13 @@
           "position": 1,
           "team": "Alemanha",
           "values": {
-            "gols-contra": 3,
-            "gols-pro": 8,
-            "jogos": 3,
-            "vitorias": 3,
             "aproveitamento": 100,
             "derrotas": 0,
+            "jogos": 3,
+            "vitorias": 3,
             "empates": 0,
+            "gols-contra": 3,
+            "gols-pro": 8,
             "pontos": 9,
             "saldo-de-gols": 5
           }
@@ -1936,45 +2021,45 @@
           "position": 2,
           "team": "Argentina",
           "values": {
-            "aproveitamento": 66.67,
-            "gols-pro": 8,
+            "saldo-de-gols": 5,
+            "empates": 0,
             "jogos": 3,
             "pontos": 6,
+            "gols-pro": 8,
             "vitorias": 2,
+            "aproveitamento": 66.67,
             "derrotas": 1,
-            "empates": 0,
-            "gols-contra": 3,
-            "saldo-de-gols": 5
+            "gols-contra": 3
           }
         },
         {
           "position": 3,
           "team": "Marrocos",
           "values": {
-            "empates": 0,
+            "derrotas": 2,
             "gols-contra": 9,
+            "saldo-de-gols": -2,
+            "vitorias": 1,
+            "aproveitamento": 33.33,
+            "empates": 0,
             "gols-pro": 7,
             "jogos": 3,
-            "pontos": 3,
-            "saldo-de-gols": -2,
-            "aproveitamento": 33.33,
-            "derrotas": 2,
-            "vitorias": 1
+            "pontos": 3
           }
         },
         {
           "position": 4,
           "team": "Nova Zelândia",
           "values": {
+            "gols-contra": 8,
             "gols-pro": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 3,
             "empates": 0,
-            "gols-contra": 8,
             "jogos": 3,
             "pontos": 0,
-            "saldo-de-gols": -8,
-            "vitorias": 0,
-            "aproveitamento": 0
+            "saldo-de-gols": -8
           }
         }
       ]
@@ -2044,15 +2129,15 @@
           "position": 1,
           "team": "Coreia do Norte",
           "values": {
-            "saldo-de-gols": 9,
-            "vitorias": 2,
-            "gols-contra": 4,
+            "empates": 0,
             "gols-pro": 13,
             "jogos": 3,
-            "pontos": 6,
+            "saldo-de-gols": 9,
+            "vitorias": 2,
             "aproveitamento": 66.67,
             "derrotas": 1,
-            "empates": 0
+            "gols-contra": 4,
+            "pontos": 6
           }
         },
         {
@@ -2060,44 +2145,44 @@
           "team": "Nigéria",
           "values": {
             "jogos": 3,
-            "pontos": 6,
             "saldo-de-gols": 3,
-            "aproveitamento": 66.67,
+            "vitorias": 2,
             "derrotas": 1,
             "empates": 0,
-            "gols-contra": 3,
             "gols-pro": 6,
-            "vitorias": 2
+            "pontos": 6,
+            "aproveitamento": 66.67,
+            "gols-contra": 3
           }
         },
         {
           "position": 3,
           "team": "Polônia",
           "values": {
-            "aproveitamento": 66.67,
-            "derrotas": 1,
             "empates": 0,
+            "gols-pro": 9,
             "jogos": 3,
             "pontos": 6,
-            "vitorias": 2,
+            "saldo-de-gols": 0,
+            "aproveitamento": 66.67,
+            "derrotas": 1,
             "gols-contra": 9,
-            "gols-pro": 9,
-            "saldo-de-gols": 0
+            "vitorias": 2
           }
         },
         {
           "position": 4,
           "team": "Porto Rico",
           "values": {
-            "derrotas": 3,
-            "empates": 0,
             "gols-pro": 2,
             "pontos": 0,
-            "aproveitamento": 0,
-            "jogos": 3,
-            "saldo-de-gols": -12,
             "vitorias": 0,
-            "gols-contra": 14
+            "aproveitamento": 0,
+            "derrotas": 3,
+            "empates": 0,
+            "gols-contra": 14,
+            "jogos": 3,
+            "saldo-de-gols": -12
           }
         }
       ]
@@ -2168,13 +2253,13 @@
           "team": "Brasil",
           "values": {
             "derrotas": 0,
-            "empates": 1,
             "gols-contra": 5,
+            "gols-pro": 12,
             "pontos": 7,
             "saldo-de-gols": 7,
             "vitorias": 2,
             "aproveitamento": 77.78,
-            "gols-pro": 12,
+            "empates": 1,
             "jogos": 3
           }
         },
@@ -2184,43 +2269,43 @@
           "values": {
             "derrotas": 1,
             "empates": 1,
+            "gols-contra": 6,
             "pontos": 4,
+            "saldo-de-gols": -1,
             "vitorias": 1,
             "aproveitamento": 44.44,
             "gols-pro": 5,
-            "jogos": 3,
-            "saldo-de-gols": -1,
-            "gols-contra": 6
+            "jogos": 3
           }
         },
         {
           "position": 3,
           "team": "Canadá",
           "values": {
-            "aproveitamento": 33.33,
-            "derrotas": 2,
-            "gols-contra": 10,
+            "vitorias": 1,
+            "empates": 0,
             "gols-pro": 5,
             "pontos": 3,
-            "empates": 0,
             "jogos": 3,
             "saldo-de-gols": -5,
-            "vitorias": 1
+            "aproveitamento": 33.33,
+            "derrotas": 2,
+            "gols-contra": 10
           }
         },
         {
           "position": 4,
           "team": "Noruega",
           "values": {
-            "aproveitamento": 33.33,
+            "jogos": 3,
+            "pontos": 3,
+            "saldo-de-gols": -1,
             "empates": 0,
             "gols-contra": 6,
-            "jogos": 3,
-            "vitorias": 1,
-            "derrotas": 2,
             "gols-pro": 5,
-            "pontos": 3,
-            "saldo-de-gols": -1
+            "aproveitamento": 33.33,
+            "derrotas": 2,
+            "vitorias": 1
           }
         }
       ]
@@ -2291,14 +2376,14 @@
           "team": "Japão",
           "values": {
             "aproveitamento": 100,
-            "derrotas": 0,
             "empates": 0,
-            "jogos": 3,
-            "pontos": 9,
-            "gols-contra": 0,
             "gols-pro": 9,
             "saldo-de-gols": 9,
-            "vitorias": 3
+            "vitorias": 3,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "jogos": 3,
+            "pontos": 9
           }
         },
         {
@@ -2306,44 +2391,44 @@
           "team": "França",
           "values": {
             "aproveitamento": 66.67,
+            "vitorias": 2,
+            "jogos": 3,
+            "pontos": 6,
+            "saldo-de-gols": 1,
             "derrotas": 1,
             "empates": 0,
-            "gols-pro": 3,
-            "jogos": 3,
-            "vitorias": 2,
             "gols-contra": 2,
-            "pontos": 6,
-            "saldo-de-gols": 1
+            "gols-pro": 3
           }
         },
         {
           "position": 3,
           "team": "Venezuela",
           "values": {
+            "saldo-de-gols": -3,
+            "vitorias": 1,
+            "aproveitamento": 33.33,
             "derrotas": 2,
             "gols-contra": 6,
             "gols-pro": 3,
-            "aproveitamento": 33.33,
-            "empates": 0,
-            "jogos": 3,
             "pontos": 3,
-            "saldo-de-gols": -3,
-            "vitorias": 1
+            "empates": 0,
+            "jogos": 3
           }
         },
         {
           "position": 4,
           "team": "Zâmbia",
           "values": {
-            "gols-contra": 9,
+            "jogos": 3,
             "pontos": 0,
             "saldo-de-gols": -7,
-            "vitorias": 0,
-            "jogos": 3,
-            "aproveitamento": 0,
             "derrotas": 3,
             "empates": 0,
-            "gols-pro": 2
+            "gols-pro": 2,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 9
           }
         }
       ]
@@ -2413,60 +2498,60 @@
           "position": 1,
           "team": "China",
           "values": {
-            "saldo-de-gols": 11,
-            "aproveitamento": 100,
-            "gols-contra": 2,
-            "gols-pro": 13,
-            "pontos": 9,
-            "vitorias": 3,
             "derrotas": 0,
             "empates": 0,
-            "jogos": 3
+            "gols-pro": 13,
+            "aproveitamento": 100,
+            "gols-contra": 2,
+            "jogos": 3,
+            "pontos": 9,
+            "saldo-de-gols": 11,
+            "vitorias": 3
           }
         },
         {
           "position": 2,
           "team": "Estados Unidos",
           "values": {
-            "derrotas": 1,
             "empates": 0,
-            "gols-contra": 4,
             "gols-pro": 25,
-            "jogos": 3,
             "pontos": 6,
-            "aproveitamento": 66.67,
             "saldo-de-gols": 21,
-            "vitorias": 2
+            "vitorias": 2,
+            "aproveitamento": 66.67,
+            "derrotas": 1,
+            "gols-contra": 4,
+            "jogos": 3
           }
         },
         {
           "position": 3,
           "team": "Quênia",
           "values": {
+            "saldo-de-gols": -4,
             "vitorias": 1,
-            "gols-contra": 9,
+            "aproveitamento": 33.33,
             "derrotas": 2,
             "empates": 0,
-            "gols-pro": 5,
-            "jogos": 3,
             "pontos": 3,
-            "saldo-de-gols": -4,
-            "aproveitamento": 33.33
+            "gols-contra": 9,
+            "gols-pro": 5,
+            "jogos": 3
           }
         },
         {
           "position": 4,
           "team": "Samoa",
           "values": {
-            "derrotas": 3,
-            "empates": 0,
+            "aproveitamento": 0,
             "gols-pro": 0,
-            "jogos": 3,
             "pontos": 0,
             "saldo-de-gols": -28,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "gols-contra": 28
+            "derrotas": 3,
+            "empates": 0,
+            "gols-contra": 28,
+            "jogos": 3,
+            "vitorias": 0
           }
         }
       ]
@@ -2536,60 +2621,60 @@
           "position": 1,
           "team": "Espanha",
           "values": {
-            "aproveitamento": 100,
-            "gols-contra": 2,
-            "jogos": 3,
             "derrotas": 0,
             "empates": 0,
-            "gols-pro": 8,
             "pontos": 9,
             "saldo-de-gols": 6,
-            "vitorias": 3
+            "vitorias": 3,
+            "aproveitamento": 100,
+            "gols-contra": 2,
+            "gols-pro": 8,
+            "jogos": 3
           }
         },
         {
           "position": 2,
           "team": "México",
           "values": {
-            "gols-pro": 4,
-            "jogos": 3,
             "pontos": 6,
-            "vitorias": 2,
+            "aproveitamento": 66.67,
             "derrotas": 1,
             "empates": 0,
+            "gols-pro": 4,
+            "gols-contra": 3,
+            "jogos": 3,
             "saldo-de-gols": 1,
-            "aproveitamento": 66.67,
-            "gols-contra": 3
+            "vitorias": 2
           }
         },
         {
           "position": 3,
           "team": "Austrália",
           "values": {
+            "aproveitamento": 11.11,
             "empates": 1,
             "gols-contra": 5,
             "gols-pro": 2,
             "jogos": 3,
             "pontos": 1,
-            "vitorias": 0,
-            "aproveitamento": 11.11,
+            "saldo-de-gols": -3,
             "derrotas": 2,
-            "saldo-de-gols": -3
+            "vitorias": 0
           }
         },
         {
           "position": 4,
           "team": "Chile",
           "values": {
+            "empates": 1,
+            "jogos": 3,
             "pontos": 1,
+            "gols-pro": 3,
             "saldo-de-gols": -4,
             "vitorias": 0,
             "aproveitamento": 11.11,
             "derrotas": 2,
-            "gols-contra": 7,
-            "jogos": 3,
-            "empates": 1,
-            "gols-pro": 3
+            "gols-contra": 7
           }
         }
       ]

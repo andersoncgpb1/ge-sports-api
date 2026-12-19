@@ -1,0 +1,997 @@
+{
+  "api_version": "2.0",
+  "generated_at": "2026-12-19T00:44:24.106110+00:00",
+  "date_brt": "2026-12-18",
+  "total": 23,
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-6601",
+        "slug": "al-khaleej-6601",
+        "name": "Al-Khaleej",
+        "short_name": "KHA",
+        "abbreviation": "KHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Khaleej_FC_Logo.svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9933",
+        "slug": "diriyah-9933",
+        "name": "Diriyah",
+        "short_name": "DIR",
+        "abbreviation": "DIR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Diriyah_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355962",
+        "date": "2026-12-18T10:00",
+        "status": "finished",
+        "venue": "Prince Mohamed bin Fahd",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 5,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Saudita 2026",
+        "slug": "campeonato-saudita-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "category": "nacionais",
+        "category_label": "Nacionais",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-saudita-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4235",
+        "slug": "frosinone-4235",
+        "name": "Frosinone",
+        "short_name": "FRO",
+        "abbreviation": "FRO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/frosinone-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2625",
+        "slug": "lazio-2625",
+        "name": "Lazio",
+        "short_name": "LAZ",
+        "abbreviation": "LAZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Lazio.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355432",
+        "date": "2026-12-18T14:30",
+        "status": "finished",
+        "venue": "Benito Stirpe",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 6,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Italiano 2026",
+        "slug": "campeonato-italiano-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "category": "internacionais",
+        "category_label": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-italiano-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6461",
+        "slug": "al-taawoun-6461",
+        "name": "Al-Taawoun",
+        "short_name": "TAA",
+        "abbreviation": "TAA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Al-Taawoun_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4749",
+        "slug": "al-faisaly-fc-4749",
+        "name": "Al-Faisaly FC",
+        "short_name": "AFY",
+        "abbreviation": "AFY",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Al-Faisaly_FC_SVG.cc.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355959",
+        "date": "2026-12-18T14:30",
+        "status": "finished",
+        "venue": "Wolves Park",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Saudita 2026",
+        "slug": "campeonato-saudita-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "category": "nacionais",
+        "category_label": "Nacionais",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-saudita-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4734",
+        "slug": "mixto-pb-4734",
+        "name": "Mixto-PB",
+        "short_name": "MIX",
+        "abbreviation": "MIX",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/11/13/mixto-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4459",
+        "slug": "sport-4459",
+        "name": "Sport",
+        "short_name": "SPT",
+        "abbreviation": "SPT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sport.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359256",
+        "date": "2026-12-18T15:00:00",
+        "status": "finished",
+        "venue": "Ilha do Retiro",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": 0,
+        "away_score": 4,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa maria bonita 2026",
+        "slug": "copa-maria-bonita-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "category": "regionais",
+        "category_label": "Regionais",
+        "sport": "football",
+        "source_id": "ge-api-copa-maria-bonita-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-maria-bonita/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2607",
+        "slug": "bayern-de-munique-2607",
+        "name": "Bayern de Munique",
+        "short_name": "BAY",
+        "abbreviation": "BAY",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/bayern-de-munique.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2685",
+        "slug": "werder-bremen-2685",
+        "name": "Werder Bremen",
+        "short_name": "WDB",
+        "abbreviation": "WDB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/werdersvg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354187",
+        "date": "2026-12-18T16:30",
+        "status": "finished",
+        "venue": "Arena de Munique",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "category": "nacionais",
+        "category_label": "Nacionais",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2629",
+        "slug": "lecce-2629",
+        "name": "Lecce",
+        "short_name": "LEC",
+        "abbreviation": "LEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Unione_Sportiva_Lecce.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2606",
+        "slug": "internazionale-2606",
+        "name": "Internazionale",
+        "short_name": "INT",
+        "abbreviation": "INT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/03/31/Inter_de_Milão_2021.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355434",
+        "date": "2026-12-18T16:45",
+        "status": "finished",
+        "venue": "Via del Mare",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 5,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Italiano 2026",
+        "slug": "campeonato-italiano-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "category": "internacionais",
+        "category_label": "Internacionais",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-italiano-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4152",
+        "slug": "minas-4152",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/minas-minas-tenis-clube-78273.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4151",
+        "slug": "mogi-das-cruzes-4151",
+        "name": "Mogi das Cruzes",
+        "short_name": "MOG",
+        "abbreviation": "MOG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/mogi-das-cruzes-78274.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357936",
+        "date": "2026-12-18T19:00:00",
+        "status": "finished",
+        "venue": "Arena UniBH",
+        "phase": "Primeira fase",
+        "round": "18ª rodada",
+        "home_score": 83,
+        "away_score": 91,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBB 2026/27",
+        "slug": "nbb-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nbb-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nbb/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4149",
+        "slug": "bauru-4149",
+        "name": "Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2025/10/18/bauru-basket-78281.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4146",
+        "slug": "basquete-cearense-4146",
+        "name": "Basquete Cearense",
+        "short_name": "CEA",
+        "abbreviation": "CEA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/10/13/basquete-cearense-svg-82555.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357937",
+        "date": "2026-12-18T19:30:00",
+        "status": "finished",
+        "venue": "Panela de Pressão",
+        "phase": "Primeira fase",
+        "round": "18ª rodada",
+        "home_score": 99,
+        "away_score": 66,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBB 2026/27",
+        "slug": "nbb-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nbb-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nbb/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4145",
+        "slug": "franca-4145",
+        "name": "Franca",
+        "short_name": "FRA",
+        "abbreviation": "FRA",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/09/22/SESI-FRANCA-Basket.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4969",
+        "slug": "unifacisa-4969",
+        "name": "Unifacisa",
+        "short_name": "UNI",
+        "abbreviation": "UNI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/08/unifacisa-svg-20422.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357938",
+        "date": "2026-12-18T19:30:00",
+        "status": "finished",
+        "venue": "Pedrocão",
+        "phase": "Primeira fase",
+        "round": "18ª rodada",
+        "home_score": 84,
+        "away_score": 71,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBB 2026/27",
+        "slug": "nbb-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nbb-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nbb/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4157",
+        "slug": "brasilia-4157",
+        "name": "Brasília",
+        "short_name": "BRA",
+        "abbreviation": "BRA",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/05/22/brasilia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4154",
+        "slug": "pinheiros-4154",
+        "name": "Pinheiros",
+        "short_name": "PIN",
+        "abbreviation": "PIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/esporte-clube-pinheiros-78272.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357939",
+        "date": "2026-12-18T20:15:00",
+        "status": "scheduled",
+        "venue": "Nilson Nelson",
+        "phase": "Primeira fase",
+        "round": "18ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBB 2026/27",
+        "slug": "nbb-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nbb-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nbb/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6753",
+        "slug": "brasilia-6753",
+        "name": "Brasília",
+        "short_name": "BRA",
+        "abbreviation": "BRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/brasilia-svg-65072.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6743",
+        "slug": "sesi-bauru-6743",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-svg-65105.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357554",
+        "date": "2026-12-18T21:00:00",
+        "status": "scheduled",
+        "venue": "Ginásio FVDF",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Feminina de Vôlei 2026",
+        "slug": "superliga-feminina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-feminina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4662",
+        "slug": "charlotte-hornets-4662",
+        "name": "Charlotte Hornets",
+        "short_name": "CHA",
+        "abbreviation": "CHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/charlotte-hornets-78153.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4681",
+        "slug": "oklahoma-city-thunder-4681",
+        "name": "Oklahoma City Thunder",
+        "short_name": "OKC",
+        "abbreviation": "OKC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/oklahoma-city-thunder-78140.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358377",
+        "date": "2026-12-18T21:00:00",
+        "status": "scheduled",
+        "venue": "Spectrum Center",
+        "phase": "Temporada regular",
+        "round": "56ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4691",
+        "slug": "washington-wizards-4691",
+        "name": "Washington Wizards",
+        "short_name": "WAS",
+        "abbreviation": "WAS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/washigton-wizards-78149.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4680",
+        "slug": "new-york-knicks-4680",
+        "name": "New York Knicks",
+        "short_name": "NYK",
+        "abbreviation": "NYK",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/new-york-nicks-78139.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358379",
+        "date": "2026-12-18T21:00:00",
+        "status": "scheduled",
+        "venue": "Capital One Arena",
+        "phase": "Temporada regular",
+        "round": "56ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4689",
+        "slug": "toronto-raptors-4689",
+        "name": "Toronto Raptors",
+        "short_name": "TOR",
+        "abbreviation": "TOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/toronto-raptors-78147.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4606",
+        "slug": "golden-state-warriors-4606",
+        "name": "Golden State Warriors",
+        "short_name": "GSW",
+        "abbreviation": "GSW",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/golden-state-warriors-78129.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358383",
+        "date": "2026-12-18T21:00:00",
+        "status": "scheduled",
+        "venue": "Scotiabank Arena",
+        "phase": "Temporada regular",
+        "round": "56ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4604",
+        "slug": "boston-celtics-4604",
+        "name": "Boston Celtics",
+        "short_name": "BOS",
+        "abbreviation": "BOS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/boston-celtics-78151.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4690",
+        "slug": "utah-jazz-4690",
+        "name": "Utah Jazz",
+        "short_name": "UTA",
+        "abbreviation": "UTA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/utah-jazz-78148.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358380",
+        "date": "2026-12-18T21:30:00",
+        "status": "scheduled",
+        "venue": "TD Garden",
+        "phase": "Temporada regular",
+        "round": "56ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4661",
+        "slug": "brooklyn-nets-4661",
+        "name": "Brooklyn Nets",
+        "short_name": "BKN",
+        "abbreviation": "BKN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/brooklyn-nets-78152.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4682",
+        "slug": "orlando-magic-4682",
+        "name": "Orlando Magic",
+        "short_name": "ORL",
+        "abbreviation": "ORL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/orlando-magic-78141.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358381",
+        "date": "2026-12-18T21:30:00",
+        "status": "scheduled",
+        "venue": "Barclays Center",
+        "phase": "Temporada regular",
+        "round": "56ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4666",
+        "slug": "detroit-pistons-4666",
+        "name": "Detroit Pistons",
+        "short_name": "DET",
+        "abbreviation": "DET",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/detroit-pistons-78128.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4603",
+        "slug": "cleveland-cavaliers-4603",
+        "name": "Cleveland Cavaliers",
+        "short_name": "CLE",
+        "abbreviation": "CLE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/cleveland-cavaliers-78155.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358382",
+        "date": "2026-12-18T21:30:00",
+        "status": "scheduled",
+        "venue": "Little Caesars Arena",
+        "phase": "Temporada regular",
+        "round": "56ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4672",
+        "slug": "miami-heat-4672",
+        "name": "Miami Heat",
+        "short_name": "MIA",
+        "abbreviation": "MIA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/miami-heat-78135.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4668",
+        "slug": "los-angeles-clippers-4668",
+        "name": "Los Angeles Clippers",
+        "short_name": "LAC",
+        "abbreviation": "LAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/los-angeles-clippers-78132.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358378",
+        "date": "2026-12-18T22:00:00",
+        "status": "scheduled",
+        "venue": "Kaseya Center",
+        "phase": "Temporada regular",
+        "round": "56ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4671",
+        "slug": "memphis-grizzlies-4671",
+        "name": "Memphis Grizzlies",
+        "short_name": "MEM",
+        "abbreviation": "MEM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/menphins-grizzlies-78134.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4605",
+        "slug": "houston-rockets-4605",
+        "name": "Houston Rockets",
+        "short_name": "HOU",
+        "abbreviation": "HOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/10/15/houston-rockets-svg-82620.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358384",
+        "date": "2026-12-18T22:00:00",
+        "status": "scheduled",
+        "venue": "FedExForum",
+        "phase": "Temporada regular",
+        "round": "56ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4673",
+        "slug": "milwaukee-bucks-4673",
+        "name": "Milwaukee Bucks",
+        "short_name": "MIL",
+        "abbreviation": "MIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/milwaukee-bucks-78136.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4684",
+        "slug": "phoenix-suns-4684",
+        "name": "Phoenix Suns",
+        "short_name": "PHX",
+        "abbreviation": "PHX",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/phoenix-suns-78143.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358385",
+        "date": "2026-12-18T22:00:00",
+        "status": "scheduled",
+        "venue": "Four-One-Forum",
+        "phase": "Temporada regular",
+        "round": "56ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4678",
+        "slug": "minnesota-timberwolves-4678",
+        "name": "Minnesota Timberwolves",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/10/15/minnesota-timberwolves-svg-82616.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4669",
+        "slug": "los-angeles-lakers-4669",
+        "name": "Los Angeles Lakers",
+        "short_name": "LAL",
+        "abbreviation": "LAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/los-angeles-lakers-78133.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358386",
+        "date": "2026-12-18T22:00:00",
+        "status": "scheduled",
+        "venue": "Target Center",
+        "phase": "Temporada regular",
+        "round": "56ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4679",
+        "slug": "new-orleans-pelicans-4679",
+        "name": "New Orleans Pelicans",
+        "short_name": "NOP",
+        "abbreviation": "NOP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/new-orleans-pelicans-78138.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4686",
+        "slug": "sacramento-kings-4686",
+        "name": "Sacramento Kings",
+        "short_name": "SAC",
+        "abbreviation": "SAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/sacramento-kings-78145.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358387",
+        "date": "2026-12-18T22:00:00",
+        "status": "scheduled",
+        "venue": "The Blender",
+        "phase": "Temporada regular",
+        "round": "56ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4687",
+        "slug": "san-antonio-spurs-4687",
+        "name": "San Antonio Spurs",
+        "short_name": "SAS",
+        "abbreviation": "SAS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/sacramento-kings-78146.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4663",
+        "slug": "chicago-bulls-4663",
+        "name": "Chicago Bulls",
+        "short_name": "CHI",
+        "abbreviation": "CHI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/chicago-bulls-78154.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358388",
+        "date": "2026-12-18T22:00:00",
+        "status": "scheduled",
+        "venue": "Frost Bank Center",
+        "phase": "Temporada regular",
+        "round": "56ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "category": "outros",
+        "category_label": "Outros Esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    }
+  ]
+}

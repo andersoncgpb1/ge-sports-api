@@ -1,10 +1,13 @@
 {
-  "generated_at": "2026-12-18T21:48:40.890708+00:00",
+  "api_version": "2.0",
+  "generated_at": "2026-12-19T00:44:24.106110+00:00",
   "competition": {
     "name": "nfl 2026",
     "slug": "nfl-2026",
     "season": "2026",
     "group": "Descobertas no GE",
+    "category": "outros",
+    "category_label": "Outros Esportes",
     "sport": "american-football",
     "source_id": "ge-api-nfl-2026",
     "provider": "ge-github-api",
@@ -14,7 +17,9 @@
   "counts": {
     "teams": 0,
     "matches": 0,
-    "standings": 0
+    "standings": 0,
+    "live": 0,
+    "today": 0
   },
   "captured_endpoints": [],
   "teams": [],

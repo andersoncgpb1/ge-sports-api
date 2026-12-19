@@ -1,10 +1,13 @@
 {
-  "generated_at": "2026-12-18T21:48:40.890708+00:00",
+  "api_version": "2.0",
+  "generated_at": "2026-12-19T00:44:24.106110+00:00",
   "competition": {
     "name": "Brasileirão Feminino Série A3 2025",
     "slug": "brasileirao-feminino-serie-a3-2025",
     "season": "2025",
     "group": "Campeonatos encerrados",
+    "category": "base_feminino",
+    "category_label": "Base & Feminino",
     "sport": "football",
     "source_id": "ge-api-brasileirao-feminino-serie-a3-2025",
     "provider": "ge-github-api",
@@ -14,7 +17,9 @@
   "counts": {
     "teams": 2,
     "matches": 2,
-    "standings": 0
+    "standings": 0,
+    "live": 0,
+    "today": 0
   },
   "captured_endpoints": [],
   "teams": [
@@ -71,6 +76,8 @@
         "slug": "brasileirao-feminino-serie-a3-2025",
         "season": "2025",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-brasileirao-feminino-serie-a3-2025",
         "provider": "ge-github-api",
@@ -112,6 +119,8 @@
         "slug": "brasileirao-feminino-serie-a3-2025",
         "season": "2025",
         "group": "Campeonatos encerrados",
+        "category": "base_feminino",
+        "category_label": "Base & Feminino",
         "sport": "football",
         "source_id": "ge-api-brasileirao-feminino-serie-a3-2025",
         "provider": "ge-github-api",

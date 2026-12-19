@@ -1,10 +1,13 @@
 {
-  "generated_at": "2026-12-18T21:48:40.890708+00:00",
+  "api_version": "2.0",
+  "generated_at": "2026-12-19T00:44:24.106110+00:00",
   "competition": {
     "name": "Supercopa Rei do Brasil 2027",
     "slug": "supercopa-rei-do-brasil-2027",
     "season": "2027",
     "group": "Campeonatos encerrados",
+    "category": "nacionais",
+    "category_label": "Nacionais",
     "sport": "football",
     "source_id": "ge-api-supercopa-rei-do-brasil-2027",
     "provider": "ge-github-api",
@@ -14,7 +17,9 @@
   "counts": {
     "teams": 2,
     "matches": 1,
-    "standings": 0
+    "standings": 0,
+    "live": 0,
+    "today": 0
   },
   "captured_endpoints": [],
   "teams": [
@@ -71,6 +76,8 @@
         "slug": "supercopa-rei-do-brasil-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
+        "category": "nacionais",
+        "category_label": "Nacionais",
         "sport": "football",
         "source_id": "ge-api-supercopa-rei-do-brasil-2027",
         "provider": "ge-github-api",
