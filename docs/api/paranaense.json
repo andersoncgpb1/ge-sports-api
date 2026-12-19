@@ -1,6 +1,6 @@
 {
   "api_version": "2.0",
-  "generated_at": "2026-12-19T12:40:50.448670+00:00",
+  "generated_at": "2026-12-19T15:48:55.564406+00:00",
   "competition": {
     "name": "paranaense 2027",
     "slug": "paranaense-2027",
@@ -1742,15 +1742,15 @@
           "position": 1,
           "team": "Athletico-PR",
           "values": {
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
+            "gols-pro": 0,
+            "vitorias": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "empates": 0,
-            "jogos": 0,
             "gols-contra": 0,
-            "gols-pro": 0
+            "jogos": 0,
+            "pontos": 0
           }
         },
         {
@@ -1758,72 +1758,72 @@
           "team": "Cianorte",
           "values": {
             "derrotas": 0,
-            "vitorias": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Londrina",
-          "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
-            "jogos": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Maringá",
-          "values": {
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Paraná",
-          "values": {
-            "derrotas": 0,
-            "empates": 0,
-            "jogos": 0,
             "pontos": 0,
             "aproveitamento": 0,
             "gols-contra": 0,
             "gols-pro": 0,
+            "jogos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0
           }
         },
         {
           "position": 1,
-          "team": "São Joseense",
+          "team": "Londrina",
           "values": {
-            "derrotas": 0,
             "empates": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Maringá",
+          "values": {
+            "gols-contra": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Paraná",
+          "values": {
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "gols-contra": 0,
+            "pontos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "São Joseense",
+          "values": {
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0
           }
@@ -1899,36 +1899,6 @@
             "gols-pro": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "jogos": 0,
-            "vitorias": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Coritiba",
-          "values": {
-            "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "FC Cascavel",
-          "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
@@ -1938,47 +1908,77 @@
         },
         {
           "position": 1,
+          "team": "Coritiba",
+          "values": {
+            "jogos": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "empates": 0,
+            "gols-contra": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "FC Cascavel",
+          "values": {
+            "empates": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0
+          }
+        },
+        {
+          "position": 1,
           "team": "Foz do Iguaçu",
           "values": {
-            "derrotas": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Operário-PR",
           "values": {
-            "gols-contra": 0,
-            "jogos": 0,
-            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-pro": 0,
+            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Paranavaí",
           "values": {
-            "gols-contra": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "empates": 0,
-            "gols-pro": 0
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0
           }
         }
       ]

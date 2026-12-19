@@ -1,6 +1,6 @@
 {
   "api_version": "2.0",
-  "generated_at": "2026-12-19T12:40:50.448670+00:00",
+  "generated_at": "2026-12-19T15:48:55.564406+00:00",
   "competition": {
     "name": "La Liga 2026",
     "slug": "la-liga-2026",
@@ -205,12 +205,12 @@
       "match": {
         "source_id": "ge-match-353845",
         "date": "2026-12-19T10:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Ramón Sánchez Pizjuán",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 4,
+        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -735,7 +735,7 @@
           "vitorias": 9
         },
         {
-          "aproveitamento": 54,
+          "aproveitamento": 56,
           "derrotas": 4,
           "empates": 5,
           "equipe_id": 2639,
@@ -745,22 +745,22 @@
           },
           "faixa_classificacao_cor": "#0000ff",
           "gols_contra": 23,
-          "gols_pro": 28,
-          "jogos": 16,
+          "gols_pro": 32,
+          "jogos": 17,
           "nome_popular": "Sevilla",
           "ordem": 5,
-          "pontos": 26,
-          "saldo_gols": 5,
+          "pontos": 29,
+          "saldo_gols": 9,
           "sigla": "SEV",
           "ultimos_jogos": [
             "e",
+            "v",
+            "v",
             "e",
-            "v",
-            "v",
-            "e"
+            "v"
           ],
           "variacao": 0,
-          "vitorias": 7
+          "vitorias": 8
         },
         {
           "aproveitamento": 49,
@@ -875,8 +875,8 @@
           "vitorias": 5
         },
         {
-          "aproveitamento": 43,
-          "derrotas": 7,
+          "aproveitamento": 41,
+          "derrotas": 8,
           "empates": 3,
           "equipe_id": 2651,
           "escudo": "https://s.sde.globo.com/media/organizations/2026/01/14/Racing_de_Santander.svg",
@@ -884,20 +884,20 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 36,
+          "gols_contra": 40,
           "gols_pro": 25,
-          "jogos": 16,
+          "jogos": 17,
           "nome_popular": "Racing Santander",
           "ordem": 10,
           "pontos": 21,
-          "saldo_gols": -11,
+          "saldo_gols": -15,
           "sigla": "RAC",
           "ultimos_jogos": [
             "v",
             "v",
-            "v",
             "d",
-            "e"
+            "e",
+            "d"
           ],
           "variacao": 0,
           "vitorias": 6

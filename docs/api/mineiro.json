@@ -1,6 +1,6 @@
 {
   "api_version": "2.0",
-  "generated_at": "2026-12-19T12:40:50.448670+00:00",
+  "generated_at": "2026-12-19T15:48:55.564406+00:00",
   "competition": {
     "name": "Mineiro 2027",
     "slug": "mineiro-2027",
@@ -473,49 +473,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-10053",
-        "slug": "minas-do-sul-10053",
-        "name": "Minas do Sul",
-        "short_name": "MDS",
-        "abbreviation": "MDS",
-        "crest_url": "https://s.sde.globo.com/media/teams/2026/12/10/minas-do-sul-83015_UCnV7ss.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4633",
-        "slug": "pouso-alegre-4633",
-        "name": "Pouso Alegre",
-        "short_name": "PAF",
-        "abbreviation": "PAF",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2022/01/20/Pouso_Alegre_Futebol_Clube-mineiro.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359812",
-        "date": "2027-01-09T16:00:00",
-        "status": "scheduled",
-        "venue": "Municipal de Varginha",
-        "phase": "Primeira fase",
-        "round": "2ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Mineiro 2027",
-        "slug": "mineiro-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "category": "estaduais",
-        "category_label": "Estaduais",
-        "sport": "football",
-        "source_id": "ge-api-mineiro-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-330",
         "slug": "uberlandia-330",
         "name": "Uberlândia",
@@ -579,6 +536,49 @@
         "date": "2027-01-09T19:30:00",
         "status": "scheduled",
         "venue": "Zama Maciel",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mineiro 2027",
+        "slug": "mineiro-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "category": "estaduais",
+        "category_label": "Estaduais",
+        "sport": "football",
+        "source_id": "ge-api-mineiro-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-10053",
+        "slug": "minas-do-sul-10053",
+        "name": "Minas do Sul",
+        "short_name": "MDS",
+        "abbreviation": "MDS",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/12/10/minas-do-sul-83015_UCnV7ss.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4633",
+        "slug": "pouso-alegre-4633",
+        "name": "Pouso Alegre",
+        "short_name": "PAF",
+        "abbreviation": "PAF",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/01/20/Pouso_Alegre_Futebol_Clube-mineiro.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359812",
+        "date": "2027-01-10T16:00:00",
+        "status": "scheduled",
+        "venue": "Municipal de Varginha",
         "phase": "Primeira fase",
         "round": "2ª rodada",
         "home_score": null,
@@ -1742,75 +1742,75 @@
           "position": 1,
           "team": "Atlético-MG",
           "values": {
+            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Betim",
           "values": {
-            "vitorias": 0,
             "aproveitamento": 0,
-            "empates": 0,
-            "pontos": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
+            "pontos": 0,
             "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "North",
           "values": {
-            "aproveitamento": 0,
-            "empates": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Pouso Alegre",
           "values": {
-            "derrotas": 0,
-            "empates": 0,
             "vitorias": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0
+            "saldo-de-gols": 0,
+            "empates": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Tombense",
           "values": {
-            "gols-pro": 0,
-            "jogos": 0,
+            "empates": 0,
             "pontos": 0,
             "vitorias": 0,
-            "gols-contra": 0,
-            "derrotas": 0,
-            "empates": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0
           }
         },
         {
@@ -1818,11 +1818,11 @@
           "team": "Villa Nova-MG",
           "values": {
             "aproveitamento": 0,
-            "derrotas": 0,
             "empates": 0,
-            "saldo-de-gols": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
             "vitorias": 0
@@ -1895,90 +1895,90 @@
           "position": 1,
           "team": "América-MG",
           "values": {
-            "aproveitamento": 0,
-            "vitorias": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0
+            "gols-contra": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Cruzeiro",
           "values": {
-            "empates": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-contra": 0,
             "jogos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Democrata SL",
           "values": {
+            "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "vitorias": 0,
-            "gols-contra": 0,
             "pontos": 0,
-            "saldo-de-gols": 0
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Minas do Sul",
           "values": {
-            "vitorias": 0,
-            "derrotas": 0,
-            "gols-pro": 0,
+            "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0
+            "gols-pro": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "URT",
           "values": {
-            "jogos": 0,
-            "aproveitamento": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
-            "pontos": 0
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Uberlândia",
           "values": {
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
+            "gols-pro": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "aproveitamento": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "pontos": 0
           }
         }
       ]

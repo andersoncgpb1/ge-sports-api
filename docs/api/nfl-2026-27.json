@@ -1,6 +1,6 @@
 {
   "api_version": "2.0",
-  "generated_at": "2026-12-19T12:40:50.448670+00:00",
+  "generated_at": "2026-12-19T15:48:55.564406+00:00",
   "competition": {
     "name": "NFL 2026/27",
     "slug": "nfl-2026-27-2026",
@@ -11355,52 +11355,52 @@
           "position": 1,
           "team": "Buffalo Bills",
           "values": {
-            "pontos-a-favor": 390,
             "pontos-contra": 281,
             "vitorias": 11,
             "derrotas": 2,
             "diferenca": 109,
             "empates": 0,
-            "jogos": 13
+            "jogos": 13,
+            "pontos-a-favor": 390
           }
         },
         {
           "position": 2,
           "team": "New England Patriots",
           "values": {
+            "pontos-contra": 286,
             "vitorias": 7,
             "derrotas": 6,
             "diferenca": 5,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 291,
-            "pontos-contra": 286
+            "pontos-a-favor": 291
           }
         },
         {
           "position": 3,
           "team": "New York Jets",
           "values": {
+            "jogos": 13,
             "pontos-a-favor": 266,
             "pontos-contra": 314,
             "vitorias": 4,
             "derrotas": 9,
             "diferenca": -48,
-            "empates": 0,
-            "jogos": 13
+            "empates": 0
           }
         },
         {
           "position": 4,
           "team": "Miami Dolphins",
           "values": {
-            "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 202,
             "pontos-contra": 343,
             "vitorias": 1,
             "derrotas": 12,
-            "diferenca": -141
+            "diferenca": -141,
+            "empates": 0
           }
         }
       ]
@@ -11458,52 +11458,52 @@
           "position": 1,
           "team": "Denver Broncos",
           "values": {
-            "jogos": 13,
             "pontos-a-favor": 306,
             "pontos-contra": 269,
             "vitorias": 10,
             "derrotas": 3,
             "diferenca": 37,
-            "empates": 0
+            "empates": 0,
+            "jogos": 13
           }
         },
         {
           "position": 2,
           "team": "Kansas City Chiefs",
           "values": {
+            "pontos-a-favor": 318,
+            "pontos-contra": 216,
             "vitorias": 9,
             "derrotas": 4,
             "diferenca": 102,
             "empates": 0,
-            "jogos": 13,
-            "pontos-a-favor": 318,
-            "pontos-contra": 216
+            "jogos": 13
           }
         },
         {
           "position": 3,
           "team": "Las Vegas Raiders",
           "values": {
+            "vitorias": 5,
             "derrotas": 8,
             "diferenca": -72,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 309,
-            "pontos-contra": 381,
-            "vitorias": 5
+            "pontos-contra": 381
           }
         },
         {
           "position": 4,
           "team": "Los Angeles Chargers",
           "values": {
+            "vitorias": 2,
+            "derrotas": 12,
             "diferenca": -118,
             "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 252,
-            "pontos-contra": 370,
-            "vitorias": 2,
-            "derrotas": 12
+            "pontos-contra": 370
           }
         }
       ]
@@ -11561,52 +11561,52 @@
           "position": 1,
           "team": "Cincinnati Bengals",
           "values": {
+            "pontos-a-favor": 357,
             "pontos-contra": 271,
             "vitorias": 9,
             "derrotas": 4,
             "diferenca": 86,
             "empates": 0,
-            "jogos": 13,
-            "pontos-a-favor": 357
+            "jogos": 13
           }
         },
         {
           "position": 2,
           "team": "Cleveland Browns",
           "values": {
+            "derrotas": 5,
             "diferenca": -4,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 255,
             "pontos-contra": 259,
-            "vitorias": 8,
-            "derrotas": 5
+            "vitorias": 8
           }
         },
         {
           "position": 3,
           "team": "Pittsburgh Steelers",
           "values": {
+            "vitorias": 8,
             "derrotas": 5,
             "diferenca": 20,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 263,
-            "pontos-contra": 243,
-            "vitorias": 8
+            "pontos-contra": 243
           }
         },
         {
           "position": 4,
           "team": "Baltimore Ravens",
           "values": {
-            "pontos-contra": 353,
-            "vitorias": 4,
             "derrotas": 9,
             "diferenca": -56,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 297
+            "pontos-a-favor": 297,
+            "pontos-contra": 353,
+            "vitorias": 4
           }
         }
       ]
@@ -11664,26 +11664,26 @@
           "position": 1,
           "team": "Jacksonville Jaguars",
           "values": {
+            "pontos-a-favor": 360,
+            "pontos-contra": 223,
+            "vitorias": 9,
             "derrotas": 4,
             "diferenca": 137,
             "empates": 0,
-            "jogos": 13,
-            "pontos-a-favor": 360,
-            "pontos-contra": 223,
-            "vitorias": 9
+            "jogos": 13
           }
         },
         {
           "position": 2,
           "team": "Houston Texans",
           "values": {
-            "derrotas": 8,
             "diferenca": 34,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 314,
             "pontos-contra": 280,
-            "vitorias": 5
+            "vitorias": 5,
+            "derrotas": 8
           }
         },
         {
@@ -11703,13 +11703,13 @@
           "position": 4,
           "team": "Tennessee Titans",
           "values": {
-            "derrotas": 11,
             "diferenca": -110,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 268,
             "pontos-contra": 378,
-            "vitorias": 2
+            "vitorias": 2,
+            "derrotas": 11
           }
         }
       ]
@@ -11767,13 +11767,13 @@
           "position": 1,
           "team": "New York Giants",
           "values": {
+            "diferenca": -22,
+            "empates": 1,
             "jogos": 13,
             "pontos-a-favor": 293,
             "pontos-contra": 315,
             "vitorias": 7,
-            "derrotas": 5,
-            "diferenca": -22,
-            "empates": 1
+            "derrotas": 5
           }
         },
         {
@@ -11793,26 +11793,26 @@
           "position": 3,
           "team": "Dallas Cowboys",
           "values": {
+            "pontos-contra": 387,
+            "vitorias": 5,
             "derrotas": 8,
             "diferenca": -2,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 385,
-            "pontos-contra": 387,
-            "vitorias": 5
+            "pontos-a-favor": 385
           }
         },
         {
           "position": 4,
           "team": "Philadelphia Eagles",
           "values": {
+            "pontos-contra": 341,
+            "vitorias": 4,
+            "derrotas": 9,
             "diferenca": -97,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 244,
-            "pontos-contra": 341,
-            "vitorias": 4,
-            "derrotas": 9
+            "pontos-a-favor": 244
           }
         }
       ]
@@ -11870,26 +11870,26 @@
           "position": 1,
           "team": "San Francisco 49ers",
           "values": {
-            "pontos-contra": 279,
-            "vitorias": 13,
             "derrotas": 1,
             "diferenca": 148,
             "empates": 0,
             "jogos": 14,
-            "pontos-a-favor": 427
+            "pontos-a-favor": 427,
+            "pontos-contra": 279,
+            "vitorias": 13
           }
         },
         {
           "position": 2,
           "team": "Seattle Seahawks",
           "values": {
-            "empates": 0,
-            "jogos": 13,
-            "pontos-a-favor": 314,
             "pontos-contra": 215,
             "vitorias": 8,
             "derrotas": 5,
-            "diferenca": 99
+            "diferenca": 99,
+            "empates": 0,
+            "jogos": 13,
+            "pontos-a-favor": 314
           }
         },
         {
@@ -11909,13 +11909,13 @@
           "position": 4,
           "team": "Arizona Cardinals",
           "values": {
+            "empates": 0,
+            "jogos": 13,
             "pontos-a-favor": 247,
             "pontos-contra": 388,
             "vitorias": 4,
             "derrotas": 9,
-            "diferenca": -141,
-            "empates": 0,
-            "jogos": 13
+            "diferenca": -141
           }
         }
       ]
@@ -11973,52 +11973,52 @@
           "position": 1,
           "team": "Chicago Bears",
           "values": {
-            "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 357,
             "pontos-contra": 264,
             "vitorias": 11,
             "derrotas": 2,
-            "diferenca": 93
+            "diferenca": 93,
+            "empates": 0
           }
         },
         {
           "position": 2,
           "team": "Detroit Lions",
           "values": {
+            "pontos-contra": 295,
+            "vitorias": 10,
             "derrotas": 3,
             "diferenca": 79,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 374,
-            "pontos-contra": 295,
-            "vitorias": 10
+            "pontos-a-favor": 374
           }
         },
         {
           "position": 3,
           "team": "Minnesota Vikings",
           "values": {
-            "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 254,
             "pontos-contra": 201,
             "vitorias": 10,
             "derrotas": 3,
-            "diferenca": 53
+            "diferenca": 53,
+            "empates": 0
           }
         },
         {
           "position": 4,
           "team": "Green Bay Packers",
           "values": {
-            "pontos-contra": 307,
-            "vitorias": 7,
             "derrotas": 6,
             "diferenca": 2,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 309
+            "pontos-a-favor": 309,
+            "pontos-contra": 307,
+            "vitorias": 7
           }
         }
       ]
@@ -12076,52 +12076,52 @@
           "position": 1,
           "team": "Carolina Panthers",
           "values": {
-            "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 361,
             "pontos-contra": 354,
             "vitorias": 7,
             "derrotas": 6,
-            "diferenca": 7
+            "diferenca": 7,
+            "empates": 0
           }
         },
         {
           "position": 2,
           "team": "Tampa Bay Buccaneers",
           "values": {
+            "derrotas": 8,
             "diferenca": 5,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 296,
             "pontos-contra": 291,
-            "vitorias": 5,
-            "derrotas": 8
+            "vitorias": 5
           }
         },
         {
           "position": 3,
           "team": "Atlanta Falcons",
           "values": {
-            "vitorias": 3,
-            "derrotas": 10,
-            "diferenca": -93,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 240,
-            "pontos-contra": 333
+            "pontos-contra": 333,
+            "vitorias": 3,
+            "derrotas": 10,
+            "diferenca": -93
           }
         },
         {
           "position": 4,
           "team": "New Orleans Saints",
           "values": {
-            "pontos-contra": 361,
-            "vitorias": 3,
-            "derrotas": 10,
             "diferenca": -82,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 279
+            "pontos-a-favor": 279,
+            "pontos-contra": 361,
+            "vitorias": 3,
+            "derrotas": 10
           }
         }
       ]

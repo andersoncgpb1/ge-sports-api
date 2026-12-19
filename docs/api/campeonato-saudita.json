@@ -1,6 +1,6 @@
 {
   "api_version": "2.0",
-  "generated_at": "2026-12-19T12:40:50.448670+00:00",
+  "generated_at": "2026-12-19T15:48:55.564406+00:00",
   "competition": {
     "name": "Campeonato Saudita 2026",
     "slug": "campeonato-saudita-2026",
@@ -24,68 +24,12 @@
   "captured_endpoints": [],
   "teams": [
     {
-      "source_id": "ge-team-6600",
-      "slug": "al-hazem-6600",
-      "name": "Al-Hazem",
-      "short_name": "HAZ",
-      "abbreviation": "HAZ",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Al-Hazem_SVG.cc.svg"
-    },
-    {
-      "source_id": "ge-team-4249",
-      "slug": "al-qadsiah-4249",
-      "name": "Al-Qadsiah",
-      "short_name": "QAD",
-      "abbreviation": "QAD",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2024/07/19/al-qadsiah-svg_Ao5jnkz.svg"
-    },
-    {
-      "source_id": "ge-team-3052",
-      "slug": "al-ahli-3052",
-      "name": "Al-Ahli",
-      "short_name": "AHL",
-      "abbreviation": "AHL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/al-ahli-logo.svg"
-    },
-    {
       "source_id": "ge-team-6452",
       "slug": "al-ettifaq-6452",
       "name": "Al-Ettifaq",
       "short_name": "ETT",
       "abbreviation": "ETT",
       "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Ettifaq_FC_logo.svg"
-    },
-    {
-      "source_id": "ge-team-6460",
-      "slug": "al-fateh-6460",
-      "name": "Al-Fateh",
-      "short_name": "FAT",
-      "abbreviation": "FAT",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al_Fateh_SC_Logo.svg"
-    },
-    {
-      "source_id": "ge-team-7962",
-      "slug": "al-kholood-7962",
-      "name": "Al-Kholood",
-      "short_name": "ALK",
-      "abbreviation": "ALK",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/12/escudo-al-kholood-77637.svg"
-    },
-    {
-      "source_id": "ge-team-5294",
-      "slug": "al-shabab-5294",
-      "name": "Al-Shabab",
-      "short_name": "SHA",
-      "abbreviation": "SHA",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2024/08/23/al-shabab-svg-71742.svg"
-    },
-    {
-      "source_id": "ge-team-9313",
-      "slug": "neom-9313",
-      "name": "Neom",
-      "short_name": "NEO",
-      "abbreviation": "NEO",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/15/Neom_SC_Logo.svg"
     },
     {
       "source_id": "ge-team-4554",
@@ -96,20 +40,20 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Fayha_FC.svg.svg"
     },
     {
-      "source_id": "ge-team-3382",
-      "slug": "al-nassr-3382",
-      "name": "Al-Nassr",
-      "short_name": "NAS",
-      "abbreviation": "NAS",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/01/al-nassr.svg"
+      "source_id": "ge-team-7962",
+      "slug": "al-kholood-7962",
+      "name": "Al-Kholood",
+      "short_name": "ALK",
+      "abbreviation": "ALK",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/12/escudo-al-kholood-77637.svg"
     },
     {
-      "source_id": "ge-team-6604",
-      "slug": "al-riyadh-6604",
-      "name": "Al-Riyadh",
-      "short_name": "RIY",
-      "abbreviation": "RIY",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Riyadh_SC.svg.svg"
+      "source_id": "ge-team-6600",
+      "slug": "al-hazem-6600",
+      "name": "Al-Hazem",
+      "short_name": "HAZ",
+      "abbreviation": "HAZ",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Al-Hazem_SVG.cc.svg"
     },
     {
       "source_id": "ge-team-3398",
@@ -120,12 +64,12 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/24/svg-al-ittihad-63380.svg"
     },
     {
-      "source_id": "ge-team-2935",
-      "slug": "al-hilal-2935",
-      "name": "Al-Hilal",
-      "short_name": "HIL",
-      "abbreviation": "HIL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/02/07/al_hilal_defesa.svg"
+      "source_id": "ge-team-6461",
+      "slug": "al-taawoun-6461",
+      "name": "Al-Taawoun",
+      "short_name": "TAA",
+      "abbreviation": "TAA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Al-Taawoun_SVG.svg"
     },
     {
       "source_id": "ge-team-6599",
@@ -136,12 +80,60 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/ABHA_SVG.svg"
     },
     {
-      "source_id": "ge-team-6601",
-      "slug": "al-khaleej-6601",
-      "name": "Al-Khaleej",
-      "short_name": "KHA",
-      "abbreviation": "KHA",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Khaleej_FC_Logo.svg.svg"
+      "source_id": "ge-team-6460",
+      "slug": "al-fateh-6460",
+      "name": "Al-Fateh",
+      "short_name": "FAT",
+      "abbreviation": "FAT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al_Fateh_SC_Logo.svg"
+    },
+    {
+      "source_id": "ge-team-9313",
+      "slug": "neom-9313",
+      "name": "Neom",
+      "short_name": "NEO",
+      "abbreviation": "NEO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/15/Neom_SC_Logo.svg"
+    },
+    {
+      "source_id": "ge-team-3052",
+      "slug": "al-ahli-3052",
+      "name": "Al-Ahli",
+      "short_name": "AHL",
+      "abbreviation": "AHL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/al-ahli-logo.svg"
+    },
+    {
+      "source_id": "ge-team-3382",
+      "slug": "al-nassr-3382",
+      "name": "Al-Nassr",
+      "short_name": "NAS",
+      "abbreviation": "NAS",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/01/al-nassr.svg"
+    },
+    {
+      "source_id": "ge-team-2935",
+      "slug": "al-hilal-2935",
+      "name": "Al-Hilal",
+      "short_name": "HIL",
+      "abbreviation": "HIL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/02/07/al_hilal_defesa.svg"
+    },
+    {
+      "source_id": "ge-team-4749",
+      "slug": "al-faisaly-fc-4749",
+      "name": "Al-Faisaly FC",
+      "short_name": "AFY",
+      "abbreviation": "AFY",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Al-Faisaly_FC_SVG.cc.svg"
+    },
+    {
+      "source_id": "ge-team-6604",
+      "slug": "al-riyadh-6604",
+      "name": "Al-Riyadh",
+      "short_name": "RIY",
+      "abbreviation": "RIY",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Riyadh_SC.svg.svg"
     },
     {
       "source_id": "ge-team-9933",
@@ -152,76 +144,33 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Diriyah_SVG.svg"
     },
     {
-      "source_id": "ge-team-6461",
-      "slug": "al-taawoun-6461",
-      "name": "Al-Taawoun",
-      "short_name": "TAA",
-      "abbreviation": "TAA",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Al-Taawoun_SVG.svg"
+      "source_id": "ge-team-5294",
+      "slug": "al-shabab-5294",
+      "name": "Al-Shabab",
+      "short_name": "SHA",
+      "abbreviation": "SHA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/08/23/al-shabab-svg-71742.svg"
     },
     {
-      "source_id": "ge-team-4749",
-      "slug": "al-faisaly-fc-4749",
-      "name": "Al-Faisaly FC",
-      "short_name": "AFY",
-      "abbreviation": "AFY",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Al-Faisaly_FC_SVG.cc.svg"
+      "source_id": "ge-team-4249",
+      "slug": "al-qadsiah-4249",
+      "name": "Al-Qadsiah",
+      "short_name": "QAD",
+      "abbreviation": "QAD",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/07/19/al-qadsiah-svg_Ao5jnkz.svg"
+    },
+    {
+      "source_id": "ge-team-6601",
+      "slug": "al-khaleej-6601",
+      "name": "Al-Khaleej",
+      "short_name": "KHA",
+      "abbreviation": "KHA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Khaleej_FC_Logo.svg.svg"
     }
   ],
   "matches": [
     {
       "home_team": {
-        "source_id": "ge-team-6600",
-        "slug": "al-hazem-6600",
-        "name": "Al-Hazem",
-        "short_name": "HAZ",
-        "abbreviation": "HAZ",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Al-Hazem_SVG.cc.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4249",
-        "slug": "al-qadsiah-4249",
-        "name": "Al-Qadsiah",
-        "short_name": "QAD",
-        "abbreviation": "QAD",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/07/19/al-qadsiah-svg_Ao5jnkz.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355964",
-        "date": "2026-12-15T11:50",
-        "status": "finished",
-        "venue": "Ar-Rass Stadium",
-        "phase": "",
-        "round": "",
-        "home_score": 1,
-        "away_score": 6,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Saudita 2026",
-        "slug": "campeonato-saudita-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-saudita-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3052",
-        "slug": "al-ahli-3052",
-        "name": "Al-Ahli",
-        "short_name": "AHL",
-        "abbreviation": "AHL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/al-ahli-logo.svg"
-      },
-      "away_team": {
         "source_id": "ge-team-6452",
         "slug": "al-ettifaq-6452",
         "name": "Al-Ettifaq",
@@ -229,120 +178,7 @@
         "abbreviation": "ETT",
         "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Ettifaq_FC_logo.svg"
       },
-      "match": {
-        "source_id": "ge-match-355967",
-        "date": "2026-12-15T14:30",
-        "status": "finished",
-        "venue": "King Abdullah (Jeddah)",
-        "phase": "",
-        "round": "",
-        "home_score": 3,
-        "away_score": 1,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Saudita 2026",
-        "slug": "campeonato-saudita-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-saudita-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6460",
-        "slug": "al-fateh-6460",
-        "name": "Al-Fateh",
-        "short_name": "FAT",
-        "abbreviation": "FAT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al_Fateh_SC_Logo.svg"
-      },
       "away_team": {
-        "source_id": "ge-team-7962",
-        "slug": "al-kholood-7962",
-        "name": "Al-Kholood",
-        "short_name": "ALK",
-        "abbreviation": "ALK",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/12/escudo-al-kholood-77637.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355966",
-        "date": "2026-12-16T11:30",
-        "status": "finished",
-        "venue": "Al-Fateh Stadium",
-        "phase": "",
-        "round": "",
-        "home_score": 1,
-        "away_score": 2,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Saudita 2026",
-        "slug": "campeonato-saudita-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-saudita-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-5294",
-        "slug": "al-shabab-5294",
-        "name": "Al-Shabab",
-        "short_name": "SHA",
-        "abbreviation": "SHA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/08/23/al-shabab-svg-71742.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-9313",
-        "slug": "neom-9313",
-        "name": "Neom",
-        "short_name": "NEO",
-        "abbreviation": "NEO",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/15/Neom_SC_Logo.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355960",
-        "date": "2026-12-16T11:45",
-        "status": "finished",
-        "venue": "Al-Shabab Club",
-        "phase": "",
-        "round": "",
-        "home_score": 4,
-        "away_score": 2,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Saudita 2026",
-        "slug": "campeonato-saudita-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-saudita-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-4554",
         "slug": "al-fayha-4554",
         "name": "Al-Fayha",
@@ -350,23 +186,15 @@
         "abbreviation": "FAY",
         "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Fayha_FC.svg.svg"
       },
-      "away_team": {
-        "source_id": "ge-team-3382",
-        "slug": "al-nassr-3382",
-        "name": "Al-Nassr",
-        "short_name": "NAS",
-        "abbreviation": "NAS",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/01/al-nassr.svg"
-      },
       "match": {
-        "source_id": "ge-match-355965",
-        "date": "2026-12-16T14:30",
-        "status": "finished",
-        "venue": "Al Majma'ah Sports City",
+        "source_id": "ge-match-355975",
+        "date": "2026-12-31T10:10",
+        "status": "scheduled",
+        "venue": "EGO Stadium",
         "phase": "",
         "round": "",
-        "home_score": 2,
-        "away_score": 4,
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -386,14 +214,49 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-6604",
-        "slug": "al-riyadh-6604",
-        "name": "Al-Riyadh",
-        "short_name": "RIY",
-        "abbreviation": "RIY",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Riyadh_SC.svg.svg"
+        "source_id": "ge-team-7962",
+        "slug": "al-kholood-7962",
+        "name": "Al-Kholood",
+        "short_name": "ALK",
+        "abbreviation": "ALK",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/12/escudo-al-kholood-77637.svg"
       },
       "away_team": {
+        "source_id": "ge-team-6600",
+        "slug": "al-hazem-6600",
+        "name": "Al-Hazem",
+        "short_name": "HAZ",
+        "abbreviation": "HAZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Al-Hazem_SVG.cc.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355973",
+        "date": "2026-12-31T12:10",
+        "status": "scheduled",
+        "venue": "Ar-Rass Stadium",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Saudita 2026",
+        "slug": "campeonato-saudita-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "category": "nacionais",
+        "category_label": "Nacionais",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-saudita-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-3398",
         "slug": "al-ittihad-3398",
         "name": "Al-Ittihad",
@@ -401,120 +264,7 @@
         "abbreviation": "ITT",
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/24/svg-al-ittihad-63380.svg"
       },
-      "match": {
-        "source_id": "ge-match-355961",
-        "date": "2026-12-17T11:45",
-        "status": "finished",
-        "venue": "Príncipe Faisal bin Fahd",
-        "phase": "",
-        "round": "",
-        "home_score": 0,
-        "away_score": 2,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Saudita 2026",
-        "slug": "campeonato-saudita-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-saudita-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2935",
-        "slug": "al-hilal-2935",
-        "name": "Al-Hilal",
-        "short_name": "HIL",
-        "abbreviation": "HIL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/02/07/al_hilal_defesa.svg"
-      },
       "away_team": {
-        "source_id": "ge-team-6599",
-        "slug": "abha-6599",
-        "name": "Abha",
-        "short_name": "ABH",
-        "abbreviation": "ABH",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/ABHA_SVG.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355963",
-        "date": "2026-12-17T14:30",
-        "status": "finished",
-        "venue": "Kingdom Arena",
-        "phase": "",
-        "round": "",
-        "home_score": 1,
-        "away_score": 0,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Saudita 2026",
-        "slug": "campeonato-saudita-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-saudita-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6601",
-        "slug": "al-khaleej-6601",
-        "name": "Al-Khaleej",
-        "short_name": "KHA",
-        "abbreviation": "KHA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Khaleej_FC_Logo.svg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-9933",
-        "slug": "diriyah-9933",
-        "name": "Diriyah",
-        "short_name": "DIR",
-        "abbreviation": "DIR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Diriyah_SVG.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355962",
-        "date": "2026-12-18T10:00",
-        "status": "finished",
-        "venue": "Prince Mohamed bin Fahd",
-        "phase": "",
-        "round": "",
-        "home_score": 1,
-        "away_score": 5,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Saudita 2026",
-        "slug": "campeonato-saudita-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-saudita-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-6461",
         "slug": "al-taawoun-6461",
         "name": "Al-Taawoun",
@@ -522,7 +272,163 @@
         "abbreviation": "TAA",
         "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Al-Taawoun_SVG.svg"
       },
+      "match": {
+        "source_id": "ge-match-355974",
+        "date": "2026-12-31T14:30",
+        "status": "scheduled",
+        "venue": "King Abdullah (Jeddah)",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Saudita 2026",
+        "slug": "campeonato-saudita-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "category": "nacionais",
+        "category_label": "Nacionais",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-saudita-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6599",
+        "slug": "abha-6599",
+        "name": "Abha",
+        "short_name": "ABH",
+        "abbreviation": "ABH",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/ABHA_SVG.svg"
+      },
       "away_team": {
+        "source_id": "ge-team-6460",
+        "slug": "al-fateh-6460",
+        "name": "Al-Fateh",
+        "short_name": "FAT",
+        "abbreviation": "FAT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al_Fateh_SC_Logo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355976",
+        "date": "2027-01-01T09:50",
+        "status": "scheduled",
+        "venue": "Prince Sultan bin Abdulaziz",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Saudita 2026",
+        "slug": "campeonato-saudita-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "category": "nacionais",
+        "category_label": "Nacionais",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-saudita-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9313",
+        "slug": "neom-9313",
+        "name": "Neom",
+        "short_name": "NEO",
+        "abbreviation": "NEO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/15/Neom_SC_Logo.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3052",
+        "slug": "al-ahli-3052",
+        "name": "Al-Ahli",
+        "short_name": "AHL",
+        "abbreviation": "AHL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/al-ahli-logo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355968",
+        "date": "2027-01-01T11:00",
+        "status": "scheduled",
+        "venue": "King Khalid Stadium",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Saudita 2026",
+        "slug": "campeonato-saudita-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "category": "nacionais",
+        "category_label": "Nacionais",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-saudita-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3382",
+        "slug": "al-nassr-3382",
+        "name": "Al-Nassr",
+        "short_name": "NAS",
+        "abbreviation": "NAS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/01/al-nassr.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2935",
+        "slug": "al-hilal-2935",
+        "name": "Al-Hilal",
+        "short_name": "HIL",
+        "abbreviation": "HIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/02/07/al_hilal_defesa.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355971",
+        "date": "2027-01-01T14:30",
+        "status": "scheduled",
+        "venue": "Al Awal Park",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Saudita 2026",
+        "slug": "campeonato-saudita-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "category": "nacionais",
+        "category_label": "Nacionais",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-saudita-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-4749",
         "slug": "al-faisaly-fc-4749",
         "name": "Al-Faisaly FC",
@@ -530,15 +436,109 @@
         "abbreviation": "AFY",
         "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Al-Faisaly_FC_SVG.cc.svg"
       },
+      "away_team": {
+        "source_id": "ge-team-6604",
+        "slug": "al-riyadh-6604",
+        "name": "Al-Riyadh",
+        "short_name": "RIY",
+        "abbreviation": "RIY",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Riyadh_SC.svg.svg"
+      },
       "match": {
-        "source_id": "ge-match-355959",
-        "date": "2026-12-18T14:30",
-        "status": "finished",
-        "venue": "Wolves Park",
+        "source_id": "ge-match-355972",
+        "date": "2027-01-02T10:30",
+        "status": "scheduled",
+        "venue": "Al Majma'ah Sports City",
         "phase": "",
         "round": "",
-        "home_score": 2,
-        "away_score": 0,
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Saudita 2026",
+        "slug": "campeonato-saudita-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "category": "nacionais",
+        "category_label": "Nacionais",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-saudita-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9933",
+        "slug": "diriyah-9933",
+        "name": "Diriyah",
+        "short_name": "DIR",
+        "abbreviation": "DIR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/11/Diriyah_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5294",
+        "slug": "al-shabab-5294",
+        "name": "Al-Shabab",
+        "short_name": "SHA",
+        "abbreviation": "SHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/08/23/al-shabab-svg-71742.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355969",
+        "date": "2027-01-02T11:55",
+        "status": "scheduled",
+        "venue": "Al Awal Park",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Saudita 2026",
+        "slug": "campeonato-saudita-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "category": "nacionais",
+        "category_label": "Nacionais",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-saudita-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4249",
+        "slug": "al-qadsiah-4249",
+        "name": "Al-Qadsiah",
+        "short_name": "QAD",
+        "abbreviation": "QAD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/07/19/al-qadsiah-svg_Ao5jnkz.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6601",
+        "slug": "al-khaleej-6601",
+        "name": "Al-Khaleej",
+        "short_name": "KHA",
+        "abbreviation": "KHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Khaleej_FC_Logo.svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355970",
+        "date": "2027-01-02T14:30",
+        "status": "scheduled",
+        "venue": "Prince Mohamed bin Fahd",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
