@@ -4,6 +4,8 @@ Compatível com kalil0321/reverse-api-engineer e com o tema WordPress blog-ander
 """
 from __future__ import annotations
 
+import datetime as dt
+
 import hashlib
 import json
 import re
@@ -310,7 +312,7 @@ class GeSportsApiClient:
                     + hashlib.md5(f"{home_team['source_id']}|{away_team['source_id']}|{round_label}".encode()).hexdigest()[:14]
                 )
                 has_score = hs is not None and as_ is not None and str(hs) != "" and str(as_) != ""
-                status = "finished" if has_score else "scheduled"
+                status = self._detect_match_status(node, has_score, date_iso)
 
                 found[key] = {
                     "home_team": home_team,
@@ -336,6 +338,91 @@ class GeSportsApiClient:
                 continue
             if isinstance(v, (dict, list)):
                 self._collect_matches_recursive(v, found, teams, phase, round_label, depth + 1)
+
+    @staticmethod
+    def _detect_match_status(node: Dict[str, Any], has_score: bool, date_iso: str) -> str:
+        """Detect live, halftime, finished, postponed, cancelled or scheduled from GE payload + kickoff time."""
+        tokens = []
+        for k in ("status", "matchStatus", "situation", "situacao", "estado", "period", "periodo", "status_jogo", "phase_status"):
+            v = node.get(k)
+            if isinstance(v, str) and v.strip():
+                tokens.append(v.strip().lower())
+            elif isinstance(v, dict):
+                for sk in ("id", "slug", "label", "name", "nome", "status"):
+                    sv = v.get(sk)
+                    if isinstance(sv, str) and sv.strip():
+                        tokens.append(sv.strip().lower())
+        for tk in ("transmissao", "transmission", "broadcast"):
+            tv = node.get(tk)
+            if isinstance(tv, dict):
+                bs = tv.get("broadcast_status") or tv.get("status")
+                if isinstance(bs, dict):
+                    for sk in ("id", "label", "slug", "name"):
+                        sv = bs.get(sk)
+                        if isinstance(sv, str) and sv.strip():
+                            tokens.append(sv.strip().lower())
+                elif isinstance(bs, str) and bs.strip():
+                    tokens.append(bs.strip().lower())
+                if tv.get("em_andamento") is True or tv.get("live") is True:
+                    tokens.append("em_andamento")
+
+        joined = " | ".join(tokens)
+
+        # Explicit booleans
+        if node.get("cancelado") is True or node.get("cancelled") is True:
+            return "cancelled"
+        if node.get("adiado") is True or node.get("postponed") is True:
+            return "postponed"
+        if node.get("em_andamento") is True or node.get("isLive") is True or node.get("live") is True:
+            if any(w in joined for w in ("intervalo", "halftime", "half_time", "half-time")):
+                return "halftime"
+            return "live"
+        if node.get("encerrado") is True or node.get("finalizado") is True or node.get("finished") is True:
+            return "finished"
+
+        # Explicit status strings
+        if any(w in joined for w in ("cancelad", "cancelled", "canceled", "w.o")):
+            return "cancelled"
+        if any(w in joined for w in ("adiad", "postponed", "suspens")):
+            return "postponed"
+        if any(w in joined for w in ("intervalo", "halftime", "half_time", "half-time", "break")):
+            return "halftime"
+        if any(w in joined for w in (
+            "em_andamento", "em andamento", "in_progress", "in progress", "ao_vivo", "ao vivo",
+            "live", "playing", "first_half", "second_half", "1º tempo", "2º tempo", "prorroga", "penaltis_em_andamento"
+        )):
+            return "live"
+        if any(w in joined for w in ("encerrad", "finalizad", "finished", "ended", "full_time", "fulltime", "ft")):
+            return "finished"
+
+        # Time-window inference in Brasília time (UTC-3) when GE omits explicit status string
+        if date_iso:
+            try:
+                br_tz = dt.timezone(dt.timedelta(hours=-3))
+                now_br = dt.datetime.now(br_tz)
+                ds = date_iso.strip()
+                if ds.endswith("Z"):
+                    ds = ds[:-1] + "+00:00"
+                parsed_dt = dt.datetime.fromisoformat(ds)
+                if parsed_dt.tzinfo is None:
+                    parsed_dt = parsed_dt.replace(tzinfo=br_tz)
+                else:
+                    parsed_dt = parsed_dt.astimezone(br_tz)
+                diff_min = (now_br - parsed_dt).total_seconds() / 60.0
+                if has_score:
+                    # Started between 0 and 130 minutes ago with a live score and no "finished" flag -> live!
+                    if -5 <= diff_min <= 130:
+                        return "live"
+                    return "finished"
+                else:
+                    # Kickoff already passed (0..115 min ago) and jogo_ja_comecou is True -> live
+                    if node.get("jogo_ja_comecou") is True and 0 <= diff_min <= 130:
+                        return "live"
+                    return "scheduled"
+            except Exception:
+                pass
+
+        return "finished" if has_score else "scheduled"
 
     def _collect_modern_standings(self, st: Dict[str, Any], standings_out: List[Dict[str, Any]], season: str) -> None:
         cols = [
