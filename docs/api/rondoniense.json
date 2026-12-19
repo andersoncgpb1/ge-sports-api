@@ -1,6 +1,6 @@
 {
   "api_version": "2.0",
-  "generated_at": "2026-12-19T00:44:24.106110+00:00",
+  "generated_at": "2026-12-19T01:07:57.955080+00:00",
   "competition": {
     "name": "rondoniense 2027",
     "slug": "rondoniense-2027",
@@ -1194,11 +1194,26 @@
           "position": 1,
           "team": "Barcelona-RO",
           "values": {
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
             "derrotas": 0,
+            "empates": 0,
+            "vitorias": 0,
+            "aproveitamento": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Genus",
+          "values": {
             "empates": 0,
             "gols-contra": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
@@ -1207,14 +1222,14 @@
         },
         {
           "position": 1,
-          "team": "Genus",
+          "team": "Porto Velho",
           "values": {
-            "aproveitamento": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
             "jogos": 0
@@ -1222,32 +1237,17 @@
         },
         {
           "position": 1,
-          "team": "Porto Velho",
-          "values": {
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0
-          }
-        },
-        {
-          "position": 1,
           "team": "Rondoniense",
           "values": {
-            "gols-contra": 0,
-            "pontos": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "empates": 0,
-            "gols-pro": 0
+            "gols-pro": 0,
+            "vitorias": 0
           }
         }
       ]
@@ -1317,60 +1317,60 @@
           "position": 1,
           "team": "Guaporé",
           "values": {
-            "aproveitamento": 0,
             "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
             "pontos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
-            "empates": 0,
-            "saldo-de-gols": 0
+            "aproveitamento": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Ji-Paraná",
           "values": {
-            "aproveitamento": 0,
-            "empates": 0,
-            "vitorias": 0,
-            "derrotas": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Rolim de Moura",
           "values": {
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "pontos": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "empates": 0,
+            "jogos": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Vilhena",
           "values": {
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "empates": 0,
             "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0
           }
         }
       ]

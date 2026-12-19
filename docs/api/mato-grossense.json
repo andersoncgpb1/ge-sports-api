@@ -1,6 +1,6 @@
 {
   "api_version": "2.0",
-  "generated_at": "2026-12-19T00:44:24.106110+00:00",
+  "generated_at": "2026-12-19T01:07:57.955080+00:00",
   "competition": {
     "name": "mato-grossense 2027",
     "slug": "mato-grossense-2027",
@@ -2116,15 +2116,15 @@
           "position": 1,
           "team": "Cacerense",
           "values": {
-            "empates": 0,
-            "jogos": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
+            "vitorias": 0,
+            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
+            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0
+            "saldo-de-gols": 0
           }
         },
         {
@@ -2132,55 +2132,55 @@
           "team": "Chapada",
           "values": {
             "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0
+            "pontos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Cuiabá",
           "values": {
-            "pontos": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "derrotas": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Luverdense",
           "values": {
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
             "derrotas": 0,
-            "empates": 0,
-            "jogos": 0,
             "pontos": 0,
-            "vitorias": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "gols-contra": 0
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Mixto-MT",
           "values": {
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
             "empates": 0,
             "gols-contra": 0,
             "jogos": 0,
@@ -2191,29 +2191,29 @@
           "position": 1,
           "team": "Nova Mutum",
           "values": {
-            "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0
+            "jogos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Operário VG",
           "values": {
-            "aproveitamento": 0,
             "derrotas": 0,
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "empates": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0
           }
         },
@@ -2221,45 +2221,45 @@
           "position": 1,
           "team": "Sinop",
           "values": {
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
-            "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
             "pontos": 0,
-            "derrotas": 0
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Sport Sinop",
           "values": {
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "jogos": 0,
-            "vitorias": 0,
+            "pontos": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0
+            "jogos": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "União Rondonópolis",
           "values": {
-            "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0,
-            "aproveitamento": 0,
+            "vitorias": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0
           }
         }
       ]

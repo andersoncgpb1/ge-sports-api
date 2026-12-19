@@ -1,6 +1,6 @@
 {
   "api_version": "2.0",
-  "generated_at": "2026-12-19T00:44:24.106110+00:00",
+  "generated_at": "2026-12-19T01:07:57.955080+00:00",
   "competition": {
     "name": "NBA 2026/27",
     "slug": "nba-2026-27-2026",
@@ -13022,112 +13022,112 @@
           "position": 1,
           "team": "Boston Celtics",
           "values": {
-            "cestas-contra": 2787,
-            "cestas-pro": 3039,
-            "derrotas": 8,
             "jogos": 27,
             "pontos": 19,
             "saldo-cestas": 252,
             "vitorias": 19,
-            "aproveitamento": 70.37
+            "aproveitamento": 70.37,
+            "cestas-contra": 2787,
+            "cestas-pro": 3039,
+            "derrotas": 8
           }
         },
         {
           "position": 2,
           "team": "Philadelphia 76ers",
           "values": {
+            "cestas-contra": 3140,
             "cestas-pro": 3115,
             "derrotas": 9,
             "jogos": 28,
             "pontos": 19,
             "saldo-cestas": -25,
             "vitorias": 19,
-            "aproveitamento": 67.86,
-            "cestas-contra": 3140
+            "aproveitamento": 67.86
           }
         },
         {
           "position": 3,
           "team": "Miami Heat",
           "values": {
+            "derrotas": 9,
+            "jogos": 26,
+            "pontos": 17,
             "saldo-cestas": 66,
             "vitorias": 17,
             "aproveitamento": 65.38,
             "cestas-contra": 3015,
-            "cestas-pro": 3081,
-            "derrotas": 9,
-            "jogos": 26,
-            "pontos": 17
+            "cestas-pro": 3081
           }
         },
         {
           "position": 4,
           "team": "Atlanta Hawks",
           "values": {
-            "saldo-cestas": 56,
-            "vitorias": 16,
-            "aproveitamento": 61.54,
-            "cestas-contra": 2919,
             "cestas-pro": 2975,
             "derrotas": 10,
             "jogos": 26,
-            "pontos": 16
+            "pontos": 16,
+            "saldo-cestas": 56,
+            "vitorias": 16,
+            "aproveitamento": 61.54,
+            "cestas-contra": 2919
           }
         },
         {
           "position": 5,
           "team": "Detroit Pistons",
           "values": {
+            "aproveitamento": 57.69,
+            "cestas-contra": 2777,
+            "cestas-pro": 2876,
             "derrotas": 11,
             "jogos": 26,
             "pontos": 15,
             "saldo-cestas": 99,
-            "vitorias": 15,
-            "aproveitamento": 57.69,
-            "cestas-contra": 2777,
-            "cestas-pro": 2876
+            "vitorias": 15
           }
         },
         {
           "position": 6,
           "team": "New York Knicks",
           "values": {
-            "cestas-pro": 2957,
             "derrotas": 12,
             "jogos": 27,
             "pontos": 15,
             "saldo-cestas": 81,
             "vitorias": 15,
             "aproveitamento": 55.56,
-            "cestas-contra": 2876
+            "cestas-contra": 2876,
+            "cestas-pro": 2957
           }
         },
         {
           "position": 7,
           "team": "Orlando Magic",
           "values": {
-            "saldo-cestas": -4,
             "vitorias": 13,
             "aproveitamento": 52,
             "cestas-contra": 2740,
             "cestas-pro": 2736,
             "derrotas": 12,
             "jogos": 25,
-            "pontos": 13
+            "pontos": 13,
+            "saldo-cestas": -4
           }
         },
         {
           "position": 8,
           "team": "Chicago Bulls",
           "values": {
-            "pontos": 11,
-            "saldo-cestas": -100,
-            "vitorias": 11,
             "aproveitamento": 42.31,
             "cestas-contra": 3093,
             "cestas-pro": 2993,
             "derrotas": 15,
-            "jogos": 26
+            "jogos": 26,
+            "pontos": 11,
+            "saldo-cestas": -100,
+            "vitorias": 11
           }
         },
         {
@@ -13176,56 +13176,56 @@
           "position": 12,
           "team": "Brooklyn Nets",
           "values": {
-            "derrotas": 17,
-            "jogos": 26,
-            "pontos": 9,
-            "saldo-cestas": -142,
             "vitorias": 9,
             "aproveitamento": 34.62,
             "cestas-contra": 3033,
-            "cestas-pro": 2891
+            "cestas-pro": 2891,
+            "derrotas": 17,
+            "jogos": 26,
+            "pontos": 9,
+            "saldo-cestas": -142
           }
         },
         {
           "position": 13,
           "team": "Washington Wizards",
           "values": {
+            "vitorias": 9,
+            "aproveitamento": 33.33,
             "cestas-contra": 3130,
             "cestas-pro": 2945,
             "derrotas": 18,
             "jogos": 27,
             "pontos": 9,
-            "saldo-cestas": -185,
-            "vitorias": 9,
-            "aproveitamento": 33.33
+            "saldo-cestas": -185
           }
         },
         {
           "position": 14,
           "team": "Charlotte Hornets",
           "values": {
+            "cestas-contra": 2713,
             "cestas-pro": 2574,
             "derrotas": 17,
             "jogos": 25,
             "pontos": 8,
             "saldo-cestas": -139,
             "vitorias": 8,
-            "aproveitamento": 32,
-            "cestas-contra": 2713
+            "aproveitamento": 32
           }
         },
         {
           "position": 15,
           "team": "Milwaukee Bucks",
           "values": {
+            "cestas-pro": 3081,
+            "derrotas": 23,
+            "jogos": 28,
             "pontos": 5,
             "saldo-cestas": -298,
             "vitorias": 5,
             "aproveitamento": 17.86,
-            "cestas-contra": 3379,
-            "cestas-pro": 3081,
-            "derrotas": 23,
-            "jogos": 28
+            "cestas-contra": 3379
           }
         }
       ]
@@ -13289,182 +13289,182 @@
           "position": 1,
           "team": "San Antonio Spurs",
           "values": {
+            "jogos": 28,
+            "pontos": 23,
             "saldo-cestas": 289,
             "vitorias": 23,
             "aproveitamento": 82.14,
             "cestas-contra": 2981,
             "cestas-pro": 3270,
-            "derrotas": 5,
-            "jogos": 28,
-            "pontos": 23
+            "derrotas": 5
           }
         },
         {
           "position": 2,
           "team": "Los Angeles Lakers",
           "values": {
-            "cestas-pro": 3040,
-            "derrotas": 6,
-            "jogos": 26,
             "pontos": 20,
             "saldo-cestas": 130,
             "vitorias": 20,
             "aproveitamento": 76.92,
-            "cestas-contra": 2910
+            "cestas-contra": 2910,
+            "cestas-pro": 3040,
+            "derrotas": 6,
+            "jogos": 26
           }
         },
         {
           "position": 3,
           "team": "Houston Rockets",
           "values": {
-            "cestas-contra": 2962,
             "cestas-pro": 3186,
             "derrotas": 7,
             "jogos": 27,
             "pontos": 20,
             "saldo-cestas": 224,
             "vitorias": 20,
-            "aproveitamento": 74.07
+            "aproveitamento": 74.07,
+            "cestas-contra": 2962
           }
         },
         {
           "position": 4,
           "team": "Minnesota Timberwolves",
           "values": {
-            "pontos": 20,
-            "saldo-cestas": 233,
-            "vitorias": 20,
             "aproveitamento": 71.43,
             "cestas-contra": 3016,
             "cestas-pro": 3249,
             "derrotas": 8,
-            "jogos": 28
+            "jogos": 28,
+            "pontos": 20,
+            "saldo-cestas": 233,
+            "vitorias": 20
           }
         },
         {
           "position": 5,
           "team": "Memphis Grizzlies",
           "values": {
-            "vitorias": 19,
-            "aproveitamento": 67.86,
-            "cestas-contra": 3050,
             "cestas-pro": 3253,
             "derrotas": 9,
             "jogos": 28,
             "pontos": 19,
-            "saldo-cestas": 203
+            "saldo-cestas": 203,
+            "vitorias": 19,
+            "aproveitamento": 67.86,
+            "cestas-contra": 3050
           }
         },
         {
           "position": 6,
           "team": "Portland Trail Blazers",
           "values": {
+            "derrotas": 11,
+            "jogos": 27,
+            "pontos": 16,
             "saldo-cestas": 84,
             "vitorias": 16,
             "aproveitamento": 59.26,
             "cestas-contra": 2984,
-            "cestas-pro": 3068,
-            "derrotas": 11,
-            "jogos": 27,
-            "pontos": 16
+            "cestas-pro": 3068
           }
         },
         {
           "position": 7,
           "team": "Dallas Mavericks",
           "values": {
-            "derrotas": 11,
-            "jogos": 26,
             "pontos": 15,
             "saldo-cestas": 35,
             "vitorias": 15,
             "aproveitamento": 57.69,
             "cestas-contra": 2908,
-            "cestas-pro": 2943
+            "cestas-pro": 2943,
+            "derrotas": 11,
+            "jogos": 26
           }
         },
         {
           "position": 8,
           "team": "Denver Nuggets",
           "values": {
-            "vitorias": 14,
             "aproveitamento": 56,
             "cestas-contra": 2904,
             "cestas-pro": 2887,
             "derrotas": 11,
             "jogos": 25,
             "pontos": 14,
-            "saldo-cestas": -17
+            "saldo-cestas": -17,
+            "vitorias": 14
           }
         },
         {
           "position": 9,
           "team": "Oklahoma City Thunder",
           "values": {
-            "cestas-pro": 2943,
-            "derrotas": 12,
-            "jogos": 26,
-            "pontos": 14,
             "saldo-cestas": 74,
             "vitorias": 14,
             "aproveitamento": 53.85,
-            "cestas-contra": 2869
+            "cestas-contra": 2869,
+            "cestas-pro": 2943,
+            "derrotas": 12,
+            "jogos": 26,
+            "pontos": 14
           }
         },
         {
           "position": 10,
           "team": "Golden State Warriors",
           "values": {
-            "derrotas": 12,
-            "jogos": 26,
             "pontos": 14,
             "saldo-cestas": -12,
             "vitorias": 14,
             "aproveitamento": 53.85,
             "cestas-contra": 2954,
-            "cestas-pro": 2942
+            "cestas-pro": 2942,
+            "derrotas": 12,
+            "jogos": 26
           }
         },
         {
           "position": 11,
           "team": "Phoenix Suns",
           "values": {
+            "cestas-contra": 2975,
             "cestas-pro": 2936,
             "derrotas": 14,
             "jogos": 26,
             "pontos": 12,
             "saldo-cestas": -39,
             "vitorias": 12,
-            "aproveitamento": 46.15,
-            "cestas-contra": 2975
+            "aproveitamento": 46.15
           }
         },
         {
           "position": 12,
           "team": "New Orleans Pelicans",
           "values": {
-            "cestas-contra": 3354,
-            "cestas-pro": 3199,
             "derrotas": 20,
             "jogos": 28,
             "pontos": 8,
             "saldo-cestas": -155,
             "vitorias": 8,
-            "aproveitamento": 28.57
+            "aproveitamento": 28.57,
+            "cestas-contra": 3354,
+            "cestas-pro": 3199
           }
         },
         {
           "position": 13,
           "team": "Utah Jazz",
           "values": {
-            "saldo-cestas": -179,
             "vitorias": 7,
             "aproveitamento": 25,
             "cestas-contra": 3260,
             "cestas-pro": 3081,
             "derrotas": 21,
             "jogos": 28,
-            "pontos": 7
+            "pontos": 7,
+            "saldo-cestas": -179
           }
         },
         {
@@ -13485,14 +13485,14 @@
           "position": 15,
           "team": "Sacramento Kings",
           "values": {
-            "saldo-cestas": -306,
             "vitorias": 3,
             "aproveitamento": 12,
             "cestas-contra": 2959,
             "cestas-pro": 2653,
             "derrotas": 22,
             "jogos": 25,
-            "pontos": 3
+            "pontos": 3,
+            "saldo-cestas": -306
           }
         }
       ]

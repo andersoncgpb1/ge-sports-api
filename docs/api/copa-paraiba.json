@@ -1,6 +1,6 @@
 {
   "api_version": "2.0",
-  "generated_at": "2026-12-19T00:44:24.106110+00:00",
+  "generated_at": "2026-12-19T01:07:57.955080+00:00",
   "competition": {
     "name": "Copa Paraíba 2026",
     "slug": "copa-paraiba-2026",
@@ -835,27 +835,27 @@
             "aproveitamento": 73.33,
             "derrotas": 0,
             "empates": 2,
+            "gols-pro": 10,
             "jogos": 5,
-            "saldo-de-gols": 5,
             "vitorias": 3,
             "gols-contra": 5,
-            "gols-pro": 10,
-            "pontos": 11
+            "pontos": 11,
+            "saldo-de-gols": 5
           }
         },
         {
           "position": 2,
           "team": "Serra Branca",
           "values": {
-            "aproveitamento": 53.33,
-            "empates": 2,
-            "gols-contra": 3,
             "jogos": 5,
-            "pontos": 8,
-            "derrotas": 1,
-            "gols-pro": 9,
             "saldo-de-gols": 6,
-            "vitorias": 2
+            "vitorias": 2,
+            "gols-contra": 3,
+            "derrotas": 1,
+            "empates": 2,
+            "gols-pro": 9,
+            "pontos": 8,
+            "aproveitamento": 53.33
           }
         },
         {
@@ -863,59 +863,59 @@
           "team": "Campinense",
           "values": {
             "gols-pro": 6,
-            "jogos": 5,
-            "saldo-de-gols": 0,
-            "derrotas": 2,
-            "empates": 1,
             "pontos": 7,
+            "saldo-de-gols": 0,
             "vitorias": 2,
             "aproveitamento": 46.67,
-            "gols-contra": 6
+            "derrotas": 2,
+            "empates": 1,
+            "gols-contra": 6,
+            "jogos": 5
           }
         },
         {
           "position": 4,
           "team": "Nacional de Patos",
           "values": {
-            "aproveitamento": 46.67,
             "empates": 1,
-            "pontos": 7,
-            "saldo-de-gols": -1,
-            "vitorias": 2,
-            "derrotas": 2,
             "gols-contra": 8,
             "gols-pro": 7,
-            "jogos": 5
+            "pontos": 7,
+            "saldo-de-gols": -1,
+            "aproveitamento": 46.67,
+            "derrotas": 2,
+            "jogos": 5,
+            "vitorias": 2
           }
         },
         {
           "position": 5,
           "team": "Atlético-PB",
           "values": {
-            "derrotas": 2,
-            "gols-contra": 9,
-            "gols-pro": 6,
-            "jogos": 5,
             "pontos": 7,
-            "saldo-de-gols": -3,
             "aproveitamento": 46.67,
+            "derrotas": 2,
+            "jogos": 5,
+            "saldo-de-gols": -3,
+            "vitorias": 2,
             "empates": 1,
-            "vitorias": 2
+            "gols-contra": 9,
+            "gols-pro": 6
           }
         },
         {
           "position": 6,
           "team": "Esporte de Patos",
           "values": {
-            "aproveitamento": 6.67,
-            "empates": 1,
             "gols-pro": 5,
             "jogos": 5,
             "pontos": 1,
-            "vitorias": 0,
+            "empates": 1,
             "derrotas": 4,
             "gols-contra": 12,
-            "saldo-de-gols": -7
+            "saldo-de-gols": -7,
+            "vitorias": 0,
+            "aproveitamento": 6.67
           }
         }
       ]
