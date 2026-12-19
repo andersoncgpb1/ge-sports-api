@@ -1,49 +1,8 @@
 {
-  "generated_at": "2026-12-19T15:54:55.300712+00:00",
+  "generated_at": "2026-12-19T16:35:14.799420+00:00",
   "date": "2026-12-19",
   "total": 32,
   "matches": [
-    {
-      "home_team": {
-        "source_id": "ge-team-3695",
-        "slug": "sassuolo-3695",
-        "name": "Sassuolo",
-        "short_name": "SAS",
-        "abbreviation": "SAS",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Unione_Sportiva_Sassuolo_Calcio.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2636",
-        "slug": "parma-2636",
-        "name": "Parma",
-        "short_name": "PAR",
-        "abbreviation": "PAR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Parma_Football_Club.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355437",
-        "date": "2026-12-19T11:00",
-        "status": "live",
-        "venue": "Città del Tricolore",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Italiano 2026",
-        "slug": "campeonato-italiano-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-italiano-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
-      }
-    },
     {
       "home_team": {
         "source_id": "ge-team-2686",
@@ -497,6 +456,47 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-3695",
+        "slug": "sassuolo-3695",
+        "name": "Sassuolo",
+        "short_name": "SAS",
+        "abbreviation": "SAS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Unione_Sportiva_Sassuolo_Calcio.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2636",
+        "slug": "parma-2636",
+        "name": "Parma",
+        "short_name": "PAR",
+        "abbreviation": "PAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Parma_Football_Club.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355437",
+        "date": "2026-12-19T11:00",
+        "status": "scheduled",
+        "venue": "Città del Tricolore",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Italiano 2026",
+        "slug": "campeonato-italiano-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-italiano-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-9482",
         "slug": "warta-zawiercie-9482",
         "name": "Warta Zawiercie",
@@ -515,12 +515,12 @@
       "match": {
         "source_id": "ge-match-360927",
         "date": "2026-12-19T11:00:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Ginásio de Czestochowa",
         "phase": "Semifinal",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""

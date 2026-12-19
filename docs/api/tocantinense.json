@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:54:55.300712+00:00",
+  "generated_at": "2026-12-19T16:35:14.799420+00:00",
   "competition": {
     "name": "tocantinense 2027",
     "slug": "tocantinense-2027",
@@ -1307,15 +1307,15 @@
           "position": 1,
           "team": "Araguaína",
           "values": {
-            "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
@@ -1323,44 +1323,44 @@
           "team": "Batalhão",
           "values": {
             "aproveitamento": 0,
-            "gols-pro": 0,
+            "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
             "derrotas": 0,
-            "empates": 0
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Bela Vista-TO",
           "values": {
-            "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "derrotas": 0,
             "empates": 0,
+            "gols-contra": 0,
             "jogos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "gols-contra": 0
+            "derrotas": 0,
+            "gols-pro": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Capital-TO",
           "values": {
-            "derrotas": 0,
             "gols-contra": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "empates": 0,
             "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0
+            "vitorias": 0
           }
         },
         {
@@ -1369,9 +1369,9 @@
           "values": {
             "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "aproveitamento": 0,
             "gols-contra": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
@@ -1382,45 +1382,45 @@
           "position": 1,
           "team": "Gurupi",
           "values": {
-            "jogos": 0,
             "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
+            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "Tocantinópolis",
           "values": {
-            "jogos": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "derrotas": 0,
+            "aproveitamento": 0,
             "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
-            "aproveitamento": 0
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "União-TO",
           "values": {
-            "aproveitamento": 0,
-            "saldo-de-gols": 0,
+            "pontos": 0,
             "vitorias": 0,
+            "gols-pro": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0
+            "saldo-de-gols": 0,
+            "aproveitamento": 0
           }
         }
       ]

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T15:54:55.300712+00:00",
+  "generated_at": "2026-12-19T16:35:14.799420+00:00",
   "total_competitions": 137,
   "total_matches": 3126,
-  "live_matches": 10,
+  "live_matches": 9,
   "today_matches": 32,
   "live_endpoint": "./live.json",
   "today_endpoint": "./today.json",
@@ -19,7 +19,7 @@
       "standings": 1,
       "endpoint": "./premier-league.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "bundesliga",
@@ -33,21 +33,7 @@
       "standings": 1,
       "endpoint": "./bundesliga.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
-    },
-    {
-      "key": "campeonato-italiano",
-      "name": "Campeonato Italiano 2026",
-      "season": "2026",
-      "group": "Campeonatos internacionais 2026/2027",
-      "sport": "football",
-      "matches": 10,
-      "live": 1,
-      "teams": 20,
-      "standings": 1,
-      "endpoint": "./campeonato-italiano.json",
-      "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "la-liga",
@@ -61,7 +47,7 @@
       "standings": 1,
       "endpoint": "./la-liga.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "nba-2026-27",
@@ -75,7 +61,7 @@
       "standings": 2,
       "endpoint": "./nba-2026-27.json",
       "source_url": "https://ge.globo.com/basquete/nba/classificacao/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "nfl-2026-27",
@@ -89,7 +75,7 @@
       "standings": 8,
       "endpoint": "./nfl-2026-27.json",
       "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "nbb-2026-27",
@@ -103,7 +89,7 @@
       "standings": 1,
       "endpoint": "./nbb-2026-27.json",
       "source_url": "https://ge.globo.com/basquete/nbb/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-sp-de-futebol-junior",
@@ -117,7 +103,7 @@
       "standings": 32,
       "endpoint": "./copa-sp-de-futebol-junior.json",
       "source_url": "https://ge.globo.com/futebol/copa-sp-de-futebol-junior/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "superliga-feminina-de-volei",
@@ -131,7 +117,7 @@
       "standings": 1,
       "endpoint": "./superliga-feminina-de-volei.json",
       "source_url": "https://ge.globo.com/volei/superliga-feminina/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "superliga-masculina-de-volei",
@@ -145,7 +131,7 @@
       "standings": 1,
       "endpoint": "./superliga-masculina-de-volei.json",
       "source_url": "https://ge.globo.com/volei/superliga-masculina/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "paulista-a2",
@@ -159,7 +145,7 @@
       "standings": 1,
       "endpoint": "./paulista-a2.json",
       "source_url": "https://ge.globo.com/sp/futebol/paulista-serie-a2/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "pernambucano",
@@ -173,7 +159,7 @@
       "standings": 6,
       "endpoint": "./pernambucano.json",
       "source_url": "https://ge.globo.com/pe/futebol/campeonato-pernambucano/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "goiano-2a-divisao",
@@ -187,7 +173,7 @@
       "standings": 1,
       "endpoint": "./goiano-2a-divisao.json",
       "source_url": "https://ge.globo.com/go/futebol/goiano-segunda-divisao/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "mundial-sub-17",
@@ -201,7 +187,7 @@
       "standings": 12,
       "endpoint": "./mundial-sub-17.json",
       "source_url": "https://ge.globo.com/futebol/mundial-sub-17/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "paulistao",
@@ -215,7 +201,7 @@
       "standings": 1,
       "endpoint": "./paulistao.json",
       "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "sergipano",
@@ -229,7 +215,7 @@
       "standings": 2,
       "endpoint": "./sergipano.json",
       "source_url": "https://ge.globo.com/se/futebol/campeonato-sergipano/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-rio",
@@ -243,7 +229,7 @@
       "standings": 0,
       "endpoint": "./copa-rio.json",
       "source_url": "https://ge.globo.com/rj/futebol/copa-rio/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "goiano",
@@ -257,7 +243,7 @@
       "standings": 1,
       "endpoint": "./goiano.json",
       "source_url": "https://ge.globo.com/go/futebol/campeonato-goiano/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "baiano",
@@ -271,7 +257,7 @@
       "standings": 1,
       "endpoint": "./baiano.json",
       "source_url": "https://ge.globo.com/ba/futebol/campeonato-baiano/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "brasiliense",
@@ -285,7 +271,7 @@
       "standings": 1,
       "endpoint": "./brasiliense.json",
       "source_url": "https://ge.globo.com/df/futebol/campeonato-brasiliense/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "capixaba",
@@ -299,7 +285,7 @@
       "standings": 1,
       "endpoint": "./capixaba.json",
       "source_url": "https://ge.globo.com/es/futebol/campeonato-capixaba/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "catarinense",
@@ -313,7 +299,7 @@
       "standings": 1,
       "endpoint": "./catarinense.json",
       "source_url": "https://ge.globo.com/sc/futebol/campeonato-catarinense/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "cearense",
@@ -327,7 +313,7 @@
       "standings": 1,
       "endpoint": "./cearense.json",
       "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "mato-grossense",
@@ -341,7 +327,7 @@
       "standings": 1,
       "endpoint": "./mato-grossense.json",
       "source_url": "https://ge.globo.com/mt/futebol/campeonato-mato-grossense/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "paraibano",
@@ -355,7 +341,7 @@
       "standings": 1,
       "endpoint": "./paraibano.json",
       "source_url": "https://ge.globo.com/pb/futebol/campeonato-paraibano/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "sul-mato-grossense",
@@ -369,7 +355,7 @@
       "standings": 1,
       "endpoint": "./sul-mato-grossense.json",
       "source_url": "https://ge.globo.com/ms/futebol/campeonato-sul-mato-grossense/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-do-mundo-feminina-sub-17",
@@ -383,7 +369,7 @@
       "standings": 6,
       "endpoint": "./copa-do-mundo-feminina-sub-17.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/copa-do-mundo-feminina-sub-17/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "carioca",
@@ -397,7 +383,7 @@
       "standings": 2,
       "endpoint": "./carioca.json",
       "source_url": "https://ge.globo.com/rj/futebol/campeonato-carioca/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "gaucho",
@@ -411,7 +397,7 @@
       "standings": 2,
       "endpoint": "./gaucho.json",
       "source_url": "https://ge.globo.com/rs/futebol/campeonato-gaucho/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "mineiro",
@@ -425,7 +411,7 @@
       "standings": 2,
       "endpoint": "./mineiro.json",
       "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "paraense",
@@ -439,7 +425,7 @@
       "standings": 1,
       "endpoint": "./paraense.json",
       "source_url": "https://ge.globo.com/pa/futebol/campeonato-paraense/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "paranaense",
@@ -453,7 +439,7 @@
       "standings": 2,
       "endpoint": "./paranaense.json",
       "source_url": "https://ge.globo.com/pr/futebol/campeonato-paranaense/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "champions-league-das-americas",
@@ -467,7 +453,7 @@
       "standings": 4,
       "endpoint": "./champions-league-das-americas.json",
       "source_url": "https://ge.globo.com/basquete/champions-league-americas/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-da-inglaterra",
@@ -481,7 +467,7 @@
       "standings": 0,
       "endpoint": "./copa-da-inglaterra.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-inglaterra/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "alagoano",
@@ -495,7 +481,7 @@
       "standings": 1,
       "endpoint": "./alagoano.json",
       "source_url": "https://ge.globo.com/al/futebol/campeonato-alagoano/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "amapaense",
@@ -509,7 +495,7 @@
       "standings": 1,
       "endpoint": "./amapaense.json",
       "source_url": "https://ge.globo.com/ap/futebol/campeonato-amapaense/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "amazonense",
@@ -523,7 +509,7 @@
       "standings": 1,
       "endpoint": "./amazonense.json",
       "source_url": "https://ge.globo.com/am/futebol/campeonato-amazonense/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "maranhense",
@@ -537,7 +523,7 @@
       "standings": 1,
       "endpoint": "./maranhense.json",
       "source_url": "https://ge.globo.com/ma/futebol/campeonato-maranhense/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "piauiense",
@@ -551,7 +537,7 @@
       "standings": 1,
       "endpoint": "./piauiense.json",
       "source_url": "https://ge.globo.com/pi/futebol/campeonato-piauiense/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "tocantinense",
@@ -565,7 +551,7 @@
       "standings": 1,
       "endpoint": "./tocantinense.json",
       "source_url": "https://ge.globo.com/to/futebol/campeonato-tocantinense/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "libertadores-feminina",
@@ -579,7 +565,7 @@
       "standings": 4,
       "endpoint": "./libertadores-feminina.json",
       "source_url": "https://ge.globo.com/futebol/libertadores-feminina/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "rondoniense",
@@ -593,7 +579,7 @@
       "standings": 2,
       "endpoint": "./rondoniense.json",
       "source_url": "https://ge.globo.com/ro/futebol/campeonato-rondoniense/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "roraimense",
@@ -607,7 +593,7 @@
       "standings": 1,
       "endpoint": "./roraimense.json",
       "source_url": "https://ge.globo.com/rr/futebol/campeonato-roraimense/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-do-brasil",
@@ -621,7 +607,7 @@
       "standings": 0,
       "endpoint": "./copa-do-brasil.json",
       "source_url": "https://ge.globo.com/futebol/copa-do-brasil/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "champions-league",
@@ -635,7 +621,7 @@
       "standings": 1,
       "endpoint": "./champions-league.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-dos-campeoes/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "liga-europa",
@@ -649,7 +635,7 @@
       "standings": 1,
       "endpoint": "./liga-europa.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-europa/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-do-mundo-feminina-2027",
@@ -663,7 +649,7 @@
       "standings": 0,
       "endpoint": "./copa-do-mundo-feminina-2027.json",
       "source_url": "https://ge.globo.com/futebol/copa-do-mundo-feminina/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-do-rei",
@@ -677,7 +663,7 @@
       "standings": 0,
       "endpoint": "./copa-do-rei.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/copa-do-rei-da-espanha/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-mato-grosso-do-sul",
@@ -691,7 +677,7 @@
       "standings": 2,
       "endpoint": "./copa-mato-grosso-do-sul.json",
       "source_url": "https://ge.globo.com/ms/futebol/copa-ms/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-paraiba",
@@ -705,7 +691,7 @@
       "standings": 1,
       "endpoint": "./copa-paraiba.json",
       "source_url": "https://ge.globo.com/pb/futebol/copa-paraiba/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "libertadores",
@@ -719,7 +705,7 @@
       "standings": 0,
       "endpoint": "./libertadores.json",
       "source_url": "https://ge.globo.com/futebol/libertadores/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "pre-olimpico-feminino",
@@ -733,7 +719,7 @@
       "standings": 1,
       "endpoint": "./pre-olimpico-feminino.json",
       "source_url": "https://ge.globo.com/volei/sul-americano-feminino/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "pre-olimpico-masculino",
@@ -747,7 +733,7 @@
       "standings": 1,
       "endpoint": "./pre-olimpico-masculino.json",
       "source_url": "https://ge.globo.com/volei/sul-americano-masculino/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "mundial-de-clubes-feminino",
@@ -761,7 +747,7 @@
       "standings": 2,
       "endpoint": "./mundial-de-clubes-feminino.json",
       "source_url": "https://ge.globo.com/volei/mundial-feminino-de-clubes/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "brasileirao-serie-a",
@@ -775,7 +761,21 @@
       "standings": 1,
       "endpoint": "./brasileirao-serie-a.json",
       "source_url": "https://ge.globo.com/futebol/brasileirao-serie-a/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
+    },
+    {
+      "key": "campeonato-italiano",
+      "name": "Campeonato Italiano 2026",
+      "season": "2026",
+      "group": "Campeonatos internacionais 2026/2027",
+      "sport": "football",
+      "matches": 10,
+      "live": 0,
+      "teams": 20,
+      "standings": 1,
+      "endpoint": "./campeonato-italiano.json",
+      "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/",
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "mundial-de-clubes-masculino",
@@ -789,7 +789,7 @@
       "standings": 2,
       "endpoint": "./mundial-de-clubes-masculino.json",
       "source_url": "https://ge.globo.com/volei/mundial-masculino-de-clubes/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "campeonato-frances",
@@ -803,7 +803,7 @@
       "standings": 1,
       "endpoint": "./campeonato-frances.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "campeonato-saudita",
@@ -817,7 +817,7 @@
       "standings": 1,
       "endpoint": "./campeonato-saudita.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-maria-bonita",
@@ -831,7 +831,7 @@
       "standings": 3,
       "endpoint": "./copa-maria-bonita.json",
       "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-maria-bonita/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "liga-conferencia",
@@ -845,7 +845,7 @@
       "standings": 0,
       "endpoint": "./liga-conferencia.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "eliminatorias-concacaf",
@@ -859,7 +859,7 @@
       "standings": 0,
       "endpoint": "./eliminatorias-concacaf.json",
       "source_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-america-do-norte-e-central/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "catarinense-2a-divisao",
@@ -873,7 +873,7 @@
       "standings": 1,
       "endpoint": "./catarinense-2a-divisao.json",
       "source_url": "https://ge.globo.com/sc/futebol/catarinense-segunda-divisao/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-intercontinental",
@@ -887,7 +887,7 @@
       "standings": 0,
       "endpoint": "./copa-intercontinental.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/copa-intercontinental/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "eliminatorias-america-do-sul",
@@ -901,7 +901,7 @@
       "standings": 1,
       "endpoint": "./eliminatorias-america-do-sul.json",
       "source_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-america-do-sul/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "brasileirao-serie-b",
@@ -915,7 +915,7 @@
       "standings": 0,
       "endpoint": "./brasileirao-serie-b.json",
       "source_url": "https://ge.globo.com/futebol/brasileirao-serie-b/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-das-campeas-feminina",
@@ -929,7 +929,7 @@
       "standings": 0,
       "endpoint": "./copa-das-campeas-feminina.json",
       "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-dos-campeoes-feminina/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "eliminatorias-europa",
@@ -943,7 +943,7 @@
       "standings": 0,
       "endpoint": "./eliminatorias-europa.json",
       "source_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-europa/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "eliminatorias-euro",
@@ -957,7 +957,7 @@
       "standings": 0,
       "endpoint": "./eliminatorias-euro.json",
       "source_url": "https://ge.globo.com/futebol/eliminatorias-da-eurocopa/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "lbf",
@@ -971,7 +971,7 @@
       "standings": 0,
       "endpoint": "./lbf.json",
       "source_url": "https://ge.globo.com/basquete/lbf/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "mineiro-segunda-divisao",
@@ -985,7 +985,7 @@
       "standings": 0,
       "endpoint": "./mineiro-segunda-divisao.json",
       "source_url": "https://ge.globo.com/mg/futebol/mineiro-segunda-divisao/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "sul-americano-feminino-sub-20",
@@ -999,7 +999,7 @@
       "standings": 0,
       "endpoint": "./sul-americano-feminino-sub-20.json",
       "source_url": "https://ge.globo.com/futebol/futebol-feminino/sul-americano-feminino-sub-20/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "sul-americano-sub-20",
@@ -1013,7 +1013,7 @@
       "standings": 0,
       "endpoint": "./sul-americano-sub-20.json",
       "source_url": "https://ge.globo.com/futebol/sul-americano-sub-20/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "brasileirao-feminino",
@@ -1027,7 +1027,7 @@
       "standings": 0,
       "endpoint": "./brasileirao-feminino.json",
       "source_url": "https://ge.globo.com/futebol/futebol-feminino/brasileiro-feminino/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "brasileirao-feminino-30791f",
@@ -1041,7 +1041,7 @@
       "standings": 0,
       "endpoint": "./brasileirao-feminino-30791f.json",
       "source_url": "https://ge.globo.com/futebol/brasileiro-feminino/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "brasileirao-feminino-a2",
@@ -1055,7 +1055,7 @@
       "standings": 0,
       "endpoint": "./brasileirao-feminino-a2.json",
       "source_url": "https://ge.globo.com/futebol/brasileiro-feminino-serie-a2/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "brasileirao-feminino-serie-a2",
@@ -1069,7 +1069,7 @@
       "standings": 0,
       "endpoint": "./brasileirao-feminino-serie-a2.json",
       "source_url": "https://ge.globo.com/futebol/futebol-feminino/brasileiro-feminino-serie-a2/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "brasileirao-feminino-serie-a3",
@@ -1083,7 +1083,7 @@
       "standings": 0,
       "endpoint": "./brasileirao-feminino-serie-a3.json",
       "source_url": "https://ge.globo.com/futebol/futebol-feminino/brasileiro-feminino-serie-a3/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "brasileirao-sub-17",
@@ -1097,7 +1097,7 @@
       "standings": 0,
       "endpoint": "./brasileirao-sub-17.json",
       "source_url": "https://ge.globo.com/futebol/brasileirao-sub-17/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "brasileirao-sub-20",
@@ -1111,7 +1111,7 @@
       "standings": 0,
       "endpoint": "./brasileirao-sub-20.json",
       "source_url": "https://ge.globo.com/futebol/brasileirao-sub-20/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "brasileirao-serie-c",
@@ -1125,7 +1125,7 @@
       "standings": 0,
       "endpoint": "./brasileirao-serie-c.json",
       "source_url": "https://ge.globo.com/futebol/brasileirao-serie-c/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "brasileirao-serie-d",
@@ -1139,7 +1139,7 @@
       "standings": 0,
       "endpoint": "./brasileirao-serie-d.json",
       "source_url": "https://ge.globo.com/futebol/brasileirao-serie-d/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "carioca-a2",
@@ -1153,7 +1153,7 @@
       "standings": 0,
       "endpoint": "./carioca-a2.json",
       "source_url": "https://ge.globo.com/rj/futebol/carioca-serie-a2/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-do-brasil-feminina",
@@ -1167,7 +1167,7 @@
       "standings": 0,
       "endpoint": "./copa-do-brasil-feminina.json",
       "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-do-brasil-feminina/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-do-nordeste",
@@ -1181,7 +1181,7 @@
       "standings": 0,
       "endpoint": "./copa-do-nordeste.json",
       "source_url": "https://ge.globo.com/futebol/copa-do-nordeste/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-do-nordeste-sub-20",
@@ -1195,7 +1195,7 @@
       "standings": 0,
       "endpoint": "./copa-do-nordeste-sub-20.json",
       "source_url": "https://ge.globo.com/futebol/copa-do-nordeste-sub-20/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-parana",
@@ -1209,7 +1209,7 @@
       "standings": 0,
       "endpoint": "./copa-parana.json",
       "source_url": "https://ge.globo.com/pr/futebol/taca-fpf/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-paulista",
@@ -1223,7 +1223,7 @@
       "standings": 0,
       "endpoint": "./copa-paulista.json",
       "source_url": "https://ge.globo.com/sp/futebol/copa-paulista/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-santa-catarina",
@@ -1237,7 +1237,7 @@
       "standings": 0,
       "endpoint": "./copa-santa-catarina.json",
       "source_url": "https://ge.globo.com/sc/futebol/copa-santa-catarina/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-sul-sudeste",
@@ -1251,7 +1251,7 @@
       "standings": 0,
       "endpoint": "./copa-sul-sudeste.json",
       "source_url": "https://ge.globo.com/futebol/copa-sul-sudeste/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-verde",
@@ -1265,7 +1265,7 @@
       "standings": 0,
       "endpoint": "./copa-verde.json",
       "source_url": "https://ge.globo.com/futebol/copa-verde/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "eliminatorias-repescagem-mundial",
@@ -1279,7 +1279,7 @@
       "standings": 0,
       "endpoint": "./eliminatorias-repescagem-mundial.json",
       "source_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-repescagem-mundial/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "eliminatorias-asia",
@@ -1293,7 +1293,7 @@
       "standings": 0,
       "endpoint": "./eliminatorias-asia.json",
       "source_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-asia/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "liga-das-nacoes",
@@ -1307,7 +1307,7 @@
       "standings": 0,
       "endpoint": "./liga-das-nacoes.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/liga-das-nacoes/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "mineiro-modulo-2",
@@ -1321,7 +1321,7 @@
       "standings": 0,
       "endpoint": "./mineiro-modulo-2.json",
       "source_url": "https://ge.globo.com/mg/futebol/mineiro-modulo-2/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "paranaense-2a-divisao",
@@ -1335,7 +1335,7 @@
       "standings": 0,
       "endpoint": "./paranaense-2a-divisao.json",
       "source_url": "https://ge.globo.com/pr/futebol/paranaense-serie-b/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "paulista-2a-divisao",
@@ -1349,7 +1349,7 @@
       "standings": 0,
       "endpoint": "./paulista-2a-divisao.json",
       "source_url": "https://ge.globo.com/sp/futebol/paulista-segunda-divisao/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "paulista-a3",
@@ -1363,7 +1363,7 @@
       "standings": 0,
       "endpoint": "./paulista-a3.json",
       "source_url": "https://ge.globo.com/sp/futebol/paulista-serie-a3/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "paulista-a4",
@@ -1377,7 +1377,7 @@
       "standings": 0,
       "endpoint": "./paulista-a4.json",
       "source_url": "https://ge.globo.com/sp/futebol/paulista-serie-a4/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "paulistao-feminino",
@@ -1391,7 +1391,7 @@
       "standings": 0,
       "endpoint": "./paulistao-feminino.json",
       "source_url": "https://ge.globo.com/sp/futebol/paulista-feminino/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "potiguar",
@@ -1405,7 +1405,7 @@
       "standings": 0,
       "endpoint": "./potiguar.json",
       "source_url": "https://ge.globo.com/rn/futebol/campeonato-potiguar/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "recopa-sul-americana",
@@ -1419,7 +1419,7 @@
       "standings": 0,
       "endpoint": "./recopa-sul-americana.json",
       "source_url": "https://ge.globo.com/futebol/recopa-sul-americana/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "acreano",
@@ -1433,7 +1433,7 @@
       "standings": 0,
       "endpoint": "./acreano.json",
       "source_url": "https://ge.globo.com/ac/futebol/campeonato-acreano/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "brasileirao-serie-b-sub-20",
@@ -1447,7 +1447,7 @@
       "standings": 0,
       "endpoint": "./brasileirao-serie-b-sub-20.json",
       "source_url": "https://ge.globo.com/futebol/brasileirao-serie-b-sub-20/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-africana-de-nacoes",
@@ -1461,7 +1461,7 @@
       "standings": 0,
       "endpoint": "./copa-africana-de-nacoes.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/copa-africana-de-nacoes/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-alagoas",
@@ -1475,7 +1475,7 @@
       "standings": 0,
       "endpoint": "./copa-alagoas.json",
       "source_url": "https://ge.globo.com/al/futebol/copa-alagoas/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-america",
@@ -1489,7 +1489,7 @@
       "standings": 0,
       "endpoint": "./copa-america.json",
       "source_url": "https://ge.globo.com/futebol/copa-america/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-america-feminina",
@@ -1503,7 +1503,7 @@
       "standings": 0,
       "endpoint": "./copa-america-feminina.json",
       "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-america-feminina/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-america-masculina",
@@ -1517,7 +1517,7 @@
       "standings": 0,
       "endpoint": "./copa-america-masculina.json",
       "source_url": "https://ge.globo.com/basquete/copa-america-masculina/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-da-liga-inglesa",
@@ -1531,7 +1531,7 @@
       "standings": 0,
       "endpoint": "./copa-da-liga-inglesa.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-liga-inglesa/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-da-asia",
@@ -1545,7 +1545,7 @@
       "standings": 0,
       "endpoint": "./copa-da-asia.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/copa-da-asia/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-do-brasil-sub-17",
@@ -1559,7 +1559,7 @@
       "standings": 0,
       "endpoint": "./copa-do-brasil-sub-17.json",
       "source_url": "https://ge.globo.com/futebol/copa-do-brasil-sub-17/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-do-brasil-sub-20",
@@ -1573,7 +1573,7 @@
       "standings": 0,
       "endpoint": "./copa-do-brasil-sub-20.json",
       "source_url": "https://ge.globo.com/futebol/copa-do-brasil-sub-20/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-do-mundo-2026",
@@ -1587,7 +1587,7 @@
       "standings": 0,
       "endpoint": "./copa-do-mundo-2026.json",
       "source_url": "https://ge.globo.com/futebol/copa-do-mundo/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-do-mundo-de-clubes",
@@ -1601,7 +1601,7 @@
       "standings": 0,
       "endpoint": "./copa-do-mundo-de-clubes.json",
       "source_url": "https://ge.globo.com/futebol/mundial-de-clubes/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-do-mundo-feminina-sub-20",
@@ -1615,7 +1615,7 @@
       "standings": 0,
       "endpoint": "./copa-do-mundo-feminina-sub-20.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/copa-do-mundo-feminina-sub-20/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-do-mundo-masculina",
@@ -1629,7 +1629,7 @@
       "standings": 0,
       "endpoint": "./copa-do-mundo-masculina.json",
       "source_url": "https://ge.globo.com/basquete/copa-do-mundo-de-basquete-masculino/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-ouro-feminina",
@@ -1643,7 +1643,7 @@
       "standings": 0,
       "endpoint": "./copa-ouro-feminina.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/copa-ouro-feminina/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-sul-americana",
@@ -1657,7 +1657,7 @@
       "standings": 0,
       "endpoint": "./copa-sul-americana.json",
       "source_url": "https://ge.globo.com/futebol/copa-sul-americana/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "copa-super-8",
@@ -1671,7 +1671,7 @@
       "standings": 0,
       "endpoint": "./copa-super-8.json",
       "source_url": "https://ge.globo.com/basquete/copa-super-8/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "eliminatorias-oceania",
@@ -1685,7 +1685,7 @@
       "standings": 0,
       "endpoint": "./eliminatorias-oceania.json",
       "source_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-oceania/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "eliminatorias-africa",
@@ -1699,7 +1699,7 @@
       "standings": 0,
       "endpoint": "./eliminatorias-africa.json",
       "source_url": "https://ge.globo.com/futebol/copa-do-mundo/eliminatorias-africa/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "eurocopa",
@@ -1713,7 +1713,7 @@
       "standings": 0,
       "endpoint": "./eurocopa.json",
       "source_url": "https://ge.globo.com/futebol/eurocopa/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "libertadores-sub-20",
@@ -1727,7 +1727,7 @@
       "standings": 0,
       "endpoint": "./libertadores-sub-20.json",
       "source_url": "https://ge.globo.com/futebol/libertadores-sub-20/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "mundial-sub-20",
@@ -1741,7 +1741,7 @@
       "standings": 0,
       "endpoint": "./mundial-sub-20.json",
       "source_url": "https://ge.globo.com/futebol/mundial-sub-20/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "sul-americano-feminino-sub-17",
@@ -1755,7 +1755,7 @@
       "standings": 0,
       "endpoint": "./sul-americano-feminino-sub-17.json",
       "source_url": "https://ge.globo.com/futebol/futebol-feminino/sul-americano-feminino-sub-17/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "sul-americano-sub-17",
@@ -1769,7 +1769,7 @@
       "standings": 0,
       "endpoint": "./sul-americano-sub-17.json",
       "source_url": "https://ge.globo.com/futebol/sul-americano-sub-17/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "supercopa-do-brasil-feminina",
@@ -1783,7 +1783,7 @@
       "standings": 0,
       "endpoint": "./supercopa-do-brasil-feminina.json",
       "source_url": "https://ge.globo.com/futebol/futebol-feminino/supercopa-do-brasil-feminina/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "supercopa-rei-do-brasil",
@@ -1797,7 +1797,7 @@
       "standings": 0,
       "endpoint": "./supercopa-rei-do-brasil.json",
       "source_url": "https://ge.globo.com/futebol/supercopa-do-brasil/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "basquete",
@@ -1811,7 +1811,7 @@
       "standings": 0,
       "endpoint": "./basquete.json",
       "source_url": "https://ge.globo.com/basquete/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "futebol-americano",
@@ -1825,7 +1825,7 @@
       "standings": 0,
       "endpoint": "./futebol-americano.json",
       "source_url": "https://ge.globo.com/futebol-americano/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "futebol-internacional",
@@ -1839,7 +1839,7 @@
       "standings": 0,
       "endpoint": "./futebol-internacional.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "nba",
@@ -1853,7 +1853,7 @@
       "standings": 0,
       "endpoint": "./nba.json",
       "source_url": "https://ge.globo.com/basquete/nba/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "nfl",
@@ -1867,7 +1867,7 @@
       "standings": 0,
       "endpoint": "./nfl.json",
       "source_url": "https://ge.globo.com/futebol-americano/nfl/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "selecao-brasileira",
@@ -1881,7 +1881,7 @@
       "standings": 0,
       "endpoint": "./selecao-brasileira.json",
       "source_url": "https://ge.globo.com/futebol/selecao-brasileira/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "todas-as-tabelas",
@@ -1895,7 +1895,7 @@
       "standings": 0,
       "endpoint": "./todas-as-tabelas.json",
       "source_url": "https://ge.globo.com/futebol/campeonato/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "vai-e-vem-do-mercado",
@@ -1909,7 +1909,7 @@
       "standings": 0,
       "endpoint": "./vai-e-vem-do-mercado.json",
       "source_url": "https://ge.globo.com/futebol/central-do-mercado/vai-e-vem-2027/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     },
     {
       "key": "volei",
@@ -1923,7 +1923,7 @@
       "standings": 0,
       "endpoint": "./volei.json",
       "source_url": "https://ge.globo.com/volei/",
-      "updated_at": "2026-12-19T15:54:55.300712+00:00"
+      "updated_at": "2026-12-19T16:35:14.799420+00:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:54:55.300712+00:00",
+  "generated_at": "2026-12-19T16:35:14.799420+00:00",
   "competition": {
     "name": "capixaba 2027",
     "slug": "capixaba-2027",
@@ -2022,45 +2022,45 @@
           "position": 1,
           "team": "Desportiva Ferroviária",
           "values": {
+            "aproveitamento": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
-            "empates": 0,
             "derrotas": 0,
+            "empates": 0,
             "gols-pro": 0,
+            "jogos": 0,
             "pontos": 0,
-            "aproveitamento": 0
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Estrela do Norte",
           "values": {
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Forte",
           "values": {
-            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
             "pontos": 0,
+            "vitorias": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "jogos": 0
           }
         },
         {
@@ -2070,56 +2070,56 @@
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Porto Vitória",
           "values": {
-            "saldo-de-gols": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "empates": 0,
+            "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
             "derrotas": 0,
-            "gols-contra": 0,
-            "gols-pro": 0
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Real Noroeste",
           "values": {
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "gols-contra": 0,
             "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Rio Branco-ES",
           "values": {
-            "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
+            "jogos": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "jogos": 0,
+            "gols-contra": 0,
+            "pontos": 0,
             "vitorias": 0
           }
         },
@@ -2128,14 +2128,14 @@
           "team": "Serra",
           "values": {
             "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-pro": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "jogos": 0,
             "saldo-de-gols": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0
+            "gols-pro": 0
           }
         },
         {
@@ -2143,28 +2143,28 @@
           "team": "Vilavelhense",
           "values": {
             "aproveitamento": 0,
-            "derrotas": 0,
             "gols-contra": 0,
             "gols-pro": 0,
+            "vitorias": 0,
+            "derrotas": 0,
             "empates": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Vitória-ES",
           "values": {
-            "jogos": 0,
-            "vitorias": 0,
             "gols-contra": 0,
-            "derrotas": 0,
-            "empates": 0,
             "gols-pro": 0,
+            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
             "aproveitamento": 0
           }
         }
