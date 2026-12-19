@@ -16,7 +16,97 @@ from scripts.ge_api import GeSportsApiClient
 ROOT = Path(__file__).resolve().parent
 COMPETITIONS_FILE = ROOT / "competitions.json"
 OUT_DIR = ROOT / "docs" / "api"
+VMIX_DIR = OUT_DIR / "vmix"
 BR_TZ = dt.timezone(dt.timedelta(hours=-3))
+
+
+
+def build_vmix_standings_rows(comp_payload: Dict[str, Any], teams: List[Dict[str, Any]], standings: List[Dict[str, Any]], now_iso: str) -> List[Dict[str, Any]]:
+    team_by_name: Dict[str, Dict[str, Any]] = {}
+    for t in teams:
+        nm = str(t.get("name") or "").strip().lower()
+        if nm:
+            team_by_name[nm] = t
+    rows_out: List[Dict[str, Any]] = []
+    for st in standings:
+        phase = str(st.get("phase") or "Classificação")
+        group = str(st.get("name") or "") or "Geral"
+        for idx, r in enumerate(st.get("rows") or [], start=1):
+            tname = str(r.get("nome_popular") or r.get("team") or "").strip()
+            if not tname:
+                continue
+            vals = r.get("values") if isinstance(r.get("values"), dict) else {}
+            def pick(*keys: str, default: Any = 0) -> Any:
+                for k in keys:
+                    if k in vals and vals[k] not in (None, ""):
+                        return vals[k]
+                    if k in r and r[k] not in (None, ""):
+                        return r[k]
+                return default
+            tinfo = team_by_name.get(tname.lower(), {})
+            sigla = str(tinfo.get("abbreviation") or tinfo.get("short_name") or "").upper()
+            if not sigla:
+                sigla = "".join(ch for ch in tname if ch.isalnum())[:3].upper()
+            pts = pick("pontos", "points", "pts", "p", default=0)
+            j = pick("jogos", "played", "matchesPlayed", "j", default=0)
+            v = pick("vitorias", "wins", "v", default=0)
+            e = pick("empates", "draws", "e", default=0)
+            d = pick("derrotas", "losses", "d", default=0)
+            gp = pick("gols_pro", "goals_for", "goalsFor", "gp", "pontos_pro", "pp", default=0)
+            gc = pick("gols_contra", "goals_against", "goalsAgainst", "gc", "pontos_contra", "pc", default=0)
+            sg = pick("saldo_gols", "goal_difference", "goalDifference", "sg", "saldo_pontos", "sp", default=0)
+            apr = pick("aproveitamento", "percentual", "pct", default="")
+            if apr == "" and isinstance(j, (int, float)) and j > 0 and isinstance(pts, (int, float)):
+                apr = round((float(pts) / (float(j) * 3.0)) * 100.0, 1)
+            rows_out.append({
+                "posicao": int(pick("ordem", "position", default=idx) or idx),
+                "time": tname,
+                "sigla": sigla,
+                "escudo": str(tinfo.get("crest_url") or r.get("escudo") or ""),
+                "pontos": pts,
+                "jogos": j,
+                "vitorias": v,
+                "empates": e,
+                "derrotas": d,
+                "gols_pro": gp,
+                "gols_contra": gc,
+                "saldo_gols": sg,
+                "aproveitamento": str(apr) if apr != "" else "0",
+                "grupo": group,
+                "fase": phase,
+                "campeonato": str(comp_payload.get("name") or ""),
+                "temporada": str(comp_payload.get("season") or ""),
+                "atualizado_em": now_iso,
+            })
+    return rows_out
+
+
+def build_vmix_live_rows(live_items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    rows_out: List[Dict[str, Any]] = []
+    for item in live_items:
+        comp = item.get("competition") or {}
+        ht = item.get("home_team") or {}
+        at = item.get("away_team") or {}
+        m = item.get("match") or {}
+        hs = "" if m.get("home_score") is None else str(m.get("home_score"))
+        as_ = "" if m.get("away_score") is None else str(m.get("away_score"))
+        rows_out.append({
+            "campeonato": str(comp.get("name") or ""),
+            "rodada": str(m.get("round") or ""),
+            "status": str(m.get("status") or ""),
+            "data": str(m.get("date") or ""),
+            "estadio": str(m.get("venue") or ""),
+            "mandante": str(ht.get("name") or ""),
+            "mandante_sigla": str(ht.get("abbreviation") or "").upper(),
+            "mandante_escudo": str(ht.get("crest_url") or ""),
+            "gols_mandante": hs,
+            "visitante": str(at.get("name") or ""),
+            "visitante_sigla": str(at.get("abbreviation") or "").upper(),
+            "visitante_escudo": str(at.get("crest_url") or ""),
+            "gols_visitante": as_,
+            "placar": f"{hs} x {as_}" if hs != "" and as_ != "" else "x",
+        })
+    return rows_out
 
 
 def sync_one(comp: Dict[str, Any], now_iso: str, today_ymd: str) -> Optional[Tuple[Dict[str, Any], List[Dict[str, Any]], List[Dict[str, Any]]]]:
@@ -63,6 +153,13 @@ def sync_one(comp: Dict[str, Any], now_iso: str, today_ymd: str) -> Optional[Tup
         }
         out_file = OUT_DIR / f"{key}.json"
         out_file.write_text(json.dumps(out_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        vmix_rows = build_vmix_standings_rows(comp_payload, res.teams, res.standings, now_iso)
+        if vmix_rows:
+            VMIX_DIR.mkdir(parents=True, exist_ok=True)
+            (VMIX_DIR / f"tabela-{key}.json").write_text(
+                json.dumps(vmix_rows, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
         print(f"[sync] OK {key}: {len(res.matches)} jogos ({len(live_rows)} ao vivo), {len(res.teams)} times, {len(res.standings)} tabela(s)")
         meta = {
             "key": key,
@@ -143,6 +240,19 @@ def main() -> None:
         + "\n",
         encoding="utf-8",
     )
+    VMIX_DIR.mkdir(parents=True, exist_ok=True)
+    vmix_index = [
+        {
+            "key": it["key"],
+            "campeonato": it["name"],
+            "temporada": it["season"],
+            "tabelas": it["standings"],
+            "tabela_json": f"https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-{it['key']}.json",
+        }
+        for it in index_items if it.get("standings", 0) > 0
+    ]
+    (VMIX_DIR / "index.json").write_text(json.dumps(vmix_index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (VMIX_DIR / "live.json").write_text(json.dumps(build_vmix_live_rows(all_live), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"[sync] Concluído: {len(index_items)} competições, {total_matches} jogos, {len(all_live)} em tempo real, {len(all_today)} hoje.")
 
 
