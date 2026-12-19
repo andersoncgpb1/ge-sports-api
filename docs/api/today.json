@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:20:28.471073+00:00",
+  "generated_at": "2026-12-19T17:23:41.253055+00:00",
   "date": "2026-12-19",
   "total": 32,
   "matches": [
@@ -1112,47 +1112,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-4660",
-        "slug": "atlanta-hawks-4660",
-        "name": "Atlanta Hawks",
-        "short_name": "ATL",
-        "abbreviation": "ATL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/atlanta-hawks-78150.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4682",
-        "slug": "orlando-magic-4682",
-        "name": "Orlando Magic",
-        "short_name": "ORL",
-        "abbreviation": "ORL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/orlando-magic-78141.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358390",
-        "date": "2026-12-19T21:00:00",
-        "status": "scheduled",
-        "venue": "State Farm Arena",
-        "phase": "Temporada regular",
-        "round": "57ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NBA 2026/27",
-        "slug": "nba-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "basketball",
-        "source_id": "ge-api-nba-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-6751",
         "slug": "paulistano-barueri-6751",
         "name": "Paulistano Barueri",
@@ -1190,6 +1149,47 @@
         "source_id": "ge-api-superliga-feminina-de-volei-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/volei/superliga-feminina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4660",
+        "slug": "atlanta-hawks-4660",
+        "name": "Atlanta Hawks",
+        "short_name": "ATL",
+        "abbreviation": "ATL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/atlanta-hawks-78150.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4682",
+        "slug": "orlando-magic-4682",
+        "name": "Orlando Magic",
+        "short_name": "ORL",
+        "abbreviation": "ORL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/orlando-magic-78141.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358390",
+        "date": "2026-12-19T21:00:00",
+        "status": "scheduled",
+        "venue": "State Farm Arena",
+        "phase": "Temporada regular",
+        "round": "57ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
       }
     },
     {
