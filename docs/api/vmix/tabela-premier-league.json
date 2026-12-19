@@ -17,7 +17,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
     "posicao": 2,
@@ -29,15 +29,15 @@
     "vitorias": 9,
     "empates": 4,
     "derrotas": 3,
-    "gols_pro": 31,
-    "gols_contra": 20,
+    "gols_pro": 32,
+    "gols_contra": 21,
     "saldo_gols": 11,
     "aproveitamento": "64",
     "grupo": "Geral",
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
     "posicao": 3,
@@ -57,10 +57,30 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
     "posicao": 4,
+    "time": "Leeds United",
+    "sigla": "LEE",
+    "escudo": "https://s.sde.globo.com/media/organizations/2024/02/27/Leeds_United_F.C._logo.svg.svg",
+    "pontos": 27,
+    "jogos": 16,
+    "vitorias": 7,
+    "empates": 6,
+    "derrotas": 3,
+    "gols_pro": 22,
+    "gols_contra": 12,
+    "saldo_gols": 10,
+    "aproveitamento": "56",
+    "grupo": "Geral",
+    "fase": "Classificação",
+    "campeonato": "Premier League 2026",
+    "temporada": "2026",
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
+  },
+  {
+    "posicao": 5,
     "time": "Liverpool",
     "sigla": "LIV",
     "escudo": "https://s.sde.globo.com/media/organizations/2026/07/30/Liverpool.svg",
@@ -77,10 +97,10 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
-    "posicao": 5,
+    "posicao": 6,
     "time": "Brentford",
     "sigla": "BRE",
     "escudo": "https://s.sde.globo.com/media/organizations/2024/02/19/Brentford.svg",
@@ -97,10 +117,10 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
-    "posicao": 6,
+    "posicao": 7,
     "time": "Newcastle",
     "sigla": "NEW",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/09/04/Newcastle_United.svg",
@@ -117,27 +137,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
-  },
-  {
-    "posicao": 7,
-    "time": "Leeds United",
-    "sigla": "LEE",
-    "escudo": "https://s.sde.globo.com/media/organizations/2024/02/27/Leeds_United_F.C._logo.svg.svg",
-    "pontos": 24,
-    "jogos": 15,
-    "vitorias": 6,
-    "empates": 6,
-    "derrotas": 3,
-    "gols_pro": 19,
-    "gols_contra": 12,
-    "saldo_gols": 7,
-    "aproveitamento": "53",
-    "grupo": "Geral",
-    "fase": "Classificação",
-    "campeonato": "Premier League 2026",
-    "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
     "posicao": 8,
@@ -149,15 +149,15 @@
     "vitorias": 6,
     "empates": 6,
     "derrotas": 4,
-    "gols_pro": 21,
-    "gols_contra": 15,
+    "gols_pro": 22,
+    "gols_contra": 16,
     "saldo_gols": 6,
     "aproveitamento": "50",
     "grupo": "Geral",
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
     "posicao": 9,
@@ -177,10 +177,30 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
     "posicao": 10,
+    "time": "Bournemouth",
+    "sigla": "BOU",
+    "escudo": "https://s.sde.globo.com/media/organizations/2024/11/01/AFC_Bournemouth_2013_1.svg",
+    "pontos": 23,
+    "jogos": 16,
+    "vitorias": 6,
+    "empates": 5,
+    "derrotas": 5,
+    "gols_pro": 22,
+    "gols_contra": 22,
+    "saldo_gols": 0,
+    "aproveitamento": "47",
+    "grupo": "Geral",
+    "fase": "Classificação",
+    "campeonato": "Premier League 2026",
+    "temporada": "2026",
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
+  },
+  {
+    "posicao": 11,
     "time": "Aston Villa",
     "sigla": "ASV",
     "escudo": "https://s.sde.globo.com/media/organizations/2025/04/15/aston-villa-75878.svg",
@@ -197,27 +217,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
-  },
-  {
-    "posicao": 11,
-    "time": "Bournemouth",
-    "sigla": "BOU",
-    "escudo": "https://s.sde.globo.com/media/organizations/2024/11/01/AFC_Bournemouth_2013_1.svg",
-    "pontos": 22,
-    "jogos": 15,
-    "vitorias": 6,
-    "empates": 4,
-    "derrotas": 5,
-    "gols_pro": 21,
-    "gols_contra": 21,
-    "saldo_gols": 0,
-    "aproveitamento": "48",
-    "grupo": "Geral",
-    "fase": "Classificação",
-    "campeonato": "Premier League 2026",
-    "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
     "posicao": 12,
@@ -237,7 +237,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
     "posicao": 13,
@@ -257,10 +257,30 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
     "posicao": 14,
+    "time": "Coventry City",
+    "sigla": "CVC",
+    "escudo": "https://s.sde.globo.com/media/organizations/2026/08/03/coventry-city-svg-81974.svg",
+    "pontos": 16,
+    "jogos": 16,
+    "vitorias": 5,
+    "empates": 1,
+    "derrotas": 10,
+    "gols_pro": 17,
+    "gols_contra": 34,
+    "saldo_gols": -17,
+    "aproveitamento": "33",
+    "grupo": "Geral",
+    "fase": "Classificação",
+    "campeonato": "Premier League 2026",
+    "temporada": "2026",
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
+  },
+  {
+    "posicao": 15,
     "time": "Nottingham Forest",
     "sigla": "NOT",
     "escudo": "https://s.sde.globo.com/media/organizations/2024/02/27/nottingham_forest.svg",
@@ -277,27 +297,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
-  },
-  {
-    "posicao": 15,
-    "time": "Coventry City",
-    "sigla": "CVC",
-    "escudo": "https://s.sde.globo.com/media/organizations/2026/08/03/coventry-city-svg-81974.svg",
-    "pontos": 15,
-    "jogos": 15,
-    "vitorias": 5,
-    "empates": 0,
-    "derrotas": 10,
-    "gols_pro": 16,
-    "gols_contra": 33,
-    "saldo_gols": -17,
-    "aproveitamento": "33",
-    "grupo": "Geral",
-    "fase": "Classificação",
-    "campeonato": "Premier League 2026",
-    "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
     "posicao": 16,
@@ -305,19 +305,19 @@
     "sigla": "FUL",
     "escudo": "https://s.sde.globo.com/media/organizations/2024/10/04/fulham-svg-72605.svg",
     "pontos": 13,
-    "jogos": 15,
+    "jogos": 16,
     "vitorias": 2,
     "empates": 7,
-    "derrotas": 6,
+    "derrotas": 7,
     "gols_pro": 15,
-    "gols_contra": 20,
-    "saldo_gols": -5,
-    "aproveitamento": "28",
+    "gols_contra": 23,
+    "saldo_gols": -8,
+    "aproveitamento": "27",
     "grupo": "Geral",
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
     "posicao": 17,
@@ -337,7 +337,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
     "posicao": 18,
@@ -357,7 +357,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
     "posicao": 19,
@@ -377,7 +377,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   },
   {
     "posicao": 20,
@@ -397,6 +397,6 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "2026-12-19T16:35:14.799420+00:00"
+    "atualizado_em": "2026-12-19T17:16:37.958954+00:00"
   }
 ]

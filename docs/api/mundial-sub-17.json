@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:35:14.799420+00:00",
+  "generated_at": "2026-12-19T17:16:37.958954+00:00",
   "competition": {
     "name": "Mundial Sub-17 2026",
     "slug": "mundial-sub-17-2026",
@@ -3754,30 +3754,30 @@
           "position": 1,
           "team": "Grécia",
           "values": {
+            "empates": 0,
+            "gols-contra": 3,
+            "vitorias": 3,
             "aproveitamento": 100,
             "derrotas": 0,
-            "empates": 0,
             "gols-pro": 8,
-            "pontos": 9,
-            "gols-contra": 3,
             "jogos": 3,
-            "saldo-de-gols": 5,
-            "vitorias": 3
+            "pontos": 9,
+            "saldo-de-gols": 5
           }
         },
         {
           "position": 2,
           "team": "Egito",
           "values": {
-            "aproveitamento": 66.67,
+            "derrotas": 1,
             "empates": 0,
-            "gols-contra": 3,
             "gols-pro": 7,
             "pontos": 6,
-            "vitorias": 2,
-            "derrotas": 1,
+            "aproveitamento": 66.67,
+            "gols-contra": 3,
             "jogos": 3,
-            "saldo-de-gols": 4
+            "saldo-de-gols": 4,
+            "vitorias": 2
           }
         },
         {
@@ -3786,28 +3786,28 @@
           "values": {
             "pontos": 3,
             "saldo-de-gols": -3,
+            "vitorias": 1,
             "derrotas": 2,
             "gols-contra": 6,
             "gols-pro": 3,
-            "vitorias": 1,
+            "jogos": 3,
             "aproveitamento": 33.33,
-            "empates": 0,
-            "jogos": 3
+            "empates": 0
           }
         },
         {
           "position": 4,
           "team": "Panamá",
           "values": {
+            "jogos": 3,
+            "pontos": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 3,
-            "gols-contra": 8,
             "gols-pro": 2,
-            "pontos": 0,
+            "saldo-de-gols": -6,
             "empates": 0,
-            "jogos": 3,
-            "saldo-de-gols": -6
+            "gols-contra": 8
           }
         }
       ]
@@ -3877,14 +3877,14 @@
           "position": 1,
           "team": "Coreia do Sul",
           "values": {
-            "aproveitamento": 100,
-            "derrotas": 0,
+            "gols-contra": 2,
             "gols-pro": 12,
+            "jogos": 3,
             "saldo-de-gols": 10,
             "vitorias": 3,
+            "aproveitamento": 100,
+            "derrotas": 0,
             "empates": 0,
-            "gols-contra": 2,
-            "jogos": 3,
             "pontos": 9
           }
         },
@@ -3892,14 +3892,14 @@
           "position": 2,
           "team": "Uganda",
           "values": {
+            "gols-contra": 3,
+            "jogos": 3,
             "pontos": 4,
             "saldo-de-gols": 3,
-            "derrotas": 1,
-            "gols-contra": 3,
-            "gols-pro": 6,
-            "jogos": 3,
             "aproveitamento": 44.44,
+            "derrotas": 1,
             "empates": 1,
+            "gols-pro": 6,
             "vitorias": 1
           }
         },
@@ -3907,14 +3907,14 @@
           "position": 3,
           "team": "Equador",
           "values": {
+            "jogos": 3,
             "vitorias": 1,
             "aproveitamento": 44.44,
             "derrotas": 1,
-            "gols-pro": 3,
-            "pontos": 4,
             "empates": 1,
+            "gols-pro": 3,
             "gols-contra": 3,
-            "jogos": 3,
+            "pontos": 4,
             "saldo-de-gols": 0
           }
         },
@@ -3922,15 +3922,15 @@
           "position": 4,
           "team": "Nova Caledônia",
           "values": {
-            "gols-pro": 0,
-            "jogos": 3,
-            "vitorias": 0,
+            "saldo-de-gols": -13,
             "aproveitamento": 0,
-            "derrotas": 3,
             "empates": 0,
-            "gols-contra": 13,
+            "gols-pro": 0,
             "pontos": 0,
-            "saldo-de-gols": -13
+            "vitorias": 0,
+            "derrotas": 3,
+            "gols-contra": 13,
+            "jogos": 3
           }
         }
       ]
@@ -4000,60 +4000,60 @@
           "position": 1,
           "team": "Austrália",
           "values": {
-            "vitorias": 1,
-            "derrotas": 0,
-            "empates": 2,
-            "gols-pro": 4,
+            "gols-contra": 2,
             "pontos": 5,
             "saldo-de-gols": 2,
-            "aproveitamento": 55.56,
-            "gols-contra": 2,
-            "jogos": 3
+            "empates": 2,
+            "derrotas": 0,
+            "gols-pro": 4,
+            "jogos": 3,
+            "vitorias": 1,
+            "aproveitamento": 55.56
           }
         },
         {
           "position": 2,
           "team": "Argentina",
           "values": {
-            "derrotas": 1,
             "gols-contra": 6,
-            "gols-pro": 5,
-            "pontos": 4,
-            "aproveitamento": 44.44,
-            "jogos": 3,
             "saldo-de-gols": -1,
-            "vitorias": 1,
-            "empates": 1
+            "aproveitamento": 44.44,
+            "derrotas": 1,
+            "empates": 1,
+            "gols-pro": 5,
+            "jogos": 3,
+            "pontos": 4,
+            "vitorias": 1
           }
         },
         {
           "position": 3,
           "team": "Moçambique",
           "values": {
-            "gols-pro": 7,
-            "jogos": 3,
             "empates": 1,
             "gols-contra": 4,
-            "pontos": 4,
             "saldo-de-gols": 3,
-            "vitorias": 1,
             "aproveitamento": 44.44,
-            "derrotas": 1
+            "derrotas": 1,
+            "gols-pro": 7,
+            "jogos": 3,
+            "pontos": 4,
+            "vitorias": 1
           }
         },
         {
           "position": 4,
           "team": "Dinamarca",
           "values": {
+            "gols-contra": 7,
+            "gols-pro": 3,
+            "saldo-de-gols": -4,
+            "vitorias": 0,
             "aproveitamento": 22.22,
             "derrotas": 1,
             "empates": 2,
-            "gols-pro": 3,
             "jogos": 3,
-            "vitorias": 0,
-            "gols-contra": 7,
-            "pontos": 2,
-            "saldo-de-gols": -4
+            "pontos": 2
           }
         }
       ]
@@ -4123,60 +4123,60 @@
           "position": 1,
           "team": "França",
           "values": {
-            "aproveitamento": 66.67,
-            "derrotas": 1,
-            "gols-contra": 2,
+            "empates": 0,
             "gols-pro": 6,
-            "pontos": 6,
+            "jogos": 3,
             "saldo-de-gols": 4,
             "vitorias": 2,
-            "empates": 0,
-            "jogos": 3
+            "derrotas": 1,
+            "gols-contra": 2,
+            "pontos": 6,
+            "aproveitamento": 66.67
           }
         },
         {
           "position": 2,
           "team": "Arábia Saudita",
           "values": {
-            "aproveitamento": 66.67,
+            "saldo-de-gols": 1,
+            "vitorias": 2,
             "derrotas": 1,
-            "jogos": 3,
-            "pontos": 6,
-            "empates": 0,
             "gols-contra": 4,
             "gols-pro": 5,
-            "saldo-de-gols": 1,
-            "vitorias": 2
+            "pontos": 6,
+            "aproveitamento": 66.67,
+            "empates": 0,
+            "jogos": 3
           }
         },
         {
           "position": 3,
           "team": "Uruguai",
           "values": {
-            "derrotas": 1,
+            "gols-pro": 7,
+            "saldo-de-gols": 1,
+            "vitorias": 2,
             "gols-contra": 6,
             "jogos": 3,
             "pontos": 6,
-            "saldo-de-gols": 1,
-            "vitorias": 2,
             "aproveitamento": 66.67,
-            "empates": 0,
-            "gols-pro": 7
+            "derrotas": 1,
+            "empates": 0
           }
         },
         {
           "position": 4,
           "team": "Haiti",
           "values": {
-            "gols-pro": 3,
-            "jogos": 3,
+            "derrotas": 3,
             "empates": 0,
+            "gols-pro": 3,
+            "aproveitamento": 0,
             "gols-contra": 9,
+            "jogos": 3,
             "pontos": 0,
             "saldo-de-gols": -6,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 3
+            "vitorias": 0
           }
         }
       ]
@@ -4246,60 +4246,60 @@
           "position": 1,
           "team": "Itália",
           "values": {
-            "gols-contra": 2,
-            "jogos": 3,
+            "aproveitamento": 100,
             "pontos": 9,
             "saldo-de-gols": 9,
-            "aproveitamento": 100,
+            "vitorias": 3,
             "derrotas": 0,
             "empates": 0,
+            "gols-contra": 2,
             "gols-pro": 11,
-            "vitorias": 3
+            "jogos": 3
           }
         },
         {
           "position": 2,
           "team": "Costa do Marfim",
           "values": {
-            "gols-contra": 4,
-            "jogos": 3,
+            "gols-pro": 6,
             "pontos": 6,
             "vitorias": 2,
             "aproveitamento": 66.67,
             "derrotas": 1,
-            "saldo-de-gols": 2,
             "empates": 0,
-            "gols-pro": 6
+            "gols-contra": 4,
+            "jogos": 3,
+            "saldo-de-gols": 2
           }
         },
         {
           "position": 3,
           "team": "Uzbequistão",
           "values": {
-            "aproveitamento": 33.33,
-            "derrotas": 2,
             "empates": 0,
-            "gols-contra": 7,
+            "vitorias": 1,
             "gols-pro": 8,
             "jogos": 3,
             "pontos": 3,
             "saldo-de-gols": 1,
-            "vitorias": 1
+            "aproveitamento": 33.33,
+            "derrotas": 2,
+            "gols-contra": 7
           }
         },
         {
           "position": 4,
           "team": "Jamaica",
           "values": {
-            "derrotas": 3,
-            "empates": 0,
-            "gols-pro": 3,
-            "vitorias": 0,
-            "saldo-de-gols": -12,
             "aproveitamento": 0,
+            "derrotas": 3,
+            "gols-pro": 3,
+            "pontos": 0,
+            "saldo-de-gols": -12,
+            "empates": 0,
             "gols-contra": 15,
             "jogos": 3,
-            "pontos": 0
+            "vitorias": 0
           }
         }
       ]
@@ -4369,60 +4369,60 @@
           "position": 1,
           "team": "Croácia",
           "values": {
-            "saldo-de-gols": 11,
-            "vitorias": 2,
             "aproveitamento": 77.78,
             "empates": 1,
             "gols-contra": 1,
-            "gols-pro": 12,
+            "pontos": 7,
+            "vitorias": 2,
             "derrotas": 0,
+            "gols-pro": 12,
             "jogos": 3,
-            "pontos": 7
+            "saldo-de-gols": 11
           }
         },
         {
           "position": 2,
           "team": "Senegal",
           "values": {
-            "aproveitamento": 55.56,
             "derrotas": 0,
-            "gols-contra": 2,
             "gols-pro": 11,
             "pontos": 5,
             "saldo-de-gols": 9,
+            "vitorias": 1,
+            "aproveitamento": 55.56,
             "empates": 2,
-            "jogos": 3,
-            "vitorias": 1
+            "gols-contra": 2,
+            "jogos": 3
           }
         },
         {
           "position": 3,
           "team": "Tajiquistão",
           "values": {
-            "aproveitamento": 44.44,
-            "pontos": 4,
-            "vitorias": 1,
             "derrotas": 1,
-            "empates": 1,
-            "gols-contra": 8,
             "gols-pro": 6,
             "jogos": 3,
-            "saldo-de-gols": -2
+            "saldo-de-gols": -2,
+            "vitorias": 1,
+            "aproveitamento": 44.44,
+            "gols-contra": 8,
+            "pontos": 4,
+            "empates": 1
           }
         },
         {
           "position": 4,
           "team": "Cuba",
           "values": {
-            "saldo-de-gols": -18,
+            "aproveitamento": 0,
+            "derrotas": 3,
+            "gols-contra": 21,
+            "jogos": 3,
             "vitorias": 0,
             "empates": 0,
-            "gols-contra": 21,
             "gols-pro": 3,
-            "jogos": 3,
             "pontos": 0,
-            "aproveitamento": 0,
-            "derrotas": 3
+            "saldo-de-gols": -18
           }
         }
       ]
@@ -4492,12 +4492,12 @@
           "position": 1,
           "team": "Mali",
           "values": {
-            "gols-pro": 7,
-            "vitorias": 3,
             "aproveitamento": 100,
             "derrotas": 0,
+            "vitorias": 3,
             "empates": 0,
             "gols-contra": 1,
+            "gols-pro": 7,
             "jogos": 3,
             "pontos": 9,
             "saldo-de-gols": 6
@@ -4507,45 +4507,45 @@
           "position": 2,
           "team": "Bélgica",
           "values": {
-            "pontos": 6,
-            "aproveitamento": 66.67,
             "derrotas": 1,
-            "gols-contra": 4,
-            "jogos": 3,
-            "empates": 0,
-            "gols-pro": 10,
             "saldo-de-gols": 6,
-            "vitorias": 2
+            "vitorias": 2,
+            "aproveitamento": 66.67,
+            "empates": 0,
+            "gols-contra": 4,
+            "gols-pro": 10,
+            "jogos": 3,
+            "pontos": 6
           }
         },
         {
           "position": 3,
           "team": "Vietnã",
           "values": {
-            "jogos": 3,
+            "aproveitamento": 11.11,
+            "gols-contra": 8,
+            "gols-pro": 5,
             "pontos": 1,
             "saldo-de-gols": -3,
             "vitorias": 0,
-            "gols-contra": 8,
-            "gols-pro": 5,
+            "derrotas": 2,
             "empates": 1,
-            "aproveitamento": 11.11,
-            "derrotas": 2
+            "jogos": 3
           }
         },
         {
           "position": 4,
           "team": "Nova Zelândia",
           "values": {
-            "saldo-de-gols": -9,
-            "vitorias": 0,
-            "empates": 1,
-            "gols-contra": 12,
-            "jogos": 3,
-            "pontos": 1,
             "aproveitamento": 11.11,
             "derrotas": 2,
-            "gols-pro": 3
+            "empates": 1,
+            "gols-contra": 12,
+            "gols-pro": 3,
+            "pontos": 1,
+            "jogos": 3,
+            "saldo-de-gols": -9,
+            "vitorias": 0
           }
         }
       ]
@@ -4615,15 +4615,15 @@
           "position": 1,
           "team": "Espanha",
           "values": {
-            "derrotas": 0,
-            "gols-contra": 0,
             "jogos": 3,
+            "pontos": 9,
             "saldo-de-gols": 22,
             "vitorias": 3,
             "aproveitamento": 100,
+            "derrotas": 0,
             "empates": 0,
             "gols-pro": 22,
-            "pontos": 9
+            "gols-contra": 0
           }
         },
         {
@@ -4631,44 +4631,44 @@
           "team": "Marrocos",
           "values": {
             "aproveitamento": 44.44,
-            "derrotas": 1,
             "empates": 1,
-            "gols-contra": 4,
-            "pontos": 4,
-            "saldo-de-gols": 4,
-            "vitorias": 1,
             "gols-pro": 8,
-            "jogos": 3
+            "saldo-de-gols": 4,
+            "derrotas": 1,
+            "gols-contra": 4,
+            "jogos": 3,
+            "pontos": 4,
+            "vitorias": 1
           }
         },
         {
           "position": 3,
           "team": "China",
           "values": {
-            "derrotas": 1,
-            "gols-pro": 10,
-            "jogos": 3,
-            "aproveitamento": 44.44,
-            "empates": 1,
+            "vitorias": 1,
             "gols-contra": 7,
+            "gols-pro": 10,
+            "empates": 1,
+            "jogos": 3,
             "pontos": 4,
             "saldo-de-gols": 3,
-            "vitorias": 1
+            "aproveitamento": 44.44,
+            "derrotas": 1
           }
         },
         {
           "position": 4,
           "team": "Fiji",
           "values": {
-            "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": -29,
-            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 3,
             "gols-contra": 29,
+            "jogos": 3,
+            "pontos": 0,
+            "saldo-de-gols": -29,
+            "vitorias": 0,
             "empates": 0,
-            "jogos": 3
+            "gols-pro": 0
           }
         }
       ]
@@ -4738,60 +4738,60 @@
           "position": 1,
           "team": "Brasil",
           "values": {
-            "gols-pro": 6,
-            "jogos": 3,
+            "derrotas": 0,
+            "gols-contra": 1,
+            "vitorias": 3,
             "saldo-de-gols": 5,
             "aproveitamento": 100,
-            "derrotas": 0,
             "empates": 0,
-            "gols-contra": 1,
-            "pontos": 9,
-            "vitorias": 3
+            "gols-pro": 6,
+            "jogos": 3,
+            "pontos": 9
           }
         },
         {
           "position": 2,
           "team": "Irlanda",
           "values": {
+            "vitorias": 2,
+            "aproveitamento": 66.67,
+            "derrotas": 1,
             "empates": 0,
-            "gols-contra": 3,
-            "gols-pro": 6,
             "jogos": 3,
             "pontos": 6,
-            "vitorias": 2,
-            "derrotas": 1,
             "saldo-de-gols": 3,
-            "aproveitamento": 66.67
+            "gols-contra": 3,
+            "gols-pro": 6
           }
         },
         {
           "position": 3,
           "team": "Tanzânia",
           "values": {
-            "gols-pro": 3,
-            "derrotas": 2,
-            "gols-contra": 6,
+            "aproveitamento": 11.11,
             "jogos": 3,
-            "pontos": 1,
             "saldo-de-gols": -3,
             "vitorias": 0,
-            "aproveitamento": 11.11,
-            "empates": 1
+            "derrotas": 2,
+            "empates": 1,
+            "gols-contra": 6,
+            "gols-pro": 3,
+            "pontos": 1
           }
         },
         {
           "position": 4,
           "team": "Costa Rica",
           "values": {
-            "derrotas": 2,
-            "jogos": 3,
             "pontos": 1,
             "saldo-de-gols": -5,
-            "aproveitamento": 11.11,
-            "empates": 1,
             "gols-contra": 7,
+            "derrotas": 2,
+            "empates": 1,
             "gols-pro": 2,
-            "vitorias": 0
+            "jogos": 3,
+            "vitorias": 0,
+            "aproveitamento": 11.11
           }
         }
       ]
@@ -4861,30 +4861,30 @@
           "position": 1,
           "team": "Chile",
           "values": {
+            "pontos": 6,
+            "gols-contra": 4,
             "derrotas": 1,
-            "vitorias": 2,
+            "empates": 0,
             "gols-pro": 6,
             "jogos": 3,
-            "pontos": 6,
             "saldo-de-gols": 2,
-            "aproveitamento": 66.67,
-            "empates": 0,
-            "gols-contra": 4
+            "vitorias": 2,
+            "aproveitamento": 66.67
           }
         },
         {
           "position": 2,
           "team": "Argélia",
           "values": {
+            "aproveitamento": 66.67,
             "gols-contra": 5,
             "gols-pro": 5,
             "saldo-de-gols": 0,
             "derrotas": 1,
             "empates": 0,
+            "jogos": 3,
             "pontos": 6,
-            "vitorias": 2,
-            "aproveitamento": 66.67,
-            "jogos": 3
+            "vitorias": 2
           }
         },
         {
@@ -4893,9 +4893,9 @@
           "values": {
             "aproveitamento": 44.44,
             "gols-pro": 3,
+            "saldo-de-gols": 0,
             "pontos": 4,
             "vitorias": 1,
-            "saldo-de-gols": 0,
             "derrotas": 1,
             "empates": 1,
             "gols-contra": 3,
@@ -4906,15 +4906,15 @@
           "position": 4,
           "team": "Montenegro",
           "values": {
-            "empates": 1,
             "gols-contra": 4,
-            "gols-pro": 2,
+            "saldo-de-gols": -2,
             "aproveitamento": 11.11,
-            "derrotas": 2,
+            "empates": 1,
+            "gols-pro": 2,
             "jogos": 3,
             "pontos": 1,
-            "saldo-de-gols": -2,
-            "vitorias": 0
+            "vitorias": 0,
+            "derrotas": 2
           }
         }
       ]
@@ -4984,15 +4984,15 @@
           "position": 1,
           "team": "México",
           "values": {
+            "empates": 1,
+            "gols-contra": 0,
+            "gols-pro": 5,
+            "jogos": 3,
+            "pontos": 7,
+            "saldo-de-gols": 5,
             "vitorias": 2,
             "aproveitamento": 77.78,
-            "derrotas": 0,
-            "gols-contra": 0,
-            "jogos": 3,
-            "saldo-de-gols": 5,
-            "empates": 1,
-            "gols-pro": 5,
-            "pontos": 7
+            "derrotas": 0
           }
         },
         {
@@ -5000,41 +5000,41 @@
           "team": "Venezuela",
           "values": {
             "aproveitamento": 77.78,
-            "derrotas": 0,
-            "gols-pro": 3,
-            "jogos": 3,
             "empates": 1,
             "gols-contra": 1,
+            "gols-pro": 3,
+            "jogos": 3,
+            "vitorias": 2,
+            "derrotas": 0,
             "pontos": 7,
-            "saldo-de-gols": 2,
-            "vitorias": 2
+            "saldo-de-gols": 2
           }
         },
         {
           "position": 3,
           "team": "Romênia",
           "values": {
-            "derrotas": 2,
-            "jogos": 3,
-            "pontos": 3,
-            "vitorias": 1,
-            "aproveitamento": 33.33,
             "empates": 0,
             "gols-contra": 3,
+            "pontos": 3,
+            "saldo-de-gols": 0,
+            "aproveitamento": 33.33,
+            "derrotas": 2,
             "gols-pro": 3,
-            "saldo-de-gols": 0
+            "jogos": 3,
+            "vitorias": 1
           }
         },
         {
           "position": 4,
           "team": "Camarões",
           "values": {
+            "derrotas": 3,
             "empates": 0,
-            "gols-contra": 9,
             "pontos": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 3,
+            "gols-contra": 9,
             "gols-pro": 2,
             "jogos": 3,
             "saldo-de-gols": -7
@@ -5107,13 +5107,13 @@
           "position": 1,
           "team": "Sérvia",
           "values": {
-            "pontos": 9,
-            "derrotas": 0,
-            "gols-contra": 0,
+            "aproveitamento": 100,
             "gols-pro": 4,
             "jogos": 3,
-            "aproveitamento": 100,
+            "pontos": 9,
+            "derrotas": 0,
             "empates": 0,
+            "gols-contra": 0,
             "saldo-de-gols": 4,
             "vitorias": 3
           }
@@ -5122,45 +5122,45 @@
           "position": 2,
           "team": "Colômbia",
           "values": {
+            "vitorias": 2,
             "derrotas": 1,
             "gols-contra": 2,
+            "jogos": 3,
+            "pontos": 6,
             "saldo-de-gols": 2,
-            "vitorias": 2,
             "aproveitamento": 66.67,
             "empates": 0,
-            "gols-pro": 4,
-            "jogos": 3,
-            "pontos": 6
+            "gols-pro": 4
           }
         },
         {
           "position": 3,
           "team": "Japão",
           "values": {
-            "gols-pro": 8,
-            "pontos": 3,
-            "vitorias": 1,
             "derrotas": 2,
             "empates": 0,
             "gols-contra": 3,
+            "gols-pro": 8,
+            "pontos": 3,
+            "aproveitamento": 33.33,
             "jogos": 3,
             "saldo-de-gols": 5,
-            "aproveitamento": 33.33
+            "vitorias": 1
           }
         },
         {
           "position": 4,
           "team": "Honduras",
           "values": {
+            "saldo-de-gols": -11,
+            "pontos": 0,
             "derrotas": 3,
+            "empates": 0,
             "gols-contra": 11,
             "gols-pro": 0,
             "jogos": 3,
-            "pontos": 0,
-            "saldo-de-gols": -11,
             "vitorias": 0,
-            "aproveitamento": 0,
-            "empates": 0
+            "aproveitamento": 0
           }
         }
       ]

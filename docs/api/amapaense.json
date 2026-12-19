@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:35:14.799420+00:00",
+  "generated_at": "2026-12-19T17:16:37.958954+00:00",
   "competition": {
     "name": "amapaense 2027",
     "slug": "amapaense-2027",
@@ -1307,57 +1307,12 @@
           "position": 1,
           "team": "Independente-AP",
           "values": {
-            "aproveitamento": 0,
             "derrotas": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "empates": 0,
             "gols-pro": 0,
-            "vitorias": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Oratório",
-          "values": {
-            "gols-contra": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Portuguesa-AP",
-          "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Rio Norte",
-          "values": {
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0
@@ -1365,62 +1320,107 @@
         },
         {
           "position": 1,
-          "team": "Santos-AP",
+          "team": "Oratório",
           "values": {
             "derrotas": 0,
+            "empates": 0,
+            "aproveitamento": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "pontos": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "São José-AP",
-          "values": {
             "pontos": 0,
             "saldo-de-gols": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
             "gols-contra": 0
           }
         },
         {
           "position": 1,
-          "team": "Trem",
+          "team": "Portuguesa-AP",
           "values": {
             "empates": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Rio Norte",
+          "values": {
             "gols-contra": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "vitorias": 0,
+            "empates": 0,
             "gols-pro": 0,
             "jogos": 0
           }
         },
         {
           "position": 1,
-          "team": "Ypiranga-AP",
+          "team": "Santos-AP",
+          "values": {
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "São José-AP",
           "values": {
             "jogos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
-            "empates": 0,
             "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "pontos": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Trem",
+          "values": {
+            "pontos": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Ypiranga-AP",
+          "values": {
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         }
       ]

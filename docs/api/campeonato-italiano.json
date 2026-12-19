@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:35:14.799420+00:00",
+  "generated_at": "2026-12-19T17:16:37.958954+00:00",
   "competition": {
     "name": "Campeonato Italiano 2026",
     "slug": "campeonato-italiano-2026",
@@ -15,7 +15,7 @@
     "teams": 20,
     "matches": 10,
     "standings": 1,
-    "live": 0
+    "live": 1
   },
   "captured_endpoints": [],
   "teams": [
@@ -283,12 +283,12 @@
       "match": {
         "source_id": "ge-match-355437",
         "date": "2026-12-19T11:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Città del Tricolore",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 4,
+        "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -324,7 +324,7 @@
       "match": {
         "source_id": "ge-match-355435",
         "date": "2026-12-19T14:00",
-        "status": "scheduled",
+        "status": "live",
         "venue": "San Siro",
         "phase": "",
         "round": "",
@@ -991,6 +991,34 @@
           "vitorias": 5
         },
         {
+          "aproveitamento": 31,
+          "derrotas": 9,
+          "empates": 3,
+          "equipe_id": 3695,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/09/Unione_Sportiva_Sassuolo_Calcio.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 34,
+          "gols_pro": 22,
+          "jogos": 16,
+          "nome_popular": "Sassuolo",
+          "ordem": 15,
+          "pontos": 15,
+          "saldo_gols": -12,
+          "sigla": "SAS",
+          "ultimos_jogos": [
+            "d",
+            "e",
+            "d",
+            "v",
+            "v"
+          ],
+          "variacao": 2,
+          "vitorias": 4
+        },
+        {
           "aproveitamento": 27,
           "derrotas": 11,
           "empates": 1,
@@ -1004,7 +1032,7 @@
           "gols_pro": 15,
           "jogos": 16,
           "nome_popular": "Lecce",
-          "ordem": 15,
+          "ordem": 16,
           "pontos": 13,
           "saldo_gols": -18,
           "sigla": "LEC",
@@ -1015,7 +1043,7 @@
             "d",
             "d"
           ],
-          "variacao": 0,
+          "variacao": -1,
           "vitorias": 4
         },
         {
@@ -1032,7 +1060,7 @@
           "gols_pro": 20,
           "jogos": 15,
           "nome_popular": "Fiorentina",
-          "ordem": 16,
+          "ordem": 17,
           "pontos": 12,
           "saldo_gols": -11,
           "sigla": "FIO",
@@ -1043,63 +1071,7 @@
             "v",
             "d"
           ],
-          "variacao": 0,
-          "vitorias": 3
-        },
-        {
-          "aproveitamento": 26,
-          "derrotas": 9,
-          "empates": 3,
-          "equipe_id": 3695,
-          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/09/Unione_Sportiva_Sassuolo_Calcio.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 33,
-          "gols_pro": 18,
-          "jogos": 15,
-          "nome_popular": "Sassuolo",
-          "ordem": 17,
-          "pontos": 12,
-          "saldo_gols": -15,
-          "sigla": "SAS",
-          "ultimos_jogos": [
-            "d",
-            "d",
-            "e",
-            "d",
-            "v"
-          ],
-          "variacao": 0,
-          "vitorias": 3
-        },
-        {
-          "aproveitamento": 24,
-          "derrotas": 10,
-          "empates": 2,
-          "equipe_id": 2636,
-          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/09/Parma_Football_Club.svg",
-          "faixa_classificacao": {
-            "cor": "#ff0000"
-          },
-          "faixa_classificacao_cor": "#ff0000",
-          "gols_contra": 26,
-          "gols_pro": 11,
-          "jogos": 15,
-          "nome_popular": "Parma",
-          "ordem": 18,
-          "pontos": 11,
-          "saldo_gols": -15,
-          "sigla": "PAR",
-          "ultimos_jogos": [
-            "d",
-            "d",
-            "d",
-            "d",
-            "v"
-          ],
-          "variacao": 0,
+          "variacao": -1,
           "vitorias": 3
         },
         {
@@ -1116,7 +1088,7 @@
           "gols_pro": 10,
           "jogos": 15,
           "nome_popular": "Venezia",
-          "ordem": 19,
+          "ordem": 18,
           "pontos": 11,
           "saldo_gols": -16,
           "sigla": "VFC",
@@ -1127,7 +1099,35 @@
             "v",
             "e"
           ],
-          "variacao": 0,
+          "variacao": 1,
+          "vitorias": 3
+        },
+        {
+          "aproveitamento": 22,
+          "derrotas": 11,
+          "empates": 2,
+          "equipe_id": 2636,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/09/Parma_Football_Club.svg",
+          "faixa_classificacao": {
+            "cor": "#ff0000"
+          },
+          "faixa_classificacao_cor": "#ff0000",
+          "gols_contra": 30,
+          "gols_pro": 12,
+          "jogos": 16,
+          "nome_popular": "Parma",
+          "ordem": 19,
+          "pontos": 11,
+          "saldo_gols": -18,
+          "sigla": "PAR",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "d",
+            "v",
+            "d"
+          ],
+          "variacao": -1,
           "vitorias": 3
         },
         {

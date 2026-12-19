@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:35:14.799420+00:00",
+  "generated_at": "2026-12-19T17:16:37.958954+00:00",
   "competition": {
     "name": "Premier League 2026",
     "slug": "premier-league-2026",
@@ -15,7 +15,7 @@
     "teams": 20,
     "matches": 10,
     "standings": 1,
-    "live": 4
+    "live": 0
   },
   "captured_endpoints": [],
   "teams": [
@@ -242,12 +242,12 @@
       "match": {
         "source_id": "ge-match-354584",
         "date": "2026-12-19T12:00",
-        "status": "live",
+        "status": "finished",
         "venue": "Vitality Stadium",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -283,12 +283,12 @@
       "match": {
         "source_id": "ge-match-354588",
         "date": "2026-12-19T12:00",
-        "status": "live",
+        "status": "finished",
         "venue": "Elland Road",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -324,12 +324,12 @@
       "match": {
         "source_id": "ge-match-354590",
         "date": "2026-12-19T12:00",
-        "status": "live",
+        "status": "finished",
         "venue": "City of Manchester",
         "phase": "",
         "round": "",
-        "home_score": 1,
-        "away_score": 0,
+        "home_score": 2,
+        "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/19-12-2026/Manchestercity-hull-city.ghtml"
@@ -365,7 +365,7 @@
       "match": {
         "source_id": "ge-match-354591",
         "date": "2026-12-19T12:00",
-        "status": "live",
+        "status": "scheduled",
         "venue": "City Ground",
         "phase": "",
         "round": "",
@@ -636,8 +636,8 @@
             "cor": "#0000ff"
           },
           "faixa_classificacao_cor": "#0000ff",
-          "gols_contra": 20,
-          "gols_pro": 31,
+          "gols_contra": 21,
+          "gols_pro": 32,
           "jogos": 16,
           "nome_popular": "Manchester City",
           "ordem": 2,
@@ -683,20 +683,48 @@
           "vitorias": 8
         },
         {
+          "aproveitamento": 56,
+          "derrotas": 3,
+          "empates": 6,
+          "equipe_id": 4409,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/02/27/Leeds_United_F.C._logo.svg.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 12,
+          "gols_pro": 22,
+          "jogos": 16,
+          "nome_popular": "Leeds United",
+          "ordem": 4,
+          "pontos": 27,
+          "saldo_gols": 10,
+          "sigla": "LEE",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "v",
+            "e",
+            "v"
+          ],
+          "variacao": 3,
+          "vitorias": 7
+        },
+        {
           "aproveitamento": 57,
           "derrotas": 3,
           "empates": 5,
           "equipe_id": 2667,
           "escudo": "https://s.sde.globo.com/media/organizations/2026/07/30/Liverpool.svg",
           "faixa_classificacao": {
-            "cor": "#0000ff"
+            "cor": "#00ffff"
           },
-          "faixa_classificacao_cor": "#0000ff",
+          "faixa_classificacao_cor": "#00ffff",
           "gols_contra": 15,
           "gols_pro": 21,
           "jogos": 15,
           "nome_popular": "Liverpool",
-          "ordem": 4,
+          "ordem": 5,
           "pontos": 26,
           "saldo_gols": 6,
           "sigla": "LIV",
@@ -707,7 +735,7 @@
             "d",
             "e"
           ],
-          "variacao": 0,
+          "variacao": -1,
           "vitorias": 7
         },
         {
@@ -717,14 +745,14 @@
           "equipe_id": 4435,
           "escudo": "https://s.sde.globo.com/media/organizations/2024/02/19/Brentford.svg",
           "faixa_classificacao": {
-            "cor": "#00ffff"
+            "cor": null
           },
-          "faixa_classificacao_cor": "#00ffff",
+          "faixa_classificacao_cor": null,
           "gols_contra": 17,
           "gols_pro": 29,
           "jogos": 16,
           "nome_popular": "Brentford",
-          "ordem": 5,
+          "ordem": 6,
           "pontos": 25,
           "saldo_gols": 12,
           "sigla": "BRE",
@@ -735,7 +763,7 @@
             "v",
             "d"
           ],
-          "variacao": 0,
+          "variacao": -1,
           "vitorias": 6
         },
         {
@@ -752,7 +780,7 @@
           "gols_pro": 25,
           "jogos": 16,
           "nome_popular": "Newcastle",
-          "ordem": 6,
+          "ordem": 7,
           "pontos": 25,
           "saldo_gols": 4,
           "sigla": "NEW",
@@ -763,36 +791,8 @@
             "v",
             "v"
           ],
-          "variacao": 4,
+          "variacao": 3,
           "vitorias": 7
-        },
-        {
-          "aproveitamento": 53,
-          "derrotas": 3,
-          "empates": 6,
-          "equipe_id": 4409,
-          "escudo": "https://s.sde.globo.com/media/organizations/2024/02/27/Leeds_United_F.C._logo.svg.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 12,
-          "gols_pro": 19,
-          "jogos": 15,
-          "nome_popular": "Leeds United",
-          "ordem": 7,
-          "pontos": 24,
-          "saldo_gols": 7,
-          "sigla": "LEE",
-          "ultimos_jogos": [
-            "v",
-            "v",
-            "d",
-            "v",
-            "e"
-          ],
-          "variacao": 0,
-          "vitorias": 6
         },
         {
           "aproveitamento": 50,
@@ -804,8 +804,8 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 15,
-          "gols_pro": 21,
+          "gols_contra": 16,
+          "gols_pro": 22,
           "jogos": 16,
           "nome_popular": "Hull City",
           "ordem": 8,
@@ -851,6 +851,34 @@
           "vitorias": 7
         },
         {
+          "aproveitamento": 47,
+          "derrotas": 5,
+          "empates": 5,
+          "equipe_id": 4224,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/11/01/AFC_Bournemouth_2013_1.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 22,
+          "gols_pro": 22,
+          "jogos": 16,
+          "nome_popular": "Bournemouth",
+          "ordem": 10,
+          "pontos": 23,
+          "saldo_gols": 0,
+          "sigla": "BOU",
+          "ultimos_jogos": [
+            "v",
+            "e",
+            "d",
+            "d",
+            "e"
+          ],
+          "variacao": 1,
+          "vitorias": 6
+        },
+        {
           "aproveitamento": 48,
           "derrotas": 3,
           "empates": 7,
@@ -864,7 +892,7 @@
           "gols_pro": 27,
           "jogos": 15,
           "nome_popular": "Aston Villa",
-          "ordem": 10,
+          "ordem": 11,
           "pontos": 22,
           "saldo_gols": 4,
           "sigla": "ASV",
@@ -875,36 +903,8 @@
             "e",
             "v"
           ],
-          "variacao": -1,
+          "variacao": -2,
           "vitorias": 5
-        },
-        {
-          "aproveitamento": 48,
-          "derrotas": 5,
-          "empates": 4,
-          "equipe_id": 4224,
-          "escudo": "https://s.sde.globo.com/media/organizations/2024/11/01/AFC_Bournemouth_2013_1.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 21,
-          "gols_pro": 21,
-          "jogos": 15,
-          "nome_popular": "Bournemouth",
-          "ordem": 11,
-          "pontos": 22,
-          "saldo_gols": 0,
-          "sigla": "BOU",
-          "ultimos_jogos": [
-            "v",
-            "v",
-            "e",
-            "d",
-            "d"
-          ],
-          "variacao": 0,
-          "vitorias": 6
         },
         {
           "aproveitamento": 44,
@@ -964,6 +964,34 @@
         },
         {
           "aproveitamento": 33,
+          "derrotas": 10,
+          "empates": 1,
+          "equipe_id": 6401,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/03/coventry-city-svg-81974.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 34,
+          "gols_pro": 17,
+          "jogos": 16,
+          "nome_popular": "Coventry City",
+          "ordem": 14,
+          "pontos": 16,
+          "saldo_gols": -17,
+          "sigla": "CVC",
+          "ultimos_jogos": [
+            "d",
+            "v",
+            "d",
+            "d",
+            "e"
+          ],
+          "variacao": 1,
+          "vitorias": 5
+        },
+        {
+          "aproveitamento": 33,
           "derrotas": 6,
           "empates": 6,
           "equipe_id": 3971,
@@ -976,7 +1004,7 @@
           "gols_pro": 15,
           "jogos": 15,
           "nome_popular": "Nottingham Forest",
-          "ordem": 14,
+          "ordem": 15,
           "pontos": 15,
           "saldo_gols": -5,
           "sigla": "NOT",
@@ -987,40 +1015,12 @@
             "e",
             "e"
           ],
-          "variacao": 0,
+          "variacao": -1,
           "vitorias": 3
         },
         {
-          "aproveitamento": 33,
-          "derrotas": 10,
-          "empates": 0,
-          "equipe_id": 6401,
-          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/03/coventry-city-svg-81974.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 33,
-          "gols_pro": 16,
-          "jogos": 15,
-          "nome_popular": "Coventry City",
-          "ordem": 15,
-          "pontos": 15,
-          "saldo_gols": -17,
-          "sigla": "CVC",
-          "ultimos_jogos": [
-            "v",
-            "d",
-            "v",
-            "d",
-            "d"
-          ],
-          "variacao": 0,
-          "vitorias": 5
-        },
-        {
-          "aproveitamento": 28,
-          "derrotas": 6,
+          "aproveitamento": 27,
+          "derrotas": 7,
           "empates": 7,
           "equipe_id": 2673,
           "escudo": "https://s.sde.globo.com/media/organizations/2024/10/04/fulham-svg-72605.svg",
@@ -1028,19 +1028,19 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 20,
+          "gols_contra": 23,
           "gols_pro": 15,
-          "jogos": 15,
+          "jogos": 16,
           "nome_popular": "Fulham",
           "ordem": 16,
           "pontos": 13,
-          "saldo_gols": -5,
+          "saldo_gols": -8,
           "sigla": "FUL",
           "ultimos_jogos": [
-            "e",
             "d",
             "e",
             "e",
+            "d",
             "d"
           ],
           "variacao": 0,
