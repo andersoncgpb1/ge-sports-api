@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 16:26:48",
+  "generated_at": "19-12-2026 19:24:31",
   "timezone": "UTC-3",
   "competition": {
     "name": "Campeonato Italiano 2026",
@@ -325,12 +325,12 @@
       "match": {
         "source_id": "ge-match-355435",
         "date": "19-12-2026 14:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "San Siro",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -366,12 +366,12 @@
       "match": {
         "source_id": "ge-match-355436",
         "date": "19-12-2026 16:45",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Olímpico de Roma",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 3,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -656,36 +656,36 @@
           "vitorias": 11
         },
         {
-          "aproveitamento": 75,
+          "aproveitamento": 72,
           "derrotas": 1,
-          "empates": 4,
+          "empates": 5,
           "equipe_id": 2633,
           "escudo": "https://s.sde.globo.com/media/teams/2018/03/11/milan.svg",
           "faixa_classificacao": {
             "cor": "#0000ff"
           },
           "faixa_classificacao_cor": "#0000ff",
-          "gols_contra": 15,
-          "gols_pro": 31,
-          "jogos": 15,
+          "gols_contra": 16,
+          "gols_pro": 32,
+          "jogos": 16,
           "nome_popular": "Milan",
           "ordem": 3,
-          "pontos": 34,
+          "pontos": 35,
           "saldo_gols": 16,
           "sigla": "MIL",
           "ultimos_jogos": [
             "v",
             "v",
             "v",
-            "v",
+            "e",
             "e"
           ],
           "variacao": 0,
           "vitorias": 10
         },
         {
-          "aproveitamento": 73,
-          "derrotas": 2,
+          "aproveitamento": 68,
+          "derrotas": 3,
           "empates": 3,
           "equipe_id": 2613,
           "escudo": "https://s.sde.globo.com/media/teams/2018/03/12/roma.svg",
@@ -693,18 +693,18 @@
             "cor": "#0000ff"
           },
           "faixa_classificacao_cor": "#0000ff",
-          "gols_contra": 14,
+          "gols_contra": 17,
           "gols_pro": 41,
-          "jogos": 15,
+          "jogos": 16,
           "nome_popular": "Roma",
           "ordem": 4,
           "pontos": 33,
-          "saldo_gols": 27,
+          "saldo_gols": 24,
           "sigla": "ROM",
           "ultimos_jogos": [
             "v",
             "v",
-            "v",
+            "d",
             "d",
             "d"
           ],
@@ -712,29 +712,29 @@
           "vitorias": 10
         },
         {
-          "aproveitamento": 71,
+          "aproveitamento": 68,
           "derrotas": 3,
-          "empates": 2,
+          "empates": 3,
           "equipe_id": 6589,
           "escudo": "https://s.sde.globo.com/media/organizations/2025/07/09/Como_1907.svg",
           "faixa_classificacao": {
             "cor": "#00ffff"
           },
           "faixa_classificacao_cor": "#00ffff",
-          "gols_contra": 13,
-          "gols_pro": 25,
-          "jogos": 15,
+          "gols_contra": 14,
+          "gols_pro": 26,
+          "jogos": 16,
           "nome_popular": "Como",
           "ordem": 5,
-          "pontos": 32,
+          "pontos": 33,
           "saldo_gols": 12,
           "sigla": "COM",
           "ultimos_jogos": [
-            "d",
             "v",
             "v",
             "d",
-            "v"
+            "v",
+            "e"
           ],
           "variacao": 0,
           "vitorias": 10
@@ -743,17 +743,45 @@
           "aproveitamento": 56,
           "derrotas": 5,
           "empates": 3,
-          "equipe_id": 4235,
-          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/21/frosinone-svg.svg",
+          "equipe_id": 2623,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/06/27/Juventus.svg",
           "faixa_classificacao": {
             "cor": "#008000"
           },
           "faixa_classificacao_cor": "#008000",
+          "gols_contra": 17,
+          "gols_pro": 27,
+          "jogos": 16,
+          "nome_popular": "Juventus",
+          "ordem": 6,
+          "pontos": 27,
+          "saldo_gols": 10,
+          "sigla": "JUV",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "v",
+            "d",
+            "v"
+          ],
+          "variacao": 1,
+          "vitorias": 8
+        },
+        {
+          "aproveitamento": 56,
+          "derrotas": 5,
+          "empates": 3,
+          "equipe_id": 4235,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/21/frosinone-svg.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
           "gols_contra": 32,
           "gols_pro": 37,
           "jogos": 16,
           "nome_popular": "Frosinone",
-          "ordem": 6,
+          "ordem": 7,
           "pontos": 27,
           "saldo_gols": 5,
           "sigla": "FRO",
@@ -764,36 +792,8 @@
             "v",
             "d"
           ],
-          "variacao": 0,
+          "variacao": -1,
           "vitorias": 8
-        },
-        {
-          "aproveitamento": 53,
-          "derrotas": 5,
-          "empates": 3,
-          "equipe_id": 2623,
-          "escudo": "https://s.sde.globo.com/media/organizations/2025/06/27/Juventus.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 17,
-          "gols_pro": 24,
-          "jogos": 15,
-          "nome_popular": "Juventus",
-          "ordem": 7,
-          "pontos": 24,
-          "saldo_gols": 7,
-          "sigla": "JUV",
-          "ultimos_jogos": [
-            "e",
-            "v",
-            "d",
-            "v",
-            "d"
-          ],
-          "variacao": 0,
-          "vitorias": 7
         },
         {
           "aproveitamento": 48,

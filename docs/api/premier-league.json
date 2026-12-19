@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 16:26:48",
+  "generated_at": "19-12-2026 19:24:31",
   "timezone": "UTC-3",
   "competition": {
     "name": "Premier League 2026",
@@ -85,22 +85,6 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/03/logo_Hull_City_0v1xj0l.svg"
     },
     {
-      "source_id": "ge-team-3971",
-      "slug": "nottingham-forest-3971",
-      "name": "Nottingham Forest",
-      "short_name": "NOT",
-      "abbreviation": "NOT",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/27/nottingham_forest.svg"
-    },
-    {
-      "source_id": "ge-team-2668",
-      "slug": "everton-2668",
-      "name": "Everton",
-      "short_name": "EVE",
-      "abbreviation": "EVE",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/11/everton-svg.svg"
-    },
-    {
       "source_id": "ge-team-2667",
       "slug": "liverpool-2667",
       "name": "Liverpool",
@@ -147,6 +131,22 @@
       "short_name": "CPA",
       "abbreviation": "CPA",
       "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg"
+    },
+    {
+      "source_id": "ge-team-3971",
+      "slug": "nottingham-forest-3971",
+      "name": "Nottingham Forest",
+      "short_name": "NOT",
+      "abbreviation": "NOT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/27/nottingham_forest.svg"
+    },
+    {
+      "source_id": "ge-team-2668",
+      "slug": "everton-2668",
+      "name": "Everton",
+      "short_name": "EVE",
+      "abbreviation": "EVE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/11/everton-svg.svg"
     },
     {
       "source_id": "ge-team-2663",
@@ -348,47 +348,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-3971",
-        "slug": "nottingham-forest-3971",
-        "name": "Nottingham Forest",
-        "short_name": "NOT",
-        "abbreviation": "NOT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/27/nottingham_forest.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2668",
-        "slug": "everton-2668",
-        "name": "Everton",
-        "short_name": "EVE",
-        "abbreviation": "EVE",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/11/everton-svg.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354591",
-        "date": "19-12-2026 12:00",
-        "status": "scheduled",
-        "venue": "City Ground",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Premier League 2026",
-        "slug": "premier-league-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-premier-league-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-2667",
         "slug": "liverpool-2667",
         "name": "Liverpool",
@@ -491,6 +450,47 @@
         "date": "20-12-2026 11:00",
         "status": "scheduled",
         "venue": "Stadium of Light",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3971",
+        "slug": "nottingham-forest-3971",
+        "name": "Nottingham Forest",
+        "short_name": "NOT",
+        "abbreviation": "NOT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/27/nottingham_forest.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2668",
+        "slug": "everton-2668",
+        "name": "Everton",
+        "short_name": "EVE",
+        "abbreviation": "EVE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/11/everton-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354591",
+        "date": "20-12-2026 12:00",
+        "status": "scheduled",
+        "venue": "City Ground",
         "phase": "",
         "round": "",
         "home_score": null,

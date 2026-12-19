@@ -49,6 +49,13 @@
     "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-paulista-a2.json"
   },
   {
+    "key": "paulista-a3",
+    "campeonato": "paulista a3 2027",
+    "temporada": "2027",
+    "tabelas": 1,
+    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-paulista-a3.json"
+  },
+  {
     "key": "pernambucano",
     "campeonato": "Pernambucano 2026",
     "temporada": "2026",
@@ -308,6 +315,13 @@
     "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-mundial-de-clubes-feminino.json"
   },
   {
+    "key": "mundial-de-clubes-masculino",
+    "campeonato": "mundial de clubes masculino 2026",
+    "temporada": "2026",
+    "tabelas": 2,
+    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-mundial-de-clubes-masculino.json"
+  },
+  {
     "key": "brasileirao-serie-a",
     "campeonato": "Brasileirão 2026",
     "temporada": "2026",
@@ -327,13 +341,6 @@
     "temporada": "2026",
     "tabelas": 1,
     "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-la-liga.json"
-  },
-  {
-    "key": "mundial-de-clubes-masculino",
-    "campeonato": "mundial de clubes masculino 2026",
-    "temporada": "2026",
-    "tabelas": 2,
-    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-mundial-de-clubes-masculino.json"
   },
   {
     "key": "premier-league",

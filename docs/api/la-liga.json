@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 16:26:48",
+  "generated_at": "19-12-2026 19:24:31",
   "timezone": "UTC-3",
   "competition": {
     "name": "La Liga 2026",
@@ -284,12 +284,12 @@
       "match": {
         "source_id": "ge-match-353843",
         "date": "19-12-2026 14:30",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Reyno de Navarra",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 3,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -325,12 +325,12 @@
       "match": {
         "source_id": "ge-match-353841",
         "date": "19-12-2026 17:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Camp Nou",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/jogo/19-12-2026/barcelona-Realsociedad.ghtml"
@@ -610,12 +610,12 @@
           },
           "faixa_classificacao_cor": "#0000ff",
           "gols_contra": 18,
-          "gols_pro": 68,
-          "jogos": 17,
+          "gols_pro": 71,
+          "jogos": 18,
           "nome_popular": "Barcelona",
           "ordem": 1,
-          "pontos": 48,
-          "saldo_gols": 50,
+          "pontos": 51,
+          "saldo_gols": 53,
           "sigla": "BAR",
           "ultimos_jogos": [
             "v",
@@ -625,7 +625,7 @@
             "v"
           ],
           "variacao": 0,
-          "vitorias": 16
+          "vitorias": 17
         },
         {
           "aproveitamento": 78,
@@ -740,60 +740,60 @@
           "vitorias": 8
         },
         {
-          "aproveitamento": 49,
-          "derrotas": 8,
-          "empates": 1,
-          "equipe_id": 2653,
-          "escudo": "https://s.sde.globo.com/media/organizations/2023/09/04/Real_Sociedad.svg",
-          "faixa_classificacao": {
-            "cor": "#02ffff"
-          },
-          "faixa_classificacao_cor": "#02ffff",
-          "gols_contra": 34,
-          "gols_pro": 28,
-          "jogos": 17,
-          "nome_popular": "Real Sociedad",
-          "ordem": 6,
-          "pontos": 25,
-          "saldo_gols": -6,
-          "sigla": "RSO",
-          "ultimos_jogos": [
-            "d",
-            "d",
-            "d",
-            "v",
-            "d"
-          ],
-          "variacao": 0,
-          "vitorias": 8
-        },
-        {
-          "aproveitamento": 50,
+          "aproveitamento": 52,
           "derrotas": 6,
           "empates": 3,
           "equipe_id": 2642,
           "escudo": "https://s.sde.globo.com/media/organizations/2024/10/04/villareal-svg-72629_GRfShqb.svg",
           "faixa_classificacao": {
-            "cor": "#008000"
+            "cor": "#02ffff"
           },
-          "faixa_classificacao_cor": "#008000",
-          "gols_contra": 20,
-          "gols_pro": 26,
-          "jogos": 16,
+          "faixa_classificacao_cor": "#02ffff",
+          "gols_contra": 21,
+          "gols_pro": 29,
+          "jogos": 17,
           "nome_popular": "Villarreal",
-          "ordem": 7,
-          "pontos": 24,
-          "saldo_gols": 6,
+          "ordem": 6,
+          "pontos": 27,
+          "saldo_gols": 8,
           "sigla": "VIL",
           "ultimos_jogos": [
-            "v",
             "d",
+            "v",
             "v",
             "v",
             "v"
           ],
           "variacao": 0,
-          "vitorias": 7
+          "vitorias": 8
+        },
+        {
+          "aproveitamento": 46,
+          "derrotas": 9,
+          "empates": 1,
+          "equipe_id": 2653,
+          "escudo": "https://s.sde.globo.com/media/organizations/2023/09/04/Real_Sociedad.svg",
+          "faixa_classificacao": {
+            "cor": "#008000"
+          },
+          "faixa_classificacao_cor": "#008000",
+          "gols_contra": 37,
+          "gols_pro": 28,
+          "jogos": 18,
+          "nome_popular": "Real Sociedad",
+          "ordem": 7,
+          "pontos": 25,
+          "saldo_gols": -9,
+          "sigla": "RSO",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "v",
+            "d",
+            "d"
+          ],
+          "variacao": 0,
+          "vitorias": 8
         },
         {
           "aproveitamento": 46,
@@ -936,8 +936,8 @@
           "vitorias": 4
         },
         {
-          "aproveitamento": 39,
-          "derrotas": 7,
+          "aproveitamento": 37,
+          "derrotas": 8,
           "empates": 4,
           "equipe_id": 2647,
           "escudo": "https://s.sde.globo.com/media/organizations/2024/09/27/Osasuna.svg",
@@ -945,19 +945,19 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 29,
-          "gols_pro": 16,
-          "jogos": 16,
+          "gols_contra": 32,
+          "gols_pro": 17,
+          "jogos": 17,
           "nome_popular": "Osasuna",
           "ordem": 13,
           "pontos": 19,
-          "saldo_gols": -13,
+          "saldo_gols": -15,
           "sigla": "OSA",
           "ultimos_jogos": [
-            "e",
             "v",
             "e",
             "v",
+            "d",
             "d"
           ],
           "variacao": 0,
