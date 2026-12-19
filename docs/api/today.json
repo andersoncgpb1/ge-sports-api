@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "2026-12-19T17:20:28.471073+00:00",
   "date": "2026-12-19",
   "total": 32,
   "matches": [
@@ -333,6 +333,47 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-6618",
+        "slug": "elversberg-6618",
+        "name": "Elversberg",
+        "short_name": "ELV",
+        "abbreviation": "ELV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/10/sv-elversberg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2689",
+        "slug": "hamburgo-2689",
+        "name": "Hamburgo",
+        "short_name": "HSV",
+        "abbreviation": "HSV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Hamburger_SV_1.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354195",
+        "date": "2026-12-19T12:00",
+        "status": "finished",
+        "venue": "Waldstadion an der Kaiserlinde",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-4224",
         "slug": "bournemouth-4224",
         "name": "Bournemouth",
@@ -497,47 +538,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-6618",
-        "slug": "elversberg-6618",
-        "name": "Elversberg",
-        "short_name": "ELV",
-        "abbreviation": "ELV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/10/sv-elversberg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2689",
-        "slug": "hamburgo-2689",
-        "name": "Hamburgo",
-        "short_name": "HSV",
-        "abbreviation": "HSV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Hamburger_SV_1.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354195",
-        "date": "2026-12-19T12:00",
-        "status": "finished",
-        "venue": "Waldstadion an der Kaiserlinde",
-        "phase": "",
-        "round": "",
-        "home_score": 1,
-        "away_score": 1,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-2638",
         "slug": "valencia-2638",
         "name": "Valencia",
@@ -575,47 +575,6 @@
         "source_id": "ge-api-la-liga-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2667",
-        "slug": "liverpool-2667",
-        "name": "Liverpool",
-        "short_name": "LIV",
-        "abbreviation": "LIV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/30/Liverpool.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2664",
-        "slug": "tottenham-2664",
-        "name": "Tottenham",
-        "short_name": "TOT",
-        "abbreviation": "TOT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/tottenham.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354589",
-        "date": "2026-12-19T14:30",
-        "status": "scheduled",
-        "venue": "Anfield",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/19-12-2026/Liverpool-Tottenham.ghtml"
-      },
-      "competition": {
-        "name": "Premier League 2026",
-        "slug": "premier-league-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-premier-league-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
       }
     },
     {
@@ -698,6 +657,47 @@
         "source_id": "ge-api-bundesliga-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2667",
+        "slug": "liverpool-2667",
+        "name": "Liverpool",
+        "short_name": "LIV",
+        "abbreviation": "LIV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/30/Liverpool.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2664",
+        "slug": "tottenham-2664",
+        "name": "Tottenham",
+        "short_name": "TOT",
+        "abbreviation": "TOT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/tottenham.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354589",
+        "date": "2026-12-19T14:30",
+        "status": "scheduled",
+        "venue": "Anfield",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/19-12-2026/Liverpool-Tottenham.ghtml"
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
       }
     },
     {
@@ -1030,47 +1030,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-4662",
-        "slug": "charlotte-hornets-4662",
-        "name": "Charlotte Hornets",
-        "short_name": "CHA",
-        "abbreviation": "CHA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/charlotte-hornets-78153.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4685",
-        "slug": "portland-trail-blazers-4685",
-        "name": "Portland Trail Blazers",
-        "short_name": "POR",
-        "abbreviation": "POR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/portland-trail-blazers-78144.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358389",
-        "date": "2026-12-19T20:00:00",
-        "status": "scheduled",
-        "venue": "Spectrum Center",
-        "phase": "Temporada regular",
-        "round": "57ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NBA 2026/27",
-        "slug": "nba-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "basketball",
-        "source_id": "ge-api-nba-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-9297",
         "slug": "juventude-se-9297",
         "name": "Juventude-SE",
@@ -1112,28 +1071,28 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-6751",
-        "slug": "paulistano-barueri-6751",
-        "name": "Paulistano Barueri",
-        "short_name": "PBR",
-        "abbreviation": "PBR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/barueri-svg-65064.svg"
+        "source_id": "ge-team-4662",
+        "slug": "charlotte-hornets-4662",
+        "name": "Charlotte Hornets",
+        "short_name": "CHA",
+        "abbreviation": "CHA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/charlotte-hornets-78153.svg"
       },
       "away_team": {
-        "source_id": "ge-team-6750",
-        "slug": "osasco-6750",
-        "name": "Osasco",
-        "short_name": "OSA",
-        "abbreviation": "OSA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/Osasco.svg"
+        "source_id": "ge-team-4685",
+        "slug": "portland-trail-blazers-4685",
+        "name": "Portland Trail Blazers",
+        "short_name": "POR",
+        "abbreviation": "POR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/portland-trail-blazers-78144.svg"
       },
       "match": {
-        "source_id": "ge-match-357557",
-        "date": "2026-12-19T21:00:00",
+        "source_id": "ge-match-358389",
+        "date": "2026-12-19T20:00:00",
         "status": "scheduled",
-        "venue": "Ginásio Sportville",
-        "phase": "Primeira fase",
-        "round": "11ª rodada",
+        "venue": "Spectrum Center",
+        "phase": "Temporada regular",
+        "round": "57ª rodada",
         "home_score": null,
         "away_score": null,
         "home_penalties": null,
@@ -1141,14 +1100,14 @@
         "ge_match_url": ""
       },
       "competition": {
-        "name": "Superliga Feminina de Vôlei 2026",
-        "slug": "superliga-feminina-de-volei-2026",
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
         "season": "2026",
         "group": "Outros esportes",
-        "sport": "volleyball",
-        "source_id": "ge-api-superliga-feminina-de-volei-2026",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
         "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
       }
     },
     {
@@ -1190,6 +1149,47 @@
         "source_id": "ge-api-nba-2026-27-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6751",
+        "slug": "paulistano-barueri-6751",
+        "name": "Paulistano Barueri",
+        "short_name": "PBR",
+        "abbreviation": "PBR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/barueri-svg-65064.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6750",
+        "slug": "osasco-6750",
+        "name": "Osasco",
+        "short_name": "OSA",
+        "abbreviation": "OSA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/Osasco.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357557",
+        "date": "2026-12-19T21:00:00",
+        "status": "scheduled",
+        "venue": "Ginásio Sportville",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Feminina de Vôlei 2026",
+        "slug": "superliga-feminina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-feminina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
       }
     },
     {
