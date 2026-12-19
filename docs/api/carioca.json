@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 14:25:49",
+  "generated_at": "19-12-2026 16:22:46",
   "timezone": "UTC-3",
   "competition": {
     "name": "Carioca 2027",
@@ -1667,30 +1667,30 @@
           "position": 1,
           "team": "Bangu",
           "values": {
-            "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "vitorias": 0,
             "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
-            "pontos": 0,
+            "jogos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Flamengo",
           "values": {
+            "derrotas": 0,
+            "jogos": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "derrotas": 0,
-            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0
           }
         },
         {
@@ -1698,41 +1698,11 @@
           "team": "Nova Iguaçu",
           "values": {
             "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "jogos": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Sampaio Corrêa-RJ",
-          "values": {
-            "gols-contra": 0,
             "jogos": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
+            "empates": 0,
             "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Vasco",
-          "values": {
-            "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
             "pontos": 0,
-            "derrotas": 0,
-            "gols-pro": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0
@@ -1740,16 +1710,46 @@
         },
         {
           "position": 1,
-          "team": "Volta Redonda",
+          "team": "Sampaio Corrêa-RJ",
+          "values": {
+            "empates": 0,
+            "jogos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Vasco",
           "values": {
             "vitorias": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "empates": 0,
+            "derrotas": 0,
             "gols-contra": 0,
-            "pontos": 0,
+            "jogos": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "pontos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Volta Redonda",
+          "values": {
+            "gols-contra": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "derrotas": 0
           }
         }
@@ -1820,28 +1820,28 @@
           "position": 1,
           "team": "Americano",
           "values": {
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "gols-pro": 0
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Boavista",
           "values": {
-            "aproveitamento": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
             "derrotas": 0,
             "empates": 0,
+            "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
             "saldo-de-gols": 0,
             "vitorias": 0
           }
@@ -1850,60 +1850,60 @@
           "position": 1,
           "team": "Botafogo",
           "values": {
+            "gols-contra": 0,
+            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Fluminense",
           "values": {
-            "gols-pro": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "empates": 0,
-            "gols-contra": 0
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Madureira",
           "values": {
-            "gols-contra": 0,
-            "pontos": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Portuguesa-RJ",
           "values": {
-            "empates": 0,
-            "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
+            "vitorias": 0,
+            "gols-contra": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "gols-pro": 0,
-            "vitorias": 0
+            "empates": 0
           }
         }
       ]

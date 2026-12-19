@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 14:39:28",
+  "generated_at": "19-12-2026 16:22:46",
   "timezone": "UTC-3",
   "competition": {
     "name": "Campeonato Italiano 2026",
@@ -16,7 +16,7 @@
     "teams": 20,
     "matches": 10,
     "standings": 1,
-    "live": 1
+    "live": 0
   },
   "captured_endpoints": [],
   "teams": [
@@ -325,7 +325,7 @@
       "match": {
         "source_id": "ge-match-355435",
         "date": "19-12-2026 14:00",
-        "status": "live",
+        "status": "scheduled",
         "venue": "San Siro",
         "phase": "",
         "round": "",

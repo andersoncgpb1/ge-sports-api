@@ -1,17 +1,10 @@
 [
   {
-    "key": "campeonato-italiano",
-    "campeonato": "Campeonato Italiano 2026",
+    "key": "mundial-de-clubes-masculino",
+    "campeonato": "mundial de clubes masculino 2026",
     "temporada": "2026",
-    "tabelas": 1,
-    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-campeonato-italiano.json"
-  },
-  {
-    "key": "la-liga",
-    "campeonato": "La Liga 2026",
-    "temporada": "2026",
-    "tabelas": 1,
-    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-la-liga.json"
+    "tabelas": 2,
+    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-mundial-de-clubes-masculino.json"
   },
   {
     "key": "premier-league",
@@ -19,13 +12,6 @@
     "temporada": "2026",
     "tabelas": 1,
     "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-premier-league.json"
-  },
-  {
-    "key": "bundesliga",
-    "campeonato": "Bundesliga 2026",
-    "temporada": "2026",
-    "tabelas": 1,
-    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-bundesliga.json"
   },
   {
     "key": "nba-2026-27",
@@ -343,11 +329,25 @@
     "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-brasileirao-serie-a.json"
   },
   {
-    "key": "mundial-de-clubes-masculino",
-    "campeonato": "mundial de clubes masculino 2026",
+    "key": "campeonato-italiano",
+    "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "tabelas": 2,
-    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-mundial-de-clubes-masculino.json"
+    "tabelas": 1,
+    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-campeonato-italiano.json"
+  },
+  {
+    "key": "la-liga",
+    "campeonato": "La Liga 2026",
+    "temporada": "2026",
+    "tabelas": 1,
+    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-la-liga.json"
+  },
+  {
+    "key": "bundesliga",
+    "campeonato": "Bundesliga 2026",
+    "temporada": "2026",
+    "tabelas": 1,
+    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-bundesliga.json"
   },
   {
     "key": "campeonato-frances",

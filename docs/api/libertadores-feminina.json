@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 14:25:49",
+  "generated_at": "19-12-2026 16:22:46",
   "timezone": "UTC-3",
   "competition": {
     "name": "Libertadores Feminina 2026",
@@ -1203,58 +1203,58 @@
           "position": 1,
           "team": "Corinthians",
           "values": {
-            "empates": 0,
-            "gols-contra": 1,
-            "pontos": 9,
-            "saldo-de-gols": 13,
+            "jogos": 3,
             "vitorias": 3,
             "aproveitamento": 100,
             "derrotas": 0,
             "gols-pro": 14,
-            "jogos": 3
+            "saldo-de-gols": 13,
+            "empates": 0,
+            "gols-contra": 1,
+            "pontos": 9
           }
         },
         {
           "position": 2,
           "team": "Santa Fe",
           "values": {
-            "gols-contra": 8,
+            "empates": 0,
             "gols-pro": 6,
+            "jogos": 3,
+            "aproveitamento": 66.67,
+            "gols-contra": 8,
+            "pontos": 6,
             "saldo-de-gols": -2,
             "vitorias": 2,
-            "derrotas": 1,
-            "empates": 0,
-            "jogos": 3,
-            "pontos": 6,
-            "aproveitamento": 66.67
+            "derrotas": 1
           }
         },
         {
           "position": 3,
           "team": "Colo-Colo",
           "values": {
-            "derrotas": 2,
             "empates": 0,
-            "gols-contra": 4,
-            "pontos": 3,
-            "vitorias": 1,
-            "aproveitamento": 33.33,
             "gols-pro": 4,
             "jogos": 3,
-            "saldo-de-gols": 0
+            "pontos": 3,
+            "saldo-de-gols": 0,
+            "aproveitamento": 33.33,
+            "derrotas": 2,
+            "gols-contra": 4,
+            "vitorias": 1
           }
         },
         {
           "position": 4,
           "team": "Caracas",
           "values": {
+            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 3,
-            "gols-pro": 2,
-            "jogos": 3,
-            "vitorias": 0,
             "empates": 0,
             "gols-contra": 13,
+            "gols-pro": 2,
+            "jogos": 3,
             "pontos": 0,
             "saldo-de-gols": -11
           }
@@ -1326,60 +1326,60 @@
           "position": 1,
           "team": "Palmeiras",
           "values": {
-            "aproveitamento": 77.78,
-            "derrotas": 0,
-            "gols-pro": 5,
+            "pontos": 7,
+            "saldo-de-gols": 3,
             "vitorias": 2,
+            "derrotas": 0,
             "empates": 1,
             "gols-contra": 2,
-            "jogos": 3,
-            "pontos": 7,
-            "saldo-de-gols": 3
+            "gols-pro": 5,
+            "aproveitamento": 77.78,
+            "jogos": 3
           }
         },
         {
           "position": 2,
           "team": "Independiente Dragonas",
           "values": {
-            "aproveitamento": 55.56,
             "derrotas": 0,
-            "gols-contra": 4,
-            "pontos": 5,
-            "vitorias": 1,
-            "empates": 2,
-            "gols-pro": 6,
             "jogos": 3,
-            "saldo-de-gols": 2
+            "pontos": 5,
+            "aproveitamento": 55.56,
+            "gols-contra": 4,
+            "gols-pro": 6,
+            "saldo-de-gols": 2,
+            "vitorias": 1,
+            "empates": 2
           }
         },
         {
           "position": 3,
           "team": "Belgrano",
           "values": {
+            "gols-contra": 6,
+            "gols-pro": 6,
+            "saldo-de-gols": 0,
+            "pontos": 4,
+            "vitorias": 1,
             "aproveitamento": 44.44,
             "derrotas": 1,
             "empates": 1,
-            "gols-contra": 6,
-            "gols-pro": 6,
-            "jogos": 3,
-            "pontos": 4,
-            "saldo-de-gols": 0,
-            "vitorias": 1
+            "jogos": 3
           }
         },
         {
           "position": 4,
           "team": "Universitario",
           "values": {
-            "empates": 0,
-            "gols-contra": 9,
-            "gols-pro": 4,
-            "pontos": 0,
-            "aproveitamento": 0,
             "derrotas": 3,
+            "gols-contra": 9,
+            "pontos": 0,
             "jogos": 3,
             "saldo-de-gols": -5,
-            "vitorias": 0
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-pro": 4
           }
         }
       ]
@@ -1449,15 +1449,15 @@
           "position": 1,
           "team": "Cruzeiro",
           "values": {
+            "derrotas": 0,
             "gols-contra": 1,
             "gols-pro": 8,
-            "pontos": 9,
+            "vitorias": 3,
+            "saldo-de-gols": 7,
             "aproveitamento": 100,
-            "derrotas": 0,
             "empates": 0,
             "jogos": 3,
-            "saldo-de-gols": 7,
-            "vitorias": 3
+            "pontos": 9
           }
         },
         {
@@ -1465,44 +1465,44 @@
           "team": "Olimpia",
           "values": {
             "saldo-de-gols": -2,
-            "aproveitamento": 44.44,
-            "gols-contra": 5,
-            "pontos": 4,
-            "jogos": 3,
             "vitorias": 1,
+            "aproveitamento": 44.44,
             "derrotas": 1,
+            "gols-pro": 3,
+            "jogos": 3,
+            "pontos": 4,
             "empates": 1,
-            "gols-pro": 3
+            "gols-contra": 5
           }
         },
         {
           "position": 3,
           "team": "LDU",
           "values": {
-            "pontos": 3,
             "saldo-de-gols": 4,
             "vitorias": 1,
+            "aproveitamento": 33.33,
+            "gols-pro": 7,
             "jogos": 3,
+            "pontos": 3,
             "derrotas": 2,
             "empates": 0,
-            "gols-contra": 3,
-            "gols-pro": 7,
-            "aproveitamento": 33.33
+            "gols-contra": 3
           }
         },
         {
           "position": 4,
           "team": "Bolívar",
           "values": {
-            "aproveitamento": 11.11,
-            "derrotas": 2,
-            "empates": 1,
-            "vitorias": 0,
             "gols-contra": 11,
             "gols-pro": 2,
             "jogos": 3,
             "pontos": 1,
-            "saldo-de-gols": -9
+            "saldo-de-gols": -9,
+            "vitorias": 0,
+            "aproveitamento": 11.11,
+            "empates": 1,
+            "derrotas": 2
           }
         }
       ]
@@ -1572,29 +1572,29 @@
           "position": 1,
           "team": "Deportivo Cali",
           "values": {
+            "gols-contra": 3,
+            "gols-pro": 6,
+            "jogos": 3,
+            "pontos": 7,
+            "vitorias": 2,
             "derrotas": 0,
             "empates": 1,
-            "gols-pro": 6,
-            "pontos": 7,
             "saldo-de-gols": 3,
-            "aproveitamento": 77.78,
-            "gols-contra": 3,
-            "jogos": 3,
-            "vitorias": 2
+            "aproveitamento": 77.78
           }
         },
         {
           "position": 2,
           "team": "Libertad",
           "values": {
-            "derrotas": 0,
             "empates": 2,
-            "gols-contra": 4,
-            "saldo-de-gols": 1,
-            "aproveitamento": 55.56,
             "gols-pro": 5,
             "jogos": 3,
             "pontos": 5,
+            "saldo-de-gols": 1,
+            "aproveitamento": 55.56,
+            "derrotas": 0,
+            "gols-contra": 4,
             "vitorias": 1
           }
         },
@@ -1602,30 +1602,30 @@
           "position": 3,
           "team": "Nacional-URU",
           "values": {
-            "empates": 2,
-            "gols-pro": 2,
-            "jogos": 3,
-            "vitorias": 0,
             "derrotas": 1,
+            "empates": 2,
             "gols-contra": 4,
+            "gols-pro": 2,
             "pontos": 2,
+            "vitorias": 0,
+            "aproveitamento": 22.22,
             "saldo-de-gols": -2,
-            "aproveitamento": 22.22
+            "jogos": 3
           }
         },
         {
           "position": 4,
           "team": "Universidad de Chile",
           "values": {
-            "vitorias": 0,
-            "aproveitamento": 11.11,
-            "derrotas": 2,
-            "gols-contra": 5,
-            "gols-pro": 3,
             "jogos": 3,
+            "empates": 1,
+            "gols-pro": 3,
+            "gols-contra": 5,
             "pontos": 1,
             "saldo-de-gols": -2,
-            "empates": 1
+            "vitorias": 0,
+            "aproveitamento": 11.11,
+            "derrotas": 2
           }
         }
       ]

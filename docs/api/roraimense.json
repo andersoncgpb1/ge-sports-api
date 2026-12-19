@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 14:25:49",
+  "generated_at": "19-12-2026 16:22:46",
   "timezone": "UTC-3",
   "competition": {
     "name": "roraimense 2027",
@@ -1012,12 +1012,87 @@
           "position": 1,
           "team": "Atlético Roraima",
           "values": {
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Baré",
+          "values": {
+            "derrotas": 0,
+            "gols-contra": 0,
+            "pontos": 0,
             "jogos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "gols-pro": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-pro": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "GAS",
+          "values": {
+            "jogos": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
+            "vitorias": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Monte Roraima",
+          "values": {
+            "pontos": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Náutico-RR",
+          "values": {
+            "pontos": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Real-RR",
+          "values": {
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
             "gols-contra": 0,
             "pontos": 0,
             "aproveitamento": 0
@@ -1025,92 +1100,17 @@
         },
         {
           "position": 1,
-          "team": "Baré",
-          "values": {
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0,
-            "jogos": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
-            "empates": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "GAS",
-          "values": {
-            "vitorias": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "gols-contra": 0,
-            "jogos": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Monte Roraima",
-          "values": {
-            "aproveitamento": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Náutico-RR",
-          "values": {
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Real-RR",
-          "values": {
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-contra": 0
-          }
-        },
-        {
-          "position": 1,
           "team": "São Raimundo-RR",
           "values": {
-            "aproveitamento": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "pontos": 0
           }
         }
       ]

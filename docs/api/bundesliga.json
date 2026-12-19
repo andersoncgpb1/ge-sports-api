@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 14:39:28",
+  "generated_at": "19-12-2026 16:22:46",
   "timezone": "UTC-3",
   "competition": {
     "name": "Bundesliga 2026",
@@ -16,7 +16,7 @@
     "teams": 18,
     "matches": 9,
     "standings": 1,
-    "live": 1
+    "live": 0
   },
   "captured_endpoints": [],
   "teams": [
@@ -391,7 +391,7 @@
       "match": {
         "source_id": "ge-match-354188",
         "date": "19-12-2026 14:30",
-        "status": "live",
+        "status": "scheduled",
         "venue": "Arena Leipzig",
         "phase": "",
         "round": "",

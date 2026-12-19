@@ -1,131 +1,8 @@
 {
-  "generated_at": "19-12-2026 14:39:28",
+  "generated_at": "19-12-2026 16:22:46",
   "timezone": "UTC-3",
-  "total": 4,
+  "total": 2,
   "matches": [
-    {
-      "home_team": {
-        "source_id": "ge-team-2633",
-        "slug": "milan-2633",
-        "name": "Milan",
-        "short_name": "MIL",
-        "abbreviation": "MIL",
-        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/milan.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6589",
-        "slug": "como-6589",
-        "name": "Como",
-        "short_name": "COM",
-        "abbreviation": "COM",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Como_1907.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355435",
-        "date": "19-12-2026 14:00",
-        "status": "live",
-        "venue": "San Siro",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Italiano 2026",
-        "slug": "campeonato-italiano-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-italiano-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2647",
-        "slug": "osasuna-2647",
-        "name": "Osasuna",
-        "short_name": "OSA",
-        "abbreviation": "OSA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/27/Osasuna.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2642",
-        "slug": "villarreal-2642",
-        "name": "Villarreal",
-        "short_name": "VIL",
-        "abbreviation": "VIL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/04/villareal-svg-72629_GRfShqb.svg"
-      },
-      "match": {
-        "source_id": "ge-match-353843",
-        "date": "19-12-2026 14:30",
-        "status": "live",
-        "venue": "Reyno de Navarra",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "La Liga 2026",
-        "slug": "la-liga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-la-liga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4352",
-        "slug": "rb-leipzig-4352",
-        "name": "RB Leipzig",
-        "short_name": "RBL",
-        "abbreviation": "RBL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/rbsvg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2687",
-        "slug": "borussia-dortmund-2687",
-        "name": "Borussia Dortmund",
-        "short_name": "BRD",
-        "abbreviation": "BRD",
-        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/borussia-dortmund.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354188",
-        "date": "19-12-2026 14:30",
-        "status": "live",
-        "venue": "Arena Leipzig",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
     {
       "home_team": {
         "source_id": "ge-team-2667",
@@ -150,8 +27,8 @@
         "venue": "Anfield",
         "phase": "",
         "round": "",
-        "home_score": 0,
-        "away_score": 0,
+        "home_score": 2,
+        "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/19-12-2026/Liverpool-Tottenham.ghtml"
@@ -165,6 +42,47 @@
         "source_id": "ge-api-premier-league-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6813",
+        "slug": "perugia-6813",
+        "name": "Perugia",
+        "short_name": "PER",
+        "abbreviation": "PER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/18/perugia-82844.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-9121",
+        "slug": "foolad-sirjan-9121",
+        "name": "Foolad Sirjan",
+        "short_name": "SIR",
+        "abbreviation": "SIR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/19/foolad-sirjan-svg-82884.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360928",
+        "date": "19-12-2026 14:30",
+        "status": "live",
+        "venue": "Ginásio de Czestochowa",
+        "phase": "Semifinal",
+        "round": "",
+        "home_score": 3,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "mundial de clubes masculino 2026",
+        "slug": "mundial-de-clubes-masculino-2026",
+        "season": "2026",
+        "group": "Descobertas no GE",
+        "sport": "volleyball",
+        "source_id": "ge-api-mundial-de-clubes-masculino-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/mundial-masculino-de-clubes/"
       }
     }
   ]

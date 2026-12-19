@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 14:39:28",
+  "generated_at": "19-12-2026 16:22:46",
   "timezone": "UTC-3",
   "competition": {
     "name": "La Liga 2026",
@@ -16,7 +16,7 @@
     "teams": 20,
     "matches": 10,
     "standings": 1,
-    "live": 1
+    "live": 0
   },
   "captured_endpoints": [],
   "teams": [
@@ -243,12 +243,12 @@
       "match": {
         "source_id": "ge-match-353846",
         "date": "19-12-2026 12:15",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Mestalla",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 2,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -284,7 +284,7 @@
       "match": {
         "source_id": "ge-match-353843",
         "date": "19-12-2026 14:30",
-        "status": "live",
+        "status": "scheduled",
         "venue": "Reyno de Navarra",
         "phase": "",
         "round": "",
@@ -824,6 +824,34 @@
           "vitorias": 5
         },
         {
+          "aproveitamento": 41,
+          "derrotas": 6,
+          "empates": 6,
+          "equipe_id": 2646,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/11/02/RCD_Espanyol_crest.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 17,
+          "gols_pro": 19,
+          "jogos": 17,
+          "nome_popular": "Espanyol",
+          "ordem": 9,
+          "pontos": 21,
+          "saldo_gols": 2,
+          "sigla": "ESP",
+          "ultimos_jogos": [
+            "v",
+            "e",
+            "e",
+            "e",
+            "v"
+          ],
+          "variacao": 0,
+          "vitorias": 5
+        },
+        {
           "aproveitamento": 43,
           "derrotas": 5,
           "empates": 6,
@@ -837,7 +865,7 @@
           "gols_pro": 25,
           "jogos": 16,
           "nome_popular": "Alavés",
-          "ordem": 9,
+          "ordem": 10,
           "pontos": 21,
           "saldo_gols": 1,
           "sigla": "ALV",
@@ -865,7 +893,7 @@
           "gols_pro": 25,
           "jogos": 17,
           "nome_popular": "Racing Santander",
-          "ordem": 10,
+          "ordem": 11,
           "pontos": 21,
           "saldo_gols": -15,
           "sigla": "RAC",
@@ -893,7 +921,7 @@
           "gols_pro": 20,
           "jogos": 16,
           "nome_popular": "Deportivo La Coruña",
-          "ordem": 11,
+          "ordem": 12,
           "pontos": 19,
           "saldo_gols": -4,
           "sigla": "DEP",
@@ -921,7 +949,7 @@
           "gols_pro": 16,
           "jogos": 16,
           "nome_popular": "Osasuna",
-          "ordem": 12,
+          "ordem": 13,
           "pontos": 19,
           "saldo_gols": -13,
           "sigla": "OSA",
@@ -934,34 +962,6 @@
           ],
           "variacao": 0,
           "vitorias": 5
-        },
-        {
-          "aproveitamento": 37,
-          "derrotas": 6,
-          "empates": 6,
-          "equipe_id": 2646,
-          "escudo": "https://s.sde.globo.com/media/organizations/2024/11/02/RCD_Espanyol_crest.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 17,
-          "gols_pro": 17,
-          "jogos": 16,
-          "nome_popular": "Espanyol",
-          "ordem": 13,
-          "pontos": 18,
-          "saldo_gols": 0,
-          "sigla": "ESP",
-          "ultimos_jogos": [
-            "e",
-            "v",
-            "e",
-            "e",
-            "e"
-          ],
-          "variacao": 0,
-          "vitorias": 4
         },
         {
           "aproveitamento": 40,
@@ -992,8 +992,8 @@
           "vitorias": 5
         },
         {
-          "aproveitamento": 35,
-          "derrotas": 7,
+          "aproveitamento": 33,
+          "derrotas": 8,
           "empates": 5,
           "equipe_id": 2638,
           "escudo": "https://s.sde.globo.com/media/teams/2018/03/10/valencia.svg",
@@ -1001,20 +1001,20 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 23,
+          "gols_contra": 25,
           "gols_pro": 15,
-          "jogos": 16,
+          "jogos": 17,
           "nome_popular": "Valencia",
           "ordem": 15,
           "pontos": 17,
-          "saldo_gols": -8,
+          "saldo_gols": -10,
           "sigla": "VAL",
           "ultimos_jogos": [
-            "d",
             "v",
             "e",
             "v",
-            "e"
+            "e",
+            "d"
           ],
           "variacao": 0,
           "vitorias": 4
