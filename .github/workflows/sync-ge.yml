@@ -38,3 +38,4 @@ jobs:
             git commit -m "chore: update all GE sports JSON feeds"
             git push
           fi
+          
