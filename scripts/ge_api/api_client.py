@@ -392,7 +392,17 @@ class GeSportsApiClient:
             "live", "playing", "first_half", "second_half", "1º tempo", "2º tempo", "prorroga", "penaltis_em_andamento"
         )):
             return "live"
-        if any(w in joined for w in ("encerrad", "finalizad", "finished", "ended", "full_time", "fulltime", "ft")):
+        if any(w in joined for w in ("encerrad", "finalizad", "finished", "ended", "full_time", "fulltime", "ft", "pos_jogo", "pos-jogo", "post_game", "after_match", "terminad")):
+            return "finished"
+
+        # Explicit false live flag when match already has a score -> finished!
+        explicit_not_live = (
+            node.get("em_andamento") is False
+            or node.get("isLive") is False
+            or node.get("live") is False
+            or (isinstance(node.get("transmissao"), dict) and node["transmissao"].get("em_andamento") is False)
+        )
+        if has_score and explicit_not_live:
             return "finished"
 
         # Time-window inference in Brasília time (UTC-3) when GE omits explicit status string
@@ -410,13 +420,13 @@ class GeSportsApiClient:
                     parsed_dt = parsed_dt.astimezone(br_tz)
                 diff_min = (now_br - parsed_dt).total_seconds() / 60.0
                 if has_score:
-                    # Started between 0 and 130 minutes ago with a live score and no "finished" flag -> live!
-                    if -5 <= diff_min <= 130:
+                    # Started between 0 and 115 minutes ago with a live score and no "finished" flag -> live!
+                    if -5 <= diff_min <= 115:
                         return "live"
                     return "finished"
                 else:
-                    # Kickoff already passed (0..115 min ago) and jogo_ja_comecou is True -> live
-                    if node.get("jogo_ja_comecou") is True and 0 <= diff_min <= 130:
+                    # Kickoff already passed (0..110 min ago) and jogo_ja_comecou is True -> live
+                    if node.get("jogo_ja_comecou") is True and 0 <= diff_min <= 110:
                         return "live"
                     return "scheduled"
             except Exception:

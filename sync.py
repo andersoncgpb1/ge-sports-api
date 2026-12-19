@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -182,15 +183,65 @@ def sync_one(comp: Dict[str, Any], now_iso: str, today_ymd: str) -> Optional[Tup
 
 
 def main() -> None:
+    live_only = "--live-only" in sys.argv
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     seed: List[Dict[str, Any]] = json.loads(COMPETITIONS_FILE.read_text(encoding="utf-8"))
     now_utc = dt.datetime.now(dt.timezone.utc)
     now_iso = now_utc.isoformat()
     today_ymd = now_utc.astimezone(BR_TZ).strftime("%Y-%m-%d")
 
-    discovery_client = GeSportsApiClient(timeout=15)
-    all_comps = [c for c in discovery_client.discover_catalog(seed) if c.get("enabled", True)]
-    print(f"[sync] Iniciando coleta paralela de {len(all_comps)} competições do GE...")
+    existing_index_by_key: Dict[str, Dict[str, Any]] = {}
+    existing_idx_file = OUT_DIR / "index.json"
+    if live_only and existing_idx_file.exists():
+        try:
+            old_idx = json.loads(existing_idx_file.read_text(encoding="utf-8"))
+            for it in old_idx.get("competitions") or []:
+                if isinstance(it, dict) and it.get("key"):
+                    existing_index_by_key[str(it["key"])] = it
+        except Exception:
+            existing_index_by_key = {}
+
+    if live_only and existing_index_by_key:
+        active_keys = set()
+        for k, it in existing_index_by_key.items():
+            if int(it.get("live") or 0) > 0:
+                active_keys.add(k)
+        today_file = OUT_DIR / "today.json"
+        if today_file.exists():
+            try:
+                td = json.loads(today_file.read_text(encoding="utf-8"))
+                for row in td.get("matches") or []:
+                    comp_obj = row.get("competition") or {}
+                    src_id = str(comp_obj.get("source_id") or "")
+                    for k in existing_index_by_key:
+                        if src_id.startswith(f"ge-api-{k}-"):
+                            active_keys.add(k)
+            except Exception:
+                pass
+        if not active_keys:
+            print("[sync:live] Nenhum jogo ao vivo ou hoje para atualizar.")
+            return
+        all_comps = []
+        seed_by_key = {str(c.get("key") or ""): c for c in seed}
+        for k in sorted(active_keys):
+            if k in seed_by_key:
+                all_comps.append(seed_by_key[k])
+            elif k in existing_index_by_key:
+                it = existing_index_by_key[k]
+                all_comps.append({
+                    "key": k,
+                    "name": it.get("name") or k,
+                    "season": it.get("season") or "2026",
+                    "group": it.get("group") or "",
+                    "sport": it.get("sport") or "football",
+                    "url": it.get("source_url") or "",
+                    "enabled": True,
+                })
+        print(f"[sync:live] Atualizando rapidamente {len(all_comps)} competições ativas...")
+    else:
+        discovery_client = GeSportsApiClient(timeout=15)
+        all_comps = [c for c in discovery_client.discover_catalog(seed) if c.get("enabled", True)]
+        print(f"[sync] Iniciando coleta paralela de {len(all_comps)} competições do GE...")
 
     index_items: List[Dict[str, Any]] = []
     all_live: List[Dict[str, Any]] = []
@@ -205,6 +256,11 @@ def main() -> None:
                 all_live.extend(live_rows)
                 all_today.extend(today_rows)
 
+    if live_only and existing_index_by_key:
+        updated_keys = {str(it["key"]) for it in index_items}
+        for k, old_it in existing_index_by_key.items():
+            if k not in updated_keys:
+                index_items.append(old_it)
     all_live.sort(key=lambda x: str((x.get("match") or {}).get("date") or ""))
     all_today.sort(key=lambda x: (
         0 if str((x.get("match") or {}).get("status") or "") in ("live", "halftime") else 1,
