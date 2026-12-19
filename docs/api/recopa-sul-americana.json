@@ -1,13 +1,10 @@
 {
-  "api_version": "2.0",
-  "generated_at": "2026-12-19T15:48:55.564406+00:00",
+  "generated_at": "2026-12-19T15:54:55.300712+00:00",
   "competition": {
     "name": "Recopa Sul-Americana 2027",
     "slug": "recopa-sul-americana-2027",
     "season": "2027",
     "group": "Campeonatos encerrados",
-    "category": "internacionais",
-    "category_label": "Internacionais",
     "sport": "football",
     "source_id": "ge-api-recopa-sul-americana-2027",
     "provider": "ge-github-api",
@@ -18,8 +15,7 @@
     "teams": 2,
     "matches": 2,
     "standings": 0,
-    "live": 0,
-    "today": 0
+    "live": 0
   },
   "captured_endpoints": [],
   "teams": [
@@ -76,8 +72,6 @@
         "slug": "recopa-sul-americana-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
-        "category": "internacionais",
-        "category_label": "Internacionais",
         "sport": "football",
         "source_id": "ge-api-recopa-sul-americana-2027",
         "provider": "ge-github-api",
@@ -119,8 +113,6 @@
         "slug": "recopa-sul-americana-2027",
         "season": "2027",
         "group": "Campeonatos encerrados",
-        "category": "internacionais",
-        "category_label": "Internacionais",
         "sport": "football",
         "source_id": "ge-api-recopa-sul-americana-2027",
         "provider": "ge-github-api",

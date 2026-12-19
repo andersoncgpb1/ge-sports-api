@@ -1,13 +1,10 @@
 {
-  "api_version": "2.0",
-  "generated_at": "2026-12-19T15:48:55.564406+00:00",
+  "generated_at": "2026-12-19T15:54:55.300712+00:00",
   "competition": {
     "name": "copa africana de nações 2025",
     "slug": "copa-africana-de-nacoes-2025",
     "season": "2025",
     "group": "Internacionais",
-    "category": "nacionais",
-    "category_label": "Nacionais",
     "sport": "football",
     "source_id": "ge-api-copa-africana-de-nacoes-2025",
     "provider": "ge-github-api",
@@ -18,8 +15,7 @@
     "teams": 2,
     "matches": 1,
     "standings": 0,
-    "live": 0,
-    "today": 0
+    "live": 0
   },
   "captured_endpoints": [],
   "teams": [
@@ -76,8 +72,6 @@
         "slug": "copa-africana-de-nacoes-2025",
         "season": "2025",
         "group": "Internacionais",
-        "category": "nacionais",
-        "category_label": "Nacionais",
         "sport": "football",
         "source_id": "ge-api-copa-africana-de-nacoes-2025",
         "provider": "ge-github-api",

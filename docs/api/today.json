@@ -1,9 +1,418 @@
 {
-  "api_version": "2.0",
-  "generated_at": "2026-12-19T15:48:55.564406+00:00",
-  "date_brt": "2026-12-19",
+  "generated_at": "2026-12-19T15:54:55.300712+00:00",
+  "date": "2026-12-19",
   "total": 32,
   "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-3695",
+        "slug": "sassuolo-3695",
+        "name": "Sassuolo",
+        "short_name": "SAS",
+        "abbreviation": "SAS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Unione_Sportiva_Sassuolo_Calcio.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2636",
+        "slug": "parma-2636",
+        "name": "Parma",
+        "short_name": "PAR",
+        "abbreviation": "PAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Parma_Football_Club.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355437",
+        "date": "2026-12-19T11:00",
+        "status": "live",
+        "venue": "Città del Tricolore",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Italiano 2026",
+        "slug": "campeonato-italiano-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-italiano-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2686",
+        "slug": "bayer-leverkusen-2686",
+        "name": "Bayer Leverkusen",
+        "short_name": "BYL",
+        "abbreviation": "BYL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/bayersvg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2692",
+        "slug": "eintracht-frankfurt-2692",
+        "name": "Eintracht Frankfurt",
+        "short_name": "EFT",
+        "abbreviation": "EFT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Eintracht_Frankfurt.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354189",
+        "date": "2026-12-19T11:30",
+        "status": "live",
+        "venue": "Leverkusen Arena",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3125",
+        "slug": "augsburg-3125",
+        "name": "Augsburg",
+        "short_name": "AUG",
+        "abbreviation": "AUG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Augsburg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4025",
+        "slug": "paderborn-4025",
+        "name": "Paderborn",
+        "short_name": "PAD",
+        "abbreviation": "PAD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/21/paderborn-svg-81240.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354191",
+        "date": "2026-12-19T11:30",
+        "status": "live",
+        "venue": "WWK Arena",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2691",
+        "slug": "mainz-2691",
+        "name": "Mainz",
+        "short_name": "MAZ",
+        "abbreviation": "MAZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/22/escudos-03-76978.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2695",
+        "slug": "colonia-2695",
+        "name": "Colônia",
+        "short_name": "COL",
+        "abbreviation": "COL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/FC_KOln.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354192",
+        "date": "2026-12-19T11:30",
+        "status": "live",
+        "venue": "Mainz Arena",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4224",
+        "slug": "bournemouth-4224",
+        "name": "Bournemouth",
+        "short_name": "BOU",
+        "abbreviation": "BOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/01/AFC_Bournemouth_2013_1.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6401",
+        "slug": "coventry-city-6401",
+        "name": "Coventry City",
+        "short_name": "CVC",
+        "abbreviation": "CVC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/03/coventry-city-svg-81974.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354584",
+        "date": "2026-12-19T12:00",
+        "status": "live",
+        "venue": "Vitality Stadium",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4409",
+        "slug": "leeds-united-4409",
+        "name": "Leeds United",
+        "short_name": "LEE",
+        "abbreviation": "LEE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/27/Leeds_United_F.C._logo.svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2673",
+        "slug": "fulham-2673",
+        "name": "Fulham",
+        "short_name": "FUL",
+        "abbreviation": "FUL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/04/fulham-svg-72605.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354588",
+        "date": "2026-12-19T12:00",
+        "status": "live",
+        "venue": "Elland Road",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2665",
+        "slug": "manchester-city-2665",
+        "name": "Manchester City",
+        "short_name": "MAC",
+        "abbreviation": "MAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/manchester-city.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3676",
+        "slug": "hull-city-3676",
+        "name": "Hull City",
+        "short_name": "HUL",
+        "abbreviation": "HUL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/03/logo_Hull_City_0v1xj0l.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354590",
+        "date": "2026-12-19T12:00",
+        "status": "live",
+        "venue": "City of Manchester",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/19-12-2026/Manchestercity-hull-city.ghtml"
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3971",
+        "slug": "nottingham-forest-3971",
+        "name": "Nottingham Forest",
+        "short_name": "NOT",
+        "abbreviation": "NOT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/27/nottingham_forest.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2668",
+        "slug": "everton-2668",
+        "name": "Everton",
+        "short_name": "EVE",
+        "abbreviation": "EVE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/11/everton-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354591",
+        "date": "2026-12-19T12:00",
+        "status": "live",
+        "venue": "City Ground",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6618",
+        "slug": "elversberg-6618",
+        "name": "Elversberg",
+        "short_name": "ELV",
+        "abbreviation": "ELV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/10/sv-elversberg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2689",
+        "slug": "hamburgo-2689",
+        "name": "Hamburgo",
+        "short_name": "HSV",
+        "abbreviation": "HSV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Hamburger_SV_1.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354195",
+        "date": "2026-12-19T12:00",
+        "status": "live",
+        "venue": "Waldstadion an der Kaiserlinde",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2638",
+        "slug": "valencia-2638",
+        "name": "Valencia",
+        "short_name": "VAL",
+        "abbreviation": "VAL",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/10/valencia.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2646",
+        "slug": "espanyol-2646",
+        "name": "Espanyol",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/02/RCD_Espanyol_crest.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353846",
+        "date": "2026-12-19T12:15",
+        "status": "live",
+        "venue": "Mestalla",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "La Liga 2026",
+        "slug": "la-liga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-la-liga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
+      }
+    },
     {
       "home_team": {
         "source_id": "ge-team-4435",
@@ -39,8 +448,6 @@
         "slug": "premier-league-2026",
         "season": "2026",
         "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
         "sport": "football",
         "source_id": "ge-api-premier-league-2026",
         "provider": "ge-github-api",
@@ -82,55 +489,10 @@
         "slug": "la-liga-2026",
         "season": "2026",
         "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
         "sport": "football",
         "source_id": "ge-api-la-liga-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3695",
-        "slug": "sassuolo-3695",
-        "name": "Sassuolo",
-        "short_name": "SAS",
-        "abbreviation": "SAS",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Unione_Sportiva_Sassuolo_Calcio.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2636",
-        "slug": "parma-2636",
-        "name": "Parma",
-        "short_name": "PAR",
-        "abbreviation": "PAR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Parma_Football_Club.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355437",
-        "date": "2026-12-19T11:00",
-        "status": "scheduled",
-        "venue": "Città del Tricolore",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Italiano 2026",
-        "slug": "campeonato-italiano-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "internacionais",
-        "category_label": "Internacionais",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-italiano-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
       }
     },
     {
@@ -168,399 +530,10 @@
         "slug": "mundial-de-clubes-masculino-2026",
         "season": "2026",
         "group": "Descobertas no GE",
-        "category": "outros",
-        "category_label": "Outros Esportes",
         "sport": "volleyball",
         "source_id": "ge-api-mundial-de-clubes-masculino-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/volei/mundial-masculino-de-clubes/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2686",
-        "slug": "bayer-leverkusen-2686",
-        "name": "Bayer Leverkusen",
-        "short_name": "BYL",
-        "abbreviation": "BYL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/bayersvg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2692",
-        "slug": "eintracht-frankfurt-2692",
-        "name": "Eintracht Frankfurt",
-        "short_name": "EFT",
-        "abbreviation": "EFT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Eintracht_Frankfurt.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354189",
-        "date": "2026-12-19T11:30",
-        "status": "scheduled",
-        "venue": "Leverkusen Arena",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3125",
-        "slug": "augsburg-3125",
-        "name": "Augsburg",
-        "short_name": "AUG",
-        "abbreviation": "AUG",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Augsburg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4025",
-        "slug": "paderborn-4025",
-        "name": "Paderborn",
-        "short_name": "PAD",
-        "abbreviation": "PAD",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/21/paderborn-svg-81240.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354191",
-        "date": "2026-12-19T11:30",
-        "status": "scheduled",
-        "venue": "WWK Arena",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2691",
-        "slug": "mainz-2691",
-        "name": "Mainz",
-        "short_name": "MAZ",
-        "abbreviation": "MAZ",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/22/escudos-03-76978.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2695",
-        "slug": "colonia-2695",
-        "name": "Colônia",
-        "short_name": "COL",
-        "abbreviation": "COL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/FC_KOln.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354192",
-        "date": "2026-12-19T11:30",
-        "status": "scheduled",
-        "venue": "Mainz Arena",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6618",
-        "slug": "elversberg-6618",
-        "name": "Elversberg",
-        "short_name": "ELV",
-        "abbreviation": "ELV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/10/sv-elversberg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2689",
-        "slug": "hamburgo-2689",
-        "name": "Hamburgo",
-        "short_name": "HSV",
-        "abbreviation": "HSV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Hamburger_SV_1.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354195",
-        "date": "2026-12-19T12:00",
-        "status": "scheduled",
-        "venue": "Waldstadion an der Kaiserlinde",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4224",
-        "slug": "bournemouth-4224",
-        "name": "Bournemouth",
-        "short_name": "BOU",
-        "abbreviation": "BOU",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/01/AFC_Bournemouth_2013_1.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6401",
-        "slug": "coventry-city-6401",
-        "name": "Coventry City",
-        "short_name": "CVC",
-        "abbreviation": "CVC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/03/coventry-city-svg-81974.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354584",
-        "date": "2026-12-19T12:00",
-        "status": "scheduled",
-        "venue": "Vitality Stadium",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Premier League 2026",
-        "slug": "premier-league-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-premier-league-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4409",
-        "slug": "leeds-united-4409",
-        "name": "Leeds United",
-        "short_name": "LEE",
-        "abbreviation": "LEE",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/27/Leeds_United_F.C._logo.svg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2673",
-        "slug": "fulham-2673",
-        "name": "Fulham",
-        "short_name": "FUL",
-        "abbreviation": "FUL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/04/fulham-svg-72605.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354588",
-        "date": "2026-12-19T12:00",
-        "status": "scheduled",
-        "venue": "Elland Road",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Premier League 2026",
-        "slug": "premier-league-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-premier-league-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2665",
-        "slug": "manchester-city-2665",
-        "name": "Manchester City",
-        "short_name": "MAC",
-        "abbreviation": "MAC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/manchester-city.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-3676",
-        "slug": "hull-city-3676",
-        "name": "Hull City",
-        "short_name": "HUL",
-        "abbreviation": "HUL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/03/logo_Hull_City_0v1xj0l.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354590",
-        "date": "2026-12-19T12:00",
-        "status": "finished",
-        "venue": "City of Manchester",
-        "phase": "",
-        "round": "",
-        "home_score": 1,
-        "away_score": 0,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/19-12-2026/Manchestercity-hull-city.ghtml"
-      },
-      "competition": {
-        "name": "Premier League 2026",
-        "slug": "premier-league-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-premier-league-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3971",
-        "slug": "nottingham-forest-3971",
-        "name": "Nottingham Forest",
-        "short_name": "NOT",
-        "abbreviation": "NOT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/02/27/nottingham_forest.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2668",
-        "slug": "everton-2668",
-        "name": "Everton",
-        "short_name": "EVE",
-        "abbreviation": "EVE",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/11/everton-svg.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354591",
-        "date": "2026-12-19T12:00",
-        "status": "scheduled",
-        "venue": "City Ground",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Premier League 2026",
-        "slug": "premier-league-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-premier-league-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2638",
-        "slug": "valencia-2638",
-        "name": "Valencia",
-        "short_name": "VAL",
-        "abbreviation": "VAL",
-        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/10/valencia.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2646",
-        "slug": "espanyol-2646",
-        "name": "Espanyol",
-        "short_name": "ESP",
-        "abbreviation": "ESP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/02/RCD_Espanyol_crest.svg"
-      },
-      "match": {
-        "source_id": "ge-match-353846",
-        "date": "2026-12-19T12:15",
-        "status": "scheduled",
-        "venue": "Mestalla",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "La Liga 2026",
-        "slug": "la-liga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-la-liga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
       }
     },
     {
@@ -598,12 +571,51 @@
         "slug": "campeonato-italiano-2026",
         "season": "2026",
         "group": "Campeonatos internacionais 2026/2027",
-        "category": "internacionais",
-        "category_label": "Internacionais",
         "sport": "football",
         "source_id": "ge-api-campeonato-italiano-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2667",
+        "slug": "liverpool-2667",
+        "name": "Liverpool",
+        "short_name": "LIV",
+        "abbreviation": "LIV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/30/Liverpool.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2664",
+        "slug": "tottenham-2664",
+        "name": "Tottenham",
+        "short_name": "TOT",
+        "abbreviation": "TOT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/tottenham.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354589",
+        "date": "2026-12-19T14:30",
+        "status": "scheduled",
+        "venue": "Anfield",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/19-12-2026/Liverpool-Tottenham.ghtml"
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
       }
     },
     {
@@ -641,8 +653,6 @@
         "slug": "la-liga-2026",
         "season": "2026",
         "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
         "sport": "football",
         "source_id": "ge-api-la-liga-2026",
         "provider": "ge-github-api",
@@ -684,55 +694,10 @@
         "slug": "bundesliga-2026",
         "season": "2026",
         "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
         "sport": "football",
         "source_id": "ge-api-bundesliga-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2667",
-        "slug": "liverpool-2667",
-        "name": "Liverpool",
-        "short_name": "LIV",
-        "abbreviation": "LIV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/30/Liverpool.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2664",
-        "slug": "tottenham-2664",
-        "name": "Tottenham",
-        "short_name": "TOT",
-        "abbreviation": "TOT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/tottenham.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354589",
-        "date": "2026-12-19T14:30",
-        "status": "scheduled",
-        "venue": "Anfield",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/19-12-2026/Liverpool-Tottenham.ghtml"
-      },
-      "competition": {
-        "name": "Premier League 2026",
-        "slug": "premier-league-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
-        "sport": "football",
-        "source_id": "ge-api-premier-league-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
       }
     },
     {
@@ -770,8 +735,6 @@
         "slug": "mundial-de-clubes-masculino-2026",
         "season": "2026",
         "group": "Descobertas no GE",
-        "category": "outros",
-        "category_label": "Outros Esportes",
         "sport": "volleyball",
         "source_id": "ge-api-mundial-de-clubes-masculino-2026",
         "provider": "ge-github-api",
@@ -813,8 +776,6 @@
         "slug": "copa-maria-bonita-2026",
         "season": "2026",
         "group": "Regionais e estaduais",
-        "category": "regionais",
-        "category_label": "Regionais",
         "sport": "football",
         "source_id": "ge-api-copa-maria-bonita-2026",
         "provider": "ge-github-api",
@@ -856,8 +817,6 @@
         "slug": "superliga-feminina-de-volei-2026",
         "season": "2026",
         "group": "Outros esportes",
-        "category": "outros",
-        "category_label": "Outros Esportes",
         "sport": "volleyball",
         "source_id": "ge-api-superliga-feminina-de-volei-2026",
         "provider": "ge-github-api",
@@ -899,8 +858,6 @@
         "slug": "campeonato-italiano-2026",
         "season": "2026",
         "group": "Campeonatos internacionais 2026/2027",
-        "category": "internacionais",
-        "category_label": "Internacionais",
         "sport": "football",
         "source_id": "ge-api-campeonato-italiano-2026",
         "provider": "ge-github-api",
@@ -942,8 +899,6 @@
         "slug": "la-liga-2026",
         "season": "2026",
         "group": "Campeonatos internacionais 2026/2027",
-        "category": "nacionais",
-        "category_label": "Nacionais",
         "sport": "football",
         "source_id": "ge-api-la-liga-2026",
         "provider": "ge-github-api",
@@ -985,8 +940,6 @@
         "slug": "nbb-2026-27-2026",
         "season": "2026",
         "group": "Outros esportes",
-        "category": "outros",
-        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-nbb-2026-27-2026",
         "provider": "ge-github-api",
@@ -1028,8 +981,6 @@
         "slug": "superliga-feminina-de-volei-2026",
         "season": "2026",
         "group": "Outros esportes",
-        "category": "outros",
-        "category_label": "Outros Esportes",
         "sport": "volleyball",
         "source_id": "ge-api-superliga-feminina-de-volei-2026",
         "provider": "ge-github-api",
@@ -1071,8 +1022,6 @@
         "slug": "nfl-2026-27-2026",
         "season": "2026",
         "group": "Outros esportes",
-        "category": "outros",
-        "category_label": "Outros Esportes",
         "sport": "american-football",
         "source_id": "ge-api-nfl-2026-27-2026",
         "provider": "ge-github-api",
@@ -1114,8 +1063,6 @@
         "slug": "nba-2026-27-2026",
         "season": "2026",
         "group": "Outros esportes",
-        "category": "outros",
-        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-nba-2026-27-2026",
         "provider": "ge-github-api",
@@ -1157,8 +1104,6 @@
         "slug": "copa-maria-bonita-2026",
         "season": "2026",
         "group": "Regionais e estaduais",
-        "category": "regionais",
-        "category_label": "Regionais",
         "sport": "football",
         "source_id": "ge-api-copa-maria-bonita-2026",
         "provider": "ge-github-api",
@@ -1200,8 +1145,6 @@
         "slug": "superliga-feminina-de-volei-2026",
         "season": "2026",
         "group": "Outros esportes",
-        "category": "outros",
-        "category_label": "Outros Esportes",
         "sport": "volleyball",
         "source_id": "ge-api-superliga-feminina-de-volei-2026",
         "provider": "ge-github-api",
@@ -1243,8 +1186,6 @@
         "slug": "nba-2026-27-2026",
         "season": "2026",
         "group": "Outros esportes",
-        "category": "outros",
-        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-nba-2026-27-2026",
         "provider": "ge-github-api",
@@ -1286,8 +1227,6 @@
         "slug": "nba-2026-27-2026",
         "season": "2026",
         "group": "Outros esportes",
-        "category": "outros",
-        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-nba-2026-27-2026",
         "provider": "ge-github-api",
@@ -1329,8 +1268,6 @@
         "slug": "nfl-2026-27-2026",
         "season": "2026",
         "group": "Outros esportes",
-        "category": "outros",
-        "category_label": "Outros Esportes",
         "sport": "american-football",
         "source_id": "ge-api-nfl-2026-27-2026",
         "provider": "ge-github-api",
@@ -1372,8 +1309,6 @@
         "slug": "nba-2026-27-2026",
         "season": "2026",
         "group": "Outros esportes",
-        "category": "outros",
-        "category_label": "Outros Esportes",
         "sport": "basketball",
         "source_id": "ge-api-nba-2026-27-2026",
         "provider": "ge-github-api",

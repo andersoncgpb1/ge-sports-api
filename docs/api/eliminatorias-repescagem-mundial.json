@@ -1,13 +1,10 @@
 {
-  "api_version": "2.0",
-  "generated_at": "2026-12-19T15:48:55.564406+00:00",
+  "generated_at": "2026-12-19T15:54:55.300712+00:00",
   "competition": {
     "name": "eliminatórias - repescagem mundial 2026",
     "slug": "eliminatorias-repescagem-mundial-2026",
     "season": "2026",
     "group": "Internacionais",
-    "category": "selecoes",
-    "category_label": "Seleções",
     "sport": "football",
     "source_id": "ge-api-eliminatorias-repescagem-mundial-2026",
     "provider": "ge-github-api",
@@ -18,8 +15,7 @@
     "teams": 4,
     "matches": 2,
     "standings": 0,
-    "live": 0,
-    "today": 0
+    "live": 0
   },
   "captured_endpoints": [],
   "teams": [
@@ -92,8 +88,6 @@
         "slug": "eliminatorias-repescagem-mundial-2026",
         "season": "2026",
         "group": "Internacionais",
-        "category": "selecoes",
-        "category_label": "Seleções",
         "sport": "football",
         "source_id": "ge-api-eliminatorias-repescagem-mundial-2026",
         "provider": "ge-github-api",
@@ -135,8 +129,6 @@
         "slug": "eliminatorias-repescagem-mundial-2026",
         "season": "2026",
         "group": "Internacionais",
-        "category": "selecoes",
-        "category_label": "Seleções",
         "sport": "football",
         "source_id": "ge-api-eliminatorias-repescagem-mundial-2026",
         "provider": "ge-github-api",
