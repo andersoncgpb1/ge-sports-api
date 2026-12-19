@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:23:41.253055+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "La Liga 2026",
     "slug": "la-liga-2026",
@@ -200,7 +201,7 @@
       },
       "match": {
         "source_id": "ge-match-353845",
-        "date": "2026-12-19T10:00",
+        "date": "19-12-2026 10:00",
         "status": "finished",
         "venue": "Ramón Sánchez Pizjuán",
         "phase": "",
@@ -241,7 +242,7 @@
       },
       "match": {
         "source_id": "ge-match-353846",
-        "date": "2026-12-19T12:15",
+        "date": "19-12-2026 12:15",
         "status": "scheduled",
         "venue": "Mestalla",
         "phase": "",
@@ -282,7 +283,7 @@
       },
       "match": {
         "source_id": "ge-match-353843",
-        "date": "2026-12-19T14:30",
+        "date": "19-12-2026 14:30",
         "status": "scheduled",
         "venue": "Reyno de Navarra",
         "phase": "",
@@ -323,7 +324,7 @@
       },
       "match": {
         "source_id": "ge-match-353841",
-        "date": "2026-12-19T17:00",
+        "date": "19-12-2026 17:00",
         "status": "scheduled",
         "venue": "Camp Nou",
         "phase": "",
@@ -364,7 +365,7 @@
       },
       "match": {
         "source_id": "ge-match-353844",
-        "date": "2026-12-20T10:00",
+        "date": "20-12-2026 10:00",
         "status": "scheduled",
         "venue": "Vallecas",
         "phase": "",
@@ -405,7 +406,7 @@
       },
       "match": {
         "source_id": "ge-match-353839",
-        "date": "2026-12-20T12:15",
+        "date": "20-12-2026 12:15",
         "status": "scheduled",
         "venue": "Balaídos",
         "phase": "",
@@ -446,7 +447,7 @@
       },
       "match": {
         "source_id": "ge-match-353837",
-        "date": "2026-12-20T14:30",
+        "date": "20-12-2026 14:30",
         "status": "scheduled",
         "venue": "Mendizorrotza",
         "phase": "",
@@ -487,7 +488,7 @@
       },
       "match": {
         "source_id": "ge-match-353842",
-        "date": "2026-12-20T14:30",
+        "date": "20-12-2026 14:30",
         "status": "scheduled",
         "venue": "Coliseum Alfonso Pérez",
         "phase": "",
@@ -528,7 +529,7 @@
       },
       "match": {
         "source_id": "ge-match-353840",
-        "date": "2026-12-20T17:00",
+        "date": "20-12-2026 17:00",
         "status": "scheduled",
         "venue": "Riazor",
         "phase": "",
@@ -569,7 +570,7 @@
       },
       "match": {
         "source_id": "ge-match-353838",
-        "date": "2026-12-21T17:00",
+        "date": "21-12-2026 17:00",
         "status": "scheduled",
         "venue": "San Mamés",
         "phase": "",

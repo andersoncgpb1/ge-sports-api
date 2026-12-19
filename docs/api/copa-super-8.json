@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "copa super 8 2026",
     "slug": "copa-super-8-2026",
@@ -56,7 +57,7 @@
       },
       "match": {
         "source_id": "ge-match-348535",
-        "date": "2026-01-31T17:00",
+        "date": "31-01-2026 17:00",
         "status": "finished",
         "venue": "Henrique Villaboim",
         "phase": "",

@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "paranaense 2027",
     "slug": "paranaense-2027",
@@ -142,7 +143,7 @@
       },
       "match": {
         "source_id": "ge-match-359152",
-        "date": "2027-01-06T20:00:00",
+        "date": "06-01-2027 20:00",
         "status": "scheduled",
         "venue": "Couto Pereira",
         "phase": "Primeira fase",
@@ -183,7 +184,7 @@
       },
       "match": {
         "source_id": "ge-match-359153",
-        "date": "2027-01-06T20:00:00",
+        "date": "06-01-2027 20:00",
         "status": "scheduled",
         "venue": "Germano Krüger",
         "phase": "Primeira fase",
@@ -224,7 +225,7 @@
       },
       "match": {
         "source_id": "ge-match-359154",
-        "date": "2027-01-06T20:00:00",
+        "date": "06-01-2027 20:00",
         "status": "scheduled",
         "venue": "Estádio do ABC",
         "phase": "Primeira fase",
@@ -265,7 +266,7 @@
       },
       "match": {
         "source_id": "ge-match-359155",
-        "date": "2027-01-06T20:00:00",
+        "date": "06-01-2027 20:00",
         "status": "scheduled",
         "venue": "Pinhão",
         "phase": "Primeira fase",
@@ -306,7 +307,7 @@
       },
       "match": {
         "source_id": "ge-match-359156",
-        "date": "2027-01-06T20:00:00",
+        "date": "06-01-2027 20:00",
         "status": "scheduled",
         "venue": "Durival Britto",
         "phase": "Primeira fase",
@@ -347,7 +348,7 @@
       },
       "match": {
         "source_id": "ge-match-359157",
-        "date": "2027-01-06T20:00:00",
+        "date": "06-01-2027 20:00",
         "status": "scheduled",
         "venue": "Arena da Baixada",
         "phase": "Primeira fase",
@@ -388,7 +389,7 @@
       },
       "match": {
         "source_id": "ge-match-359158",
-        "date": "2027-01-09T16:00:00",
+        "date": "09-01-2027 16:00",
         "status": "scheduled",
         "venue": "Arnaldo Busatto",
         "phase": "Primeira fase",
@@ -429,7 +430,7 @@
       },
       "match": {
         "source_id": "ge-match-359159",
-        "date": "2027-01-09T16:00:00",
+        "date": "09-01-2027 16:00",
         "status": "scheduled",
         "venue": "Willie Davids",
         "phase": "Primeira fase",
@@ -470,7 +471,7 @@
       },
       "match": {
         "source_id": "ge-match-359160",
-        "date": "2027-01-09T16:00:00",
+        "date": "09-01-2027 16:00",
         "status": "scheduled",
         "venue": "VGD",
         "phase": "Primeira fase",
@@ -511,7 +512,7 @@
       },
       "match": {
         "source_id": "ge-match-359161",
-        "date": "2027-01-09T16:00:00",
+        "date": "09-01-2027 16:00",
         "status": "scheduled",
         "venue": "Durival Britto",
         "phase": "Primeira fase",
@@ -552,7 +553,7 @@
       },
       "match": {
         "source_id": "ge-match-359162",
-        "date": "2027-01-09T16:00:00",
+        "date": "09-01-2027 16:00",
         "status": "scheduled",
         "venue": "Pinhão",
         "phase": "Primeira fase",
@@ -593,7 +594,7 @@
       },
       "match": {
         "source_id": "ge-match-359163",
-        "date": "2027-01-09T16:00:00",
+        "date": "09-01-2027 16:00",
         "status": "scheduled",
         "venue": "Arena da Baixada",
         "phase": "Primeira fase",
@@ -634,7 +635,7 @@
       },
       "match": {
         "source_id": "ge-match-359164",
-        "date": "2027-01-13T20:00:00",
+        "date": "13-01-2027 20:00",
         "status": "scheduled",
         "venue": "Couto Pereira",
         "phase": "Primeira fase",
@@ -675,7 +676,7 @@
       },
       "match": {
         "source_id": "ge-match-359165",
-        "date": "2027-01-13T20:00:00",
+        "date": "13-01-2027 20:00",
         "status": "scheduled",
         "venue": "Felipão (PR)",
         "phase": "Primeira fase",
@@ -716,7 +717,7 @@
       },
       "match": {
         "source_id": "ge-match-359166",
-        "date": "2027-01-13T20:00:00",
+        "date": "13-01-2027 20:00",
         "status": "scheduled",
         "venue": "Albino Turbay",
         "phase": "Primeira fase",
@@ -757,7 +758,7 @@
       },
       "match": {
         "source_id": "ge-match-359167",
-        "date": "2027-01-13T20:00:00",
+        "date": "13-01-2027 20:00",
         "status": "scheduled",
         "venue": "VGD",
         "phase": "Primeira fase",
@@ -798,7 +799,7 @@
       },
       "match": {
         "source_id": "ge-match-359168",
-        "date": "2027-01-13T20:00:00",
+        "date": "13-01-2027 20:00",
         "status": "scheduled",
         "venue": "Estádio do ABC",
         "phase": "Primeira fase",
@@ -839,7 +840,7 @@
       },
       "match": {
         "source_id": "ge-match-359169",
-        "date": "2027-01-13T20:00:00",
+        "date": "13-01-2027 20:00",
         "status": "scheduled",
         "venue": "Os Pioneiros",
         "phase": "Primeira fase",
@@ -880,7 +881,7 @@
       },
       "match": {
         "source_id": "ge-match-359170",
-        "date": "2027-01-16T16:00:00",
+        "date": "16-01-2027 16:00",
         "status": "scheduled",
         "venue": "Waldomiro Wagner",
         "phase": "Primeira fase",
@@ -921,7 +922,7 @@
       },
       "match": {
         "source_id": "ge-match-359171",
-        "date": "2027-01-16T16:00:00",
+        "date": "16-01-2027 16:00",
         "status": "scheduled",
         "venue": "Germano Krüger",
         "phase": "Primeira fase",
@@ -962,7 +963,7 @@
       },
       "match": {
         "source_id": "ge-match-359172",
-        "date": "2027-01-16T16:00:00",
+        "date": "16-01-2027 16:00",
         "status": "scheduled",
         "venue": "Arnaldo Busatto",
         "phase": "Primeira fase",
@@ -1003,7 +1004,7 @@
       },
       "match": {
         "source_id": "ge-match-359173",
-        "date": "2027-01-16T16:00:00",
+        "date": "16-01-2027 16:00",
         "status": "scheduled",
         "venue": "Arena da Baixada",
         "phase": "Primeira fase",
@@ -1044,7 +1045,7 @@
       },
       "match": {
         "source_id": "ge-match-359174",
-        "date": "2027-01-16T16:00:00",
+        "date": "16-01-2027 16:00",
         "status": "scheduled",
         "venue": "Estádio do ABC",
         "phase": "Primeira fase",
@@ -1085,7 +1086,7 @@
       },
       "match": {
         "source_id": "ge-match-359175",
-        "date": "2027-01-16T16:00:00",
+        "date": "16-01-2027 16:00",
         "status": "scheduled",
         "venue": "Os Pioneiros",
         "phase": "Primeira fase",
@@ -1126,7 +1127,7 @@
       },
       "match": {
         "source_id": "ge-match-359176",
-        "date": "2027-01-20T20:00:00",
+        "date": "20-01-2027 20:00",
         "status": "scheduled",
         "venue": "Durival Britto",
         "phase": "Primeira fase",
@@ -1167,7 +1168,7 @@
       },
       "match": {
         "source_id": "ge-match-359177",
-        "date": "2027-01-20T20:00:00",
+        "date": "20-01-2027 20:00",
         "status": "scheduled",
         "venue": "Arnaldo Busatto",
         "phase": "Primeira fase",
@@ -1208,7 +1209,7 @@
       },
       "match": {
         "source_id": "ge-match-359178",
-        "date": "2027-01-20T20:00:00",
+        "date": "20-01-2027 20:00",
         "status": "scheduled",
         "venue": "Willie Davids",
         "phase": "Primeira fase",
@@ -1249,7 +1250,7 @@
       },
       "match": {
         "source_id": "ge-match-359179",
-        "date": "2027-01-20T20:00:00",
+        "date": "20-01-2027 20:00",
         "status": "scheduled",
         "venue": "Pinhão",
         "phase": "Primeira fase",
@@ -1290,7 +1291,7 @@
       },
       "match": {
         "source_id": "ge-match-359180",
-        "date": "2027-01-20T20:00:00",
+        "date": "20-01-2027 20:00",
         "status": "scheduled",
         "venue": "Albino Turbay",
         "phase": "Primeira fase",
@@ -1331,7 +1332,7 @@
       },
       "match": {
         "source_id": "ge-match-359181",
-        "date": "2027-01-20T20:00:00",
+        "date": "20-01-2027 20:00",
         "status": "scheduled",
         "venue": "VGD",
         "phase": "Primeira fase",
@@ -1372,7 +1373,7 @@
       },
       "match": {
         "source_id": "ge-match-359182",
-        "date": "2027-01-23T16:00:00",
+        "date": "23-01-2027 16:00",
         "status": "scheduled",
         "venue": "Os Pioneiros",
         "phase": "Primeira fase",
@@ -1413,7 +1414,7 @@
       },
       "match": {
         "source_id": "ge-match-359183",
-        "date": "2027-01-23T16:00:00",
+        "date": "23-01-2027 16:00",
         "status": "scheduled",
         "venue": "Germano Krüger",
         "phase": "Primeira fase",
@@ -1454,7 +1455,7 @@
       },
       "match": {
         "source_id": "ge-match-359184",
-        "date": "2027-01-23T16:00:00",
+        "date": "23-01-2027 16:00",
         "status": "scheduled",
         "venue": "Willie Davids",
         "phase": "Primeira fase",
@@ -1495,7 +1496,7 @@
       },
       "match": {
         "source_id": "ge-match-359185",
-        "date": "2027-01-23T16:00:00",
+        "date": "23-01-2027 16:00",
         "status": "scheduled",
         "venue": "Couto Pereira",
         "phase": "Primeira fase",
@@ -1536,7 +1537,7 @@
       },
       "match": {
         "source_id": "ge-match-359186",
-        "date": "2027-01-23T16:00:00",
+        "date": "23-01-2027 16:00",
         "status": "scheduled",
         "venue": "Albino Turbay",
         "phase": "Primeira fase",
@@ -1577,7 +1578,7 @@
       },
       "match": {
         "source_id": "ge-match-359187",
-        "date": "2027-01-23T16:00:00",
+        "date": "23-01-2027 16:00",
         "status": "scheduled",
         "venue": "Felipão (PR)",
         "phase": "Primeira fase",
@@ -1668,43 +1669,43 @@
           "values": {
             "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "vitorias": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0
+            "gols-pro": 0,
+            "pontos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Cianorte",
           "values": {
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
+            "empates": 0,
             "vitorias": 0,
-            "gols-pro": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Londrina",
           "values": {
-            "empates": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
-            "jogos": 0
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "vitorias": 0
           }
         },
         {
@@ -1713,11 +1714,11 @@
           "values": {
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
+            "empates": 0,
             "pontos": 0,
             "jogos": 0,
-            "empates": 0,
+            "aproveitamento": 0,
             "gols-contra": 0,
             "gols-pro": 0
           }
@@ -1729,27 +1730,27 @@
             "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "gols-contra": 0,
-            "pontos": 0
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "São Joseense",
           "values": {
-            "derrotas": 0,
-            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0
+            "gols-contra": 0
           }
         }
       ]
@@ -1821,12 +1822,12 @@
           "values": {
             "aproveitamento": 0,
             "derrotas": 0,
-            "gols-contra": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
             "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
+            "saldo-de-gols": 0,
+            "pontos": 0,
             "vitorias": 0
           }
         },
@@ -1834,45 +1835,45 @@
           "position": 1,
           "team": "Coritiba",
           "values": {
-            "gols-contra": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "derrotas": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "FC Cascavel",
           "values": {
-            "gols-pro": 0,
-            "jogos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
-            "gols-contra": 0,
+            "empates": 0,
+            "jogos": 0,
             "pontos": 0,
+            "gols-pro": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Foz do Iguaçu",
           "values": {
-            "aproveitamento": 0,
-            "gols-contra": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "derrotas": 0,
-            "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "empates": 0
           }
         },
         {
@@ -1880,12 +1881,12 @@
           "team": "Operário-PR",
           "values": {
             "aproveitamento": 0,
+            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
             "derrotas": 0,
-            "empates": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0
           }
@@ -1894,15 +1895,15 @@
           "position": 1,
           "team": "Paranavaí",
           "values": {
-            "gols-pro": 0,
+            "empates": 0,
             "jogos": 0,
-            "pontos": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "empates": 0,
+            "derrotas": 0,
             "gols-contra": 0,
-            "saldo-de-gols": 0,
-            "derrotas": 0
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         }
       ]

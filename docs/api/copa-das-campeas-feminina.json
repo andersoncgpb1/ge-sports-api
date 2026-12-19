@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "Copa das Campeãs Feminina 2027",
     "slug": "copa-das-campeas-feminina-2027",
@@ -88,7 +89,7 @@
       },
       "match": {
         "source_id": "ge-match-359373",
-        "date": "2026-10-25T04:00:00",
+        "date": "25-10-2026 04:00",
         "status": "finished",
         "venue": "Shangcheng Sports Centre",
         "phase": "Primeira fase",
@@ -129,7 +130,7 @@
       },
       "match": {
         "source_id": "ge-match-359374",
-        "date": "2026-12-12T16:00:00",
+        "date": "12-12-2026 16:00",
         "status": "finished",
         "venue": "Olímpico de Rabat",
         "phase": "Segunda fase",
@@ -170,7 +171,7 @@
       },
       "match": {
         "source_id": "ge-match-360050",
-        "date": "2027-01-26T21:30:00",
+        "date": "26-01-2027 21:30",
         "status": "scheduled",
         "venue": "Nu Stadium",
         "phase": "Semifinal",
@@ -211,7 +212,7 @@
       },
       "match": {
         "source_id": "ge-match-359375",
-        "date": "2027-01-27T21:30:00",
+        "date": "27-01-2027 21:30",
         "status": "scheduled",
         "venue": "Nu Stadium",
         "phase": "Semifinal",

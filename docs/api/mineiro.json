@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "Mineiro 2027",
     "slug": "mineiro-2027",
@@ -142,7 +143,7 @@
       },
       "match": {
         "source_id": "ge-match-359214",
-        "date": "2027-01-03T17:00:00",
+        "date": "03-01-2027 17:00",
         "status": "scheduled",
         "venue": "Arena Credinor",
         "phase": "Primeira fase",
@@ -183,7 +184,7 @@
       },
       "match": {
         "source_id": "ge-match-359215",
-        "date": "2027-01-06T19:00:00",
+        "date": "06-01-2027 19:00",
         "status": "scheduled",
         "venue": "Manduzão",
         "phase": "Primeira fase",
@@ -224,7 +225,7 @@
       },
       "match": {
         "source_id": "ge-match-359216",
-        "date": "2027-01-06T19:00:00",
+        "date": "06-01-2027 19:00",
         "status": "scheduled",
         "venue": "Tombos",
         "phase": "Primeira fase",
@@ -265,7 +266,7 @@
       },
       "match": {
         "source_id": "ge-match-359217",
-        "date": "2027-01-06T19:30:00",
+        "date": "06-01-2027 19:30",
         "status": "scheduled",
         "venue": "Arena Urbsan",
         "phase": "Primeira fase",
@@ -306,7 +307,7 @@
       },
       "match": {
         "source_id": "ge-match-359218",
-        "date": "2027-01-06T19:30:00",
+        "date": "06-01-2027 19:30",
         "status": "scheduled",
         "venue": "Castor Cifuentes",
         "phase": "Primeira fase",
@@ -347,7 +348,7 @@
       },
       "match": {
         "source_id": "ge-match-359810",
-        "date": "2027-01-06T20:00:00",
+        "date": "06-01-2027 20:00",
         "status": "scheduled",
         "venue": "Arena MRV",
         "phase": "Primeira fase",
@@ -388,7 +389,7 @@
       },
       "match": {
         "source_id": "ge-match-359220",
-        "date": "2027-01-09T16:00:00",
+        "date": "09-01-2027 16:00",
         "status": "scheduled",
         "venue": "Independência",
         "phase": "Primeira fase",
@@ -429,7 +430,7 @@
       },
       "match": {
         "source_id": "ge-match-359221",
-        "date": "2027-01-09T16:00:00",
+        "date": "09-01-2027 16:00",
         "status": "scheduled",
         "venue": "Arena do Jacaré",
         "phase": "Primeira fase",
@@ -470,7 +471,7 @@
       },
       "match": {
         "source_id": "ge-match-359223",
-        "date": "2027-01-09T18:00:00",
+        "date": "09-01-2027 18:00",
         "status": "scheduled",
         "venue": "Parque do Sabiá",
         "phase": "Primeira fase",
@@ -511,7 +512,7 @@
       },
       "match": {
         "source_id": "ge-match-359224",
-        "date": "2027-01-09T19:30:00",
+        "date": "09-01-2027 19:30",
         "status": "scheduled",
         "venue": "Zama Maciel",
         "phase": "Primeira fase",
@@ -552,7 +553,7 @@
       },
       "match": {
         "source_id": "ge-match-359812",
-        "date": "2027-01-10T16:00:00",
+        "date": "10-01-2027 16:00",
         "status": "scheduled",
         "venue": "Municipal de Varginha",
         "phase": "Primeira fase",
@@ -593,7 +594,7 @@
       },
       "match": {
         "source_id": "ge-match-359225",
-        "date": "2027-01-10T17:00:00",
+        "date": "10-01-2027 17:00",
         "status": "scheduled",
         "venue": "Mineirão",
         "phase": "Primeira fase",
@@ -634,7 +635,7 @@
       },
       "match": {
         "source_id": "ge-match-359226",
-        "date": "2027-01-13T19:00:00",
+        "date": "13-01-2027 19:00",
         "status": "scheduled",
         "venue": "Manduzão",
         "phase": "Primeira fase",
@@ -675,7 +676,7 @@
       },
       "match": {
         "source_id": "ge-match-359227",
-        "date": "2027-01-13T19:00:00",
+        "date": "13-01-2027 19:00",
         "status": "scheduled",
         "venue": "Tombos",
         "phase": "Primeira fase",
@@ -716,7 +717,7 @@
       },
       "match": {
         "source_id": "ge-match-359228",
-        "date": "2027-01-13T19:30:00",
+        "date": "13-01-2027 19:30",
         "status": "scheduled",
         "venue": "Arena Urbsan",
         "phase": "Primeira fase",
@@ -757,7 +758,7 @@
       },
       "match": {
         "source_id": "ge-match-359813",
-        "date": "2027-01-13T19:30:00",
+        "date": "13-01-2027 19:30",
         "status": "scheduled",
         "venue": "Castor Cifuentes",
         "phase": "Primeira fase",
@@ -798,7 +799,7 @@
       },
       "match": {
         "source_id": "ge-match-359230",
-        "date": "2027-01-13T20:00:00",
+        "date": "13-01-2027 20:00",
         "status": "scheduled",
         "venue": "Arena MRV",
         "phase": "Primeira fase",
@@ -839,7 +840,7 @@
       },
       "match": {
         "source_id": "ge-match-359231",
-        "date": "2027-01-13T20:00:00",
+        "date": "13-01-2027 20:00",
         "status": "scheduled",
         "venue": "Arena Credinor",
         "phase": "Primeira fase",
@@ -880,7 +881,7 @@
       },
       "match": {
         "source_id": "ge-match-359232",
-        "date": "2027-01-16T16:00:00",
+        "date": "16-01-2027 16:00",
         "status": "scheduled",
         "venue": "Independência",
         "phase": "Primeira fase",
@@ -921,7 +922,7 @@
       },
       "match": {
         "source_id": "ge-match-359233",
-        "date": "2027-01-16T16:00:00",
+        "date": "16-01-2027 16:00",
         "status": "scheduled",
         "venue": "Arena do Jacaré",
         "phase": "Primeira fase",
@@ -962,7 +963,7 @@
       },
       "match": {
         "source_id": "ge-match-359814",
-        "date": "2027-01-16T16:00:00",
+        "date": "16-01-2027 16:00",
         "status": "scheduled",
         "venue": "Municipal de Varginha",
         "phase": "Primeira fase",
@@ -1003,7 +1004,7 @@
       },
       "match": {
         "source_id": "ge-match-359235",
-        "date": "2027-01-16T18:00:00",
+        "date": "16-01-2027 18:00",
         "status": "scheduled",
         "venue": "Parque do Sabiá",
         "phase": "Primeira fase",
@@ -1044,7 +1045,7 @@
       },
       "match": {
         "source_id": "ge-match-359236",
-        "date": "2027-01-16T19:30:00",
+        "date": "16-01-2027 19:30",
         "status": "scheduled",
         "venue": "Zama Maciel",
         "phase": "Primeira fase",
@@ -1085,7 +1086,7 @@
       },
       "match": {
         "source_id": "ge-match-359237",
-        "date": "2027-01-17T17:00:00",
+        "date": "17-01-2027 17:00",
         "status": "scheduled",
         "venue": "Mineirão",
         "phase": "Primeira fase",
@@ -1126,7 +1127,7 @@
       },
       "match": {
         "source_id": "ge-match-359238",
-        "date": "2027-01-20T19:00:00",
+        "date": "20-01-2027 19:00",
         "status": "scheduled",
         "venue": "Manduzão",
         "phase": "Primeira fase",
@@ -1167,7 +1168,7 @@
       },
       "match": {
         "source_id": "ge-match-359239",
-        "date": "2027-01-20T19:00:00",
+        "date": "20-01-2027 19:00",
         "status": "scheduled",
         "venue": "Tombos",
         "phase": "Primeira fase",
@@ -1208,7 +1209,7 @@
       },
       "match": {
         "source_id": "ge-match-359240",
-        "date": "2027-01-20T19:30:00",
+        "date": "20-01-2027 19:30",
         "status": "scheduled",
         "venue": "Arena Urbsan",
         "phase": "Primeira fase",
@@ -1249,7 +1250,7 @@
       },
       "match": {
         "source_id": "ge-match-359241",
-        "date": "2027-01-20T19:30:00",
+        "date": "20-01-2027 19:30",
         "status": "scheduled",
         "venue": "Castor Cifuentes",
         "phase": "Primeira fase",
@@ -1290,7 +1291,7 @@
       },
       "match": {
         "source_id": "ge-match-359242",
-        "date": "2027-01-20T20:00:00",
+        "date": "20-01-2027 20:00",
         "status": "scheduled",
         "venue": "Arena MRV",
         "phase": "Primeira fase",
@@ -1331,7 +1332,7 @@
       },
       "match": {
         "source_id": "ge-match-359815",
-        "date": "2027-01-20T20:00:00",
+        "date": "20-01-2027 20:00",
         "status": "scheduled",
         "venue": "Arena Credinor",
         "phase": "Primeira fase",
@@ -1372,7 +1373,7 @@
       },
       "match": {
         "source_id": "ge-match-359244",
-        "date": "2027-01-23T16:00:00",
+        "date": "23-01-2027 16:00",
         "status": "scheduled",
         "venue": "Independência",
         "phase": "Primeira fase",
@@ -1413,7 +1414,7 @@
       },
       "match": {
         "source_id": "ge-match-359245",
-        "date": "2027-01-23T16:00:00",
+        "date": "23-01-2027 16:00",
         "status": "scheduled",
         "venue": "Mineirão",
         "phase": "Primeira fase",
@@ -1454,7 +1455,7 @@
       },
       "match": {
         "source_id": "ge-match-359246",
-        "date": "2027-01-23T16:00:00",
+        "date": "23-01-2027 16:00",
         "status": "scheduled",
         "venue": "Arena do Jacaré",
         "phase": "Primeira fase",
@@ -1495,7 +1496,7 @@
       },
       "match": {
         "source_id": "ge-match-359248",
-        "date": "2027-01-23T16:00:00",
+        "date": "23-01-2027 16:00",
         "status": "scheduled",
         "venue": "Zama Maciel",
         "phase": "Primeira fase",
@@ -1536,7 +1537,7 @@
       },
       "match": {
         "source_id": "ge-match-359249",
-        "date": "2027-01-23T16:00:00",
+        "date": "23-01-2027 16:00",
         "status": "scheduled",
         "venue": "Parque do Sabiá",
         "phase": "Primeira fase",
@@ -1577,7 +1578,7 @@
       },
       "match": {
         "source_id": "ge-match-359816",
-        "date": "2027-01-23T16:00:00",
+        "date": "23-01-2027 16:00",
         "status": "scheduled",
         "venue": "Municipal de Varginha",
         "phase": "Primeira fase",
@@ -1666,44 +1667,44 @@
           "position": 1,
           "team": "Atlético-MG",
           "values": {
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
             "empates": 0,
-            "gols-contra": 0,
+            "gols-pro": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "gols-contra": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Betim",
           "values": {
-            "gols-contra": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
             "derrotas": 0,
-            "pontos": 0,
             "empates": 0,
-            "gols-pro": 0
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "North",
           "values": {
-            "jogos": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "vitorias": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "vitorias": 0,
             "derrotas": 0,
-            "gols-pro": 0,
+            "gols-contra": 0,
+            "jogos": 0,
             "pontos": 0
           }
         },
@@ -1714,11 +1715,11 @@
             "derrotas": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "jogos": 0,
             "pontos": 0,
             "vitorias": 0,
+            "aproveitamento": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
             "empates": 0
           }
         },
@@ -1726,15 +1727,15 @@
           "position": 1,
           "team": "Tombense",
           "values": {
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0
+            "vitorias": 0
           }
         },
         {
@@ -1742,14 +1743,14 @@
           "team": "Villa Nova-MG",
           "values": {
             "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "pontos": 0
+            "gols-contra": 0
           }
         }
       ]
@@ -1819,15 +1820,15 @@
           "position": 1,
           "team": "América-MG",
           "values": {
-            "derrotas": 0,
-            "gols-contra": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0
+            "aproveitamento": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0
           }
         },
         {
@@ -1835,59 +1836,59 @@
           "team": "Cruzeiro",
           "values": {
             "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "gols-contra": 0,
+            "saldo-de-gols": 0,
             "empates": 0,
             "gols-pro": 0,
-            "vitorias": 0
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Democrata SL",
           "values": {
-            "derrotas": 0,
-            "empates": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
             "pontos": 0,
-            "gols-contra": 0
+            "derrotas": 0,
+            "jogos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Minas do Sul",
           "values": {
-            "jogos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "gols-pro": 0,
-            "gols-contra": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "vitorias": 0,
             "derrotas": 0,
-            "empates": 0
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "URT",
           "values": {
-            "derrotas": 0,
-            "empates": 0,
             "gols-contra": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "gols-pro": 0,
             "jogos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
             "pontos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0
           }
         },
         {

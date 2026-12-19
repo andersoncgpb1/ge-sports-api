@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "Campeonato Saudita 2026",
     "slug": "campeonato-saudita-2026",
@@ -184,7 +185,7 @@
       },
       "match": {
         "source_id": "ge-match-355975",
-        "date": "2026-12-31T10:10",
+        "date": "31-12-2026 10:10",
         "status": "scheduled",
         "venue": "EGO Stadium",
         "phase": "",
@@ -225,7 +226,7 @@
       },
       "match": {
         "source_id": "ge-match-355973",
-        "date": "2026-12-31T12:10",
+        "date": "31-12-2026 12:10",
         "status": "scheduled",
         "venue": "Ar-Rass Stadium",
         "phase": "",
@@ -266,7 +267,7 @@
       },
       "match": {
         "source_id": "ge-match-355974",
-        "date": "2026-12-31T14:30",
+        "date": "31-12-2026 14:30",
         "status": "scheduled",
         "venue": "King Abdullah (Jeddah)",
         "phase": "",
@@ -307,7 +308,7 @@
       },
       "match": {
         "source_id": "ge-match-355976",
-        "date": "2027-01-01T09:50",
+        "date": "01-01-2027 09:50",
         "status": "scheduled",
         "venue": "Prince Sultan bin Abdulaziz",
         "phase": "",
@@ -348,7 +349,7 @@
       },
       "match": {
         "source_id": "ge-match-355968",
-        "date": "2027-01-01T11:00",
+        "date": "01-01-2027 11:00",
         "status": "scheduled",
         "venue": "King Khalid Stadium",
         "phase": "",
@@ -389,7 +390,7 @@
       },
       "match": {
         "source_id": "ge-match-355971",
-        "date": "2027-01-01T14:30",
+        "date": "01-01-2027 14:30",
         "status": "scheduled",
         "venue": "Al Awal Park",
         "phase": "",
@@ -430,7 +431,7 @@
       },
       "match": {
         "source_id": "ge-match-355972",
-        "date": "2027-01-02T10:30",
+        "date": "02-01-2027 10:30",
         "status": "scheduled",
         "venue": "Al Majma'ah Sports City",
         "phase": "",
@@ -471,7 +472,7 @@
       },
       "match": {
         "source_id": "ge-match-355969",
-        "date": "2027-01-02T11:55",
+        "date": "02-01-2027 11:55",
         "status": "scheduled",
         "venue": "Al Awal Park",
         "phase": "",
@@ -512,7 +513,7 @@
       },
       "match": {
         "source_id": "ge-match-355970",
-        "date": "2027-01-02T14:30",
+        "date": "02-01-2027 14:30",
         "status": "scheduled",
         "venue": "Prince Mohamed bin Fahd",
         "phase": "",

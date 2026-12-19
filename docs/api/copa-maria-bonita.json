@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:23:41.253055+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "copa maria bonita 2026",
     "slug": "copa-maria-bonita-2026",
@@ -115,7 +116,7 @@
       },
       "match": {
         "source_id": "ge-match-359256",
-        "date": "2026-12-18T15:00:00",
+        "date": "18-12-2026 15:00",
         "status": "finished",
         "venue": "Ilha do Retiro",
         "phase": "Primeira fase",
@@ -156,7 +157,7 @@
       },
       "match": {
         "source_id": "ge-match-359257",
-        "date": "2026-12-19T15:00:00",
+        "date": "19-12-2026 15:00",
         "status": "scheduled",
         "venue": "Ilha do Retiro",
         "phase": "Primeira fase",
@@ -197,7 +198,7 @@
       },
       "match": {
         "source_id": "ge-match-359258",
-        "date": "2026-12-19T20:00:00",
+        "date": "19-12-2026 20:00",
         "status": "scheduled",
         "venue": "Ilha do Retiro",
         "phase": "Primeira fase",
@@ -238,7 +239,7 @@
       },
       "match": {
         "source_id": "ge-match-359250",
-        "date": "2026-12-14T15:30:00",
+        "date": "14-12-2026 15:30",
         "status": "finished",
         "venue": "Ilha do Retiro",
         "phase": "Primeira fase",
@@ -279,7 +280,7 @@
       },
       "match": {
         "source_id": "ge-match-359252",
-        "date": "2026-12-15T20:00:00",
+        "date": "15-12-2026 20:00",
         "status": "finished",
         "venue": "Ilha do Retiro",
         "phase": "Primeira fase",
@@ -320,7 +321,7 @@
       },
       "match": {
         "source_id": "ge-match-359251",
-        "date": "2026-12-15T15:00:00",
+        "date": "15-12-2026 15:00",
         "status": "finished",
         "venue": "Ilha do Retiro",
         "phase": "Primeira fase",
@@ -361,7 +362,7 @@
       },
       "match": {
         "source_id": "ge-match-359253",
-        "date": "2026-12-16T15:00:00",
+        "date": "16-12-2026 15:00",
         "status": "finished",
         "venue": "Ilha do Retiro",
         "phase": "Primeira fase",
@@ -402,7 +403,7 @@
       },
       "match": {
         "source_id": "ge-match-359254",
-        "date": "2026-12-17T15:00:00",
+        "date": "17-12-2026 15:00",
         "status": "finished",
         "venue": "Ilha do Retiro",
         "phase": "Primeira fase",
@@ -443,7 +444,7 @@
       },
       "match": {
         "source_id": "ge-match-359255",
-        "date": "2026-12-17T20:00:00",
+        "date": "17-12-2026 20:00",
         "status": "finished",
         "venue": "Ilha do Retiro",
         "phase": "Primeira fase",

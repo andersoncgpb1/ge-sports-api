@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "Copa Intercontinental 2026",
     "slug": "copa-intercontinental-2026",
@@ -88,7 +89,7 @@
       },
       "match": {
         "source_id": "ge-match-356520",
-        "date": "2026-08-26T15:00:00",
+        "date": "26-08-2026 15:00",
         "status": "finished",
         "venue": "King Abdullah (Jeddah)",
         "phase": "Primeira fase",
@@ -129,7 +130,7 @@
       },
       "match": {
         "source_id": "ge-match-359000",
-        "date": "2026-12-09T14:00:00",
+        "date": "09-12-2026 14:00",
         "status": "finished",
         "venue": "Jassim Bin Hamad",
         "phase": "Segunda fase",
@@ -170,7 +171,7 @@
       },
       "match": {
         "source_id": "ge-match-356526",
-        "date": "2026-09-19T10:00:00",
+        "date": "19-09-2026 10:00",
         "status": "finished",
         "venue": "Loftus Versfeld",
         "phase": "Segunda fase",
@@ -211,7 +212,7 @@
       },
       "match": {
         "source_id": "ge-match-359528",
-        "date": "2026-12-12T14:00:00",
+        "date": "12-12-2026 14:00",
         "status": "finished",
         "venue": "Jassim Bin Hamad",
         "phase": "Terceira fase",
@@ -252,7 +253,7 @@
       },
       "match": {
         "source_id": "ge-match-360049",
-        "date": "2026-12-16T13:00:00",
+        "date": "16-12-2026 13:00",
         "status": "finished",
         "venue": "Ahmad bin Ali",
         "phase": "Final",

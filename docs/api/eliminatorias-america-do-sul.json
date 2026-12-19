@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "eliminatórias - américa do sul 2026",
     "slug": "eliminatorias-america-do-sul-2026",
@@ -120,7 +121,7 @@
       },
       "match": {
         "source_id": "ge-match-306724",
-        "date": "2025-09-09T20:00",
+        "date": "09-09-2025 20:00",
         "status": "finished",
         "venue": "Monumental de Guayaquil",
         "phase": "",
@@ -161,7 +162,7 @@
       },
       "match": {
         "source_id": "ge-match-306720",
-        "date": "2025-09-09T20:30",
+        "date": "09-09-2025 20:30",
         "status": "finished",
         "venue": "Nacional de Lima",
         "phase": "",
@@ -202,7 +203,7 @@
       },
       "match": {
         "source_id": "ge-match-306721",
-        "date": "2025-09-09T20:30",
+        "date": "09-09-2025 20:30",
         "status": "finished",
         "venue": "Monumental de Maturín",
         "phase": "",
@@ -243,7 +244,7 @@
       },
       "match": {
         "source_id": "ge-match-306722",
-        "date": "2025-09-09T20:30",
+        "date": "09-09-2025 20:30",
         "status": "finished",
         "venue": "Municipal de El Alto",
         "phase": "",
@@ -284,7 +285,7 @@
       },
       "match": {
         "source_id": "ge-match-306723",
-        "date": "2025-09-09T20:30",
+        "date": "09-09-2025 20:30",
         "status": "finished",
         "venue": "Nacional de Santiago",
         "phase": "",

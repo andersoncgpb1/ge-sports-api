@@ -1,6 +1,7 @@
 {
-  "generated_at": "2026-12-19T17:23:41.253055+00:00",
-  "date": "2026-12-19",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
+  "date": "19-12-2026",
   "total": 32,
   "matches": [
     {
@@ -22,7 +23,7 @@
       },
       "match": {
         "source_id": "ge-match-355435",
-        "date": "2026-12-19T14:00",
+        "date": "19-12-2026 14:00",
         "status": "live",
         "venue": "San Siro",
         "phase": "",
@@ -63,7 +64,7 @@
       },
       "match": {
         "source_id": "ge-match-354585",
-        "date": "2026-12-19T09:30",
+        "date": "19-12-2026 09:30",
         "status": "finished",
         "venue": "Brentford Community Stadium",
         "phase": "",
@@ -104,7 +105,7 @@
       },
       "match": {
         "source_id": "ge-match-353845",
-        "date": "2026-12-19T10:00",
+        "date": "19-12-2026 10:00",
         "status": "finished",
         "venue": "Ramón Sánchez Pizjuán",
         "phase": "",
@@ -145,7 +146,7 @@
       },
       "match": {
         "source_id": "ge-match-355437",
-        "date": "2026-12-19T11:00",
+        "date": "19-12-2026 11:00",
         "status": "finished",
         "venue": "Città del Tricolore",
         "phase": "",
@@ -186,7 +187,7 @@
       },
       "match": {
         "source_id": "ge-match-360927",
-        "date": "2026-12-19T11:00:00",
+        "date": "19-12-2026 11:00",
         "status": "finished",
         "venue": "Ginásio de Czestochowa",
         "phase": "Semifinal",
@@ -227,7 +228,7 @@
       },
       "match": {
         "source_id": "ge-match-354189",
-        "date": "2026-12-19T11:30",
+        "date": "19-12-2026 11:30",
         "status": "finished",
         "venue": "Leverkusen Arena",
         "phase": "",
@@ -268,7 +269,7 @@
       },
       "match": {
         "source_id": "ge-match-354191",
-        "date": "2026-12-19T11:30",
+        "date": "19-12-2026 11:30",
         "status": "finished",
         "venue": "WWK Arena",
         "phase": "",
@@ -309,54 +310,13 @@
       },
       "match": {
         "source_id": "ge-match-354192",
-        "date": "2026-12-19T11:30",
+        "date": "19-12-2026 11:30",
         "status": "finished",
         "venue": "Mainz Arena",
         "phase": "",
         "round": "",
         "home_score": 2,
         "away_score": 2,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6618",
-        "slug": "elversberg-6618",
-        "name": "Elversberg",
-        "short_name": "ELV",
-        "abbreviation": "ELV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/10/sv-elversberg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2689",
-        "slug": "hamburgo-2689",
-        "name": "Hamburgo",
-        "short_name": "HSV",
-        "abbreviation": "HSV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Hamburger_SV_1.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354195",
-        "date": "2026-12-19T12:00",
-        "status": "finished",
-        "venue": "Waldstadion an der Kaiserlinde",
-        "phase": "",
-        "round": "",
-        "home_score": 1,
-        "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -391,7 +351,7 @@
       },
       "match": {
         "source_id": "ge-match-354584",
-        "date": "2026-12-19T12:00",
+        "date": "19-12-2026 12:00",
         "status": "finished",
         "venue": "Vitality Stadium",
         "phase": "",
@@ -432,7 +392,7 @@
       },
       "match": {
         "source_id": "ge-match-354588",
-        "date": "2026-12-19T12:00",
+        "date": "19-12-2026 12:00",
         "status": "finished",
         "venue": "Elland Road",
         "phase": "",
@@ -473,7 +433,7 @@
       },
       "match": {
         "source_id": "ge-match-354590",
-        "date": "2026-12-19T12:00",
+        "date": "19-12-2026 12:00",
         "status": "finished",
         "venue": "City of Manchester",
         "phase": "",
@@ -514,7 +474,7 @@
       },
       "match": {
         "source_id": "ge-match-354591",
-        "date": "2026-12-19T12:00",
+        "date": "19-12-2026 12:00",
         "status": "scheduled",
         "venue": "City Ground",
         "phase": "",
@@ -538,6 +498,47 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-6618",
+        "slug": "elversberg-6618",
+        "name": "Elversberg",
+        "short_name": "ELV",
+        "abbreviation": "ELV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/10/sv-elversberg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2689",
+        "slug": "hamburgo-2689",
+        "name": "Hamburgo",
+        "short_name": "HSV",
+        "abbreviation": "HSV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Hamburger_SV_1.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354195",
+        "date": "19-12-2026 12:00",
+        "status": "finished",
+        "venue": "Waldstadion an der Kaiserlinde",
+        "phase": "",
+        "round": "",
+        "home_score": 1,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-2638",
         "slug": "valencia-2638",
         "name": "Valencia",
@@ -555,7 +556,7 @@
       },
       "match": {
         "source_id": "ge-match-353846",
-        "date": "2026-12-19T12:15",
+        "date": "19-12-2026 12:15",
         "status": "scheduled",
         "venue": "Mestalla",
         "phase": "",
@@ -596,7 +597,7 @@
       },
       "match": {
         "source_id": "ge-match-353843",
-        "date": "2026-12-19T14:30",
+        "date": "19-12-2026 14:30",
         "status": "scheduled",
         "venue": "Reyno de Navarra",
         "phase": "",
@@ -620,47 +621,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-4352",
-        "slug": "rb-leipzig-4352",
-        "name": "RB Leipzig",
-        "short_name": "RBL",
-        "abbreviation": "RBL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/rbsvg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2687",
-        "slug": "borussia-dortmund-2687",
-        "name": "Borussia Dortmund",
-        "short_name": "BRD",
-        "abbreviation": "BRD",
-        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/borussia-dortmund.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354188",
-        "date": "2026-12-19T14:30",
-        "status": "scheduled",
-        "venue": "Arena Leipzig",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-2667",
         "slug": "liverpool-2667",
         "name": "Liverpool",
@@ -678,7 +638,7 @@
       },
       "match": {
         "source_id": "ge-match-354589",
-        "date": "2026-12-19T14:30",
+        "date": "19-12-2026 14:30",
         "status": "scheduled",
         "venue": "Anfield",
         "phase": "",
@@ -702,6 +662,47 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-4352",
+        "slug": "rb-leipzig-4352",
+        "name": "RB Leipzig",
+        "short_name": "RBL",
+        "abbreviation": "RBL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/rbsvg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2687",
+        "slug": "borussia-dortmund-2687",
+        "name": "Borussia Dortmund",
+        "short_name": "BRD",
+        "abbreviation": "BRD",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/borussia-dortmund.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354188",
+        "date": "19-12-2026 14:30",
+        "status": "scheduled",
+        "venue": "Arena Leipzig",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-6813",
         "slug": "perugia-6813",
         "name": "Perugia",
@@ -719,7 +720,7 @@
       },
       "match": {
         "source_id": "ge-match-360928",
-        "date": "2026-12-19T14:30:00",
+        "date": "19-12-2026 14:30",
         "status": "scheduled",
         "venue": "Ginásio de Czestochowa",
         "phase": "Semifinal",
@@ -760,7 +761,7 @@
       },
       "match": {
         "source_id": "ge-match-359257",
-        "date": "2026-12-19T15:00:00",
+        "date": "19-12-2026 15:00",
         "status": "scheduled",
         "venue": "Ilha do Retiro",
         "phase": "Primeira fase",
@@ -801,7 +802,7 @@
       },
       "match": {
         "source_id": "ge-match-357555",
-        "date": "2026-12-19T16:30:00",
+        "date": "19-12-2026 16:30",
         "status": "scheduled",
         "venue": "Mackenzie (MG)",
         "phase": "Primeira fase",
@@ -842,7 +843,7 @@
       },
       "match": {
         "source_id": "ge-match-355436",
-        "date": "2026-12-19T16:45",
+        "date": "19-12-2026 16:45",
         "status": "scheduled",
         "venue": "Olímpico de Roma",
         "phase": "",
@@ -883,7 +884,7 @@
       },
       "match": {
         "source_id": "ge-match-353841",
-        "date": "2026-12-19T17:00",
+        "date": "19-12-2026 17:00",
         "status": "scheduled",
         "venue": "Camp Nou",
         "phase": "",
@@ -924,7 +925,7 @@
       },
       "match": {
         "source_id": "ge-match-357940",
-        "date": "2026-12-19T17:00:00",
+        "date": "19-12-2026 17:00",
         "status": "scheduled",
         "venue": "Sesi - RS",
         "phase": "Primeira fase",
@@ -965,7 +966,7 @@
       },
       "match": {
         "source_id": "ge-match-357556",
-        "date": "2026-12-19T18:30:00",
+        "date": "19-12-2026 18:30",
         "status": "scheduled",
         "venue": "SESI Brusque",
         "phase": "Primeira fase",
@@ -1006,7 +1007,7 @@
       },
       "match": {
         "source_id": "ge-match-355929",
-        "date": "2026-12-19T19:00:00",
+        "date": "19-12-2026 19:00",
         "status": "scheduled",
         "venue": "Filadélfia",
         "phase": "Temporada regular",
@@ -1030,47 +1031,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-9297",
-        "slug": "juventude-se-9297",
-        "name": "Juventude-SE",
-        "short_name": "JUV",
-        "abbreviation": "JUV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/11/juv-se.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4772",
-        "slug": "ceara-4772",
-        "name": "Ceará",
-        "short_name": "CEA",
-        "abbreviation": "CEA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/10/ceara.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359258",
-        "date": "2026-12-19T20:00:00",
-        "status": "scheduled",
-        "venue": "Ilha do Retiro",
-        "phase": "Primeira fase",
-        "round": "3ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "copa maria bonita 2026",
-        "slug": "copa-maria-bonita-2026",
-        "season": "2026",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-copa-maria-bonita-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-maria-bonita/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-4662",
         "slug": "charlotte-hornets-4662",
         "name": "Charlotte Hornets",
@@ -1088,7 +1048,7 @@
       },
       "match": {
         "source_id": "ge-match-358389",
-        "date": "2026-12-19T20:00:00",
+        "date": "19-12-2026 20:00",
         "status": "scheduled",
         "venue": "Spectrum Center",
         "phase": "Temporada regular",
@@ -1112,6 +1072,47 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-9297",
+        "slug": "juventude-se-9297",
+        "name": "Juventude-SE",
+        "short_name": "JUV",
+        "abbreviation": "JUV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/11/juv-se.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4772",
+        "slug": "ceara-4772",
+        "name": "Ceará",
+        "short_name": "CEA",
+        "abbreviation": "CEA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/10/ceara.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359258",
+        "date": "19-12-2026 20:00",
+        "status": "scheduled",
+        "venue": "Ilha do Retiro",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa maria bonita 2026",
+        "slug": "copa-maria-bonita-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-maria-bonita-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-maria-bonita/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-6751",
         "slug": "paulistano-barueri-6751",
         "name": "Paulistano Barueri",
@@ -1129,7 +1130,7 @@
       },
       "match": {
         "source_id": "ge-match-357557",
-        "date": "2026-12-19T21:00:00",
+        "date": "19-12-2026 21:00",
         "status": "scheduled",
         "venue": "Ginásio Sportville",
         "phase": "Primeira fase",
@@ -1170,7 +1171,7 @@
       },
       "match": {
         "source_id": "ge-match-358390",
-        "date": "2026-12-19T21:00:00",
+        "date": "19-12-2026 21:00",
         "status": "scheduled",
         "venue": "State Farm Arena",
         "phase": "Temporada regular",
@@ -1211,7 +1212,7 @@
       },
       "match": {
         "source_id": "ge-match-358391",
-        "date": "2026-12-19T22:00:00",
+        "date": "19-12-2026 22:00",
         "status": "scheduled",
         "venue": "American Airlines Center",
         "phase": "Temporada regular",
@@ -1252,7 +1253,7 @@
       },
       "match": {
         "source_id": "ge-match-355930",
-        "date": "2026-12-19T22:20:00",
+        "date": "19-12-2026 22:20",
         "status": "scheduled",
         "venue": "The Ralph",
         "phase": "Temporada regular",
@@ -1293,7 +1294,7 @@
       },
       "match": {
         "source_id": "ge-match-358392",
-        "date": "2026-12-19T23:00:00",
+        "date": "19-12-2026 23:00",
         "status": "scheduled",
         "venue": "Ball Arena",
         "phase": "Temporada regular",

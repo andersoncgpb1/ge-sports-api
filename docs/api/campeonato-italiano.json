@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:23:41.253055+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "Campeonato Italiano 2026",
     "slug": "campeonato-italiano-2026",
@@ -200,7 +201,7 @@
       },
       "match": {
         "source_id": "ge-match-355432",
-        "date": "2026-12-18T14:30",
+        "date": "18-12-2026 14:30",
         "status": "finished",
         "venue": "Benito Stirpe",
         "phase": "",
@@ -241,7 +242,7 @@
       },
       "match": {
         "source_id": "ge-match-355434",
-        "date": "2026-12-18T16:45",
+        "date": "18-12-2026 16:45",
         "status": "finished",
         "venue": "Via del Mare",
         "phase": "",
@@ -282,7 +283,7 @@
       },
       "match": {
         "source_id": "ge-match-355437",
-        "date": "2026-12-19T11:00",
+        "date": "19-12-2026 11:00",
         "status": "finished",
         "venue": "Città del Tricolore",
         "phase": "",
@@ -323,7 +324,7 @@
       },
       "match": {
         "source_id": "ge-match-355435",
-        "date": "2026-12-19T14:00",
+        "date": "19-12-2026 14:00",
         "status": "live",
         "venue": "San Siro",
         "phase": "",
@@ -364,7 +365,7 @@
       },
       "match": {
         "source_id": "ge-match-355436",
-        "date": "2026-12-19T16:45",
+        "date": "19-12-2026 16:45",
         "status": "scheduled",
         "venue": "Olímpico de Roma",
         "phase": "",
@@ -405,7 +406,7 @@
       },
       "match": {
         "source_id": "ge-match-355431",
-        "date": "2026-12-20T08:30",
+        "date": "20-12-2026 08:30",
         "status": "scheduled",
         "venue": "Artemio Franchi (Florença)",
         "phase": "",
@@ -446,7 +447,7 @@
       },
       "match": {
         "source_id": "ge-match-355438",
-        "date": "2026-12-20T11:00",
+        "date": "20-12-2026 11:00",
         "status": "scheduled",
         "venue": "Olímpico Grande Torino",
         "phase": "",
@@ -487,7 +488,7 @@
       },
       "match": {
         "source_id": "ge-match-355439",
-        "date": "2026-12-20T11:00",
+        "date": "20-12-2026 11:00",
         "status": "scheduled",
         "venue": "Pier Luigi Penzo",
         "phase": "",
@@ -528,7 +529,7 @@
       },
       "match": {
         "source_id": "ge-match-355433",
-        "date": "2026-12-20T14:00",
+        "date": "20-12-2026 14:00",
         "status": "scheduled",
         "venue": "Luigi Ferraris",
         "phase": "",
@@ -569,7 +570,7 @@
       },
       "match": {
         "source_id": "ge-match-355430",
-        "date": "2026-12-20T16:45",
+        "date": "20-12-2026 16:45",
         "status": "scheduled",
         "venue": "Atleti Azzurri d'Italia",
         "phase": "",

@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "copa da ásia 2024",
     "slug": "copa-da-asia-2024",
@@ -56,7 +57,7 @@
       },
       "match": {
         "source_id": "ge-match-316648",
-        "date": "2024-02-10T12:00",
+        "date": "10-02-2024 12:00",
         "status": "finished",
         "venue": "Lusail",
         "phase": "",

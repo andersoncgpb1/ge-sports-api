@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:23:41.253055+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "NFL 2026/27",
     "slug": "nfl-2026-27-2026",
@@ -307,7 +308,7 @@
       },
       "match": {
         "source_id": "ge-match-355904",
-        "date": "2026-12-17T22:15:00",
+        "date": "17-12-2026 22:15",
         "status": "finished",
         "venue": "Los Angeles",
         "phase": "Temporada regular",
@@ -348,7 +349,7 @@
       },
       "match": {
         "source_id": "ge-match-355929",
-        "date": "2026-12-19T19:00:00",
+        "date": "19-12-2026 19:00",
         "status": "scheduled",
         "venue": "Filadélfia",
         "phase": "Temporada regular",
@@ -389,7 +390,7 @@
       },
       "match": {
         "source_id": "ge-match-355930",
-        "date": "2026-12-19T22:20:00",
+        "date": "19-12-2026 22:20",
         "status": "scheduled",
         "venue": "The Ralph",
         "phase": "Temporada regular",
@@ -430,7 +431,7 @@
       },
       "match": {
         "source_id": "ge-match-356109",
-        "date": "2026-12-20T15:00:00",
+        "date": "20-12-2026 15:00",
         "status": "scheduled",
         "venue": "Raymond James Stadium",
         "phase": "Temporada regular",
@@ -471,7 +472,7 @@
       },
       "match": {
         "source_id": "ge-match-356110",
-        "date": "2026-12-20T15:00:00",
+        "date": "20-12-2026 15:00",
         "status": "scheduled",
         "venue": "Nissan Stadium (EUA)",
         "phase": "Temporada regular",
@@ -512,7 +513,7 @@
       },
       "match": {
         "source_id": "ge-match-356111",
-        "date": "2026-12-20T15:00:00",
+        "date": "20-12-2026 15:00",
         "status": "scheduled",
         "venue": "Northwest Stadium",
         "phase": "Temporada regular",
@@ -553,7 +554,7 @@
       },
       "match": {
         "source_id": "ge-match-355931",
-        "date": "2026-12-20T15:00:00",
+        "date": "20-12-2026 15:00",
         "status": "scheduled",
         "venue": "Charlotte",
         "phase": "Temporada regular",
@@ -594,7 +595,7 @@
       },
       "match": {
         "source_id": "ge-match-355932",
-        "date": "2026-12-20T15:00:00",
+        "date": "20-12-2026 15:00",
         "status": "scheduled",
         "venue": "Lambeau Field",
         "phase": "Temporada regular",
@@ -635,7 +636,7 @@
       },
       "match": {
         "source_id": "ge-match-355940",
-        "date": "2026-12-20T15:00:00",
+        "date": "20-12-2026 15:00",
         "status": "scheduled",
         "venue": "Houston",
         "phase": "Temporada regular",
@@ -676,7 +677,7 @@
       },
       "match": {
         "source_id": "ge-match-355949",
-        "date": "2026-12-20T15:00:00",
+        "date": "20-12-2026 15:00",
         "status": "scheduled",
         "venue": "Acrisure Stadium",
         "phase": "Temporada regular",
@@ -717,7 +718,7 @@
       },
       "match": {
         "source_id": "ge-match-355948",
-        "date": "2026-12-20T15:00:00",
+        "date": "20-12-2026 15:00",
         "status": "scheduled",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -758,7 +759,7 @@
       },
       "match": {
         "source_id": "ge-match-356112",
-        "date": "2026-12-20T18:05:00",
+        "date": "20-12-2026 18:05",
         "status": "scheduled",
         "venue": "Glendale",
         "phase": "Temporada regular",
@@ -799,7 +800,7 @@
       },
       "match": {
         "source_id": "ge-match-356113",
-        "date": "2026-12-20T18:25:00",
+        "date": "20-12-2026 18:25",
         "status": "scheduled",
         "venue": "Los Angeles",
         "phase": "Temporada regular",
@@ -840,7 +841,7 @@
       },
       "match": {
         "source_id": "ge-match-356118",
-        "date": "2026-12-20T18:25:00",
+        "date": "20-12-2026 18:25",
         "status": "scheduled",
         "venue": "Las Vegas",
         "phase": "Temporada regular",
@@ -881,7 +882,7 @@
       },
       "match": {
         "source_id": "ge-match-356119",
-        "date": "2026-12-20T22:20:00",
+        "date": "20-12-2026 22:20",
         "status": "scheduled",
         "venue": "US Bank Stadium",
         "phase": "Temporada regular",
@@ -922,7 +923,7 @@
       },
       "match": {
         "source_id": "ge-match-356120",
-        "date": "2026-12-21T22:15:00",
+        "date": "21-12-2026 22:15",
         "status": "scheduled",
         "venue": "Kansas City",
         "phase": "Temporada regular",
@@ -963,7 +964,7 @@
       },
       "match": {
         "source_id": "ge-match-354829",
-        "date": "2026-09-17T21:15:00",
+        "date": "17-09-2026 21:15",
         "status": "finished",
         "venue": "The Ralph",
         "phase": "Temporada regular",
@@ -1004,7 +1005,7 @@
       },
       "match": {
         "source_id": "ge-match-354837",
-        "date": "2026-09-20T14:00:00",
+        "date": "20-09-2026 14:00",
         "status": "finished",
         "venue": "Nissan Stadium (EUA)",
         "phase": "Temporada regular",
@@ -1045,7 +1046,7 @@
       },
       "match": {
         "source_id": "ge-match-354836",
-        "date": "2026-09-20T14:00:00",
+        "date": "20-09-2026 14:00",
         "status": "finished",
         "venue": "Raymond James Stadium",
         "phase": "Temporada regular",
@@ -1086,7 +1087,7 @@
       },
       "match": {
         "source_id": "ge-match-354831",
-        "date": "2026-09-20T14:00:00",
+        "date": "20-09-2026 14:00",
         "status": "finished",
         "venue": "The Bank",
         "phase": "Temporada regular",
@@ -1127,7 +1128,7 @@
       },
       "match": {
         "source_id": "ge-match-354832",
-        "date": "2026-09-20T14:00:00",
+        "date": "20-09-2026 14:00",
         "status": "finished",
         "venue": "Soldier Field",
         "phase": "Temporada regular",
@@ -1168,7 +1169,7 @@
       },
       "match": {
         "source_id": "ge-match-354833",
-        "date": "2026-09-20T14:00:00",
+        "date": "20-09-2026 14:00",
         "status": "finished",
         "venue": "Houston",
         "phase": "Temporada regular",
@@ -1209,7 +1210,7 @@
       },
       "match": {
         "source_id": "ge-match-354834",
-        "date": "2026-09-20T14:00:00",
+        "date": "20-09-2026 14:00",
         "status": "finished",
         "venue": "Foxborough",
         "phase": "Temporada regular",
@@ -1250,7 +1251,7 @@
       },
       "match": {
         "source_id": "ge-match-354830",
-        "date": "2026-09-20T14:00:00",
+        "date": "20-09-2026 14:00",
         "status": "finished",
         "venue": "Atlanta",
         "phase": "Temporada regular",
@@ -1291,7 +1292,7 @@
       },
       "match": {
         "source_id": "ge-match-354835",
-        "date": "2026-09-20T14:00:00",
+        "date": "20-09-2026 14:00",
         "status": "finished",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -1332,7 +1333,7 @@
       },
       "match": {
         "source_id": "ge-match-354838",
-        "date": "2026-09-20T17:05:00",
+        "date": "20-09-2026 17:05",
         "status": "finished",
         "venue": "Empower Field at Mile High",
         "phase": "Temporada regular",
@@ -1373,7 +1374,7 @@
       },
       "match": {
         "source_id": "ge-match-354839",
-        "date": "2026-09-20T17:05:00",
+        "date": "20-09-2026 17:05",
         "status": "finished",
         "venue": "Los Angeles",
         "phase": "Temporada regular",
@@ -1414,7 +1415,7 @@
       },
       "match": {
         "source_id": "ge-match-354840",
-        "date": "2026-09-20T17:25:00",
+        "date": "20-09-2026 17:25",
         "status": "finished",
         "venue": "Glendale",
         "phase": "Temporada regular",
@@ -1455,7 +1456,7 @@
       },
       "match": {
         "source_id": "ge-match-354841",
-        "date": "2026-09-20T17:25:00",
+        "date": "20-09-2026 17:25",
         "status": "finished",
         "venue": "AT&T Stadium",
         "phase": "Temporada regular",
@@ -1496,7 +1497,7 @@
       },
       "match": {
         "source_id": "ge-match-354842",
-        "date": "2026-09-20T17:25:00",
+        "date": "20-09-2026 17:25",
         "status": "finished",
         "venue": "Santa Clara",
         "phase": "Temporada regular",
@@ -1537,7 +1538,7 @@
       },
       "match": {
         "source_id": "ge-match-354843",
-        "date": "2026-09-20T21:20:00",
+        "date": "20-09-2026 21:20",
         "status": "finished",
         "venue": "Kansas City",
         "phase": "Temporada regular",
@@ -1578,7 +1579,7 @@
       },
       "match": {
         "source_id": "ge-match-354844",
-        "date": "2026-09-21T21:15:00",
+        "date": "21-09-2026 21:15",
         "status": "finished",
         "venue": "Los Angeles",
         "phase": "Temporada regular",
@@ -1619,7 +1620,7 @@
       },
       "match": {
         "source_id": "ge-match-354845",
-        "date": "2026-09-24T21:15:00",
+        "date": "24-09-2026 21:15",
         "status": "finished",
         "venue": "Lambeau Field",
         "phase": "Temporada regular",
@@ -1660,7 +1661,7 @@
       },
       "match": {
         "source_id": "ge-match-354853",
-        "date": "2026-09-27T14:00:00",
+        "date": "27-09-2026 14:00",
         "status": "finished",
         "venue": "Acrisure Stadium",
         "phase": "Temporada regular",
@@ -1701,7 +1702,7 @@
       },
       "match": {
         "source_id": "ge-match-354854",
-        "date": "2026-09-27T14:00:00",
+        "date": "27-09-2026 14:00",
         "status": "finished",
         "venue": "Northwest Stadium",
         "phase": "Temporada regular",
@@ -1742,7 +1743,7 @@
       },
       "match": {
         "source_id": "ge-match-354847",
-        "date": "2026-09-27T14:00:00",
+        "date": "27-09-2026 14:00",
         "status": "finished",
         "venue": "Cleveland Browns Stadium",
         "phase": "Temporada regular",
@@ -1783,7 +1784,7 @@
       },
       "match": {
         "source_id": "ge-match-354848",
-        "date": "2026-09-27T14:00:00",
+        "date": "27-09-2026 14:00",
         "status": "finished",
         "venue": "Detroit Field",
         "phase": "Temporada regular",
@@ -1824,7 +1825,7 @@
       },
       "match": {
         "source_id": "ge-match-354849",
-        "date": "2026-09-27T14:00:00",
+        "date": "27-09-2026 14:00",
         "status": "finished",
         "venue": "The Luke",
         "phase": "Temporada regular",
@@ -1865,7 +1866,7 @@
       },
       "match": {
         "source_id": "ge-match-354850",
-        "date": "2026-09-27T14:00:00",
+        "date": "27-09-2026 14:00",
         "status": "finished",
         "venue": "EverBank Field",
         "phase": "Temporada regular",
@@ -1906,7 +1907,7 @@
       },
       "match": {
         "source_id": "ge-match-354846",
-        "date": "2026-09-27T14:00:00",
+        "date": "27-09-2026 14:00",
         "status": "finished",
         "venue": "The Ralph",
         "phase": "Temporada regular",
@@ -1947,7 +1948,7 @@
       },
       "match": {
         "source_id": "ge-match-354851",
-        "date": "2026-09-27T14:00:00",
+        "date": "27-09-2026 14:00",
         "status": "finished",
         "venue": "Miami",
         "phase": "Temporada regular",
@@ -1988,7 +1989,7 @@
       },
       "match": {
         "source_id": "ge-match-354852",
-        "date": "2026-09-27T14:00:00",
+        "date": "27-09-2026 14:00",
         "status": "finished",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -2029,7 +2030,7 @@
       },
       "match": {
         "source_id": "ge-match-354855",
-        "date": "2026-09-27T17:05:00",
+        "date": "27-09-2026 17:05",
         "status": "finished",
         "venue": "Santa Clara",
         "phase": "Temporada regular",
@@ -2070,7 +2071,7 @@
       },
       "match": {
         "source_id": "ge-match-354856",
-        "date": "2026-09-27T17:05:00",
+        "date": "27-09-2026 17:05",
         "status": "finished",
         "venue": "Raymond James Stadium",
         "phase": "Temporada regular",
@@ -2111,7 +2112,7 @@
       },
       "match": {
         "source_id": "ge-match-354858",
-        "date": "2026-09-27T17:25:00",
+        "date": "27-09-2026 17:25",
         "status": "finished",
         "venue": "Maracanã",
         "phase": "Temporada regular",
@@ -2152,7 +2153,7 @@
       },
       "match": {
         "source_id": "ge-match-357338",
-        "date": "2026-09-27T17:25:00",
+        "date": "27-09-2026 17:25",
         "status": "finished",
         "venue": "The Superdome",
         "phase": "Temporada regular",
@@ -2193,7 +2194,7 @@
       },
       "match": {
         "source_id": "ge-match-354859",
-        "date": "2026-09-27T21:20:00",
+        "date": "27-09-2026 21:20",
         "status": "finished",
         "venue": "Empower Field at Mile High",
         "phase": "Temporada regular",
@@ -2234,7 +2235,7 @@
       },
       "match": {
         "source_id": "ge-match-354860",
-        "date": "2026-09-28T21:15:00",
+        "date": "28-09-2026 21:15",
         "status": "finished",
         "venue": "Soldier Field",
         "phase": "Temporada regular",
@@ -2275,7 +2276,7 @@
       },
       "match": {
         "source_id": "ge-match-354861",
-        "date": "2026-10-01T21:15:00",
+        "date": "01-10-2026 21:15",
         "status": "finished",
         "venue": "Cleveland Browns Stadium",
         "phase": "Temporada regular",
@@ -2316,7 +2317,7 @@
       },
       "match": {
         "source_id": "ge-match-354862",
-        "date": "2026-10-04T10:30:00",
+        "date": "04-10-2026 10:30",
         "status": "finished",
         "venue": "Tottenham Hotspur Stadium",
         "phase": "Temporada regular",
@@ -2357,7 +2358,7 @@
       },
       "match": {
         "source_id": "ge-match-354869",
-        "date": "2026-10-04T14:00:00",
+        "date": "04-10-2026 14:00",
         "status": "finished",
         "venue": "Filadélfia",
         "phase": "Temporada regular",
@@ -2398,7 +2399,7 @@
       },
       "match": {
         "source_id": "ge-match-354864",
-        "date": "2026-10-04T14:00:00",
+        "date": "04-10-2026 14:00",
         "status": "finished",
         "venue": "The Ralph",
         "phase": "Temporada regular",
@@ -2439,7 +2440,7 @@
       },
       "match": {
         "source_id": "ge-match-354865",
-        "date": "2026-10-04T14:00:00",
+        "date": "04-10-2026 14:00",
         "status": "finished",
         "venue": "Soldier Field",
         "phase": "Temporada regular",
@@ -2480,7 +2481,7 @@
       },
       "match": {
         "source_id": "ge-match-354866",
-        "date": "2026-10-04T14:00:00",
+        "date": "04-10-2026 14:00",
         "status": "finished",
         "venue": "The Jungle",
         "phase": "Temporada regular",
@@ -2521,7 +2522,7 @@
       },
       "match": {
         "source_id": "ge-match-354867",
-        "date": "2026-10-04T14:00:00",
+        "date": "04-10-2026 14:00",
         "status": "finished",
         "venue": "Houston",
         "phase": "Temporada regular",
@@ -2562,7 +2563,7 @@
       },
       "match": {
         "source_id": "ge-match-354863",
-        "date": "2026-10-04T14:00:00",
+        "date": "04-10-2026 14:00",
         "status": "finished",
         "venue": "The Bank",
         "phase": "Temporada regular",
@@ -2603,7 +2604,7 @@
       },
       "match": {
         "source_id": "ge-match-354870",
-        "date": "2026-10-04T14:00:00",
+        "date": "04-10-2026 14:00",
         "status": "finished",
         "venue": "Raymond James Stadium",
         "phase": "Temporada regular",
@@ -2644,7 +2645,7 @@
       },
       "match": {
         "source_id": "ge-match-354868",
-        "date": "2026-10-04T14:00:00",
+        "date": "04-10-2026 14:00",
         "status": "finished",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -2685,7 +2686,7 @@
       },
       "match": {
         "source_id": "ge-match-354871",
-        "date": "2026-10-04T17:05:00",
+        "date": "04-10-2026 17:05",
         "status": "finished",
         "venue": "US Bank Stadium",
         "phase": "Temporada regular",
@@ -2726,7 +2727,7 @@
       },
       "match": {
         "source_id": "ge-match-354872",
-        "date": "2026-10-04T17:25:00",
+        "date": "04-10-2026 17:25",
         "status": "finished",
         "venue": "Las Vegas",
         "phase": "Temporada regular",
@@ -2767,7 +2768,7 @@
       },
       "match": {
         "source_id": "ge-match-354873",
-        "date": "2026-10-04T17:25:00",
+        "date": "04-10-2026 17:25",
         "status": "finished",
         "venue": "Seattle Field",
         "phase": "Temporada regular",
@@ -2808,7 +2809,7 @@
       },
       "match": {
         "source_id": "ge-match-354874",
-        "date": "2026-10-04T17:25:00",
+        "date": "04-10-2026 17:25",
         "status": "finished",
         "venue": "Santa Clara",
         "phase": "Temporada regular",
@@ -2849,7 +2850,7 @@
       },
       "match": {
         "source_id": "ge-match-354875",
-        "date": "2026-10-04T21:20:00",
+        "date": "04-10-2026 21:20",
         "status": "finished",
         "venue": "Charlotte",
         "phase": "Temporada regular",
@@ -2890,7 +2891,7 @@
       },
       "match": {
         "source_id": "ge-match-354876",
-        "date": "2026-10-05T21:15:00",
+        "date": "05-10-2026 21:15",
         "status": "finished",
         "venue": "The Superdome",
         "phase": "Temporada regular",
@@ -2931,7 +2932,7 @@
       },
       "match": {
         "source_id": "ge-match-354877",
-        "date": "2026-10-08T21:15:00",
+        "date": "08-10-2026 21:15",
         "status": "finished",
         "venue": "AT&T Stadium",
         "phase": "Temporada regular",
@@ -2972,7 +2973,7 @@
       },
       "match": {
         "source_id": "ge-match-354878",
-        "date": "2026-10-11T10:30:00",
+        "date": "11-10-2026 10:30",
         "status": "finished",
         "venue": "Tottenham Hotspur Stadium",
         "phase": "Temporada regular",
@@ -3013,7 +3014,7 @@
       },
       "match": {
         "source_id": "ge-match-354883",
-        "date": "2026-10-11T14:00:00",
+        "date": "11-10-2026 14:00",
         "status": "finished",
         "venue": "Acrisure Stadium",
         "phase": "Temporada regular",
@@ -3054,7 +3055,7 @@
       },
       "match": {
         "source_id": "ge-match-354885",
-        "date": "2026-10-11T14:00:00",
+        "date": "11-10-2026 14:00",
         "status": "finished",
         "venue": "Northwest Stadium",
         "phase": "Temporada regular",
@@ -3095,7 +3096,7 @@
       },
       "match": {
         "source_id": "ge-match-354880",
-        "date": "2026-10-11T14:00:00",
+        "date": "11-10-2026 14:00",
         "status": "finished",
         "venue": "Foxborough",
         "phase": "Temporada regular",
@@ -3136,7 +3137,7 @@
       },
       "match": {
         "source_id": "ge-match-354881",
-        "date": "2026-10-11T14:00:00",
+        "date": "11-10-2026 14:00",
         "status": "finished",
         "venue": "The Superdome",
         "phase": "Temporada regular",
@@ -3177,7 +3178,7 @@
       },
       "match": {
         "source_id": "ge-match-354882",
-        "date": "2026-10-11T14:00:00",
+        "date": "11-10-2026 14:00",
         "status": "finished",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -3218,7 +3219,7 @@
       },
       "match": {
         "source_id": "ge-match-354888",
-        "date": "2026-10-11T14:00:00",
+        "date": "11-10-2026 14:00",
         "status": "finished",
         "venue": "Lambeau Field",
         "phase": "Temporada regular",
@@ -3259,7 +3260,7 @@
       },
       "match": {
         "source_id": "ge-match-354884",
-        "date": "2026-10-11T14:00:00",
+        "date": "11-10-2026 14:00",
         "status": "finished",
         "venue": "Nissan Stadium (EUA)",
         "phase": "Temporada regular",
@@ -3300,7 +3301,7 @@
       },
       "match": {
         "source_id": "ge-match-354879",
-        "date": "2026-10-11T14:00:00",
+        "date": "11-10-2026 14:00",
         "status": "finished",
         "venue": "Miami",
         "phase": "Temporada regular",
@@ -3341,7 +3342,7 @@
       },
       "match": {
         "source_id": "ge-match-354886",
-        "date": "2026-10-11T17:05:00",
+        "date": "11-10-2026 17:05",
         "status": "finished",
         "venue": "Los Angeles",
         "phase": "Temporada regular",
@@ -3382,7 +3383,7 @@
       },
       "match": {
         "source_id": "ge-match-354887",
-        "date": "2026-10-11T17:25:00",
+        "date": "11-10-2026 17:25",
         "status": "finished",
         "venue": "Glendale",
         "phase": "Temporada regular",
@@ -3423,7 +3424,7 @@
       },
       "match": {
         "source_id": "ge-match-354889",
-        "date": "2026-10-11T17:25:00",
+        "date": "11-10-2026 17:25",
         "status": "finished",
         "venue": "Seattle Field",
         "phase": "Temporada regular",
@@ -3464,7 +3465,7 @@
       },
       "match": {
         "source_id": "ge-match-354890",
-        "date": "2026-10-11T21:20:00",
+        "date": "11-10-2026 21:20",
         "status": "finished",
         "venue": "Atlanta",
         "phase": "Temporada regular",
@@ -3505,7 +3506,7 @@
       },
       "match": {
         "source_id": "ge-match-354891",
-        "date": "2026-10-12T21:15:00",
+        "date": "12-10-2026 21:15",
         "status": "finished",
         "venue": "Los Angeles",
         "phase": "Temporada regular",
@@ -3546,7 +3547,7 @@
       },
       "match": {
         "source_id": "ge-match-355682",
-        "date": "2026-10-15T21:15:00",
+        "date": "15-10-2026 21:15",
         "status": "finished",
         "venue": "Empower Field at Mile High",
         "phase": "Temporada regular",
@@ -3587,7 +3588,7 @@
       },
       "match": {
         "source_id": "ge-match-355683",
-        "date": "2026-10-18T10:30:00",
+        "date": "18-10-2026 10:30",
         "status": "finished",
         "venue": "Wembley",
         "phase": "Temporada regular",
@@ -3628,7 +3629,7 @@
       },
       "match": {
         "source_id": "ge-match-355688",
-        "date": "2026-10-18T14:00:00",
+        "date": "18-10-2026 14:00",
         "status": "finished",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -3669,7 +3670,7 @@
       },
       "match": {
         "source_id": "ge-match-355684",
-        "date": "2026-10-18T14:00:00",
+        "date": "18-10-2026 14:00",
         "status": "finished",
         "venue": "Atlanta",
         "phase": "Temporada regular",
@@ -3710,7 +3711,7 @@
       },
       "match": {
         "source_id": "ge-match-355685",
-        "date": "2026-10-18T14:00:00",
+        "date": "18-10-2026 14:00",
         "status": "finished",
         "venue": "Cleveland Browns Stadium",
         "phase": "Temporada regular",
@@ -3751,7 +3752,7 @@
       },
       "match": {
         "source_id": "ge-match-355686",
-        "date": "2026-10-18T14:00:00",
+        "date": "18-10-2026 14:00",
         "status": "finished",
         "venue": "The Luke",
         "phase": "Temporada regular",
@@ -3792,7 +3793,7 @@
       },
       "match": {
         "source_id": "ge-match-355687",
-        "date": "2026-10-18T14:00:00",
+        "date": "18-10-2026 14:00",
         "status": "finished",
         "venue": "Foxborough",
         "phase": "Temporada regular",
@@ -3833,7 +3834,7 @@
       },
       "match": {
         "source_id": "ge-match-355689",
-        "date": "2026-10-18T14:00:00",
+        "date": "18-10-2026 14:00",
         "status": "finished",
         "venue": "Filadélfia",
         "phase": "Temporada regular",
@@ -3874,7 +3875,7 @@
       },
       "match": {
         "source_id": "ge-match-355690",
-        "date": "2026-10-18T14:00:00",
+        "date": "18-10-2026 14:00",
         "status": "finished",
         "venue": "Raymond James Stadium",
         "phase": "Temporada regular",
@@ -3915,7 +3916,7 @@
       },
       "match": {
         "source_id": "ge-match-355691",
-        "date": "2026-10-18T17:05:00",
+        "date": "18-10-2026 17:05",
         "status": "finished",
         "venue": "Los Angeles",
         "phase": "Temporada regular",
@@ -3956,7 +3957,7 @@
       },
       "match": {
         "source_id": "ge-match-355692",
-        "date": "2026-10-18T17:25:00",
+        "date": "18-10-2026 17:25",
         "status": "finished",
         "venue": "Kansas City",
         "phase": "Temporada regular",
@@ -3997,7 +3998,7 @@
       },
       "match": {
         "source_id": "ge-match-355693",
-        "date": "2026-10-18T17:25:00",
+        "date": "18-10-2026 17:25",
         "status": "finished",
         "venue": "Las Vegas",
         "phase": "Temporada regular",
@@ -4038,7 +4039,7 @@
       },
       "match": {
         "source_id": "ge-match-355694",
-        "date": "2026-10-18T21:20:00",
+        "date": "18-10-2026 21:20",
         "status": "finished",
         "venue": "Lambeau Field",
         "phase": "Temporada regular",
@@ -4079,7 +4080,7 @@
       },
       "match": {
         "source_id": "ge-match-355695",
-        "date": "2026-10-19T21:15:00",
+        "date": "19-10-2026 21:15",
         "status": "finished",
         "venue": "Santa Clara",
         "phase": "Temporada regular",
@@ -4120,7 +4121,7 @@
       },
       "match": {
         "source_id": "ge-match-355696",
-        "date": "2026-10-22T21:15:00",
+        "date": "22-10-2026 21:15",
         "status": "finished",
         "venue": "Soldier Field",
         "phase": "Temporada regular",
@@ -4161,7 +4162,7 @@
       },
       "match": {
         "source_id": "ge-match-355697",
-        "date": "2026-10-25T10:30:00",
+        "date": "25-10-2026 10:30",
         "status": "finished",
         "venue": "Stade de France (Saint-Denis)",
         "phase": "Temporada regular",
@@ -4202,7 +4203,7 @@
       },
       "match": {
         "source_id": "ge-match-355702",
-        "date": "2026-10-25T14:00:00",
+        "date": "25-10-2026 14:00",
         "status": "finished",
         "venue": "US Bank Stadium",
         "phase": "Temporada regular",
@@ -4243,7 +4244,7 @@
       },
       "match": {
         "source_id": "ge-match-355698",
-        "date": "2026-10-25T14:00:00",
+        "date": "25-10-2026 14:00",
         "status": "finished",
         "venue": "Atlanta",
         "phase": "Temporada regular",
@@ -4284,7 +4285,7 @@
       },
       "match": {
         "source_id": "ge-match-355699",
-        "date": "2026-10-25T14:00:00",
+        "date": "25-10-2026 14:00",
         "status": "finished",
         "venue": "The Bank",
         "phase": "Temporada regular",
@@ -4325,7 +4326,7 @@
       },
       "match": {
         "source_id": "ge-match-355700",
-        "date": "2026-10-25T14:00:00",
+        "date": "25-10-2026 14:00",
         "status": "finished",
         "venue": "Charlotte",
         "phase": "Temporada regular",
@@ -4366,7 +4367,7 @@
       },
       "match": {
         "source_id": "ge-match-355701",
-        "date": "2026-10-25T14:00:00",
+        "date": "25-10-2026 14:00",
         "status": "finished",
         "venue": "Houston",
         "phase": "Temporada regular",
@@ -4407,7 +4408,7 @@
       },
       "match": {
         "source_id": "ge-match-355703",
-        "date": "2026-10-25T14:00:00",
+        "date": "25-10-2026 14:00",
         "status": "finished",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -4448,7 +4449,7 @@
       },
       "match": {
         "source_id": "ge-match-355704",
-        "date": "2026-10-25T14:00:00",
+        "date": "25-10-2026 14:00",
         "status": "finished",
         "venue": "Nissan Stadium (EUA)",
         "phase": "Temporada regular",
@@ -4489,7 +4490,7 @@
       },
       "match": {
         "source_id": "ge-match-355705",
-        "date": "2026-10-25T17:05:00",
+        "date": "25-10-2026 17:05",
         "status": "finished",
         "venue": "Glendale",
         "phase": "Temporada regular",
@@ -4530,7 +4531,7 @@
       },
       "match": {
         "source_id": "ge-match-355706",
-        "date": "2026-10-25T17:25:00",
+        "date": "25-10-2026 17:25",
         "status": "finished",
         "venue": "Detroit Field",
         "phase": "Temporada regular",
@@ -4571,7 +4572,7 @@
       },
       "match": {
         "source_id": "ge-match-355707",
-        "date": "2026-10-25T17:25:00",
+        "date": "25-10-2026 17:25",
         "status": "finished",
         "venue": "Las Vegas",
         "phase": "Temporada regular",
@@ -4612,7 +4613,7 @@
       },
       "match": {
         "source_id": "ge-match-355708",
-        "date": "2026-10-25T21:20:00",
+        "date": "25-10-2026 21:20",
         "status": "finished",
         "venue": "Seattle Field",
         "phase": "Temporada regular",
@@ -4653,7 +4654,7 @@
       },
       "match": {
         "source_id": "ge-match-355709",
-        "date": "2026-10-26T21:15:00",
+        "date": "26-10-2026 21:15",
         "status": "finished",
         "venue": "Filadélfia",
         "phase": "Temporada regular",
@@ -4694,7 +4695,7 @@
       },
       "match": {
         "source_id": "ge-match-355710",
-        "date": "2026-10-29T21:15:00",
+        "date": "29-10-2026 21:15",
         "status": "finished",
         "venue": "Lambeau Field",
         "phase": "Temporada regular",
@@ -4735,7 +4736,7 @@
       },
       "match": {
         "source_id": "ge-match-355716",
-        "date": "2026-11-01T15:00:00",
+        "date": "01-11-2026 15:00",
         "status": "finished",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -4776,7 +4777,7 @@
       },
       "match": {
         "source_id": "ge-match-355712",
-        "date": "2026-11-01T15:00:00",
+        "date": "01-11-2026 15:00",
         "status": "finished",
         "venue": "The Jungle",
         "phase": "Temporada regular",
@@ -4817,7 +4818,7 @@
       },
       "match": {
         "source_id": "ge-match-355713",
-        "date": "2026-11-01T15:00:00",
+        "date": "01-11-2026 15:00",
         "status": "finished",
         "venue": "AT&T Stadium",
         "phase": "Temporada regular",
@@ -4858,7 +4859,7 @@
       },
       "match": {
         "source_id": "ge-match-355714",
-        "date": "2026-11-01T15:00:00",
+        "date": "01-11-2026 15:00",
         "status": "finished",
         "venue": "Detroit Field",
         "phase": "Temporada regular",
@@ -4899,7 +4900,7 @@
       },
       "match": {
         "source_id": "ge-match-355715",
-        "date": "2026-11-01T15:00:00",
+        "date": "01-11-2026 15:00",
         "status": "finished",
         "venue": "EverBank Field",
         "phase": "Temporada regular",
@@ -4940,7 +4941,7 @@
       },
       "match": {
         "source_id": "ge-match-355718",
-        "date": "2026-11-01T15:00:00",
+        "date": "01-11-2026 15:00",
         "status": "finished",
         "venue": "Raymond James Stadium",
         "phase": "Temporada regular",
@@ -4981,7 +4982,7 @@
       },
       "match": {
         "source_id": "ge-match-355717",
-        "date": "2026-11-01T15:00:00",
+        "date": "01-11-2026 15:00",
         "status": "finished",
         "venue": "Acrisure Stadium",
         "phase": "Temporada regular",
@@ -5022,7 +5023,7 @@
       },
       "match": {
         "source_id": "ge-match-355711",
-        "date": "2026-11-01T15:00:00",
+        "date": "01-11-2026 15:00",
         "status": "finished",
         "venue": "The Ralph",
         "phase": "Temporada regular",
@@ -5063,7 +5064,7 @@
       },
       "match": {
         "source_id": "ge-match-355719",
-        "date": "2026-11-01T18:05:00",
+        "date": "01-11-2026 18:05",
         "status": "finished",
         "venue": "Los Angeles",
         "phase": "Temporada regular",
@@ -5104,7 +5105,7 @@
       },
       "match": {
         "source_id": "ge-match-355720",
-        "date": "2026-11-01T18:25:00",
+        "date": "01-11-2026 18:25",
         "status": "finished",
         "venue": "Empower Field at Mile High",
         "phase": "Temporada regular",
@@ -5145,7 +5146,7 @@
       },
       "match": {
         "source_id": "ge-match-355721",
-        "date": "2026-11-01T18:25:00",
+        "date": "01-11-2026 18:25",
         "status": "finished",
         "venue": "Miami",
         "phase": "Temporada regular",
@@ -5186,7 +5187,7 @@
       },
       "match": {
         "source_id": "ge-match-355722",
-        "date": "2026-11-01T22:20:00",
+        "date": "01-11-2026 22:20",
         "status": "finished",
         "venue": "Northwest Stadium",
         "phase": "Temporada regular",
@@ -5227,7 +5228,7 @@
       },
       "match": {
         "source_id": "ge-match-355723",
-        "date": "2026-11-02T22:15:00",
+        "date": "02-11-2026 22:15",
         "status": "finished",
         "venue": "Seattle Field",
         "phase": "Temporada regular",
@@ -5268,7 +5269,7 @@
       },
       "match": {
         "source_id": "ge-match-355724",
-        "date": "2026-11-05T22:15:00",
+        "date": "05-11-2026 22:15",
         "status": "finished",
         "venue": "The Bank",
         "phase": "Temporada regular",
@@ -5309,7 +5310,7 @@
       },
       "match": {
         "source_id": "ge-match-355725",
-        "date": "2026-11-08T11:30:00",
+        "date": "08-11-2026 11:30",
         "status": "finished",
         "venue": "Santiago Bernabéu",
         "phase": "Temporada regular",
@@ -5350,7 +5351,7 @@
       },
       "match": {
         "source_id": "ge-match-355730",
-        "date": "2026-11-08T15:00:00",
+        "date": "08-11-2026 15:00",
         "status": "finished",
         "venue": "The Superdome",
         "phase": "Temporada regular",
@@ -5391,7 +5392,7 @@
       },
       "match": {
         "source_id": "ge-match-355732",
-        "date": "2026-11-08T15:00:00",
+        "date": "08-11-2026 15:00",
         "status": "finished",
         "venue": "Northwest Stadium",
         "phase": "Temporada regular",
@@ -5432,7 +5433,7 @@
       },
       "match": {
         "source_id": "ge-match-355727",
-        "date": "2026-11-08T15:00:00",
+        "date": "08-11-2026 15:00",
         "status": "finished",
         "venue": "The Luke",
         "phase": "Temporada regular",
@@ -5473,7 +5474,7 @@
       },
       "match": {
         "source_id": "ge-match-355728",
-        "date": "2026-11-08T15:00:00",
+        "date": "08-11-2026 15:00",
         "status": "finished",
         "venue": "Kansas City",
         "phase": "Temporada regular",
@@ -5514,7 +5515,7 @@
       },
       "match": {
         "source_id": "ge-match-355729",
-        "date": "2026-11-08T15:00:00",
+        "date": "08-11-2026 15:00",
         "status": "finished",
         "venue": "Miami",
         "phase": "Temporada regular",
@@ -5555,7 +5556,7 @@
       },
       "match": {
         "source_id": "ge-match-355726",
-        "date": "2026-11-08T15:00:00",
+        "date": "08-11-2026 15:00",
         "status": "finished",
         "venue": "Charlotte",
         "phase": "Temporada regular",
@@ -5596,7 +5597,7 @@
       },
       "match": {
         "source_id": "ge-match-355731",
-        "date": "2026-11-08T15:00:00",
+        "date": "08-11-2026 15:00",
         "status": "finished",
         "venue": "Filadélfia",
         "phase": "Temporada regular",
@@ -5637,7 +5638,7 @@
       },
       "match": {
         "source_id": "ge-match-355733",
-        "date": "2026-11-08T18:05:00",
+        "date": "08-11-2026 18:05",
         "status": "finished",
         "venue": "Los Angeles",
         "phase": "Temporada regular",
@@ -5678,7 +5679,7 @@
       },
       "match": {
         "source_id": "ge-match-355734",
-        "date": "2026-11-08T18:25:00",
+        "date": "08-11-2026 18:25",
         "status": "finished",
         "venue": "Santa Clara",
         "phase": "Temporada regular",
@@ -5719,7 +5720,7 @@
       },
       "match": {
         "source_id": "ge-match-355735",
-        "date": "2026-11-08T18:25:00",
+        "date": "08-11-2026 18:25",
         "status": "finished",
         "venue": "Foxborough",
         "phase": "Temporada regular",
@@ -5760,7 +5761,7 @@
       },
       "match": {
         "source_id": "ge-match-355736",
-        "date": "2026-11-08T18:25:00",
+        "date": "08-11-2026 18:25",
         "status": "finished",
         "venue": "Seattle Field",
         "phase": "Temporada regular",
@@ -5801,7 +5802,7 @@
       },
       "match": {
         "source_id": "ge-match-355737",
-        "date": "2026-11-08T22:20:00",
+        "date": "08-11-2026 22:20",
         "status": "finished",
         "venue": "Soldier Field",
         "phase": "Temporada regular",
@@ -5842,7 +5843,7 @@
       },
       "match": {
         "source_id": "ge-match-355738",
-        "date": "2026-11-09T22:15:00",
+        "date": "09-11-2026 22:15",
         "status": "finished",
         "venue": "US Bank Stadium",
         "phase": "Temporada regular",
@@ -5883,7 +5884,7 @@
       },
       "match": {
         "source_id": "ge-match-355740",
-        "date": "2026-11-12T22:15:00",
+        "date": "12-11-2026 22:15",
         "status": "finished",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -5924,7 +5925,7 @@
       },
       "match": {
         "source_id": "ge-match-355741",
-        "date": "2026-11-15T11:30:00",
+        "date": "15-11-2026 11:30",
         "status": "finished",
         "venue": "Arena de Munique",
         "phase": "Temporada regular",
@@ -5965,7 +5966,7 @@
       },
       "match": {
         "source_id": "ge-match-355746",
-        "date": "2026-11-15T15:00:00",
+        "date": "15-11-2026 15:00",
         "status": "finished",
         "venue": "The Superdome",
         "phase": "Temporada regular",
@@ -6006,7 +6007,7 @@
       },
       "match": {
         "source_id": "ge-match-355742",
-        "date": "2026-11-15T15:00:00",
+        "date": "15-11-2026 15:00",
         "status": "finished",
         "venue": "Atlanta",
         "phase": "Temporada regular",
@@ -6047,7 +6048,7 @@
       },
       "match": {
         "source_id": "ge-match-355743",
-        "date": "2026-11-15T15:00:00",
+        "date": "15-11-2026 15:00",
         "status": "finished",
         "venue": "Cleveland Browns Stadium",
         "phase": "Temporada regular",
@@ -6088,7 +6089,7 @@
       },
       "match": {
         "source_id": "ge-match-355744",
-        "date": "2026-11-15T15:00:00",
+        "date": "15-11-2026 15:00",
         "status": "finished",
         "venue": "Lambeau Field",
         "phase": "Temporada regular",
@@ -6129,7 +6130,7 @@
       },
       "match": {
         "source_id": "ge-match-355745",
-        "date": "2026-11-15T15:00:00",
+        "date": "15-11-2026 15:00",
         "status": "finished",
         "venue": "The Luke",
         "phase": "Temporada regular",
@@ -6170,7 +6171,7 @@
       },
       "match": {
         "source_id": "ge-match-355747",
-        "date": "2026-11-15T15:00:00",
+        "date": "15-11-2026 15:00",
         "status": "finished",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -6211,7 +6212,7 @@
       },
       "match": {
         "source_id": "ge-match-355748",
-        "date": "2026-11-15T15:00:00",
+        "date": "15-11-2026 15:00",
         "status": "finished",
         "venue": "Nissan Stadium (EUA)",
         "phase": "Temporada regular",
@@ -6252,7 +6253,7 @@
       },
       "match": {
         "source_id": "ge-match-355749",
-        "date": "2026-11-15T18:05:00",
+        "date": "15-11-2026 18:05",
         "status": "finished",
         "venue": "Glendale",
         "phase": "Temporada regular",
@@ -6293,7 +6294,7 @@
       },
       "match": {
         "source_id": "ge-match-355750",
-        "date": "2026-11-15T18:05:00",
+        "date": "15-11-2026 18:05",
         "status": "finished",
         "venue": "Las Vegas",
         "phase": "Temporada regular",
@@ -6334,7 +6335,7 @@
       },
       "match": {
         "source_id": "ge-match-355751",
-        "date": "2026-11-15T18:25:00",
+        "date": "15-11-2026 18:25",
         "status": "finished",
         "venue": "AT&T Stadium",
         "phase": "Temporada regular",
@@ -6375,7 +6376,7 @@
       },
       "match": {
         "source_id": "ge-match-355752",
-        "date": "2026-11-15T22:20:00",
+        "date": "15-11-2026 22:20",
         "status": "finished",
         "venue": "The Jungle",
         "phase": "Temporada regular",
@@ -6416,7 +6417,7 @@
       },
       "match": {
         "source_id": "ge-match-355753",
-        "date": "2026-11-16T22:15:00",
+        "date": "16-11-2026 22:15",
         "status": "finished",
         "venue": "The Bank",
         "phase": "Temporada regular",
@@ -6457,7 +6458,7 @@
       },
       "match": {
         "source_id": "ge-match-355769",
-        "date": "2026-11-19T22:15:00",
+        "date": "19-11-2026 22:15",
         "status": "finished",
         "venue": "Houston",
         "phase": "Temporada regular",
@@ -6498,7 +6499,7 @@
       },
       "match": {
         "source_id": "ge-match-355784",
-        "date": "2026-11-22T15:00:00",
+        "date": "22-11-2026 15:00",
         "status": "finished",
         "venue": "Kansas City",
         "phase": "Temporada regular",
@@ -6539,7 +6540,7 @@
       },
       "match": {
         "source_id": "ge-match-355770",
-        "date": "2026-11-22T15:00:00",
+        "date": "22-11-2026 15:00",
         "status": "finished",
         "venue": "The Ralph",
         "phase": "Temporada regular",
@@ -6580,7 +6581,7 @@
       },
       "match": {
         "source_id": "ge-match-355771",
-        "date": "2026-11-22T15:00:00",
+        "date": "22-11-2026 15:00",
         "status": "finished",
         "venue": "Charlotte",
         "phase": "Temporada regular",
@@ -6621,7 +6622,7 @@
       },
       "match": {
         "source_id": "ge-match-355772",
-        "date": "2026-11-22T15:00:00",
+        "date": "22-11-2026 15:00",
         "status": "finished",
         "venue": "Soldier Field",
         "phase": "Temporada regular",
@@ -6662,7 +6663,7 @@
       },
       "match": {
         "source_id": "ge-match-355782",
-        "date": "2026-11-22T15:00:00",
+        "date": "22-11-2026 15:00",
         "status": "finished",
         "venue": "AT&T Stadium",
         "phase": "Temporada regular",
@@ -6703,7 +6704,7 @@
       },
       "match": {
         "source_id": "ge-match-355783",
-        "date": "2026-11-22T15:00:00",
+        "date": "22-11-2026 15:00",
         "status": "finished",
         "venue": "Detroit Field",
         "phase": "Temporada regular",
@@ -6744,7 +6745,7 @@
       },
       "match": {
         "source_id": "ge-match-355788",
-        "date": "2026-11-22T15:00:00",
+        "date": "22-11-2026 15:00",
         "status": "finished",
         "venue": "Filadélfia",
         "phase": "Temporada regular",
@@ -6785,7 +6786,7 @@
       },
       "match": {
         "source_id": "ge-match-355786",
-        "date": "2026-11-22T18:05:00",
+        "date": "22-11-2026 18:05",
         "status": "finished",
         "venue": "Los Angeles",
         "phase": "Temporada regular",
@@ -6826,7 +6827,7 @@
       },
       "match": {
         "source_id": "ge-match-355785",
-        "date": "2026-11-22T18:25:00",
+        "date": "22-11-2026 18:25",
         "status": "finished",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -6867,7 +6868,7 @@
       },
       "match": {
         "source_id": "ge-match-355787",
-        "date": "2026-11-22T18:25:00",
+        "date": "22-11-2026 18:25",
         "status": "finished",
         "venue": "Empower Field at Mile High",
         "phase": "Temporada regular",
@@ -6908,7 +6909,7 @@
       },
       "match": {
         "source_id": "ge-match-355789",
-        "date": "2026-11-22T22:20:00",
+        "date": "22-11-2026 22:20",
         "status": "finished",
         "venue": "Azteca",
         "phase": "Temporada regular",
@@ -6949,7 +6950,7 @@
       },
       "match": {
         "source_id": "ge-match-355798",
-        "date": "2026-11-23T22:15:00",
+        "date": "23-11-2026 22:15",
         "status": "finished",
         "venue": "Northwest Stadium",
         "phase": "Temporada regular",
@@ -6990,7 +6991,7 @@
       },
       "match": {
         "source_id": "ge-match-355808",
-        "date": "2026-11-25T22:00:00",
+        "date": "25-11-2026 22:00",
         "status": "finished",
         "venue": "Los Angeles",
         "phase": "Temporada regular",
@@ -7031,7 +7032,7 @@
       },
       "match": {
         "source_id": "ge-match-355818",
-        "date": "2026-11-26T15:00:00",
+        "date": "26-11-2026 15:00",
         "status": "finished",
         "venue": "Detroit Field",
         "phase": "Temporada regular",
@@ -7072,7 +7073,7 @@
       },
       "match": {
         "source_id": "ge-match-355819",
-        "date": "2026-11-26T18:30:00",
+        "date": "26-11-2026 18:30",
         "status": "finished",
         "venue": "AT&T Stadium",
         "phase": "Temporada regular",
@@ -7113,7 +7114,7 @@
       },
       "match": {
         "source_id": "ge-match-355829",
-        "date": "2026-11-26T22:20:00",
+        "date": "26-11-2026 22:20",
         "status": "finished",
         "venue": "The Ralph",
         "phase": "Temporada regular",
@@ -7154,7 +7155,7 @@
       },
       "match": {
         "source_id": "ge-match-355830",
-        "date": "2026-11-27T17:00:00",
+        "date": "27-11-2026 17:00",
         "status": "finished",
         "venue": "Acrisure Stadium",
         "phase": "Temporada regular",
@@ -7195,7 +7196,7 @@
       },
       "match": {
         "source_id": "ge-match-355842",
-        "date": "2026-11-29T15:00:00",
+        "date": "29-11-2026 15:00",
         "status": "finished",
         "venue": "The Luke",
         "phase": "Temporada regular",
@@ -7236,7 +7237,7 @@
       },
       "match": {
         "source_id": "ge-match-355845",
-        "date": "2026-11-29T15:00:00",
+        "date": "29-11-2026 15:00",
         "status": "finished",
         "venue": "EverBank Field",
         "phase": "Temporada regular",
@@ -7277,7 +7278,7 @@
       },
       "match": {
         "source_id": "ge-match-355844",
-        "date": "2026-11-29T15:00:00",
+        "date": "29-11-2026 15:00",
         "status": "finished",
         "venue": "US Bank Stadium",
         "phase": "Temporada regular",
@@ -7318,7 +7319,7 @@
       },
       "match": {
         "source_id": "ge-match-355843",
-        "date": "2026-11-29T15:00:00",
+        "date": "29-11-2026 15:00",
         "status": "finished",
         "venue": "Miami",
         "phase": "Temporada regular",
@@ -7359,7 +7360,7 @@
       },
       "match": {
         "source_id": "ge-match-355839",
-        "date": "2026-11-29T15:00:00",
+        "date": "29-11-2026 15:00",
         "status": "finished",
         "venue": "The Jungle",
         "phase": "Temporada regular",
@@ -7400,7 +7401,7 @@
       },
       "match": {
         "source_id": "ge-match-355841",
-        "date": "2026-11-29T15:00:00",
+        "date": "29-11-2026 15:00",
         "status": "finished",
         "venue": "Houston",
         "phase": "Temporada regular",
@@ -7441,7 +7442,7 @@
       },
       "match": {
         "source_id": "ge-match-355848",
-        "date": "2026-11-29T18:05:00",
+        "date": "29-11-2026 18:05",
         "status": "finished",
         "venue": "Los Angeles",
         "phase": "Temporada regular",
@@ -7482,7 +7483,7 @@
       },
       "match": {
         "source_id": "ge-match-355846",
-        "date": "2026-11-29T18:25:00",
+        "date": "29-11-2026 18:25",
         "status": "finished",
         "venue": "Glendale",
         "phase": "Temporada regular",
@@ -7523,7 +7524,7 @@
       },
       "match": {
         "source_id": "ge-match-355847",
-        "date": "2026-11-29T18:25:00",
+        "date": "29-11-2026 18:25",
         "status": "finished",
         "venue": "Santa Clara",
         "phase": "Temporada regular",
@@ -7564,7 +7565,7 @@
       },
       "match": {
         "source_id": "ge-match-355840",
-        "date": "2026-11-29T22:10:00",
+        "date": "29-11-2026 22:10",
         "status": "finished",
         "venue": "Cleveland Browns Stadium",
         "phase": "Temporada regular",
@@ -7605,7 +7606,7 @@
       },
       "match": {
         "source_id": "ge-match-355849",
-        "date": "2026-11-30T22:15:00",
+        "date": "30-11-2026 22:15",
         "status": "finished",
         "venue": "Raymond James Stadium",
         "phase": "Temporada regular",
@@ -7646,7 +7647,7 @@
       },
       "match": {
         "source_id": "ge-match-355850",
-        "date": "2026-12-03T22:15:00",
+        "date": "03-12-2026 22:15",
         "status": "finished",
         "venue": "Los Angeles",
         "phase": "Temporada regular",
@@ -7687,7 +7688,7 @@
       },
       "match": {
         "source_id": "ge-match-355856",
-        "date": "2026-12-06T15:00:00",
+        "date": "06-12-2026 15:00",
         "status": "finished",
         "venue": "Raymond James Stadium",
         "phase": "Temporada regular",
@@ -7728,7 +7729,7 @@
       },
       "match": {
         "source_id": "ge-match-355852",
-        "date": "2026-12-06T15:00:00",
+        "date": "06-12-2026 15:00",
         "status": "finished",
         "venue": "Soldier Field",
         "phase": "Temporada regular",
@@ -7769,7 +7770,7 @@
       },
       "match": {
         "source_id": "ge-match-355853",
-        "date": "2026-12-06T15:00:00",
+        "date": "06-12-2026 15:00",
         "status": "finished",
         "venue": "Cleveland Browns Stadium",
         "phase": "Temporada regular",
@@ -7810,7 +7811,7 @@
       },
       "match": {
         "source_id": "ge-match-355854",
-        "date": "2026-12-06T15:00:00",
+        "date": "06-12-2026 15:00",
         "status": "finished",
         "venue": "The Superdome",
         "phase": "Temporada regular",
@@ -7851,7 +7852,7 @@
       },
       "match": {
         "source_id": "ge-match-355855",
-        "date": "2026-12-06T15:00:00",
+        "date": "06-12-2026 15:00",
         "status": "finished",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -7892,7 +7893,7 @@
       },
       "match": {
         "source_id": "ge-match-355857",
-        "date": "2026-12-06T15:00:00",
+        "date": "06-12-2026 15:00",
         "status": "finished",
         "venue": "Nissan Stadium (EUA)",
         "phase": "Temporada regular",
@@ -7933,7 +7934,7 @@
       },
       "match": {
         "source_id": "ge-match-355851",
-        "date": "2026-12-06T15:00:00",
+        "date": "06-12-2026 15:00",
         "status": "finished",
         "venue": "Atlanta",
         "phase": "Temporada regular",
@@ -7974,7 +7975,7 @@
       },
       "match": {
         "source_id": "ge-match-355859",
-        "date": "2026-12-06T18:05:00",
+        "date": "06-12-2026 18:05",
         "status": "finished",
         "venue": "Empower Field at Mile High",
         "phase": "Temporada regular",
@@ -8015,7 +8016,7 @@
       },
       "match": {
         "source_id": "ge-match-355858",
-        "date": "2026-12-06T18:05:00",
+        "date": "06-12-2026 18:05",
         "status": "finished",
         "venue": "Glendale",
         "phase": "Temporada regular",
@@ -8056,7 +8057,7 @@
       },
       "match": {
         "source_id": "ge-match-355860",
-        "date": "2026-12-06T18:25:00",
+        "date": "06-12-2026 18:25",
         "status": "finished",
         "venue": "US Bank Stadium",
         "phase": "Temporada regular",
@@ -8097,7 +8098,7 @@
       },
       "match": {
         "source_id": "ge-match-355861",
-        "date": "2026-12-06T18:25:00",
+        "date": "06-12-2026 18:25",
         "status": "finished",
         "venue": "Foxborough",
         "phase": "Temporada regular",
@@ -8138,7 +8139,7 @@
       },
       "match": {
         "source_id": "ge-match-355862",
-        "date": "2026-12-06T22:20:00",
+        "date": "06-12-2026 22:20",
         "status": "finished",
         "venue": "Acrisure Stadium",
         "phase": "Temporada regular",
@@ -8179,7 +8180,7 @@
       },
       "match": {
         "source_id": "ge-match-355863",
-        "date": "2026-12-07T22:15:00",
+        "date": "07-12-2026 22:15",
         "status": "finished",
         "venue": "Seattle Field",
         "phase": "Temporada regular",
@@ -8220,7 +8221,7 @@
       },
       "match": {
         "source_id": "ge-match-355864",
-        "date": "2026-12-10T22:15:00",
+        "date": "10-12-2026 22:15",
         "status": "finished",
         "venue": "Foxborough",
         "phase": "Temporada regular",
@@ -8261,7 +8262,7 @@
       },
       "match": {
         "source_id": "ge-match-355870",
-        "date": "2026-12-13T15:00:00",
+        "date": "13-12-2026 15:00",
         "status": "finished",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -8302,7 +8303,7 @@
       },
       "match": {
         "source_id": "ge-match-355871",
-        "date": "2026-12-13T15:00:00",
+        "date": "13-12-2026 15:00",
         "status": "finished",
         "venue": "Filadélfia",
         "phase": "Temporada regular",
@@ -8343,7 +8344,7 @@
       },
       "match": {
         "source_id": "ge-match-355866",
-        "date": "2026-12-13T15:00:00",
+        "date": "13-12-2026 15:00",
         "status": "finished",
         "venue": "Charlotte",
         "phase": "Temporada regular",
@@ -8384,7 +8385,7 @@
       },
       "match": {
         "source_id": "ge-match-355867",
-        "date": "2026-12-13T15:00:00",
+        "date": "13-12-2026 15:00",
         "status": "finished",
         "venue": "Cleveland Browns Stadium",
         "phase": "Temporada regular",
@@ -8425,7 +8426,7 @@
       },
       "match": {
         "source_id": "ge-match-355868",
-        "date": "2026-12-13T15:00:00",
+        "date": "13-12-2026 15:00",
         "status": "finished",
         "venue": "Detroit Field",
         "phase": "Temporada regular",
@@ -8466,7 +8467,7 @@
       },
       "match": {
         "source_id": "ge-match-355869",
-        "date": "2026-12-13T15:00:00",
+        "date": "13-12-2026 15:00",
         "status": "finished",
         "venue": "Miami",
         "phase": "Temporada regular",
@@ -8507,7 +8508,7 @@
       },
       "match": {
         "source_id": "ge-match-355865",
-        "date": "2026-12-13T15:00:00",
+        "date": "13-12-2026 15:00",
         "status": "finished",
         "venue": "The Bank",
         "phase": "Temporada regular",
@@ -8548,7 +8549,7 @@
       },
       "match": {
         "source_id": "ge-match-355872",
-        "date": "2026-12-13T15:00:00",
+        "date": "13-12-2026 15:00",
         "status": "finished",
         "venue": "Northwest Stadium",
         "phase": "Temporada regular",
@@ -8589,7 +8590,7 @@
       },
       "match": {
         "source_id": "ge-match-355874",
-        "date": "2026-12-13T15:00:00",
+        "date": "13-12-2026 15:00",
         "status": "finished",
         "venue": "The Jungle",
         "phase": "Temporada regular",
@@ -8630,7 +8631,7 @@
       },
       "match": {
         "source_id": "ge-match-355873",
-        "date": "2026-12-13T18:05:00",
+        "date": "13-12-2026 18:05",
         "status": "finished",
         "venue": "Las Vegas",
         "phase": "Temporada regular",
@@ -8671,7 +8672,7 @@
       },
       "match": {
         "source_id": "ge-match-355875",
-        "date": "2026-12-13T18:25:00",
+        "date": "13-12-2026 18:25",
         "status": "finished",
         "venue": "Seattle Field",
         "phase": "Temporada regular",
@@ -8712,7 +8713,7 @@
       },
       "match": {
         "source_id": "ge-match-355876",
-        "date": "2026-12-13T18:25:00",
+        "date": "13-12-2026 18:25",
         "status": "finished",
         "venue": "Santa Clara",
         "phase": "Temporada regular",
@@ -8753,7 +8754,7 @@
       },
       "match": {
         "source_id": "ge-match-355877",
-        "date": "2026-12-13T22:20:00",
+        "date": "13-12-2026 22:20",
         "status": "finished",
         "venue": "Lambeau Field",
         "phase": "Temporada regular",
@@ -8794,7 +8795,7 @@
       },
       "match": {
         "source_id": "ge-match-355878",
-        "date": "2026-12-14T22:15:00",
+        "date": "14-12-2026 22:15",
         "status": "finished",
         "venue": "EverBank Field",
         "phase": "Temporada regular",
@@ -8835,7 +8836,7 @@
       },
       "match": {
         "source_id": "ge-match-356125",
-        "date": "2026-12-24T22:15:00",
+        "date": "24-12-2026 22:15",
         "status": "scheduled",
         "venue": "Filadélfia",
         "phase": "Temporada regular",
@@ -8876,7 +8877,7 @@
       },
       "match": {
         "source_id": "ge-match-356126",
-        "date": "2026-12-25T15:00:00",
+        "date": "25-12-2026 15:00",
         "status": "scheduled",
         "venue": "Soldier Field",
         "phase": "Temporada regular",
@@ -8917,7 +8918,7 @@
       },
       "match": {
         "source_id": "ge-match-356137",
-        "date": "2026-12-25T18:30:00",
+        "date": "25-12-2026 18:30",
         "status": "scheduled",
         "venue": "Empower Field at Mile High",
         "phase": "Temporada regular",
@@ -8958,7 +8959,7 @@
       },
       "match": {
         "source_id": "ge-match-356138",
-        "date": "2026-12-25T22:15:00",
+        "date": "25-12-2026 22:15",
         "status": "scheduled",
         "venue": "Seattle Field",
         "phase": "Temporada regular",
@@ -8999,7 +9000,7 @@
       },
       "match": {
         "source_id": "ge-match-356151",
-        "date": "2026-12-26T18:30:00",
+        "date": "26-12-2026 18:30",
         "status": "scheduled",
         "venue": "The Luke",
         "phase": "Temporada regular",
@@ -9040,7 +9041,7 @@
       },
       "match": {
         "source_id": "ge-match-356152",
-        "date": "2026-12-26T22:00:00",
+        "date": "26-12-2026 22:00",
         "status": "scheduled",
         "venue": "US Bank Stadium",
         "phase": "Temporada regular",
@@ -9081,7 +9082,7 @@
       },
       "match": {
         "source_id": "ge-match-356140",
-        "date": "2026-12-27T15:00:00",
+        "date": "27-12-2026 15:00",
         "status": "scheduled",
         "venue": "Miami",
         "phase": "Temporada regular",
@@ -9122,7 +9123,7 @@
       },
       "match": {
         "source_id": "ge-match-356153",
-        "date": "2026-12-27T15:00:00",
+        "date": "27-12-2026 15:00",
         "status": "scheduled",
         "venue": "Acrisure Stadium",
         "phase": "Temporada regular",
@@ -9163,7 +9164,7 @@
       },
       "match": {
         "source_id": "ge-match-356150",
-        "date": "2026-12-27T15:00:00",
+        "date": "27-12-2026 15:00",
         "status": "scheduled",
         "venue": "Atlanta",
         "phase": "Temporada regular",
@@ -9204,7 +9205,7 @@
       },
       "match": {
         "source_id": "ge-match-356143",
-        "date": "2026-12-27T15:00:00",
+        "date": "27-12-2026 15:00",
         "status": "scheduled",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -9245,7 +9246,7 @@
       },
       "match": {
         "source_id": "ge-match-356142",
-        "date": "2026-12-27T15:00:00",
+        "date": "27-12-2026 15:00",
         "status": "scheduled",
         "venue": "The Superdome",
         "phase": "Temporada regular",
@@ -9286,7 +9287,7 @@
       },
       "match": {
         "source_id": "ge-match-356139",
-        "date": "2026-12-27T15:00:00",
+        "date": "27-12-2026 15:00",
         "status": "scheduled",
         "venue": "The Bank",
         "phase": "Temporada regular",
@@ -9327,7 +9328,7 @@
       },
       "match": {
         "source_id": "ge-match-356144",
-        "date": "2026-12-27T18:05:00",
+        "date": "27-12-2026 18:05",
         "status": "scheduled",
         "venue": "Las Vegas",
         "phase": "Temporada regular",
@@ -9368,7 +9369,7 @@
       },
       "match": {
         "source_id": "ge-match-356146",
-        "date": "2026-12-27T18:25:00",
+        "date": "27-12-2026 18:25",
         "status": "scheduled",
         "venue": "Kansas City",
         "phase": "Temporada regular",
@@ -9409,7 +9410,7 @@
       },
       "match": {
         "source_id": "ge-match-356147",
-        "date": "2026-12-27T22:20:00",
+        "date": "27-12-2026 22:20",
         "status": "scheduled",
         "venue": "AT&T Stadium",
         "phase": "Temporada regular",
@@ -9450,7 +9451,7 @@
       },
       "match": {
         "source_id": "ge-match-356149",
-        "date": "2026-12-28T22:15:00",
+        "date": "28-12-2026 22:15",
         "status": "scheduled",
         "venue": "Detroit Field",
         "phase": "Temporada regular",
@@ -9491,7 +9492,7 @@
       },
       "match": {
         "source_id": "ge-match-356158",
-        "date": "2026-12-31T22:15:00",
+        "date": "31-12-2026 22:15",
         "status": "scheduled",
         "venue": "The Jungle",
         "phase": "Temporada regular",
@@ -9532,7 +9533,7 @@
       },
       "match": {
         "source_id": "ge-match-356169",
-        "date": "2027-01-03T15:00:00",
+        "date": "03-01-2027 15:00",
         "status": "scheduled",
         "venue": "Nissan Stadium (EUA)",
         "phase": "Temporada regular",
@@ -9573,7 +9574,7 @@
       },
       "match": {
         "source_id": "ge-match-356161",
-        "date": "2027-01-03T15:00:00",
+        "date": "03-01-2027 15:00",
         "status": "scheduled",
         "venue": "Atlanta",
         "phase": "Temporada regular",
@@ -9614,7 +9615,7 @@
       },
       "match": {
         "source_id": "ge-match-356162",
-        "date": "2027-01-03T15:00:00",
+        "date": "03-01-2027 15:00",
         "status": "scheduled",
         "venue": "Charlotte",
         "phase": "Temporada regular",
@@ -9655,7 +9656,7 @@
       },
       "match": {
         "source_id": "ge-match-356164",
-        "date": "2027-01-03T15:00:00",
+        "date": "03-01-2027 15:00",
         "status": "scheduled",
         "venue": "Cleveland Browns Stadium",
         "phase": "Temporada regular",
@@ -9696,7 +9697,7 @@
       },
       "match": {
         "source_id": "ge-match-356165",
-        "date": "2027-01-03T15:00:00",
+        "date": "03-01-2027 15:00",
         "status": "scheduled",
         "venue": "AT&T Stadium",
         "phase": "Temporada regular",
@@ -9737,7 +9738,7 @@
       },
       "match": {
         "source_id": "ge-match-356166",
-        "date": "2027-01-03T15:00:00",
+        "date": "03-01-2027 15:00",
         "status": "scheduled",
         "venue": "Miami",
         "phase": "Temporada regular",
@@ -9778,7 +9779,7 @@
       },
       "match": {
         "source_id": "ge-match-356168",
-        "date": "2027-01-03T15:00:00",
+        "date": "03-01-2027 15:00",
         "status": "scheduled",
         "venue": "Nova Jersey",
         "phase": "Temporada regular",
@@ -9819,7 +9820,7 @@
       },
       "match": {
         "source_id": "ge-match-356171",
-        "date": "2027-01-03T18:05:00",
+        "date": "03-01-2027 18:05",
         "status": "scheduled",
         "venue": "Glendale",
         "phase": "Temporada regular",
@@ -9860,7 +9861,7 @@
       },
       "match": {
         "source_id": "ge-match-356172",
-        "date": "2027-01-03T18:25:00",
+        "date": "03-01-2027 18:25",
         "status": "scheduled",
         "venue": "Soldier Field",
         "phase": "Temporada regular",
@@ -9901,7 +9902,7 @@
       },
       "match": {
         "source_id": "ge-match-356173",
-        "date": "2027-01-03T22:20:00",
+        "date": "03-01-2027 22:20",
         "status": "scheduled",
         "venue": "Santa Clara",
         "phase": "Temporada regular",
@@ -9942,7 +9943,7 @@
       },
       "match": {
         "source_id": "ge-match-356174",
-        "date": "2027-01-04T22:15:00",
+        "date": "04-01-2027 22:15",
         "status": "scheduled",
         "venue": "Lambeau Field",
         "phase": "Temporada regular",
@@ -10839,13 +10840,13 @@
           "position": 1,
           "team": "Buffalo Bills",
           "values": {
+            "jogos": 13,
+            "pontos-a-favor": 390,
+            "pontos-contra": 281,
             "vitorias": 11,
             "derrotas": 2,
             "diferenca": 109,
-            "empates": 0,
-            "jogos": 13,
-            "pontos-a-favor": 390,
-            "pontos-contra": 281
+            "empates": 0
           }
         },
         {
@@ -10865,26 +10866,26 @@
           "position": 3,
           "team": "New York Jets",
           "values": {
+            "pontos-contra": 314,
+            "vitorias": 4,
             "derrotas": 9,
             "diferenca": -48,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 266,
-            "pontos-contra": 314,
-            "vitorias": 4
+            "pontos-a-favor": 266
           }
         },
         {
           "position": 4,
           "team": "Miami Dolphins",
           "values": {
-            "jogos": 13,
             "pontos-a-favor": 202,
             "pontos-contra": 343,
             "vitorias": 1,
             "derrotas": 12,
             "diferenca": -141,
-            "empates": 0
+            "empates": 0,
+            "jogos": 13
           }
         }
       ]
@@ -10942,26 +10943,26 @@
           "position": 1,
           "team": "Denver Broncos",
           "values": {
-            "derrotas": 3,
-            "diferenca": 37,
-            "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 306,
             "pontos-contra": 269,
-            "vitorias": 10
+            "vitorias": 10,
+            "derrotas": 3,
+            "diferenca": 37,
+            "empates": 0
           }
         },
         {
           "position": 2,
           "team": "Kansas City Chiefs",
           "values": {
+            "vitorias": 9,
             "derrotas": 4,
             "diferenca": 102,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 318,
-            "pontos-contra": 216,
-            "vitorias": 9
+            "pontos-contra": 216
           }
         },
         {
@@ -10981,13 +10982,13 @@
           "position": 4,
           "team": "Los Angeles Chargers",
           "values": {
+            "derrotas": 12,
+            "diferenca": -118,
+            "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 252,
             "pontos-contra": 370,
-            "vitorias": 2,
-            "derrotas": 12,
-            "diferenca": -118,
-            "empates": 0
+            "vitorias": 2
           }
         }
       ]
@@ -11045,39 +11046,39 @@
           "position": 1,
           "team": "Cincinnati Bengals",
           "values": {
-            "jogos": 13,
-            "pontos-a-favor": 357,
             "pontos-contra": 271,
             "vitorias": 9,
             "derrotas": 4,
             "diferenca": 86,
-            "empates": 0
+            "empates": 0,
+            "jogos": 13,
+            "pontos-a-favor": 357
           }
         },
         {
           "position": 2,
           "team": "Cleveland Browns",
           "values": {
-            "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 255,
             "pontos-contra": 259,
             "vitorias": 8,
             "derrotas": 5,
-            "diferenca": -4
+            "diferenca": -4,
+            "empates": 0
           }
         },
         {
           "position": 3,
           "team": "Pittsburgh Steelers",
           "values": {
+            "pontos-contra": 243,
+            "vitorias": 8,
+            "derrotas": 5,
             "diferenca": 20,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 263,
-            "pontos-contra": 243,
-            "vitorias": 8,
-            "derrotas": 5
+            "pontos-a-favor": 263
           }
         },
         {
@@ -11174,26 +11175,26 @@
           "position": 3,
           "team": "Indianapolis Colts",
           "values": {
-            "derrotas": 9,
             "diferenca": -63,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 268,
             "pontos-contra": 331,
-            "vitorias": 4
+            "vitorias": 4,
+            "derrotas": 9
           }
         },
         {
           "position": 4,
           "team": "Tennessee Titans",
           "values": {
+            "jogos": 13,
             "pontos-a-favor": 268,
             "pontos-contra": 378,
             "vitorias": 2,
             "derrotas": 11,
             "diferenca": -110,
-            "empates": 0,
-            "jogos": 13
+            "empates": 0
           }
         }
       ]
@@ -11251,52 +11252,52 @@
           "position": 1,
           "team": "New York Giants",
           "values": {
+            "jogos": 13,
             "pontos-a-favor": 293,
             "pontos-contra": 315,
             "vitorias": 7,
             "derrotas": 5,
             "diferenca": -22,
-            "empates": 1,
-            "jogos": 13
+            "empates": 1
           }
         },
         {
           "position": 2,
           "team": "Washington Commanders",
           "values": {
+            "vitorias": 6,
             "derrotas": 6,
             "diferenca": -19,
             "empates": 1,
             "jogos": 13,
             "pontos-a-favor": 287,
-            "pontos-contra": 306,
-            "vitorias": 6
+            "pontos-contra": 306
           }
         },
         {
           "position": 3,
           "team": "Dallas Cowboys",
           "values": {
-            "vitorias": 5,
-            "derrotas": 8,
             "diferenca": -2,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 385,
-            "pontos-contra": 387
+            "pontos-contra": 387,
+            "vitorias": 5,
+            "derrotas": 8
           }
         },
         {
           "position": 4,
           "team": "Philadelphia Eagles",
           "values": {
+            "vitorias": 4,
+            "derrotas": 9,
+            "diferenca": -97,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 244,
-            "pontos-contra": 341,
-            "vitorias": 4,
-            "derrotas": 9,
-            "diferenca": -97
+            "pontos-contra": 341
           }
         }
       ]
@@ -11367,39 +11368,39 @@
           "position": 2,
           "team": "Seattle Seahawks",
           "values": {
+            "vitorias": 8,
             "derrotas": 5,
             "diferenca": 99,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 314,
-            "pontos-contra": 215,
-            "vitorias": 8
+            "pontos-contra": 215
           }
         },
         {
           "position": 3,
           "team": "Los Angeles Rams",
           "values": {
-            "derrotas": 6,
-            "diferenca": 52,
-            "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 296,
             "pontos-contra": 244,
-            "vitorias": 7
+            "vitorias": 7,
+            "derrotas": 6,
+            "diferenca": 52,
+            "empates": 0
           }
         },
         {
           "position": 4,
           "team": "Arizona Cardinals",
           "values": {
-            "jogos": 13,
             "pontos-a-favor": 247,
             "pontos-contra": 388,
             "vitorias": 4,
             "derrotas": 9,
             "diferenca": -141,
-            "empates": 0
+            "empates": 0,
+            "jogos": 13
           }
         }
       ]
@@ -11457,13 +11458,13 @@
           "position": 1,
           "team": "Chicago Bears",
           "values": {
+            "vitorias": 11,
+            "derrotas": 2,
             "diferenca": 93,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 357,
-            "pontos-contra": 264,
-            "vitorias": 11,
-            "derrotas": 2
+            "pontos-contra": 264
           }
         },
         {
@@ -11496,13 +11497,13 @@
           "position": 4,
           "team": "Green Bay Packers",
           "values": {
-            "empates": 0,
-            "jogos": 13,
-            "pontos-a-favor": 309,
             "pontos-contra": 307,
             "vitorias": 7,
             "derrotas": 6,
-            "diferenca": 2
+            "diferenca": 2,
+            "empates": 0,
+            "jogos": 13,
+            "pontos-a-favor": 309
           }
         }
       ]
@@ -11573,26 +11574,26 @@
           "position": 2,
           "team": "Tampa Bay Buccaneers",
           "values": {
+            "pontos-contra": 291,
             "vitorias": 5,
             "derrotas": 8,
             "diferenca": 5,
             "empates": 0,
             "jogos": 13,
-            "pontos-a-favor": 296,
-            "pontos-contra": 291
+            "pontos-a-favor": 296
           }
         },
         {
           "position": 3,
           "team": "Atlanta Falcons",
           "values": {
+            "vitorias": 3,
             "derrotas": 10,
             "diferenca": -93,
             "empates": 0,
             "jogos": 13,
             "pontos-a-favor": 240,
-            "pontos-contra": 333,
-            "vitorias": 3
+            "pontos-contra": 333
           }
         },
         {

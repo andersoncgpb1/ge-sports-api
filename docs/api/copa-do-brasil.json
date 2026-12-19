@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "Copa do Brasil 2027",
     "slug": "copa-do-brasil-2027",
@@ -360,7 +361,7 @@
       },
       "match": {
         "source_id": "ge-match-360649",
-        "date": "2027-01-06T19:30",
+        "date": "06-01-2027 19:30",
         "status": "scheduled",
         "venue": "Salvador Costa",
         "phase": "",
@@ -401,7 +402,7 @@
       },
       "match": {
         "source_id": "ge-match-360650",
-        "date": "2027-01-07T21:30",
+        "date": "07-01-2027 21:30",
         "status": "scheduled",
         "venue": "Biancão",
         "phase": "",
@@ -442,7 +443,7 @@
       },
       "match": {
         "source_id": "ge-match-360651",
-        "date": "2027-01-07T21:30",
+        "date": "07-01-2027 21:30",
         "status": "scheduled",
         "venue": "Passo das Emas",
         "phase": "",
@@ -483,7 +484,7 @@
       },
       "match": {
         "source_id": "ge-match-360654",
-        "date": "2027-01-06T19:30",
+        "date": "06-01-2027 19:30",
         "status": "scheduled",
         "venue": "Cassolão",
         "phase": "",
@@ -524,7 +525,7 @@
       },
       "match": {
         "source_id": "ge-match-360655",
-        "date": "2027-01-06T19:30",
+        "date": "06-01-2027 19:30",
         "status": "scheduled",
         "venue": "Modelão",
         "phase": "",
@@ -565,7 +566,7 @@
       },
       "match": {
         "source_id": "ge-match-360656",
-        "date": "2027-01-06T19:30",
+        "date": "06-01-2027 19:30",
         "status": "scheduled",
         "venue": "Romeirão",
         "phase": "",
@@ -606,7 +607,7 @@
       },
       "match": {
         "source_id": "ge-match-360659",
-        "date": "2027-01-07T19:30",
+        "date": "07-01-2027 19:30",
         "status": "scheduled",
         "venue": "Parque do Bacurau",
         "phase": "",
@@ -647,7 +648,7 @@
       },
       "match": {
         "source_id": "ge-match-360660",
-        "date": "2027-01-06T19:30",
+        "date": "06-01-2027 19:30",
         "status": "scheduled",
         "venue": "Juca Sampaio",
         "phase": "",
@@ -688,7 +689,7 @@
       },
       "match": {
         "source_id": "ge-match-360661",
-        "date": "2027-01-06T19:30",
+        "date": "06-01-2027 19:30",
         "status": "scheduled",
         "venue": "Luiz Benedito",
         "phase": "",
@@ -729,7 +730,7 @@
       },
       "match": {
         "source_id": "ge-match-360679",
-        "date": "2027-01-05T19:30",
+        "date": "05-01-2027 19:30",
         "status": "scheduled",
         "venue": "Mirandão (TO)",
         "phase": "",
@@ -770,7 +771,7 @@
       },
       "match": {
         "source_id": "ge-match-360662",
-        "date": "2027-01-06T19:30",
+        "date": "06-01-2027 19:30",
         "status": "scheduled",
         "venue": "Durival Britto",
         "phase": "",
@@ -811,7 +812,7 @@
       },
       "match": {
         "source_id": "ge-match-360665",
-        "date": "2027-01-05T19:30",
+        "date": "05-01-2027 19:30",
         "status": "scheduled",
         "venue": "Modelão",
         "phase": "",
@@ -852,7 +853,7 @@
       },
       "match": {
         "source_id": "ge-match-360666",
-        "date": "2027-01-06T19:30",
+        "date": "06-01-2027 19:30",
         "status": "scheduled",
         "venue": "Waldomirão",
         "phase": "",
@@ -893,7 +894,7 @@
       },
       "match": {
         "source_id": "ge-match-360667",
-        "date": "2027-01-05T21:30",
+        "date": "05-01-2027 21:30",
         "status": "scheduled",
         "venue": "Carlos Colnaghi",
         "phase": "",
@@ -934,7 +935,7 @@
       },
       "match": {
         "source_id": "ge-match-360668",
-        "date": "2027-01-07T19:30",
+        "date": "07-01-2027 19:30",
         "status": "scheduled",
         "venue": "Augustinho Lima",
         "phase": "",
@@ -975,7 +976,7 @@
       },
       "match": {
         "source_id": "ge-match-360669",
-        "date": "2027-01-05T19:30",
+        "date": "05-01-2027 19:30",
         "status": "scheduled",
         "venue": "Conselheiro Galvão",
         "phase": "",
@@ -1016,7 +1017,7 @@
       },
       "match": {
         "source_id": "ge-match-360670",
-        "date": "2027-01-06T19:30",
+        "date": "06-01-2027 19:30",
         "status": "scheduled",
         "venue": "Virotão",
         "phase": "",
@@ -1057,7 +1058,7 @@
       },
       "match": {
         "source_id": "ge-match-360690",
-        "date": "2027-01-06T21:30",
+        "date": "06-01-2027 21:30",
         "status": "scheduled",
         "venue": "Moça Bonita",
         "phase": "",
@@ -1098,7 +1099,7 @@
       },
       "match": {
         "source_id": "ge-match-360673",
-        "date": "2027-01-07T19:30",
+        "date": "07-01-2027 19:30",
         "status": "scheduled",
         "venue": "Zama Maciel",
         "phase": "",
@@ -1139,7 +1140,7 @@
       },
       "match": {
         "source_id": "ge-match-360676",
-        "date": "2027-01-05T19:30",
+        "date": "05-01-2027 19:30",
         "status": "scheduled",
         "venue": "Gigantão das Avenidas",
         "phase": "",

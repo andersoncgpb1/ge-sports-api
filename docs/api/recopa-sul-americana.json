@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "Recopa Sul-Americana 2027",
     "slug": "recopa-sul-americana-2027",
@@ -56,7 +57,7 @@
       },
       "match": {
         "source_id": "ge-match-359150",
-        "date": "2027-02-18T21:30:00",
+        "date": "18-02-2027 21:30",
         "status": "scheduled",
         "venue": "La Bombonera",
         "phase": "Final",
@@ -97,7 +98,7 @@
       },
       "match": {
         "source_id": "ge-match-359151",
-        "date": "2027-02-25T21:30:00",
+        "date": "25-02-2027 21:30",
         "status": "scheduled",
         "venue": "Nubank Parque",
         "phase": "Final",

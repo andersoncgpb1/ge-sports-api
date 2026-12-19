@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "copa rio 2026",
     "slug": "copa-rio-2026",
@@ -232,7 +233,7 @@
       },
       "match": {
         "source_id": "ge-match-353070",
-        "date": "2026-06-17T14:45:00",
+        "date": "17-06-2026 14:45",
         "status": "finished",
         "venue": "Jair Toscano",
         "phase": "Primeira fase",
@@ -273,7 +274,7 @@
       },
       "match": {
         "source_id": "ge-match-353071",
-        "date": "2026-06-23T14:45:00",
+        "date": "23-06-2026 14:45",
         "status": "finished",
         "venue": "Jair Toscano",
         "phase": "Primeira fase",
@@ -314,7 +315,7 @@
       },
       "match": {
         "source_id": "ge-match-353068",
-        "date": "2026-06-17T14:45:00",
+        "date": "17-06-2026 14:45",
         "status": "finished",
         "venue": "Figueira de Melo",
         "phase": "Primeira fase",
@@ -355,7 +356,7 @@
       },
       "match": {
         "source_id": "ge-match-353069",
-        "date": "2026-07-08T14:45:00",
+        "date": "08-07-2026 14:45",
         "status": "finished",
         "venue": "Rei Pelé (RJ)",
         "phase": "Primeira fase",
@@ -396,7 +397,7 @@
       },
       "match": {
         "source_id": "ge-match-353086",
-        "date": "2026-06-17T14:45:00",
+        "date": "17-06-2026 14:45",
         "status": "finished",
         "venue": "Cardoso Moreira",
         "phase": "Primeira fase",
@@ -437,7 +438,7 @@
       },
       "match": {
         "source_id": "ge-match-353087",
-        "date": "2026-06-23T14:45:00",
+        "date": "23-06-2026 14:45",
         "status": "finished",
         "venue": "Ary de Oliveira",
         "phase": "Primeira fase",
@@ -478,7 +479,7 @@
       },
       "match": {
         "source_id": "ge-match-353064",
-        "date": "2026-06-17T14:45:00",
+        "date": "17-06-2026 14:45",
         "status": "finished",
         "venue": "Teixeira de Castro",
         "phase": "Primeira fase",
@@ -519,7 +520,7 @@
       },
       "match": {
         "source_id": "ge-match-353065",
-        "date": "2026-06-23T14:45:00",
+        "date": "23-06-2026 14:45",
         "status": "finished",
         "venue": "Correão (RJ)",
         "phase": "Primeira fase",
@@ -560,7 +561,7 @@
       },
       "match": {
         "source_id": "ge-match-353074",
-        "date": "2026-06-17T14:45:00",
+        "date": "17-06-2026 14:45",
         "status": "finished",
         "venue": "Los Larios",
         "phase": "Primeira fase",
@@ -601,7 +602,7 @@
       },
       "match": {
         "source_id": "ge-match-353075",
-        "date": "2026-06-23T14:45:00",
+        "date": "23-06-2026 14:45",
         "status": "finished",
         "venue": "Bariri",
         "phase": "Primeira fase",
@@ -724,7 +725,7 @@
       },
       "match": {
         "source_id": "ge-match-353076",
-        "date": "2026-06-17T14:45:00",
+        "date": "17-06-2026 14:45",
         "status": "finished",
         "venue": "Atílio Marotti",
         "phase": "Primeira fase",
@@ -765,7 +766,7 @@
       },
       "match": {
         "source_id": "ge-match-353077",
-        "date": "2026-06-24T11:00:00",
+        "date": "24-06-2026 11:00",
         "status": "finished",
         "venue": "Los Larios",
         "phase": "Primeira fase",
@@ -806,7 +807,7 @@
       },
       "match": {
         "source_id": "ge-match-353078",
-        "date": "2026-06-17T14:45:00",
+        "date": "17-06-2026 14:45",
         "status": "finished",
         "venue": "Nélio Gomes",
         "phase": "Primeira fase",
@@ -847,7 +848,7 @@
       },
       "match": {
         "source_id": "ge-match-353079",
-        "date": "2026-06-23T19:30:00",
+        "date": "23-06-2026 19:30",
         "status": "finished",
         "venue": "Trabalhador",
         "phase": "Primeira fase",
@@ -888,7 +889,7 @@
       },
       "match": {
         "source_id": "ge-match-353438",
-        "date": "2026-07-15T14:45:00",
+        "date": "15-07-2026 14:45",
         "status": "finished",
         "venue": "Jair Toscano",
         "phase": "Oitavas de final",
@@ -929,7 +930,7 @@
       },
       "match": {
         "source_id": "ge-match-353439",
-        "date": "2026-07-22T14:45:00",
+        "date": "22-07-2026 14:45",
         "status": "finished",
         "venue": "João Saldanha",
         "phase": "Oitavas de final",
@@ -970,7 +971,7 @@
       },
       "match": {
         "source_id": "ge-match-353554",
-        "date": "2026-07-15T16:00:00",
+        "date": "15-07-2026 16:00",
         "status": "finished",
         "venue": "Bacaxá",
         "phase": "Oitavas de final",
@@ -1011,7 +1012,7 @@
       },
       "match": {
         "source_id": "ge-match-353555",
-        "date": "2026-07-22T16:00:00",
+        "date": "22-07-2026 16:00",
         "status": "finished",
         "venue": "Bacaxá",
         "phase": "Oitavas de final",
@@ -1052,7 +1053,7 @@
       },
       "match": {
         "source_id": "ge-match-353436",
-        "date": "2026-07-15T14:45:00",
+        "date": "15-07-2026 14:45",
         "status": "finished",
         "venue": "Ary de Oliveira",
         "phase": "Oitavas de final",
@@ -1093,7 +1094,7 @@
       },
       "match": {
         "source_id": "ge-match-353437",
-        "date": "2026-07-22T21:00:00",
+        "date": "22-07-2026 21:00",
         "status": "finished",
         "venue": "Luso-Brasileiro",
         "phase": "Oitavas de final",
@@ -1134,7 +1135,7 @@
       },
       "match": {
         "source_id": "ge-match-353434",
-        "date": "2026-07-15T14:45:00",
+        "date": "15-07-2026 14:45",
         "status": "finished",
         "venue": "Teixeira de Castro",
         "phase": "Oitavas de final",
@@ -1175,7 +1176,7 @@
       },
       "match": {
         "source_id": "ge-match-353435",
-        "date": "2026-07-22T14:45:00",
+        "date": "22-07-2026 14:45",
         "status": "finished",
         "venue": "Conselheiro Galvão",
         "phase": "Oitavas de final",
@@ -1216,7 +1217,7 @@
       },
       "match": {
         "source_id": "ge-match-353442",
-        "date": "2026-07-15T14:45:00",
+        "date": "15-07-2026 14:45",
         "status": "finished",
         "venue": "Bariri",
         "phase": "Oitavas de final",
@@ -1257,7 +1258,7 @@
       },
       "match": {
         "source_id": "ge-match-353443",
-        "date": "2026-07-22T14:45:00",
+        "date": "22-07-2026 14:45",
         "status": "finished",
         "venue": "Moça Bonita",
         "phase": "Oitavas de final",
@@ -1298,7 +1299,7 @@
       },
       "match": {
         "source_id": "ge-match-353440",
-        "date": "2026-07-15T14:45:00",
+        "date": "15-07-2026 14:45",
         "status": "finished",
         "venue": "Giulite Coutinho",
         "phase": "Oitavas de final",
@@ -1339,7 +1340,7 @@
       },
       "match": {
         "source_id": "ge-match-353441",
-        "date": "2026-07-22T14:45:00",
+        "date": "22-07-2026 14:45",
         "status": "finished",
         "venue": "Laranjão",
         "phase": "Oitavas de final",
@@ -1380,7 +1381,7 @@
       },
       "match": {
         "source_id": "ge-match-353444",
-        "date": "2026-07-16T14:45:00",
+        "date": "16-07-2026 14:45",
         "status": "finished",
         "venue": "Los Larios",
         "phase": "Oitavas de final",
@@ -1421,7 +1422,7 @@
       },
       "match": {
         "source_id": "ge-match-353445",
-        "date": "2026-07-20T19:00:00",
+        "date": "20-07-2026 19:00",
         "status": "finished",
         "venue": "Raulino de Oliveira",
         "phase": "Oitavas de final",
@@ -1462,7 +1463,7 @@
       },
       "match": {
         "source_id": "ge-match-353446",
-        "date": "2026-07-15T19:30:00",
+        "date": "15-07-2026 19:30",
         "status": "finished",
         "venue": "Trabalhador",
         "phase": "Oitavas de final",
@@ -1503,7 +1504,7 @@
       },
       "match": {
         "source_id": "ge-match-353447",
-        "date": "2026-07-22T19:30:00",
+        "date": "22-07-2026 19:30",
         "status": "finished",
         "venue": "Lourivaldão",
         "phase": "Oitavas de final",
@@ -1544,7 +1545,7 @@
       },
       "match": {
         "source_id": "ge-match-353711",
-        "date": "2026-08-05T15:00:00",
+        "date": "05-08-2026 15:00",
         "status": "finished",
         "venue": "João Saldanha",
         "phase": "Quartas de final",
@@ -1585,7 +1586,7 @@
       },
       "match": {
         "source_id": "ge-match-353712",
-        "date": "2026-08-12T16:00:00",
+        "date": "12-08-2026 16:00",
         "status": "finished",
         "venue": "Bacaxá",
         "phase": "Quartas de final",
@@ -1626,7 +1627,7 @@
       },
       "match": {
         "source_id": "ge-match-353709",
-        "date": "2026-08-05T19:00:00",
+        "date": "05-08-2026 19:00",
         "status": "finished",
         "venue": "Luso-Brasileiro",
         "phase": "Quartas de final",
@@ -1667,7 +1668,7 @@
       },
       "match": {
         "source_id": "ge-match-353710",
-        "date": "2026-08-12T14:45:00",
+        "date": "12-08-2026 14:45",
         "status": "finished",
         "venue": "Conselheiro Galvão",
         "phase": "Quartas de final",
@@ -1708,7 +1709,7 @@
       },
       "match": {
         "source_id": "ge-match-353713",
-        "date": "2026-08-05T15:00:00",
+        "date": "05-08-2026 15:00",
         "status": "finished",
         "venue": "Bariri",
         "phase": "Quartas de final",
@@ -1749,7 +1750,7 @@
       },
       "match": {
         "source_id": "ge-match-353714",
-        "date": "2026-08-12T14:45:00",
+        "date": "12-08-2026 14:45",
         "status": "finished",
         "venue": "Laranjão",
         "phase": "Quartas de final",
@@ -1790,7 +1791,7 @@
       },
       "match": {
         "source_id": "ge-match-353715",
-        "date": "2026-08-05T15:00:00",
+        "date": "05-08-2026 15:00",
         "status": "finished",
         "venue": "Los Larios",
         "phase": "Quartas de final",
@@ -1831,7 +1832,7 @@
       },
       "match": {
         "source_id": "ge-match-353716",
-        "date": "2026-08-12T14:45:00",
+        "date": "12-08-2026 14:45",
         "status": "finished",
         "venue": "Lourivaldão",
         "phase": "Quartas de final",
@@ -1872,7 +1873,7 @@
       },
       "match": {
         "source_id": "ge-match-356286",
-        "date": "2026-08-26T16:00:00",
+        "date": "26-08-2026 16:00",
         "status": "finished",
         "venue": "Bacaxá",
         "phase": "Semifinal",
@@ -1913,7 +1914,7 @@
       },
       "match": {
         "source_id": "ge-match-356287",
-        "date": "2026-09-02T14:45:00",
+        "date": "02-09-2026 14:45",
         "status": "finished",
         "venue": "Conselheiro Galvão",
         "phase": "Semifinal",
@@ -1954,7 +1955,7 @@
       },
       "match": {
         "source_id": "ge-match-356288",
-        "date": "2026-08-26T14:45:00",
+        "date": "26-08-2026 14:45",
         "status": "finished",
         "venue": "Laranjão",
         "phase": "Semifinal",
@@ -1995,7 +1996,7 @@
       },
       "match": {
         "source_id": "ge-match-356289",
-        "date": "2026-09-02T14:45:00",
+        "date": "02-09-2026 14:45",
         "status": "finished",
         "venue": "Lourivaldão",
         "phase": "Semifinal",
@@ -2036,7 +2037,7 @@
       },
       "match": {
         "source_id": "ge-match-357061",
-        "date": "2026-09-16T14:45:00",
+        "date": "16-09-2026 14:45",
         "status": "finished",
         "venue": "Lourivaldão",
         "phase": "Disputa do 3º lugar",
@@ -2077,7 +2078,7 @@
       },
       "match": {
         "source_id": "ge-match-357062",
-        "date": "2026-09-23T14:45:00",
+        "date": "23-09-2026 14:45",
         "status": "finished",
         "venue": "Conselheiro Galvão",
         "phase": "Disputa do 3º lugar",
@@ -2118,7 +2119,7 @@
       },
       "match": {
         "source_id": "ge-match-357054",
-        "date": "2026-09-19T15:00:00",
+        "date": "19-09-2026 15:00",
         "status": "finished",
         "venue": "Laranjão",
         "phase": "Final",
@@ -2159,7 +2160,7 @@
       },
       "match": {
         "source_id": "ge-match-357055",
-        "date": "2026-09-26T19:00:00",
+        "date": "26-09-2026 19:00",
         "status": "finished",
         "venue": "Bacaxá",
         "phase": "Final",

@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "eliminatórias euro 2024",
     "slug": "eliminatorias-euro-2024",
@@ -88,7 +89,7 @@
       },
       "match": {
         "source_id": "ge-match-319537",
-        "date": "2024-03-26T16:45",
+        "date": "26-03-2024 16:45",
         "status": "finished",
         "venue": "Cardiff City Stadium",
         "phase": "",
@@ -129,7 +130,7 @@
       },
       "match": {
         "source_id": "ge-match-319538",
-        "date": "2024-03-26T16:45",
+        "date": "26-03-2024 16:45",
         "status": "finished",
         "venue": "Arena Wroclaw",
         "phase": "",
@@ -170,7 +171,7 @@
       },
       "match": {
         "source_id": "ge-match-319536",
-        "date": "2024-03-26T14:00",
+        "date": "26-03-2024 14:00",
         "status": "finished",
         "venue": "Dinamo Stadium (Tbilisi)",
         "phase": "",

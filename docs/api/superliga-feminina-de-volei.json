@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:23:41.253055+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "Superliga Feminina de Vôlei 2026",
     "slug": "superliga-feminina-de-volei-2026",
@@ -147,7 +148,7 @@
       },
       "match": {
         "source_id": "ge-match-357554",
-        "date": "2026-12-18T21:00:00",
+        "date": "18-12-2026 21:00",
         "status": "finished",
         "venue": "Ginásio FVDF",
         "phase": "Primeira fase",
@@ -188,7 +189,7 @@
       },
       "match": {
         "source_id": "ge-match-357555",
-        "date": "2026-12-19T16:30:00",
+        "date": "19-12-2026 16:30",
         "status": "scheduled",
         "venue": "Mackenzie (MG)",
         "phase": "Primeira fase",
@@ -229,7 +230,7 @@
       },
       "match": {
         "source_id": "ge-match-357556",
-        "date": "2026-12-19T18:30:00",
+        "date": "19-12-2026 18:30",
         "status": "scheduled",
         "venue": "SESI Brusque",
         "phase": "Primeira fase",
@@ -270,7 +271,7 @@
       },
       "match": {
         "source_id": "ge-match-357557",
-        "date": "2026-12-19T21:00:00",
+        "date": "19-12-2026 21:00",
         "status": "scheduled",
         "venue": "Ginásio Sportville",
         "phase": "Primeira fase",
@@ -311,7 +312,7 @@
       },
       "match": {
         "source_id": "ge-match-357558",
-        "date": "2026-12-20T11:00:00",
+        "date": "20-12-2026 11:00",
         "status": "scheduled",
         "venue": "Henrique Villaboim",
         "phase": "Primeira fase",
@@ -352,7 +353,7 @@
       },
       "match": {
         "source_id": "ge-match-357559",
-        "date": "2026-12-21T21:00:00",
+        "date": "21-12-2026 21:00",
         "status": "scheduled",
         "venue": "Arena UniBH",
         "phase": "Primeira fase",
@@ -393,7 +394,7 @@
       },
       "match": {
         "source_id": "ge-match-357501",
-        "date": "2026-10-23T18:30:00",
+        "date": "23-10-2026 18:30",
         "status": "finished",
         "venue": "Ginásio FVDF",
         "phase": "Primeira fase",
@@ -434,7 +435,7 @@
       },
       "match": {
         "source_id": "ge-match-357791",
-        "date": "2026-10-23T18:30:00",
+        "date": "23-10-2026 18:30",
         "status": "finished",
         "venue": "Arena UniBH",
         "phase": "Primeira fase",
@@ -475,7 +476,7 @@
       },
       "match": {
         "source_id": "ge-match-357502",
-        "date": "2026-10-24T16:00:00",
+        "date": "24-10-2026 16:00",
         "status": "finished",
         "venue": "Mackenzie (MG)",
         "phase": "Primeira fase",
@@ -516,7 +517,7 @@
       },
       "match": {
         "source_id": "ge-match-357503",
-        "date": "2026-10-24T21:00:00",
+        "date": "24-10-2026 21:00",
         "status": "finished",
         "venue": "Arena Brusque",
         "phase": "Primeira fase",
@@ -557,7 +558,7 @@
       },
       "match": {
         "source_id": "ge-match-357504",
-        "date": "2026-10-26T18:30:00",
+        "date": "26-10-2026 18:30",
         "status": "finished",
         "venue": "Moringão",
         "phase": "Primeira fase",
@@ -598,7 +599,7 @@
       },
       "match": {
         "source_id": "ge-match-357505",
-        "date": "2026-11-30T18:30:00",
+        "date": "30-11-2026 18:30",
         "status": "finished",
         "venue": "Tijuca",
         "phase": "Primeira fase",
@@ -639,7 +640,7 @@
       },
       "match": {
         "source_id": "ge-match-357506",
-        "date": "2026-10-30T18:30:00",
+        "date": "30-10-2026 18:30",
         "status": "finished",
         "venue": "Henrique Villaboim",
         "phase": "Primeira fase",
@@ -680,7 +681,7 @@
       },
       "match": {
         "source_id": "ge-match-357507",
-        "date": "2026-10-30T18:30:00",
+        "date": "30-10-2026 18:30",
         "status": "finished",
         "venue": "Ginásio do UTC",
         "phase": "Primeira fase",
@@ -721,7 +722,7 @@
       },
       "match": {
         "source_id": "ge-match-357508",
-        "date": "2026-10-30T21:00:00",
+        "date": "30-10-2026 21:00",
         "status": "finished",
         "venue": "Arena Paulo Skaf",
         "phase": "Primeira fase",
@@ -762,7 +763,7 @@
       },
       "match": {
         "source_id": "ge-match-357509",
-        "date": "2026-10-31T16:00:00",
+        "date": "31-10-2026 16:00",
         "status": "finished",
         "venue": "Arena UniBH",
         "phase": "Primeira fase",
@@ -803,7 +804,7 @@
       },
       "match": {
         "source_id": "ge-match-357510",
-        "date": "2026-10-31T18:30:00",
+        "date": "31-10-2026 18:30",
         "status": "finished",
         "venue": "Tijuca",
         "phase": "Primeira fase",
@@ -844,7 +845,7 @@
       },
       "match": {
         "source_id": "ge-match-357511",
-        "date": "2026-10-31T21:00:00",
+        "date": "31-10-2026 21:00",
         "status": "finished",
         "venue": "Gin. José Liberatti",
         "phase": "Primeira fase",
@@ -885,7 +886,7 @@
       },
       "match": {
         "source_id": "ge-match-357512",
-        "date": "2026-11-05T18:30:00",
+        "date": "05-11-2026 18:30",
         "status": "finished",
         "venue": "Mackenzie (MG)",
         "phase": "Primeira fase",
@@ -926,7 +927,7 @@
       },
       "match": {
         "source_id": "ge-match-357513",
-        "date": "2026-11-06T18:30:00",
+        "date": "06-11-2026 18:30",
         "status": "finished",
         "venue": "Moringão",
         "phase": "Primeira fase",
@@ -967,7 +968,7 @@
       },
       "match": {
         "source_id": "ge-match-357514",
-        "date": "2026-11-06T21:00:00",
+        "date": "06-11-2026 21:00",
         "status": "finished",
         "venue": "Hebraica Rio",
         "phase": "Primeira fase",
@@ -1008,7 +1009,7 @@
       },
       "match": {
         "source_id": "ge-match-357515",
-        "date": "2026-11-07T18:30:00",
+        "date": "07-11-2026 18:30",
         "status": "finished",
         "venue": "Ginásio FVDF",
         "phase": "Primeira fase",
@@ -1049,7 +1050,7 @@
       },
       "match": {
         "source_id": "ge-match-357516",
-        "date": "2026-11-07T21:00:00",
+        "date": "07-11-2026 21:00",
         "status": "finished",
         "venue": "Arena Paulo Skaf",
         "phase": "Primeira fase",
@@ -1090,7 +1091,7 @@
       },
       "match": {
         "source_id": "ge-match-357517",
-        "date": "2026-11-08T11:00:00",
+        "date": "08-11-2026 11:00",
         "status": "finished",
         "venue": "Ginásio Sportville",
         "phase": "Primeira fase",
@@ -1131,7 +1132,7 @@
       },
       "match": {
         "source_id": "ge-match-357518",
-        "date": "2026-11-12T18:30:00",
+        "date": "12-11-2026 18:30",
         "status": "finished",
         "venue": "Arena UniBH",
         "phase": "Primeira fase",
@@ -1172,7 +1173,7 @@
       },
       "match": {
         "source_id": "ge-match-357519",
-        "date": "2026-11-12T18:30:00",
+        "date": "12-11-2026 18:30",
         "status": "finished",
         "venue": "Henrique Villaboim",
         "phase": "Primeira fase",
@@ -1213,7 +1214,7 @@
       },
       "match": {
         "source_id": "ge-match-357520",
-        "date": "2026-11-12T21:00:00",
+        "date": "12-11-2026 21:00",
         "status": "finished",
         "venue": "Maracanãzinho",
         "phase": "Primeira fase",
@@ -1254,7 +1255,7 @@
       },
       "match": {
         "source_id": "ge-match-357521",
-        "date": "2026-11-13T18:30:00",
+        "date": "13-11-2026 18:30",
         "status": "finished",
         "venue": "Ginásio do UTC",
         "phase": "Primeira fase",
@@ -1295,7 +1296,7 @@
       },
       "match": {
         "source_id": "ge-match-357522",
-        "date": "2026-11-13T21:00:00",
+        "date": "13-11-2026 21:00",
         "status": "finished",
         "venue": "Gin. José Liberatti",
         "phase": "Primeira fase",
@@ -1336,7 +1337,7 @@
       },
       "match": {
         "source_id": "ge-match-357523",
-        "date": "2026-11-14T21:00:00",
+        "date": "14-11-2026 21:00",
         "status": "finished",
         "venue": "SESI Brusque",
         "phase": "Primeira fase",
@@ -1377,7 +1378,7 @@
       },
       "match": {
         "source_id": "ge-match-357524",
-        "date": "2026-11-17T18:30:00",
+        "date": "17-11-2026 18:30",
         "status": "finished",
         "venue": "Tijuca",
         "phase": "Primeira fase",
@@ -1418,7 +1419,7 @@
       },
       "match": {
         "source_id": "ge-match-357525",
-        "date": "2026-11-17T21:30:00",
+        "date": "17-11-2026 21:30",
         "status": "finished",
         "venue": "Arena Paulo Skaf",
         "phase": "Primeira fase",
@@ -1459,7 +1460,7 @@
       },
       "match": {
         "source_id": "ge-match-357526",
-        "date": "2026-11-18T18:30:00",
+        "date": "18-11-2026 18:30",
         "status": "finished",
         "venue": "Ginásio Sportville",
         "phase": "Primeira fase",
@@ -1500,7 +1501,7 @@
       },
       "match": {
         "source_id": "ge-match-357527",
-        "date": "2026-11-18T21:00:00",
+        "date": "18-11-2026 21:00",
         "status": "finished",
         "venue": "Moringão",
         "phase": "Primeira fase",
@@ -1541,7 +1542,7 @@
       },
       "match": {
         "source_id": "ge-match-357528",
-        "date": "2026-11-19T18:30:00",
+        "date": "19-11-2026 18:30",
         "status": "finished",
         "venue": "Mackenzie (MG)",
         "phase": "Primeira fase",
@@ -1582,7 +1583,7 @@
       },
       "match": {
         "source_id": "ge-match-357529",
-        "date": "2026-11-19T19:30:00",
+        "date": "19-11-2026 19:30",
         "status": "finished",
         "venue": "Gin. José Liberatti",
         "phase": "Primeira fase",
@@ -1623,7 +1624,7 @@
       },
       "match": {
         "source_id": "ge-match-357530",
-        "date": "2026-11-23T18:30:00",
+        "date": "23-11-2026 18:30",
         "status": "finished",
         "venue": "Arena UniBH",
         "phase": "Primeira fase",
@@ -1664,7 +1665,7 @@
       },
       "match": {
         "source_id": "ge-match-357531",
-        "date": "2026-11-23T21:00:00",
+        "date": "23-11-2026 21:00",
         "status": "finished",
         "venue": "Maracanãzinho",
         "phase": "Primeira fase",
@@ -1705,7 +1706,7 @@
       },
       "match": {
         "source_id": "ge-match-357532",
-        "date": "2026-11-24T18:30:00",
+        "date": "24-11-2026 18:30",
         "status": "finished",
         "venue": "Ginásio FVDF",
         "phase": "Primeira fase",
@@ -1746,7 +1747,7 @@
       },
       "match": {
         "source_id": "ge-match-357533",
-        "date": "2026-11-24T21:00:00",
+        "date": "24-11-2026 21:00",
         "status": "finished",
         "venue": "Ginásio do UTC",
         "phase": "Primeira fase",
@@ -1787,7 +1788,7 @@
       },
       "match": {
         "source_id": "ge-match-357534",
-        "date": "2026-11-25T18:30:00",
+        "date": "25-11-2026 18:30",
         "status": "finished",
         "venue": "Ginásio Sportville",
         "phase": "Primeira fase",
@@ -1828,7 +1829,7 @@
       },
       "match": {
         "source_id": "ge-match-357535",
-        "date": "2026-12-01T18:30:00",
+        "date": "01-12-2026 18:30",
         "status": "finished",
         "venue": "SESI Brusque",
         "phase": "Primeira fase",
@@ -1869,7 +1870,7 @@
       },
       "match": {
         "source_id": "ge-match-357536",
-        "date": "2026-12-03T18:30:00",
+        "date": "03-12-2026 18:30",
         "status": "finished",
         "venue": "Tijuca",
         "phase": "Primeira fase",
@@ -1910,7 +1911,7 @@
       },
       "match": {
         "source_id": "ge-match-357537",
-        "date": "2026-12-04T18:30:00",
+        "date": "04-12-2026 18:30",
         "status": "finished",
         "venue": "Mackenzie (MG)",
         "phase": "Primeira fase",
@@ -1951,7 +1952,7 @@
       },
       "match": {
         "source_id": "ge-match-357538",
-        "date": "2026-12-04T18:30:00",
+        "date": "04-12-2026 18:30",
         "status": "finished",
         "venue": "Arena Paulo Skaf",
         "phase": "Primeira fase",
@@ -1992,7 +1993,7 @@
       },
       "match": {
         "source_id": "ge-match-357539",
-        "date": "2026-12-04T21:00:00",
+        "date": "04-12-2026 21:00",
         "status": "finished",
         "venue": "Gin. José Liberatti",
         "phase": "Primeira fase",
@@ -2033,7 +2034,7 @@
       },
       "match": {
         "source_id": "ge-match-357540",
-        "date": "2026-12-05T16:00:00",
+        "date": "05-12-2026 16:00",
         "status": "finished",
         "venue": "Moringão",
         "phase": "Primeira fase",
@@ -2074,7 +2075,7 @@
       },
       "match": {
         "source_id": "ge-match-357541",
-        "date": "2026-12-05T18:30:00",
+        "date": "05-12-2026 18:30",
         "status": "finished",
         "venue": "Hebraica Rio",
         "phase": "Primeira fase",
@@ -2115,7 +2116,7 @@
       },
       "match": {
         "source_id": "ge-match-357542",
-        "date": "2026-11-27T21:00:00",
+        "date": "27-11-2026 21:00",
         "status": "finished",
         "venue": "Ginásio do UTC",
         "phase": "Primeira fase",
@@ -2156,7 +2157,7 @@
       },
       "match": {
         "source_id": "ge-match-357543",
-        "date": "2026-12-08T18:30:00",
+        "date": "08-12-2026 18:30",
         "status": "finished",
         "venue": "Mackenzie (MG)",
         "phase": "Primeira fase",
@@ -2197,7 +2198,7 @@
       },
       "match": {
         "source_id": "ge-match-357544",
-        "date": "2026-12-08T21:00:00",
+        "date": "08-12-2026 21:00",
         "status": "finished",
         "venue": "Arena UniBH",
         "phase": "Primeira fase",
@@ -2238,7 +2239,7 @@
       },
       "match": {
         "source_id": "ge-match-357545",
-        "date": "2026-12-09T18:30:00",
+        "date": "09-12-2026 18:30",
         "status": "finished",
         "venue": "Ginásio FVDF",
         "phase": "Primeira fase",
@@ -2279,7 +2280,7 @@
       },
       "match": {
         "source_id": "ge-match-357546",
-        "date": "2026-12-09T21:00:00",
+        "date": "09-12-2026 21:00",
         "status": "finished",
         "venue": "Ginásio Sportville",
         "phase": "Primeira fase",
@@ -2320,7 +2321,7 @@
       },
       "match": {
         "source_id": "ge-match-357547",
-        "date": "2026-12-22T18:30:00",
+        "date": "22-12-2026 18:30",
         "status": "scheduled",
         "venue": "SESI Brusque",
         "phase": "Primeira fase",
@@ -2361,7 +2362,7 @@
       },
       "match": {
         "source_id": "ge-match-357548",
-        "date": "2026-11-03T18:30:00",
+        "date": "03-11-2026 18:30",
         "status": "finished",
         "venue": "Ginásio Sportville",
         "phase": "Primeira fase",
@@ -2402,7 +2403,7 @@
       },
       "match": {
         "source_id": "ge-match-357549",
-        "date": "2026-12-12T21:00:00",
+        "date": "12-12-2026 21:00",
         "status": "finished",
         "venue": "Henrique Villaboim",
         "phase": "Primeira fase",
@@ -2443,7 +2444,7 @@
       },
       "match": {
         "source_id": "ge-match-357550",
-        "date": "2026-12-14T18:30:00",
+        "date": "14-12-2026 18:30",
         "status": "finished",
         "venue": "Hebraica Rio",
         "phase": "Primeira fase",
@@ -2484,7 +2485,7 @@
       },
       "match": {
         "source_id": "ge-match-357551",
-        "date": "2026-12-14T21:00:00",
+        "date": "14-12-2026 21:00",
         "status": "finished",
         "venue": "Maracanãzinho",
         "phase": "Primeira fase",
@@ -2525,7 +2526,7 @@
       },
       "match": {
         "source_id": "ge-match-357552",
-        "date": "2026-12-15T19:00:00",
+        "date": "15-12-2026 19:00",
         "status": "finished",
         "venue": "Moringão",
         "phase": "Primeira fase",
@@ -2566,7 +2567,7 @@
       },
       "match": {
         "source_id": "ge-match-357553",
-        "date": "2026-12-16T21:00:00",
+        "date": "16-12-2026 21:00",
         "status": "finished",
         "venue": "Gin. José Liberatti",
         "phase": "Primeira fase",
@@ -2607,7 +2608,7 @@
       },
       "match": {
         "source_id": "ge-match-357573",
-        "date": "2027-01-07T18:30:00",
+        "date": "07-01-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2648,7 +2649,7 @@
       },
       "match": {
         "source_id": "ge-match-357572",
-        "date": "2027-01-08T18:30:00",
+        "date": "08-01-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2689,7 +2690,7 @@
       },
       "match": {
         "source_id": "ge-match-357571",
-        "date": "2027-01-08T21:00:00",
+        "date": "08-01-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2730,7 +2731,7 @@
       },
       "match": {
         "source_id": "ge-match-357569",
-        "date": "2027-01-09T16:00:00",
+        "date": "09-01-2027 16:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2771,7 +2772,7 @@
       },
       "match": {
         "source_id": "ge-match-357570",
-        "date": "2027-01-09T18:30:00",
+        "date": "09-01-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2812,7 +2813,7 @@
       },
       "match": {
         "source_id": "ge-match-357568",
-        "date": "2027-01-09T21:00:00",
+        "date": "09-01-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2853,7 +2854,7 @@
       },
       "match": {
         "source_id": "ge-match-357579",
-        "date": "2027-01-12T18:30:00",
+        "date": "12-01-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2894,7 +2895,7 @@
       },
       "match": {
         "source_id": "ge-match-357578",
-        "date": "2027-01-14T18:30:00",
+        "date": "14-01-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2935,7 +2936,7 @@
       },
       "match": {
         "source_id": "ge-match-357577",
-        "date": "2027-01-14T21:00:00",
+        "date": "14-01-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2976,7 +2977,7 @@
       },
       "match": {
         "source_id": "ge-match-357575",
-        "date": "2027-01-15T18:30:00",
+        "date": "15-01-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3017,7 +3018,7 @@
       },
       "match": {
         "source_id": "ge-match-357792",
-        "date": "2027-01-15T18:30:00",
+        "date": "15-01-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3058,7 +3059,7 @@
       },
       "match": {
         "source_id": "ge-match-357576",
-        "date": "2027-01-15T21:00:00",
+        "date": "15-01-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3099,7 +3100,7 @@
       },
       "match": {
         "source_id": "ge-match-357584",
-        "date": "2027-01-27T18:30:00",
+        "date": "27-01-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3140,7 +3141,7 @@
       },
       "match": {
         "source_id": "ge-match-357580",
-        "date": "2027-01-27T21:00:00",
+        "date": "27-01-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3181,7 +3182,7 @@
       },
       "match": {
         "source_id": "ge-match-357583",
-        "date": "2027-01-28T18:30:00",
+        "date": "28-01-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3222,7 +3223,7 @@
       },
       "match": {
         "source_id": "ge-match-357585",
-        "date": "2027-01-28T21:00:00",
+        "date": "28-01-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3263,7 +3264,7 @@
       },
       "match": {
         "source_id": "ge-match-357581",
-        "date": "2027-01-29T18:30:00",
+        "date": "29-01-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3304,7 +3305,7 @@
       },
       "match": {
         "source_id": "ge-match-357582",
-        "date": "2027-01-29T21:00:00",
+        "date": "29-01-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3345,7 +3346,7 @@
       },
       "match": {
         "source_id": "ge-match-357587",
-        "date": "2027-02-02T19:00:00",
+        "date": "02-02-2027 19:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3386,7 +3387,7 @@
       },
       "match": {
         "source_id": "ge-match-357586",
-        "date": "2027-02-02T20:00:00",
+        "date": "02-02-2027 20:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3427,7 +3428,7 @@
       },
       "match": {
         "source_id": "ge-match-357591",
-        "date": "2027-02-03T18:30:00",
+        "date": "03-02-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3468,7 +3469,7 @@
       },
       "match": {
         "source_id": "ge-match-357589",
-        "date": "2027-02-03T21:00:00",
+        "date": "03-02-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3509,7 +3510,7 @@
       },
       "match": {
         "source_id": "ge-match-357590",
-        "date": "2027-02-04T21:00:00",
+        "date": "04-02-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3550,7 +3551,7 @@
       },
       "match": {
         "source_id": "ge-match-357588",
-        "date": "2027-02-05T21:00:00",
+        "date": "05-02-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3591,7 +3592,7 @@
       },
       "match": {
         "source_id": "ge-match-357596",
-        "date": "2027-02-12T18:30:00",
+        "date": "12-02-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3632,7 +3633,7 @@
       },
       "match": {
         "source_id": "ge-match-357597",
-        "date": "2027-02-12T18:30:00",
+        "date": "12-02-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3673,7 +3674,7 @@
       },
       "match": {
         "source_id": "ge-match-357594",
-        "date": "2027-02-12T21:00:00",
+        "date": "12-02-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3714,7 +3715,7 @@
       },
       "match": {
         "source_id": "ge-match-357592",
-        "date": "2027-02-13T16:00:00",
+        "date": "13-02-2027 16:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3755,7 +3756,7 @@
       },
       "match": {
         "source_id": "ge-match-357595",
-        "date": "2027-02-13T18:30:00",
+        "date": "13-02-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3796,7 +3797,7 @@
       },
       "match": {
         "source_id": "ge-match-357593",
-        "date": "2027-02-13T21:00:00",
+        "date": "13-02-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3837,7 +3838,7 @@
       },
       "match": {
         "source_id": "ge-match-357600",
-        "date": "2027-02-17T18:30:00",
+        "date": "17-02-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3878,7 +3879,7 @@
       },
       "match": {
         "source_id": "ge-match-357601",
-        "date": "2027-02-17T21:00:00",
+        "date": "17-02-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3919,7 +3920,7 @@
       },
       "match": {
         "source_id": "ge-match-357602",
-        "date": "2027-02-18T18:30:00",
+        "date": "18-02-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -3960,7 +3961,7 @@
       },
       "match": {
         "source_id": "ge-match-357603",
-        "date": "2027-02-18T19:00:00",
+        "date": "18-02-2027 19:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4001,7 +4002,7 @@
       },
       "match": {
         "source_id": "ge-match-357598",
-        "date": "2027-02-19T18:30:00",
+        "date": "19-02-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4042,7 +4043,7 @@
       },
       "match": {
         "source_id": "ge-match-357599",
-        "date": "2027-02-19T21:00:00",
+        "date": "19-02-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4083,7 +4084,7 @@
       },
       "match": {
         "source_id": "ge-match-357607",
-        "date": "2027-01-18T21:00:00",
+        "date": "18-01-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4124,7 +4125,7 @@
       },
       "match": {
         "source_id": "ge-match-357605",
-        "date": "2027-01-19T21:00:00",
+        "date": "19-01-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4165,7 +4166,7 @@
       },
       "match": {
         "source_id": "ge-match-357606",
-        "date": "2027-02-22T18:30:00",
+        "date": "22-02-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4206,7 +4207,7 @@
       },
       "match": {
         "source_id": "ge-match-357609",
-        "date": "2027-02-22T21:00:00",
+        "date": "22-02-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4247,7 +4248,7 @@
       },
       "match": {
         "source_id": "ge-match-357608",
-        "date": "2027-02-23T18:30:00",
+        "date": "23-02-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4288,7 +4289,7 @@
       },
       "match": {
         "source_id": "ge-match-357604",
-        "date": "2027-02-23T21:00:00",
+        "date": "23-02-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4329,7 +4330,7 @@
       },
       "match": {
         "source_id": "ge-match-357610",
-        "date": "2027-03-08T18:30:00",
+        "date": "08-03-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4370,7 +4371,7 @@
       },
       "match": {
         "source_id": "ge-match-357614",
-        "date": "2027-03-08T18:30:00",
+        "date": "08-03-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4411,7 +4412,7 @@
       },
       "match": {
         "source_id": "ge-match-357613",
-        "date": "2027-03-08T21:00:00",
+        "date": "08-03-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4452,7 +4453,7 @@
       },
       "match": {
         "source_id": "ge-match-357611",
-        "date": "2027-03-09T18:30:00",
+        "date": "09-03-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4493,7 +4494,7 @@
       },
       "match": {
         "source_id": "ge-match-357615",
-        "date": "2027-03-09T18:30:00",
+        "date": "09-03-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4534,7 +4535,7 @@
       },
       "match": {
         "source_id": "ge-match-357612",
-        "date": "2027-03-09T21:00:00",
+        "date": "09-03-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4575,7 +4576,7 @@
       },
       "match": {
         "source_id": "ge-match-357619",
-        "date": "2027-02-28T16:00:00",
+        "date": "28-02-2027 16:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4616,7 +4617,7 @@
       },
       "match": {
         "source_id": "ge-match-357621",
-        "date": "2027-03-13T16:00:00",
+        "date": "13-03-2027 16:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4657,7 +4658,7 @@
       },
       "match": {
         "source_id": "ge-match-357616",
-        "date": "2027-03-13T18:30:00",
+        "date": "13-03-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4698,7 +4699,7 @@
       },
       "match": {
         "source_id": "ge-match-357618",
-        "date": "2027-03-13T21:00:00",
+        "date": "13-03-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4739,7 +4740,7 @@
       },
       "match": {
         "source_id": "ge-match-357617",
-        "date": "2027-03-14T17:00:00",
+        "date": "14-03-2027 17:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4780,7 +4781,7 @@
       },
       "match": {
         "source_id": "ge-match-357620",
-        "date": "2027-03-14T19:30:00",
+        "date": "14-03-2027 19:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4821,7 +4822,7 @@
       },
       "match": {
         "source_id": "ge-match-357623",
-        "date": "2027-03-17T18:30:00",
+        "date": "17-03-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4862,7 +4863,7 @@
       },
       "match": {
         "source_id": "ge-match-357624",
-        "date": "2027-03-17T18:30:00",
+        "date": "17-03-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4903,7 +4904,7 @@
       },
       "match": {
         "source_id": "ge-match-357622",
-        "date": "2027-03-17T21:00:00",
+        "date": "17-03-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4944,7 +4945,7 @@
       },
       "match": {
         "source_id": "ge-match-357626",
-        "date": "2027-03-18T18:30:00",
+        "date": "18-03-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -4985,7 +4986,7 @@
       },
       "match": {
         "source_id": "ge-match-357627",
-        "date": "2027-03-18T18:30:00",
+        "date": "18-03-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -5026,7 +5027,7 @@
       },
       "match": {
         "source_id": "ge-match-357625",
-        "date": "2027-03-18T21:00:00",
+        "date": "18-03-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -5067,7 +5068,7 @@
       },
       "match": {
         "source_id": "ge-match-357628",
-        "date": "2027-03-22T20:00:00",
+        "date": "22-03-2027 20:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -5108,7 +5109,7 @@
       },
       "match": {
         "source_id": "ge-match-357629",
-        "date": "2027-03-22T20:00:00",
+        "date": "22-03-2027 20:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -5149,7 +5150,7 @@
       },
       "match": {
         "source_id": "ge-match-357630",
-        "date": "2027-03-22T20:00:00",
+        "date": "22-03-2027 20:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -5190,7 +5191,7 @@
       },
       "match": {
         "source_id": "ge-match-357631",
-        "date": "2027-03-22T20:00:00",
+        "date": "22-03-2027 20:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -5231,7 +5232,7 @@
       },
       "match": {
         "source_id": "ge-match-357632",
-        "date": "2027-03-22T20:00:00",
+        "date": "22-03-2027 20:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -5272,7 +5273,7 @@
       },
       "match": {
         "source_id": "ge-match-357633",
-        "date": "2027-03-22T20:00:00",
+        "date": "22-03-2027 20:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",

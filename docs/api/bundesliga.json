@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:23:41.253055+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "Bundesliga 2026",
     "slug": "bundesliga-2026",
@@ -184,7 +185,7 @@
       },
       "match": {
         "source_id": "ge-match-354187",
-        "date": "2026-12-18T16:30",
+        "date": "18-12-2026 16:30",
         "status": "finished",
         "venue": "Arena de Munique",
         "phase": "",
@@ -225,7 +226,7 @@
       },
       "match": {
         "source_id": "ge-match-354189",
-        "date": "2026-12-19T11:30",
+        "date": "19-12-2026 11:30",
         "status": "finished",
         "venue": "Leverkusen Arena",
         "phase": "",
@@ -266,7 +267,7 @@
       },
       "match": {
         "source_id": "ge-match-354191",
-        "date": "2026-12-19T11:30",
+        "date": "19-12-2026 11:30",
         "status": "finished",
         "venue": "WWK Arena",
         "phase": "",
@@ -307,7 +308,7 @@
       },
       "match": {
         "source_id": "ge-match-354192",
-        "date": "2026-12-19T11:30",
+        "date": "19-12-2026 11:30",
         "status": "finished",
         "venue": "Mainz Arena",
         "phase": "",
@@ -348,7 +349,7 @@
       },
       "match": {
         "source_id": "ge-match-354195",
-        "date": "2026-12-19T12:00",
+        "date": "19-12-2026 12:00",
         "status": "finished",
         "venue": "Waldstadion an der Kaiserlinde",
         "phase": "",
@@ -389,7 +390,7 @@
       },
       "match": {
         "source_id": "ge-match-354188",
-        "date": "2026-12-19T14:30",
+        "date": "19-12-2026 14:30",
         "status": "scheduled",
         "venue": "Arena Leipzig",
         "phase": "",
@@ -430,7 +431,7 @@
       },
       "match": {
         "source_id": "ge-match-354190",
-        "date": "2026-12-20T11:30",
+        "date": "20-12-2026 11:30",
         "status": "scheduled",
         "venue": "Europa-Park Stadion",
         "phase": "",
@@ -471,7 +472,7 @@
       },
       "match": {
         "source_id": "ge-match-354193",
-        "date": "2026-12-20T13:30",
+        "date": "20-12-2026 13:30",
         "status": "scheduled",
         "venue": "Alte Försterei",
         "phase": "",
@@ -512,7 +513,7 @@
       },
       "match": {
         "source_id": "ge-match-354194",
-        "date": "2026-12-20T15:30",
+        "date": "20-12-2026 15:30",
         "status": "scheduled",
         "venue": "Arena Schalke",
         "phase": "",

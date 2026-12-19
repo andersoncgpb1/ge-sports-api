@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "Copa Paraíba 2026",
     "slug": "copa-paraiba-2026",
@@ -92,7 +93,7 @@
       },
       "match": {
         "source_id": "ge-match-358947",
-        "date": "2026-11-25T20:00:00",
+        "date": "25-11-2026 20:00",
         "status": "finished",
         "venue": "Amigão",
         "phase": "Semifinal",
@@ -133,7 +134,7 @@
       },
       "match": {
         "source_id": "ge-match-358946",
-        "date": "2026-11-26T20:00:00",
+        "date": "26-11-2026 20:00",
         "status": "finished",
         "venue": "Amigão",
         "phase": "Semifinal",
@@ -174,7 +175,7 @@
       },
       "match": {
         "source_id": "ge-match-358981",
-        "date": "2026-11-29T17:00:00",
+        "date": "29-11-2026 17:00",
         "status": "finished",
         "venue": "Amigão",
         "phase": "Final",
@@ -215,7 +216,7 @@
       },
       "match": {
         "source_id": "ge-match-358982",
-        "date": "2026-12-06T17:00:00",
+        "date": "06-12-2026 17:00",
         "status": "finished",
         "venue": "Amigão",
         "phase": "Final",
@@ -256,7 +257,7 @@
       },
       "match": {
         "source_id": "ge-match-357778",
-        "date": "2026-11-22T17:00:00",
+        "date": "22-11-2026 17:00",
         "status": "finished",
         "venue": "Perpetão",
         "phase": "Primeira fase",
@@ -297,7 +298,7 @@
       },
       "match": {
         "source_id": "ge-match-357779",
-        "date": "2026-11-22T17:00:00",
+        "date": "22-11-2026 17:00",
         "status": "finished",
         "venue": "Amigão",
         "phase": "Primeira fase",
@@ -338,7 +339,7 @@
       },
       "match": {
         "source_id": "ge-match-357780",
-        "date": "2026-11-22T17:00:00",
+        "date": "22-11-2026 17:00",
         "status": "finished",
         "venue": "José Cavalcanti",
         "phase": "Primeira fase",
@@ -379,7 +380,7 @@
       },
       "match": {
         "source_id": "ge-match-357769",
-        "date": "2026-11-11T20:00:00",
+        "date": "11-11-2026 20:00",
         "status": "finished",
         "venue": "Almeidão",
         "phase": "Primeira fase",
@@ -420,7 +421,7 @@
       },
       "match": {
         "source_id": "ge-match-357770",
-        "date": "2026-11-11T20:00:00",
+        "date": "11-11-2026 20:00",
         "status": "finished",
         "venue": "José Cavalcanti",
         "phase": "Primeira fase",
@@ -461,7 +462,7 @@
       },
       "match": {
         "source_id": "ge-match-357771",
-        "date": "2026-11-11T20:00:00",
+        "date": "11-11-2026 20:00",
         "status": "finished",
         "venue": "Amigão",
         "phase": "Primeira fase",
@@ -502,7 +503,7 @@
       },
       "match": {
         "source_id": "ge-match-357772",
-        "date": "2026-11-14T16:00:00",
+        "date": "14-11-2026 16:00",
         "status": "finished",
         "venue": "Amigão",
         "phase": "Primeira fase",
@@ -543,7 +544,7 @@
       },
       "match": {
         "source_id": "ge-match-357773",
-        "date": "2026-11-15T16:00:00",
+        "date": "15-11-2026 16:00",
         "status": "finished",
         "venue": "Amigão",
         "phase": "Primeira fase",
@@ -584,7 +585,7 @@
       },
       "match": {
         "source_id": "ge-match-357774",
-        "date": "2026-11-15T17:00:00",
+        "date": "15-11-2026 17:00",
         "status": "finished",
         "venue": "José Cavalcanti",
         "phase": "Primeira fase",
@@ -625,7 +626,7 @@
       },
       "match": {
         "source_id": "ge-match-357775",
-        "date": "2026-11-18T20:00:00",
+        "date": "18-11-2026 20:00",
         "status": "finished",
         "venue": "Amigão",
         "phase": "Primeira fase",
@@ -666,7 +667,7 @@
       },
       "match": {
         "source_id": "ge-match-357776",
-        "date": "2026-11-18T20:00:00",
+        "date": "18-11-2026 20:00",
         "status": "finished",
         "venue": "José Cavalcanti",
         "phase": "Primeira fase",
@@ -707,7 +708,7 @@
       },
       "match": {
         "source_id": "ge-match-357777",
-        "date": "2026-11-19T20:00:00",
+        "date": "19-11-2026 20:00",
         "status": "finished",
         "venue": "Amigão",
         "phase": "Primeira fase",
@@ -796,60 +797,60 @@
           "position": 1,
           "team": "Treze",
           "values": {
-            "pontos": 11,
-            "vitorias": 3,
-            "gols-contra": 5,
-            "derrotas": 0,
-            "empates": 2,
             "gols-pro": 10,
+            "pontos": 11,
+            "aproveitamento": 73.33,
+            "derrotas": 0,
             "jogos": 5,
             "saldo-de-gols": 5,
-            "aproveitamento": 73.33
+            "vitorias": 3,
+            "empates": 2,
+            "gols-contra": 5
           }
         },
         {
           "position": 2,
           "team": "Serra Branca",
           "values": {
+            "gols-contra": 3,
+            "gols-pro": 9,
             "jogos": 5,
             "pontos": 8,
             "saldo-de-gols": 6,
             "vitorias": 2,
             "aproveitamento": 53.33,
-            "empates": 2,
-            "gols-pro": 9,
             "derrotas": 1,
-            "gols-contra": 3
+            "empates": 2
           }
         },
         {
           "position": 3,
           "team": "Campinense",
           "values": {
-            "empates": 1,
             "gols-contra": 6,
             "gols-pro": 6,
-            "pontos": 7,
-            "aproveitamento": 46.67,
-            "derrotas": 2,
             "jogos": 5,
             "saldo-de-gols": 0,
-            "vitorias": 2
+            "vitorias": 2,
+            "derrotas": 2,
+            "empates": 1,
+            "aproveitamento": 46.67,
+            "pontos": 7
           }
         },
         {
           "position": 4,
           "team": "Nacional de Patos",
           "values": {
-            "empates": 1,
+            "derrotas": 2,
+            "gols-pro": 7,
+            "jogos": 5,
+            "pontos": 7,
             "saldo-de-gols": -1,
             "vitorias": 2,
             "aproveitamento": 46.67,
-            "derrotas": 2,
-            "gols-contra": 8,
-            "gols-pro": 7,
-            "jogos": 5,
-            "pontos": 7
+            "empates": 1,
+            "gols-contra": 8
           }
         },
         {
@@ -857,29 +858,29 @@
           "team": "Atlético-PB",
           "values": {
             "aproveitamento": 46.67,
+            "empates": 1,
             "gols-contra": 9,
+            "gols-pro": 6,
             "jogos": 5,
+            "derrotas": 2,
             "pontos": 7,
             "saldo-de-gols": -3,
-            "vitorias": 2,
-            "derrotas": 2,
-            "empates": 1,
-            "gols-pro": 6
+            "vitorias": 2
           }
         },
         {
           "position": 6,
           "team": "Esporte de Patos",
           "values": {
-            "empates": 1,
-            "gols-pro": 5,
-            "jogos": 5,
-            "saldo-de-gols": -7,
             "aproveitamento": 6.67,
-            "derrotas": 4,
+            "empates": 1,
             "gols-contra": 12,
             "pontos": 1,
-            "vitorias": 0
+            "vitorias": 0,
+            "derrotas": 4,
+            "gols-pro": 5,
+            "jogos": 5,
+            "saldo-de-gols": -7
           }
         }
       ]

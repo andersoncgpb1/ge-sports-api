@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:23:41.253055+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "NBA 2026/27",
     "slug": "nba-2026-27-2026",
@@ -291,7 +292,7 @@
       },
       "match": {
         "source_id": "ge-match-358389",
-        "date": "2026-12-19T20:00:00",
+        "date": "19-12-2026 20:00",
         "status": "scheduled",
         "venue": "Spectrum Center",
         "phase": "Temporada regular",
@@ -332,7 +333,7 @@
       },
       "match": {
         "source_id": "ge-match-358390",
-        "date": "2026-12-19T21:00:00",
+        "date": "19-12-2026 21:00",
         "status": "scheduled",
         "venue": "State Farm Arena",
         "phase": "Temporada regular",
@@ -373,7 +374,7 @@
       },
       "match": {
         "source_id": "ge-match-358391",
-        "date": "2026-12-19T22:00:00",
+        "date": "19-12-2026 22:00",
         "status": "scheduled",
         "venue": "American Airlines Center",
         "phase": "Temporada regular",
@@ -414,7 +415,7 @@
       },
       "match": {
         "source_id": "ge-match-358392",
-        "date": "2026-12-19T23:00:00",
+        "date": "19-12-2026 23:00",
         "status": "scheduled",
         "venue": "Ball Arena",
         "phase": "Temporada regular",
@@ -455,7 +456,7 @@
       },
       "match": {
         "source_id": "ge-match-358011",
-        "date": "2026-10-21T20:00:00",
+        "date": "21-10-2026 20:00",
         "status": "finished",
         "venue": "Kia Center",
         "phase": "Temporada regular",
@@ -496,7 +497,7 @@
       },
       "match": {
         "source_id": "ge-match-358012",
-        "date": "2026-10-21T20:00:00",
+        "date": "21-10-2026 20:00",
         "status": "finished",
         "venue": "Capital One Arena",
         "phase": "Temporada regular",
@@ -537,7 +538,7 @@
       },
       "match": {
         "source_id": "ge-match-358013",
-        "date": "2026-10-21T20:30:00",
+        "date": "21-10-2026 20:30",
         "status": "finished",
         "venue": "Kaseya Center",
         "phase": "Temporada regular",
@@ -578,7 +579,7 @@
       },
       "match": {
         "source_id": "ge-match-358014",
-        "date": "2026-10-21T20:30:00",
+        "date": "21-10-2026 20:30",
         "status": "finished",
         "venue": "Barclays Center",
         "phase": "Temporada regular",
@@ -619,7 +620,7 @@
       },
       "match": {
         "source_id": "ge-match-358015",
-        "date": "2026-10-21T20:30:00",
+        "date": "21-10-2026 20:30",
         "status": "finished",
         "venue": "Scotiabank Arena",
         "phase": "Temporada regular",
@@ -660,7 +661,7 @@
       },
       "match": {
         "source_id": "ge-match-358016",
-        "date": "2026-10-21T21:00:00",
+        "date": "21-10-2026 21:00",
         "status": "finished",
         "venue": "FedExForum",
         "phase": "Temporada regular",
@@ -701,7 +702,7 @@
       },
       "match": {
         "source_id": "ge-match-358017",
-        "date": "2026-10-21T21:00:00",
+        "date": "21-10-2026 21:00",
         "status": "finished",
         "venue": "The Blender",
         "phase": "Temporada regular",
@@ -742,7 +743,7 @@
       },
       "match": {
         "source_id": "ge-match-358018",
-        "date": "2026-10-21T21:30:00",
+        "date": "21-10-2026 21:30",
         "status": "finished",
         "venue": "Toyota Center",
         "phase": "Temporada regular",
@@ -783,7 +784,7 @@
       },
       "match": {
         "source_id": "ge-match-358019",
-        "date": "2026-10-21T23:00:00",
+        "date": "21-10-2026 23:00",
         "status": "finished",
         "venue": "The Crypt",
         "phase": "Temporada regular",
@@ -824,7 +825,7 @@
       },
       "match": {
         "source_id": "ge-match-358020",
-        "date": "2026-10-21T23:00:00",
+        "date": "21-10-2026 23:00",
         "status": "finished",
         "venue": "Moda Center",
         "phase": "Temporada regular",
@@ -865,7 +866,7 @@
       },
       "match": {
         "source_id": "ge-match-358021",
-        "date": "2026-10-21T23:30:00",
+        "date": "21-10-2026 23:30",
         "status": "finished",
         "venue": "Intuit Dome",
         "phase": "Temporada regular",
@@ -906,7 +907,7 @@
       },
       "match": {
         "source_id": "ge-match-358022",
-        "date": "2026-10-22T20:00:00",
+        "date": "22-10-2026 20:00",
         "status": "finished",
         "venue": "Xfinity Mobile Arena",
         "phase": "Temporada regular",
@@ -947,7 +948,7 @@
       },
       "match": {
         "source_id": "ge-match-358023",
-        "date": "2026-10-22T22:30:00",
+        "date": "22-10-2026 22:30",
         "status": "finished",
         "venue": "The ThunderDome",
         "phase": "Temporada regular",
@@ -988,7 +989,7 @@
       },
       "match": {
         "source_id": "ge-match-358024",
-        "date": "2026-10-23T17:00:00",
+        "date": "23-10-2026 17:00",
         "status": "finished",
         "venue": "Four-One-Forum",
         "phase": "Temporada regular",
@@ -1029,7 +1030,7 @@
       },
       "match": {
         "source_id": "ge-match-358025",
-        "date": "2026-10-23T20:00:00",
+        "date": "23-10-2026 20:00",
         "status": "finished",
         "venue": "TD Garden",
         "phase": "Temporada regular",
@@ -1070,7 +1071,7 @@
       },
       "match": {
         "source_id": "ge-match-358026",
-        "date": "2026-10-23T20:00:00",
+        "date": "23-10-2026 20:00",
         "status": "finished",
         "venue": "Spectrum Center",
         "phase": "Temporada regular",
@@ -1111,7 +1112,7 @@
       },
       "match": {
         "source_id": "ge-match-358027",
-        "date": "2026-10-23T20:00:00",
+        "date": "23-10-2026 20:00",
         "status": "finished",
         "venue": "Gainbridge Fieldhouse",
         "phase": "Temporada regular",
@@ -1152,7 +1153,7 @@
       },
       "match": {
         "source_id": "ge-match-358028",
-        "date": "2026-10-23T20:00:00",
+        "date": "23-10-2026 20:00",
         "status": "finished",
         "venue": "Kia Center",
         "phase": "Temporada regular",
@@ -1193,7 +1194,7 @@
       },
       "match": {
         "source_id": "ge-match-358029",
-        "date": "2026-10-23T20:00:00",
+        "date": "23-10-2026 20:00",
         "status": "finished",
         "venue": "Capital One Arena",
         "phase": "Temporada regular",
@@ -1234,7 +1235,7 @@
       },
       "match": {
         "source_id": "ge-match-358030",
-        "date": "2026-10-23T21:00:00",
+        "date": "23-10-2026 21:00",
         "status": "finished",
         "venue": "Kaseya Center",
         "phase": "Temporada regular",
@@ -1275,7 +1276,7 @@
       },
       "match": {
         "source_id": "ge-match-358031",
-        "date": "2026-10-23T22:30:00",
+        "date": "23-10-2026 22:30",
         "status": "finished",
         "venue": "Moody Center",
         "phase": "Temporada regular",
@@ -1316,7 +1317,7 @@
       },
       "match": {
         "source_id": "ge-match-358032",
-        "date": "2026-10-23T22:30:00",
+        "date": "23-10-2026 22:30",
         "status": "finished",
         "venue": "Delta Center",
         "phase": "Temporada regular",
@@ -1357,7 +1358,7 @@
       },
       "match": {
         "source_id": "ge-match-358033",
-        "date": "2026-10-23T23:00:00",
+        "date": "23-10-2026 23:00",
         "status": "finished",
         "venue": "Chase Center",
         "phase": "Temporada regular",
@@ -1398,7 +1399,7 @@
       },
       "match": {
         "source_id": "ge-match-358034",
-        "date": "2026-10-23T23:00:00",
+        "date": "23-10-2026 23:00",
         "status": "finished",
         "venue": "The Crypt",
         "phase": "Temporada regular",
@@ -1439,7 +1440,7 @@
       },
       "match": {
         "source_id": "ge-match-358035",
-        "date": "2026-10-23T23:00:00",
+        "date": "23-10-2026 23:00",
         "status": "finished",
         "venue": "G1C",
         "phase": "Temporada regular",
@@ -1480,7 +1481,7 @@
       },
       "match": {
         "source_id": "ge-match-358036",
-        "date": "2026-10-24T19:00:00",
+        "date": "24-10-2026 19:00",
         "status": "finished",
         "venue": "Spectrum Center",
         "phase": "Temporada regular",
@@ -1521,7 +1522,7 @@
       },
       "match": {
         "source_id": "ge-match-358037",
-        "date": "2026-10-24T20:30:00",
+        "date": "24-10-2026 20:30",
         "status": "finished",
         "venue": "Rocket Arena",
         "phase": "Temporada regular",
@@ -1562,7 +1563,7 @@
       },
       "match": {
         "source_id": "ge-match-358038",
-        "date": "2026-10-24T20:30:00",
+        "date": "24-10-2026 20:30",
         "status": "finished",
         "venue": "Xfinity Mobile Arena",
         "phase": "Temporada regular",
@@ -1603,7 +1604,7 @@
       },
       "match": {
         "source_id": "ge-match-358039",
-        "date": "2026-10-24T21:00:00",
+        "date": "24-10-2026 21:00",
         "status": "finished",
         "venue": "The Madhouse on Madison",
         "phase": "Temporada regular",
@@ -1644,7 +1645,7 @@
       },
       "match": {
         "source_id": "ge-match-358040",
-        "date": "2026-10-24T21:00:00",
+        "date": "24-10-2026 21:00",
         "status": "finished",
         "venue": "American Airlines Center",
         "phase": "Temporada regular",
@@ -1685,7 +1686,7 @@
       },
       "match": {
         "source_id": "ge-match-358041",
-        "date": "2026-10-24T21:30:00",
+        "date": "24-10-2026 21:30",
         "status": "finished",
         "venue": "State Farm Arena",
         "phase": "Temporada regular",
@@ -1726,7 +1727,7 @@
       },
       "match": {
         "source_id": "ge-match-358042",
-        "date": "2026-10-24T22:00:00",
+        "date": "24-10-2026 22:00",
         "status": "finished",
         "venue": "Ball Arena",
         "phase": "Temporada regular",
@@ -1767,7 +1768,7 @@
       },
       "match": {
         "source_id": "ge-match-358043",
-        "date": "2026-10-24T23:00:00",
+        "date": "24-10-2026 23:00",
         "status": "finished",
         "venue": "Mortgage Matchup Center",
         "phase": "Temporada regular",
@@ -1808,7 +1809,7 @@
       },
       "match": {
         "source_id": "ge-match-358044",
-        "date": "2026-10-25T18:00:00",
+        "date": "25-10-2026 18:00",
         "status": "finished",
         "venue": "Delta Center",
         "phase": "Temporada regular",
@@ -1849,7 +1850,7 @@
       },
       "match": {
         "source_id": "ge-match-358045",
-        "date": "2026-10-25T19:00:00",
+        "date": "25-10-2026 19:00",
         "status": "finished",
         "venue": "Barclays Center",
         "phase": "Temporada regular",
@@ -1890,7 +1891,7 @@
       },
       "match": {
         "source_id": "ge-match-358046",
-        "date": "2026-10-25T20:00:00",
+        "date": "25-10-2026 20:00",
         "status": "finished",
         "venue": "Madison Square Garden",
         "phase": "Temporada regular",
@@ -1931,7 +1932,7 @@
       },
       "match": {
         "source_id": "ge-match-358047",
-        "date": "2026-10-25T20:00:00",
+        "date": "25-10-2026 20:00",
         "status": "finished",
         "venue": "Target Center",
         "phase": "Temporada regular",
@@ -1972,7 +1973,7 @@
       },
       "match": {
         "source_id": "ge-match-358048",
-        "date": "2026-10-25T20:00:00",
+        "date": "25-10-2026 20:00",
         "status": "finished",
         "venue": "The ThunderDome",
         "phase": "Temporada regular",
@@ -2013,7 +2014,7 @@
       },
       "match": {
         "source_id": "ge-match-358049",
-        "date": "2026-10-25T20:30:00",
+        "date": "25-10-2026 20:30",
         "status": "finished",
         "venue": "Xfinity Mobile Arena",
         "phase": "Temporada regular",
@@ -2054,7 +2055,7 @@
       },
       "match": {
         "source_id": "ge-match-358050",
-        "date": "2026-10-25T22:00:00",
+        "date": "25-10-2026 22:00",
         "status": "finished",
         "venue": "G1C",
         "phase": "Temporada regular",
@@ -2095,7 +2096,7 @@
       },
       "match": {
         "source_id": "ge-match-358051",
-        "date": "2026-10-26T20:00:00",
+        "date": "26-10-2026 20:00",
         "status": "finished",
         "venue": "Spectrum Center",
         "phase": "Temporada regular",
@@ -2136,7 +2137,7 @@
       },
       "match": {
         "source_id": "ge-match-358052",
-        "date": "2026-10-26T20:00:00",
+        "date": "26-10-2026 20:00",
         "status": "finished",
         "venue": "Rocket Arena",
         "phase": "Temporada regular",
@@ -2177,7 +2178,7 @@
       },
       "match": {
         "source_id": "ge-match-358053",
-        "date": "2026-10-26T20:30:00",
+        "date": "26-10-2026 20:30",
         "status": "finished",
         "venue": "TD Garden",
         "phase": "Temporada regular",
@@ -2218,7 +2219,7 @@
       },
       "match": {
         "source_id": "ge-match-358054",
-        "date": "2026-10-26T20:30:00",
+        "date": "26-10-2026 20:30",
         "status": "finished",
         "venue": "Kaseya Center",
         "phase": "Temporada regular",
@@ -2259,7 +2260,7 @@
       },
       "match": {
         "source_id": "ge-match-358055",
-        "date": "2026-10-26T21:00:00",
+        "date": "26-10-2026 21:00",
         "status": "finished",
         "venue": "Four-One-Forum",
         "phase": "Temporada regular",
@@ -2300,7 +2301,7 @@
       },
       "match": {
         "source_id": "ge-match-358056",
-        "date": "2026-10-26T21:00:00",
+        "date": "26-10-2026 21:00",
         "status": "finished",
         "venue": "The ThunderDome",
         "phase": "Temporada regular",
@@ -2341,7 +2342,7 @@
       },
       "match": {
         "source_id": "ge-match-358057",
-        "date": "2026-10-26T21:30:00",
+        "date": "26-10-2026 21:30",
         "status": "finished",
         "venue": "Toyota Center",
         "phase": "Temporada regular",
@@ -2382,7 +2383,7 @@
       },
       "match": {
         "source_id": "ge-match-358058",
-        "date": "2026-10-26T22:00:00",
+        "date": "26-10-2026 22:00",
         "status": "finished",
         "venue": "Delta Center",
         "phase": "Temporada regular",
@@ -2423,7 +2424,7 @@
       },
       "match": {
         "source_id": "ge-match-358059",
-        "date": "2026-10-26T23:00:00",
+        "date": "26-10-2026 23:00",
         "status": "finished",
         "venue": "Ball Arena",
         "phase": "Temporada regular",
@@ -2464,7 +2465,7 @@
       },
       "match": {
         "source_id": "ge-match-358060",
-        "date": "2026-10-27T20:30:00",
+        "date": "27-10-2026 20:30",
         "status": "finished",
         "venue": "TD Garden",
         "phase": "Temporada regular",
@@ -2505,7 +2506,7 @@
       },
       "match": {
         "source_id": "ge-match-358061",
-        "date": "2026-10-27T21:00:00",
+        "date": "27-10-2026 21:00",
         "status": "finished",
         "venue": "Madison Square Garden",
         "phase": "Temporada regular",
@@ -2546,7 +2547,7 @@
       },
       "match": {
         "source_id": "ge-match-358062",
-        "date": "2026-10-27T21:00:00",
+        "date": "27-10-2026 21:00",
         "status": "finished",
         "venue": "Frost Bank Center",
         "phase": "Temporada regular",
@@ -2587,7 +2588,7 @@
       },
       "match": {
         "source_id": "ge-match-358063",
-        "date": "2026-10-28T00:00:00",
+        "date": "28-10-2026 00:00",
         "status": "finished",
         "venue": "The Crypt",
         "phase": "Temporada regular",
@@ -2628,7 +2629,7 @@
       },
       "match": {
         "source_id": "ge-match-358064",
-        "date": "2026-10-28T20:00:00",
+        "date": "28-10-2026 20:00",
         "status": "finished",
         "venue": "State Farm Arena",
         "phase": "Temporada regular",
@@ -2669,7 +2670,7 @@
       },
       "match": {
         "source_id": "ge-match-358065",
-        "date": "2026-10-28T20:00:00",
+        "date": "28-10-2026 20:00",
         "status": "finished",
         "venue": "Rocket Arena",
         "phase": "Temporada regular",
@@ -2710,7 +2711,7 @@
       },
       "match": {
         "source_id": "ge-match-358066",
-        "date": "2026-10-28T20:00:00",
+        "date": "28-10-2026 20:00",
         "status": "finished",
         "venue": "Little Caesars Arena",
         "phase": "Temporada regular",
@@ -2751,7 +2752,7 @@
       },
       "match": {
         "source_id": "ge-match-358067",
-        "date": "2026-10-28T20:00:00",
+        "date": "28-10-2026 20:00",
         "status": "finished",
         "venue": "Gainbridge Fieldhouse",
         "phase": "Temporada regular",
@@ -2792,7 +2793,7 @@
       },
       "match": {
         "source_id": "ge-match-358068",
-        "date": "2026-10-28T20:30:00",
+        "date": "28-10-2026 20:30",
         "status": "finished",
         "venue": "Scotiabank Arena",
         "phase": "Temporada regular",
@@ -2833,7 +2834,7 @@
       },
       "match": {
         "source_id": "ge-match-358069",
-        "date": "2026-10-28T21:00:00",
+        "date": "28-10-2026 21:00",
         "status": "finished",
         "venue": "The Madhouse on Madison",
         "phase": "Temporada regular",
@@ -2874,7 +2875,7 @@
       },
       "match": {
         "source_id": "ge-match-358070",
-        "date": "2026-10-28T21:00:00",
+        "date": "28-10-2026 21:00",
         "status": "finished",
         "venue": "Four-One-Forum",
         "phase": "Temporada regular",
@@ -2915,7 +2916,7 @@
       },
       "match": {
         "source_id": "ge-match-358071",
-        "date": "2026-10-28T21:00:00",
+        "date": "28-10-2026 21:00",
         "status": "finished",
         "venue": "Target Center",
         "phase": "Temporada regular",
@@ -2956,7 +2957,7 @@
       },
       "match": {
         "source_id": "ge-match-358072",
-        "date": "2026-10-28T21:00:00",
+        "date": "28-10-2026 21:00",
         "status": "finished",
         "venue": "The Blender",
         "phase": "Temporada regular",
@@ -2997,7 +2998,7 @@
       },
       "match": {
         "source_id": "ge-match-358073",
-        "date": "2026-10-28T22:00:00",
+        "date": "28-10-2026 22:00",
         "status": "finished",
         "venue": "Delta Center",
         "phase": "Temporada regular",
@@ -3038,7 +3039,7 @@
       },
       "match": {
         "source_id": "ge-match-358074",
-        "date": "2026-10-28T22:30:00",
+        "date": "28-10-2026 22:30",
         "status": "finished",
         "venue": "American Airlines Center",
         "phase": "Temporada regular",
@@ -3079,7 +3080,7 @@
       },
       "match": {
         "source_id": "ge-match-358075",
-        "date": "2026-10-28T23:30:00",
+        "date": "28-10-2026 23:30",
         "status": "finished",
         "venue": "Intuit Dome",
         "phase": "Temporada regular",
@@ -3120,7 +3121,7 @@
       },
       "match": {
         "source_id": "ge-match-358076",
-        "date": "2026-10-29T21:00:00",
+        "date": "29-10-2026 21:00",
         "status": "finished",
         "venue": "State Farm Arena",
         "phase": "Temporada regular",
@@ -3161,7 +3162,7 @@
       },
       "match": {
         "source_id": "ge-match-358077",
-        "date": "2026-10-29T21:00:00",
+        "date": "29-10-2026 21:00",
         "status": "finished",
         "venue": "The Blender",
         "phase": "Temporada regular",
@@ -3202,7 +3203,7 @@
       },
       "match": {
         "source_id": "ge-match-358078",
-        "date": "2026-10-29T23:00:00",
+        "date": "29-10-2026 23:00",
         "status": "finished",
         "venue": "Moda Center",
         "phase": "Temporada regular",
@@ -3243,7 +3244,7 @@
       },
       "match": {
         "source_id": "ge-match-358079",
-        "date": "2026-10-30T20:00:00",
+        "date": "30-10-2026 20:00",
         "status": "finished",
         "venue": "Capital One Arena",
         "phase": "Temporada regular",
@@ -3284,7 +3285,7 @@
       },
       "match": {
         "source_id": "ge-match-358080",
-        "date": "2026-10-30T20:30:00",
+        "date": "30-10-2026 20:30",
         "status": "finished",
         "venue": "TD Garden",
         "phase": "Temporada regular",
@@ -3325,7 +3326,7 @@
       },
       "match": {
         "source_id": "ge-match-358081",
-        "date": "2026-10-30T20:30:00",
+        "date": "30-10-2026 20:30",
         "status": "finished",
         "venue": "Barclays Center",
         "phase": "Temporada regular",
@@ -3366,7 +3367,7 @@
       },
       "match": {
         "source_id": "ge-match-358082",
-        "date": "2026-10-30T20:30:00",
+        "date": "30-10-2026 20:30",
         "status": "finished",
         "venue": "Xfinity Mobile Arena",
         "phase": "Temporada regular",
@@ -3407,7 +3408,7 @@
       },
       "match": {
         "source_id": "ge-match-358083",
-        "date": "2026-10-30T20:30:00",
+        "date": "30-10-2026 20:30",
         "status": "finished",
         "venue": "Scotiabank Arena",
         "phase": "Temporada regular",
@@ -3448,7 +3449,7 @@
       },
       "match": {
         "source_id": "ge-match-358084",
-        "date": "2026-10-30T21:00:00",
+        "date": "30-10-2026 21:00",
         "status": "finished",
         "venue": "Kaseya Center",
         "phase": "Temporada regular",
@@ -3489,7 +3490,7 @@
       },
       "match": {
         "source_id": "ge-match-358085",
-        "date": "2026-10-30T21:00:00",
+        "date": "30-10-2026 21:00",
         "status": "finished",
         "venue": "American Airlines Center",
         "phase": "Temporada regular",
@@ -3530,7 +3531,7 @@
       },
       "match": {
         "source_id": "ge-match-358086",
-        "date": "2026-10-30T21:00:00",
+        "date": "30-10-2026 21:00",
         "status": "finished",
         "venue": "Target Center",
         "phase": "Temporada regular",
@@ -3571,7 +3572,7 @@
       },
       "match": {
         "source_id": "ge-match-358087",
-        "date": "2026-10-30T23:00:00",
+        "date": "30-10-2026 23:00",
         "status": "finished",
         "venue": "Chase Center",
         "phase": "Temporada regular",
@@ -3612,7 +3613,7 @@
       },
       "match": {
         "source_id": "ge-match-358088",
-        "date": "2026-10-30T23:00:00",
+        "date": "30-10-2026 23:00",
         "status": "finished",
         "venue": "Mortgage Matchup Center",
         "phase": "Temporada regular",
@@ -3653,7 +3654,7 @@
       },
       "match": {
         "source_id": "ge-match-358089",
-        "date": "2026-10-31T16:00:00",
+        "date": "31-10-2026 16:00",
         "status": "finished",
         "venue": "Delta Center",
         "phase": "Temporada regular",
@@ -3694,7 +3695,7 @@
       },
       "match": {
         "source_id": "ge-match-358090",
-        "date": "2026-10-31T19:00:00",
+        "date": "31-10-2026 19:00",
         "status": "finished",
         "venue": "Spectrum Center",
         "phase": "Temporada regular",
@@ -3735,7 +3736,7 @@
       },
       "match": {
         "source_id": "ge-match-358091",
-        "date": "2026-10-31T20:00:00",
+        "date": "31-10-2026 20:00",
         "status": "finished",
         "venue": "The Blender",
         "phase": "Temporada regular",
@@ -3776,7 +3777,7 @@
       },
       "match": {
         "source_id": "ge-match-358092",
-        "date": "2026-10-31T21:00:00",
+        "date": "31-10-2026 21:00",
         "status": "finished",
         "venue": "FedExForum",
         "phase": "Temporada regular",
@@ -3817,7 +3818,7 @@
       },
       "match": {
         "source_id": "ge-match-358093",
-        "date": "2026-10-31T21:00:00",
+        "date": "31-10-2026 21:00",
         "status": "finished",
         "venue": "Four-One-Forum",
         "phase": "Temporada regular",
@@ -3858,7 +3859,7 @@
       },
       "match": {
         "source_id": "ge-match-358094",
-        "date": "2026-10-31T21:00:00",
+        "date": "31-10-2026 21:00",
         "status": "finished",
         "venue": "Frost Bank Center",
         "phase": "Temporada regular",
@@ -3899,7 +3900,7 @@
       },
       "match": {
         "source_id": "ge-match-358095",
-        "date": "2026-10-31T21:30:00",
+        "date": "31-10-2026 21:30",
         "status": "finished",
         "venue": "Toyota Center",
         "phase": "Temporada regular",
@@ -3940,7 +3941,7 @@
       },
       "match": {
         "source_id": "ge-match-358096",
-        "date": "2026-11-01T17:30:00",
+        "date": "01-11-2026 17:30",
         "status": "finished",
         "venue": "Kia Center",
         "phase": "Temporada regular",
@@ -3981,7 +3982,7 @@
       },
       "match": {
         "source_id": "ge-match-358097",
-        "date": "2026-11-01T19:00:00",
+        "date": "01-11-2026 19:00",
         "status": "finished",
         "venue": "Gainbridge Fieldhouse",
         "phase": "Temporada regular",
@@ -4022,7 +4023,7 @@
       },
       "match": {
         "source_id": "ge-match-358098",
-        "date": "2026-11-01T22:30:00",
+        "date": "01-11-2026 22:30",
         "status": "finished",
         "venue": "Chase Center",
         "phase": "Temporada regular",
@@ -4063,7 +4064,7 @@
       },
       "match": {
         "source_id": "ge-match-358099",
-        "date": "2026-11-01T23:00:00",
+        "date": "01-11-2026 23:00",
         "status": "finished",
         "venue": "The Crypt",
         "phase": "Temporada regular",
@@ -4104,7 +4105,7 @@
       },
       "match": {
         "source_id": "ge-match-358100",
-        "date": "2026-11-02T21:00:00",
+        "date": "02-11-2026 21:00",
         "status": "finished",
         "venue": "Rocket Arena",
         "phase": "Temporada regular",
@@ -4145,7 +4146,7 @@
       },
       "match": {
         "source_id": "ge-match-358101",
-        "date": "2026-11-02T21:30:00",
+        "date": "02-11-2026 21:30",
         "status": "finished",
         "venue": "Spectrum Center",
         "phase": "Temporada regular",
@@ -4186,7 +4187,7 @@
       },
       "match": {
         "source_id": "ge-match-358102",
-        "date": "2026-11-02T21:30:00",
+        "date": "02-11-2026 21:30",
         "status": "finished",
         "venue": "Gainbridge Fieldhouse",
         "phase": "Temporada regular",
@@ -4227,7 +4228,7 @@
       },
       "match": {
         "source_id": "ge-match-358103",
-        "date": "2026-11-02T21:30:00",
+        "date": "02-11-2026 21:30",
         "status": "finished",
         "venue": "Madison Square Garden",
         "phase": "Temporada regular",
@@ -4268,7 +4269,7 @@
       },
       "match": {
         "source_id": "ge-match-358104",
-        "date": "2026-11-02T21:30:00",
+        "date": "02-11-2026 21:30",
         "status": "finished",
         "venue": "Kia Center",
         "phase": "Temporada regular",
@@ -4309,7 +4310,7 @@
       },
       "match": {
         "source_id": "ge-match-358105",
-        "date": "2026-11-02T21:30:00",
+        "date": "02-11-2026 21:30",
         "status": "finished",
         "venue": "Xfinity Mobile Arena",
         "phase": "Temporada regular",
@@ -4350,7 +4351,7 @@
       },
       "match": {
         "source_id": "ge-match-358106",
-        "date": "2026-11-02T22:00:00",
+        "date": "02-11-2026 22:00",
         "status": "finished",
         "venue": "American Airlines Center",
         "phase": "Temporada regular",
@@ -4391,7 +4392,7 @@
       },
       "match": {
         "source_id": "ge-match-358108",
-        "date": "2026-11-02T22:00:00",
+        "date": "02-11-2026 22:00",
         "status": "finished",
         "venue": "Target Center",
         "phase": "Temporada regular",
@@ -4432,7 +4433,7 @@
       },
       "match": {
         "source_id": "ge-match-358107",
-        "date": "2026-11-02T22:00:00",
+        "date": "02-11-2026 22:00",
         "status": "finished",
         "venue": "FedExForum",
         "phase": "Temporada regular",
@@ -4473,7 +4474,7 @@
       },
       "match": {
         "source_id": "ge-match-358110",
-        "date": "2026-11-02T22:30:00",
+        "date": "02-11-2026 22:30",
         "status": "finished",
         "venue": "Frost Bank Center",
         "phase": "Temporada regular",
@@ -4514,7 +4515,7 @@
       },
       "match": {
         "source_id": "ge-match-358109",
-        "date": "2026-11-02T22:30:00",
+        "date": "02-11-2026 22:30",
         "status": "finished",
         "venue": "Toyota Center",
         "phase": "Temporada regular",
@@ -4555,7 +4556,7 @@
       },
       "match": {
         "source_id": "ge-match-358111",
-        "date": "2026-11-02T23:00:00",
+        "date": "02-11-2026 23:00",
         "status": "finished",
         "venue": "Ball Arena",
         "phase": "Temporada regular",
@@ -4596,7 +4597,7 @@
       },
       "match": {
         "source_id": "ge-match-358112",
-        "date": "2026-11-03T00:00:00",
+        "date": "03-11-2026 00:00",
         "status": "finished",
         "venue": "Chase Center",
         "phase": "Temporada regular",
@@ -4637,7 +4638,7 @@
       },
       "match": {
         "source_id": "ge-match-358114",
-        "date": "2026-11-03T00:00:00",
+        "date": "03-11-2026 00:00",
         "status": "finished",
         "venue": "The Crypt",
         "phase": "Temporada regular",
@@ -4678,7 +4679,7 @@
       },
       "match": {
         "source_id": "ge-match-358113",
-        "date": "2026-11-03T00:00:00",
+        "date": "03-11-2026 00:00",
         "status": "finished",
         "venue": "Intuit Dome",
         "phase": "Temporada regular",
@@ -4719,7 +4720,7 @@
       },
       "match": {
         "source_id": "ge-match-358116",
-        "date": "2026-11-04T21:00:00",
+        "date": "04-11-2026 21:00",
         "status": "finished",
         "venue": "Capital One Arena",
         "phase": "Temporada regular",
@@ -4760,7 +4761,7 @@
       },
       "match": {
         "source_id": "ge-match-358115",
-        "date": "2026-11-04T21:00:00",
+        "date": "04-11-2026 21:00",
         "status": "finished",
         "venue": "Little Caesars Arena",
         "phase": "Temporada regular",
@@ -4801,7 +4802,7 @@
       },
       "match": {
         "source_id": "ge-match-358117",
-        "date": "2026-11-04T21:30:00",
+        "date": "04-11-2026 21:30",
         "status": "finished",
         "venue": "TD Garden",
         "phase": "Temporada regular",
@@ -4842,7 +4843,7 @@
       },
       "match": {
         "source_id": "ge-match-358118",
-        "date": "2026-11-04T21:30:00",
+        "date": "04-11-2026 21:30",
         "status": "finished",
         "venue": "Barclays Center",
         "phase": "Temporada regular",
@@ -4883,7 +4884,7 @@
       },
       "match": {
         "source_id": "ge-match-358119",
-        "date": "2026-11-04T21:30:00",
+        "date": "04-11-2026 21:30",
         "status": "finished",
         "venue": "Madison Square Garden",
         "phase": "Temporada regular",
@@ -4924,7 +4925,7 @@
       },
       "match": {
         "source_id": "ge-match-358121",
-        "date": "2026-11-04T22:00:00",
+        "date": "04-11-2026 22:00",
         "status": "finished",
         "venue": "The Blender",
         "phase": "Temporada regular",
@@ -4965,7 +4966,7 @@
       },
       "match": {
         "source_id": "ge-match-358122",
-        "date": "2026-11-04T22:00:00",
+        "date": "04-11-2026 22:00",
         "status": "finished",
         "venue": "The ThunderDome",
         "phase": "Temporada regular",
@@ -5006,7 +5007,7 @@
       },
       "match": {
         "source_id": "ge-match-358120",
-        "date": "2026-11-04T22:00:00",
+        "date": "04-11-2026 22:00",
         "status": "finished",
         "venue": "FedExForum",
         "phase": "Temporada regular",
@@ -5047,7 +5048,7 @@
       },
       "match": {
         "source_id": "ge-match-358123",
-        "date": "2026-11-04T22:30:00",
+        "date": "04-11-2026 22:30",
         "status": "finished",
         "venue": "Toyota Center",
         "phase": "Temporada regular",
@@ -5088,7 +5089,7 @@
       },
       "match": {
         "source_id": "ge-match-358124",
-        "date": "2026-11-04T23:00:00",
+        "date": "04-11-2026 23:00",
         "status": "finished",
         "venue": "Ball Arena",
         "phase": "Temporada regular",
@@ -5129,7 +5130,7 @@
       },
       "match": {
         "source_id": "ge-match-358125",
-        "date": "2026-11-04T23:00:00",
+        "date": "04-11-2026 23:00",
         "status": "finished",
         "venue": "Mortgage Matchup Center",
         "phase": "Temporada regular",
@@ -5170,7 +5171,7 @@
       },
       "match": {
         "source_id": "ge-match-358126",
-        "date": "2026-11-04T23:30:00",
+        "date": "04-11-2026 23:30",
         "status": "finished",
         "venue": "Frost Bank Center",
         "phase": "Temporada regular",
@@ -5211,7 +5212,7 @@
       },
       "match": {
         "source_id": "ge-match-358127",
-        "date": "2026-11-05T00:00:00",
+        "date": "05-11-2026 00:00",
         "status": "finished",
         "venue": "G1C",
         "phase": "Temporada regular",
@@ -5252,7 +5253,7 @@
       },
       "match": {
         "source_id": "ge-match-358128",
-        "date": "2026-11-05T00:30:00",
+        "date": "05-11-2026 00:30",
         "status": "finished",
         "venue": "Intuit Dome",
         "phase": "Temporada regular",
@@ -5293,7 +5294,7 @@
       },
       "match": {
         "source_id": "ge-match-358129",
-        "date": "2026-11-05T23:00:00",
+        "date": "05-11-2026 23:00",
         "status": "finished",
         "venue": "Mortgage Matchup Center",
         "phase": "Temporada regular",
@@ -5334,7 +5335,7 @@
       },
       "match": {
         "source_id": "ge-match-358130",
-        "date": "2026-11-06T00:00:00",
+        "date": "06-11-2026 00:00",
         "status": "finished",
         "venue": "Chase Center",
         "phase": "Temporada regular",
@@ -5375,7 +5376,7 @@
       },
       "match": {
         "source_id": "ge-match-358131",
-        "date": "2026-11-06T21:00:00",
+        "date": "06-11-2026 21:00",
         "status": "finished",
         "venue": "State Farm Arena",
         "phase": "Temporada regular",
@@ -5416,7 +5417,7 @@
       },
       "match": {
         "source_id": "ge-match-358132",
-        "date": "2026-11-06T21:00:00",
+        "date": "06-11-2026 21:00",
         "status": "finished",
         "venue": "Spectrum Center",
         "phase": "Temporada regular",
@@ -5457,7 +5458,7 @@
       },
       "match": {
         "source_id": "ge-match-358133",
-        "date": "2026-11-06T21:30:00",
+        "date": "06-11-2026 21:30",
         "status": "finished",
         "venue": "Rocket Arena",
         "phase": "Temporada regular",
@@ -5498,7 +5499,7 @@
       },
       "match": {
         "source_id": "ge-match-358134",
-        "date": "2026-11-06T22:00:00",
+        "date": "06-11-2026 22:00",
         "status": "finished",
         "venue": "American Airlines Center",
         "phase": "Temporada regular",
@@ -5539,7 +5540,7 @@
       },
       "match": {
         "source_id": "ge-match-358135",
-        "date": "2026-11-06T22:00:00",
+        "date": "06-11-2026 22:00",
         "status": "finished",
         "venue": "FedExForum",
         "phase": "Temporada regular",
@@ -5580,7 +5581,7 @@
       },
       "match": {
         "source_id": "ge-match-358136",
-        "date": "2026-11-06T22:00:00",
+        "date": "06-11-2026 22:00",
         "status": "finished",
         "venue": "Four-One-Forum",
         "phase": "Temporada regular",
@@ -5621,7 +5622,7 @@
       },
       "match": {
         "source_id": "ge-match-358137",
-        "date": "2026-11-06T22:00:00",
+        "date": "06-11-2026 22:00",
         "status": "finished",
         "venue": "The Blender",
         "phase": "Temporada regular",
@@ -5662,7 +5663,7 @@
       },
       "match": {
         "source_id": "ge-match-358138",
-        "date": "2026-11-07T00:00:00",
+        "date": "07-11-2026 00:00",
         "status": "finished",
         "venue": "The Crypt",
         "phase": "Temporada regular",
@@ -5703,7 +5704,7 @@
       },
       "match": {
         "source_id": "ge-match-358139",
-        "date": "2026-11-07T00:00:00",
+        "date": "07-11-2026 00:00",
         "status": "finished",
         "venue": "G1C",
         "phase": "Temporada regular",
@@ -5744,7 +5745,7 @@
       },
       "match": {
         "source_id": "ge-match-358140",
-        "date": "2026-11-07T19:00:00",
+        "date": "07-11-2026 19:00",
         "status": "finished",
         "venue": "Arena CDMX",
         "phase": "Temporada regular",
@@ -5785,7 +5786,7 @@
       },
       "match": {
         "source_id": "ge-match-358141",
-        "date": "2026-11-07T21:30:00",
+        "date": "07-11-2026 21:30",
         "status": "finished",
         "venue": "State Farm Arena",
         "phase": "Temporada regular",
@@ -5826,7 +5827,7 @@
       },
       "match": {
         "source_id": "ge-match-358142",
-        "date": "2026-11-07T22:00:00",
+        "date": "07-11-2026 22:00",
         "status": "finished",
         "venue": "Rocket Arena",
         "phase": "Temporada regular",
@@ -5867,7 +5868,7 @@
       },
       "match": {
         "source_id": "ge-match-358143",
-        "date": "2026-11-07T22:00:00",
+        "date": "07-11-2026 22:00",
         "status": "finished",
         "venue": "The ThunderDome",
         "phase": "Temporada regular",
@@ -5908,7 +5909,7 @@
       },
       "match": {
         "source_id": "ge-match-358144",
-        "date": "2026-11-07T22:30:00",
+        "date": "07-11-2026 22:30",
         "status": "finished",
         "venue": "Chase Center",
         "phase": "Temporada regular",
@@ -5949,7 +5950,7 @@
       },
       "match": {
         "source_id": "ge-match-358145",
-        "date": "2026-11-07T23:00:00",
+        "date": "07-11-2026 23:00",
         "status": "finished",
         "venue": "Mortgage Matchup Center",
         "phase": "Temporada regular",
@@ -5990,7 +5991,7 @@
       },
       "match": {
         "source_id": "ge-match-358146",
-        "date": "2026-11-08T00:00:00",
+        "date": "08-11-2026 00:00",
         "status": "finished",
         "venue": "Moda Center",
         "phase": "Temporada regular",
@@ -6031,7 +6032,7 @@
       },
       "match": {
         "source_id": "ge-match-358147",
-        "date": "2026-11-08T17:30:00",
+        "date": "08-11-2026 17:30",
         "status": "finished",
         "venue": "The Madhouse on Madison",
         "phase": "Temporada regular",
@@ -6072,7 +6073,7 @@
       },
       "match": {
         "source_id": "ge-match-358148",
-        "date": "2026-11-08T20:00:00",
+        "date": "08-11-2026 20:00",
         "status": "finished",
         "venue": "Little Caesars Arena",
         "phase": "Temporada regular",
@@ -6113,7 +6114,7 @@
       },
       "match": {
         "source_id": "ge-match-358149",
-        "date": "2026-11-08T21:00:00",
+        "date": "08-11-2026 21:00",
         "status": "finished",
         "venue": "Target Center",
         "phase": "Temporada regular",
@@ -6154,7 +6155,7 @@
       },
       "match": {
         "source_id": "ge-match-358150",
-        "date": "2026-11-08T21:30:00",
+        "date": "08-11-2026 21:30",
         "status": "finished",
         "venue": "American Airlines Center",
         "phase": "Temporada regular",
@@ -6195,7 +6196,7 @@
       },
       "match": {
         "source_id": "ge-match-358151",
-        "date": "2026-11-08T22:00:00",
+        "date": "08-11-2026 22:00",
         "status": "finished",
         "venue": "Four-One-Forum",
         "phase": "Temporada regular",
@@ -6236,7 +6237,7 @@
       },
       "match": {
         "source_id": "ge-match-358152",
-        "date": "2026-11-08T23:00:00",
+        "date": "08-11-2026 23:00",
         "status": "finished",
         "venue": "Intuit Dome",
         "phase": "Temporada regular",
@@ -6277,7 +6278,7 @@
       },
       "match": {
         "source_id": "ge-match-358153",
-        "date": "2026-11-08T23:00:00",
+        "date": "08-11-2026 23:00",
         "status": "finished",
         "venue": "G1C",
         "phase": "Temporada regular",
@@ -6318,7 +6319,7 @@
       },
       "match": {
         "source_id": "ge-match-358154",
-        "date": "2026-11-09T21:00:00",
+        "date": "09-11-2026 21:00",
         "status": "finished",
         "venue": "State Farm Arena",
         "phase": "Temporada regular",
@@ -6359,7 +6360,7 @@
       },
       "match": {
         "source_id": "ge-match-358155",
-        "date": "2026-11-09T21:00:00",
+        "date": "09-11-2026 21:00",
         "status": "finished",
         "venue": "Spectrum Center",
         "phase": "Temporada regular",
@@ -6400,7 +6401,7 @@
       },
       "match": {
         "source_id": "ge-match-358156",
-        "date": "2026-11-09T21:00:00",
+        "date": "09-11-2026 21:00",
         "status": "finished",
         "venue": "Little Caesars Arena",
         "phase": "Temporada regular",
@@ -6441,7 +6442,7 @@
       },
       "match": {
         "source_id": "ge-match-358157",
-        "date": "2026-11-09T21:30:00",
+        "date": "09-11-2026 21:30",
         "status": "finished",
         "venue": "Scotiabank Arena",
         "phase": "Temporada regular",
@@ -6482,7 +6483,7 @@
       },
       "match": {
         "source_id": "ge-match-358158",
-        "date": "2026-11-09T22:00:00",
+        "date": "09-11-2026 22:00",
         "status": "finished",
         "venue": "American Airlines Center",
         "phase": "Temporada regular",
@@ -6523,7 +6524,7 @@
       },
       "match": {
         "source_id": "ge-match-358159",
-        "date": "2026-11-09T22:30:00",
+        "date": "09-11-2026 22:30",
         "status": "finished",
         "venue": "Toyota Center",
         "phase": "Temporada regular",
@@ -6564,7 +6565,7 @@
       },
       "match": {
         "source_id": "ge-match-358160",
-        "date": "2026-11-09T23:00:00",
+        "date": "09-11-2026 23:00",
         "status": "finished",
         "venue": "Mortgage Matchup Center",
         "phase": "Temporada regular",
@@ -6605,7 +6606,7 @@
       },
       "match": {
         "source_id": "ge-match-358161",
-        "date": "2026-11-10T00:00:00",
+        "date": "10-11-2026 00:00",
         "status": "finished",
         "venue": "Chase Center",
         "phase": "Temporada regular",
@@ -6646,7 +6647,7 @@
       },
       "match": {
         "source_id": "ge-match-358162",
-        "date": "2026-11-10T21:30:00",
+        "date": "10-11-2026 21:30",
         "status": "finished",
         "venue": "Madison Square Garden",
         "phase": "Temporada regular",
@@ -6687,7 +6688,7 @@
       },
       "match": {
         "source_id": "ge-match-358163",
-        "date": "2026-11-10T22:00:00",
+        "date": "10-11-2026 22:00",
         "status": "finished",
         "venue": "Xfinity Mobile Arena",
         "phase": "Temporada regular",
@@ -6728,7 +6729,7 @@
       },
       "match": {
         "source_id": "ge-match-358164",
-        "date": "2026-11-10T23:00:00",
+        "date": "10-11-2026 23:00",
         "status": "finished",
         "venue": "Mortgage Matchup Center",
         "phase": "Temporada regular",
@@ -6769,7 +6770,7 @@
       },
       "match": {
         "source_id": "ge-match-358165",
-        "date": "2026-11-10T23:00:00",
+        "date": "10-11-2026 23:00",
         "status": "finished",
         "venue": "Delta Center",
         "phase": "Temporada regular",
@@ -6810,7 +6811,7 @@
       },
       "match": {
         "source_id": "ge-match-358166",
-        "date": "2026-11-11T00:00:00",
+        "date": "11-11-2026 00:00",
         "status": "finished",
         "venue": "G1C",
         "phase": "Temporada regular",
@@ -6851,7 +6852,7 @@
       },
       "match": {
         "source_id": "ge-match-358167",
-        "date": "2026-11-11T01:00:00",
+        "date": "11-11-2026 01:00",
         "status": "finished",
         "venue": "Moda Center",
         "phase": "Temporada regular",
@@ -6892,7 +6893,7 @@
       },
       "match": {
         "source_id": "ge-match-358168",
-        "date": "2026-11-11T21:00:00",
+        "date": "11-11-2026 21:00",
         "status": "finished",
         "venue": "Gainbridge Fieldhouse",
         "phase": "Temporada regular",
@@ -6933,7 +6934,7 @@
       },
       "match": {
         "source_id": "ge-match-358169",
-        "date": "2026-11-11T21:00:00",
+        "date": "11-11-2026 21:00",
         "status": "finished",
         "venue": "Madison Square Garden",
         "phase": "Temporada regular",
@@ -6974,7 +6975,7 @@
       },
       "match": {
         "source_id": "ge-match-358170",
-        "date": "2026-11-11T21:00:00",
+        "date": "11-11-2026 21:00",
         "status": "finished",
         "venue": "Scotiabank Arena",
         "phase": "Temporada regular",
@@ -7015,7 +7016,7 @@
       },
       "match": {
         "source_id": "ge-match-358171",
-        "date": "2026-11-11T22:00:00",
+        "date": "11-11-2026 22:00",
         "status": "finished",
         "venue": "The Madhouse on Madison",
         "phase": "Temporada regular",
@@ -7056,7 +7057,7 @@
       },
       "match": {
         "source_id": "ge-match-358172",
-        "date": "2026-11-11T22:00:00",
+        "date": "11-11-2026 22:00",
         "status": "finished",
         "venue": "FedExForum",
         "phase": "Temporada regular",
@@ -7097,7 +7098,7 @@
       },
       "match": {
         "source_id": "ge-match-358173",
-        "date": "2026-11-11T22:00:00",
+        "date": "11-11-2026 22:00",
         "status": "finished",
         "venue": "Four-One-Forum",
         "phase": "Temporada regular",
@@ -7138,7 +7139,7 @@
       },
       "match": {
         "source_id": "ge-match-358174",
-        "date": "2026-11-11T22:00:00",
+        "date": "11-11-2026 22:00",
         "status": "finished",
         "venue": "The Blender",
         "phase": "Temporada regular",
@@ -7179,7 +7180,7 @@
       },
       "match": {
         "source_id": "ge-match-358175",
-        "date": "2026-11-11T23:00:00",
+        "date": "11-11-2026 23:00",
         "status": "finished",
         "venue": "Delta Center",
         "phase": "Temporada regular",
@@ -7220,7 +7221,7 @@
       },
       "match": {
         "source_id": "ge-match-358176",
-        "date": "2026-11-11T23:30:00",
+        "date": "11-11-2026 23:30",
         "status": "finished",
         "venue": "Toyota Center",
         "phase": "Temporada regular",
@@ -7261,7 +7262,7 @@
       },
       "match": {
         "source_id": "ge-match-358177",
-        "date": "2026-11-12T00:00:00",
+        "date": "12-11-2026 00:00",
         "status": "finished",
         "venue": "Moda Center",
         "phase": "Temporada regular",
@@ -7302,7 +7303,7 @@
       },
       "match": {
         "source_id": "ge-match-358178",
-        "date": "2026-11-12T21:00:00",
+        "date": "12-11-2026 21:00",
         "status": "finished",
         "venue": "Xfinity Mobile Arena",
         "phase": "Temporada regular",
@@ -7343,7 +7344,7 @@
       },
       "match": {
         "source_id": "ge-match-358179",
-        "date": "2026-11-12T21:00:00",
+        "date": "12-11-2026 21:00",
         "status": "finished",
         "venue": "Capital One Arena",
         "phase": "Temporada regular",
@@ -7384,7 +7385,7 @@
       },
       "match": {
         "source_id": "ge-match-358180",
-        "date": "2026-11-12T22:00:00",
+        "date": "12-11-2026 22:00",
         "status": "finished",
         "venue": "Target Center",
         "phase": "Temporada regular",
@@ -7425,7 +7426,7 @@
       },
       "match": {
         "source_id": "ge-match-358181",
-        "date": "2026-11-12T23:00:00",
+        "date": "12-11-2026 23:00",
         "status": "finished",
         "venue": "Mortgage Matchup Center",
         "phase": "Temporada regular",
@@ -7466,7 +7467,7 @@
       },
       "match": {
         "source_id": "ge-match-358182",
-        "date": "2026-11-13T21:00:00",
+        "date": "13-11-2026 21:00",
         "status": "finished",
         "venue": "Gainbridge Fieldhouse",
         "phase": "Temporada regular",
@@ -7507,7 +7508,7 @@
       },
       "match": {
         "source_id": "ge-match-358183",
-        "date": "2026-11-13T21:00:00",
+        "date": "13-11-2026 21:00",
         "status": "finished",
         "venue": "Kia Center",
         "phase": "Temporada regular",
@@ -7548,7 +7549,7 @@
       },
       "match": {
         "source_id": "ge-match-358184",
-        "date": "2026-11-13T22:00:00",
+        "date": "13-11-2026 22:00",
         "status": "finished",
         "venue": "Kaseya Center",
         "phase": "Temporada regular",
@@ -7589,7 +7590,7 @@
       },
       "match": {
         "source_id": "ge-match-358185",
-        "date": "2026-11-13T22:00:00",
+        "date": "13-11-2026 22:00",
         "status": "finished",
         "venue": "The Madhouse on Madison",
         "phase": "Temporada regular",
@@ -7630,7 +7631,7 @@
       },
       "match": {
         "source_id": "ge-match-358186",
-        "date": "2026-11-13T22:00:00",
+        "date": "13-11-2026 22:00",
         "status": "finished",
         "venue": "The Blender",
         "phase": "Temporada regular",
@@ -7671,7 +7672,7 @@
       },
       "match": {
         "source_id": "ge-match-358187",
-        "date": "2026-11-13T22:30:00",
+        "date": "13-11-2026 22:30",
         "status": "finished",
         "venue": "Toyota Center",
         "phase": "Temporada regular",
@@ -7712,7 +7713,7 @@
       },
       "match": {
         "source_id": "ge-match-358188",
-        "date": "2026-11-13T23:30:00",
+        "date": "13-11-2026 23:30",
         "status": "finished",
         "venue": "Frost Bank Center",
         "phase": "Temporada regular",
@@ -7753,7 +7754,7 @@
       },
       "match": {
         "source_id": "ge-match-358189",
-        "date": "2026-11-14T00:00:00",
+        "date": "14-11-2026 00:00",
         "status": "finished",
         "venue": "G1C",
         "phase": "Temporada regular",
@@ -7794,7 +7795,7 @@
       },
       "match": {
         "source_id": "ge-match-358190",
-        "date": "2026-11-14T00:30:00",
+        "date": "14-11-2026 00:30",
         "status": "finished",
         "venue": "Intuit Dome",
         "phase": "Temporada regular",
@@ -7835,7 +7836,7 @@
       },
       "match": {
         "source_id": "ge-match-358191",
-        "date": "2026-11-14T21:00:00",
+        "date": "14-11-2026 21:00",
         "status": "finished",
         "venue": "The Blender",
         "phase": "Temporada regular",
@@ -7876,7 +7877,7 @@
       },
       "match": {
         "source_id": "ge-match-358192",
-        "date": "2026-11-14T21:30:00",
+        "date": "14-11-2026 21:30",
         "status": "finished",
         "venue": "Rocket Arena",
         "phase": "Temporada regular",
@@ -7917,7 +7918,7 @@
       },
       "match": {
         "source_id": "ge-match-358193",
-        "date": "2026-11-14T22:00:00",
+        "date": "14-11-2026 22:00",
         "status": "finished",
         "venue": "Kaseya Center",
         "phase": "Temporada regular",
@@ -7958,7 +7959,7 @@
       },
       "match": {
         "source_id": "ge-match-358194",
-        "date": "2026-11-14T22:00:00",
+        "date": "14-11-2026 22:00",
         "status": "finished",
         "venue": "FedExForum",
         "phase": "Temporada regular",
@@ -7999,7 +8000,7 @@
       },
       "match": {
         "source_id": "ge-match-358195",
-        "date": "2026-11-14T22:00:00",
+        "date": "14-11-2026 22:00",
         "status": "finished",
         "venue": "Target Center",
         "phase": "Temporada regular",
@@ -8040,7 +8041,7 @@
       },
       "match": {
         "source_id": "ge-match-358196",
-        "date": "2026-11-15T15:00:00",
+        "date": "15-11-2026 15:00",
         "status": "finished",
         "venue": "Xfinity Mobile Arena",
         "phase": "Temporada regular",
@@ -8081,7 +8082,7 @@
       },
       "match": {
         "source_id": "ge-match-358197",
-        "date": "2026-11-15T18:00:00",
+        "date": "15-11-2026 18:00",
         "status": "finished",
         "venue": "Mortgage Matchup Center",
         "phase": "Temporada regular",
@@ -8122,7 +8123,7 @@
       },
       "match": {
         "source_id": "ge-match-358198",
-        "date": "2026-11-15T18:30:00",
+        "date": "15-11-2026 18:30",
         "status": "finished",
         "venue": "Intuit Dome",
         "phase": "Temporada regular",
@@ -8163,7 +8164,7 @@
       },
       "match": {
         "source_id": "ge-match-358199",
-        "date": "2026-11-15T19:00:00",
+        "date": "15-11-2026 19:00",
         "status": "finished",
         "venue": "Delta Center",
         "phase": "Temporada regular",
@@ -8204,7 +8205,7 @@
       },
       "match": {
         "source_id": "ge-match-358200",
-        "date": "2026-11-15T20:00:00",
+        "date": "15-11-2026 20:00",
         "status": "finished",
         "venue": "TD Garden",
         "phase": "Temporada regular",
@@ -8245,7 +8246,7 @@
       },
       "match": {
         "source_id": "ge-match-358201",
-        "date": "2026-11-15T20:00:00",
+        "date": "15-11-2026 20:00",
         "status": "finished",
         "venue": "Scotiabank Arena",
         "phase": "Temporada regular",
@@ -8286,7 +8287,7 @@
       },
       "match": {
         "source_id": "ge-match-358202",
-        "date": "2026-11-15T21:00:00",
+        "date": "15-11-2026 21:00",
         "status": "finished",
         "venue": "Capital One Arena",
         "phase": "Temporada regular",
@@ -8327,7 +8328,7 @@
       },
       "match": {
         "source_id": "ge-match-358203",
-        "date": "2026-11-15T22:00:00",
+        "date": "15-11-2026 22:00",
         "status": "finished",
         "venue": "Four-One-Forum",
         "phase": "Temporada regular",
@@ -8368,7 +8369,7 @@
       },
       "match": {
         "source_id": "ge-match-358204",
-        "date": "2026-11-15T23:00:00",
+        "date": "15-11-2026 23:00",
         "status": "finished",
         "venue": "G1C",
         "phase": "Temporada regular",
@@ -8409,7 +8410,7 @@
       },
       "match": {
         "source_id": "ge-match-358205",
-        "date": "2026-11-16T21:00:00",
+        "date": "16-11-2026 21:00",
         "status": "finished",
         "venue": "TD Garden",
         "phase": "Temporada regular",
@@ -8450,7 +8451,7 @@
       },
       "match": {
         "source_id": "ge-match-358206",
-        "date": "2026-11-16T21:00:00",
+        "date": "16-11-2026 21:00",
         "status": "finished",
         "venue": "Rocket Arena",
         "phase": "Temporada regular",
@@ -8491,7 +8492,7 @@
       },
       "match": {
         "source_id": "ge-match-358207",
-        "date": "2026-11-16T21:00:00",
+        "date": "16-11-2026 21:00",
         "status": "finished",
         "venue": "Capital One Arena",
         "phase": "Temporada regular",
@@ -8532,7 +8533,7 @@
       },
       "match": {
         "source_id": "ge-match-358208",
-        "date": "2026-11-16T21:30:00",
+        "date": "16-11-2026 21:30",
         "status": "finished",
         "venue": "Barclays Center",
         "phase": "Temporada regular",
@@ -8573,7 +8574,7 @@
       },
       "match": {
         "source_id": "ge-match-358209",
-        "date": "2026-11-16T21:30:00",
+        "date": "16-11-2026 21:30",
         "status": "finished",
         "venue": "Kaseya Center",
         "phase": "Temporada regular",
@@ -8614,7 +8615,7 @@
       },
       "match": {
         "source_id": "ge-match-358210",
-        "date": "2026-11-16T22:00:00",
+        "date": "16-11-2026 22:00",
         "status": "finished",
         "venue": "Target Center",
         "phase": "Temporada regular",
@@ -8655,7 +8656,7 @@
       },
       "match": {
         "source_id": "ge-match-358211",
-        "date": "2026-11-16T22:00:00",
+        "date": "16-11-2026 22:00",
         "status": "finished",
         "venue": "The Blender",
         "phase": "Temporada regular",
@@ -8696,7 +8697,7 @@
       },
       "match": {
         "source_id": "ge-match-358212",
-        "date": "2026-11-16T23:00:00",
+        "date": "16-11-2026 23:00",
         "status": "finished",
         "venue": "Ball Arena",
         "phase": "Temporada regular",
@@ -8737,7 +8738,7 @@
       },
       "match": {
         "source_id": "ge-match-358213",
-        "date": "2026-11-17T21:30:00",
+        "date": "17-11-2026 21:30",
         "status": "finished",
         "venue": "Scotiabank Arena",
         "phase": "Temporada regular",
@@ -8778,7 +8779,7 @@
       },
       "match": {
         "source_id": "ge-match-358214",
-        "date": "2026-11-17T22:00:00",
+        "date": "17-11-2026 22:00",
         "status": "finished",
         "venue": "Target Center",
         "phase": "Temporada regular",
@@ -8819,7 +8820,7 @@
       },
       "match": {
         "source_id": "ge-match-358215",
-        "date": "2026-11-17T22:00:00",
+        "date": "17-11-2026 22:00",
         "status": "finished",
         "venue": "Frost Bank Center",
         "phase": "Temporada regular",
@@ -8860,7 +8861,7 @@
       },
       "match": {
         "source_id": "ge-match-358217",
-        "date": "2026-11-18T00:30:00",
+        "date": "18-11-2026 00:30",
         "status": "finished",
         "venue": "Intuit Dome",
         "phase": "Temporada regular",
@@ -8901,7 +8902,7 @@
       },
       "match": {
         "source_id": "ge-match-358216",
-        "date": "2026-11-18T01:00:00",
+        "date": "18-11-2026 01:00",
         "status": "finished",
         "venue": "The Crypt",
         "phase": "Temporada regular",
@@ -8942,7 +8943,7 @@
       },
       "match": {
         "source_id": "ge-match-358218",
-        "date": "2026-11-18T21:00:00",
+        "date": "18-11-2026 21:00",
         "status": "finished",
         "venue": "Rocket Arena",
         "phase": "Temporada regular",
@@ -8983,7 +8984,7 @@
       },
       "match": {
         "source_id": "ge-match-358219",
-        "date": "2026-11-18T21:00:00",
+        "date": "18-11-2026 21:00",
         "status": "finished",
         "venue": "Gainbridge Fieldhouse",
         "phase": "Temporada regular",
@@ -9024,7 +9025,7 @@
       },
       "match": {
         "source_id": "ge-match-358220",
-        "date": "2026-11-18T21:00:00",
+        "date": "18-11-2026 21:00",
         "status": "finished",
         "venue": "Kaseya Center",
         "phase": "Temporada regular",
@@ -9065,7 +9066,7 @@
       },
       "match": {
         "source_id": "ge-match-358221",
-        "date": "2026-11-18T21:00:00",
+        "date": "18-11-2026 21:00",
         "status": "finished",
         "venue": "Kia Center",
         "phase": "Temporada regular",
@@ -9106,7 +9107,7 @@
       },
       "match": {
         "source_id": "ge-match-358222",
-        "date": "2026-11-18T21:30:00",
+        "date": "18-11-2026 21:30",
         "status": "finished",
         "venue": "Barclays Center",
         "phase": "Temporada regular",
@@ -9147,7 +9148,7 @@
       },
       "match": {
         "source_id": "ge-match-358223",
-        "date": "2026-11-18T21:30:00",
+        "date": "18-11-2026 21:30",
         "status": "finished",
         "venue": "Scotiabank Arena",
         "phase": "Temporada regular",
@@ -9188,7 +9189,7 @@
       },
       "match": {
         "source_id": "ge-match-358224",
-        "date": "2026-11-18T22:00:00",
+        "date": "18-11-2026 22:00",
         "status": "finished",
         "venue": "The Blender",
         "phase": "Temporada regular",
@@ -9229,7 +9230,7 @@
       },
       "match": {
         "source_id": "ge-match-358225",
-        "date": "2026-11-18T22:00:00",
+        "date": "18-11-2026 22:00",
         "status": "finished",
         "venue": "The ThunderDome",
         "phase": "Temporada regular",
@@ -9270,7 +9271,7 @@
       },
       "match": {
         "source_id": "ge-match-358227",
-        "date": "2026-11-18T22:00:00",
+        "date": "18-11-2026 22:00",
         "status": "finished",
         "venue": "American Airlines Center",
         "phase": "Temporada regular",
@@ -9311,7 +9312,7 @@
       },
       "match": {
         "source_id": "ge-match-358226",
-        "date": "2026-11-18T23:00:00",
+        "date": "18-11-2026 23:00",
         "status": "finished",
         "venue": "Ball Arena",
         "phase": "Temporada regular",
@@ -9352,7 +9353,7 @@
       },
       "match": {
         "source_id": "ge-match-358228",
-        "date": "2026-11-19T00:00:00",
+        "date": "19-11-2026 00:00",
         "status": "finished",
         "venue": "The Crypt",
         "phase": "Temporada regular",
@@ -9393,7 +9394,7 @@
       },
       "match": {
         "source_id": "ge-match-358229",
-        "date": "2026-11-19T00:00:00",
+        "date": "19-11-2026 00:00",
         "status": "finished",
         "venue": "G1C",
         "phase": "Temporada regular",
@@ -9434,7 +9435,7 @@
       },
       "match": {
         "source_id": "ge-match-358230",
-        "date": "2026-11-19T22:00:00",
+        "date": "19-11-2026 22:00",
         "status": "finished",
         "venue": "FedExForum",
         "phase": "Temporada regular",
@@ -9475,7 +9476,7 @@
       },
       "match": {
         "source_id": "ge-match-358231",
-        "date": "2026-11-19T22:00:00",
+        "date": "19-11-2026 22:00",
         "status": "finished",
         "venue": "Four-One-Forum",
         "phase": "Temporada regular",
@@ -9516,7 +9517,7 @@
       },
       "match": {
         "source_id": "ge-match-358232",
-        "date": "2026-11-19T22:00:00",
+        "date": "19-11-2026 22:00",
         "status": "finished",
         "venue": "Target Center",
         "phase": "Temporada regular",
@@ -9557,7 +9558,7 @@
       },
       "match": {
         "source_id": "ge-match-358233",
-        "date": "2026-11-19T22:00:00",
+        "date": "19-11-2026 22:00",
         "status": "finished",
         "venue": "Frost Bank Center",
         "phase": "Temporada regular",
@@ -9598,7 +9599,7 @@
       },
       "match": {
         "source_id": "ge-match-358234",
-        "date": "2026-11-20T21:00:00",
+        "date": "20-11-2026 21:00",
         "status": "finished",
         "venue": "State Farm Arena",
         "phase": "Temporada regular",
@@ -9639,7 +9640,7 @@
       },
       "match": {
         "source_id": "ge-match-358235",
-        "date": "2026-11-20T21:30:00",
+        "date": "20-11-2026 21:30",
         "status": "finished",
         "venue": "Barclays Center",
         "phase": "Temporada regular",
@@ -9680,7 +9681,7 @@
       },
       "match": {
         "source_id": "ge-match-358236",
-        "date": "2026-11-20T21:30:00",
+        "date": "20-11-2026 21:30",
         "status": "finished",
         "venue": "Rocket Arena",
         "phase": "Temporada regular",
@@ -9721,7 +9722,7 @@
       },
       "match": {
         "source_id": "ge-match-358237",
-        "date": "2026-11-20T21:30:00",
+        "date": "20-11-2026 21:30",
         "status": "finished",
         "venue": "Little Caesars Arena",
         "phase": "Temporada regular",
@@ -9762,7 +9763,7 @@
       },
       "match": {
         "source_id": "ge-match-358238",
-        "date": "2026-11-20T22:00:00",
+        "date": "20-11-2026 22:00",
         "status": "finished",
         "venue": "The Madhouse on Madison",
         "phase": "Temporada regular",
@@ -9803,7 +9804,7 @@
       },
       "match": {
         "source_id": "ge-match-358239",
-        "date": "2026-11-20T22:00:00",
+        "date": "20-11-2026 22:00",
         "status": "finished",
         "venue": "The ThunderDome",
         "phase": "Temporada regular",
@@ -9844,7 +9845,7 @@
       },
       "match": {
         "source_id": "ge-match-358240",
-        "date": "2026-11-20T23:30:00",
+        "date": "20-11-2026 23:30",
         "status": "finished",
         "venue": "Delta Center",
         "phase": "Temporada regular",
@@ -9885,7 +9886,7 @@
       },
       "match": {
         "source_id": "ge-match-358241",
-        "date": "2026-11-21T00:00:00",
+        "date": "21-11-2026 00:00",
         "status": "finished",
         "venue": "Ball Arena",
         "phase": "Temporada regular",
@@ -9926,7 +9927,7 @@
       },
       "match": {
         "source_id": "ge-match-358242",
-        "date": "2026-11-21T00:00:00",
+        "date": "21-11-2026 00:00",
         "status": "finished",
         "venue": "The Crypt",
         "phase": "Temporada regular",
@@ -9967,7 +9968,7 @@
       },
       "match": {
         "source_id": "ge-match-358243",
-        "date": "2026-11-21T15:00:00",
+        "date": "21-11-2026 15:00",
         "status": "finished",
         "venue": "Xfinity Mobile Arena",
         "phase": "Temporada regular",
@@ -10008,7 +10009,7 @@
       },
       "match": {
         "source_id": "ge-match-358244",
-        "date": "2026-11-21T21:30:00",
+        "date": "21-11-2026 21:30",
         "status": "finished",
         "venue": "Madison Square Garden",
         "phase": "Temporada regular",
@@ -10049,7 +10050,7 @@
       },
       "match": {
         "source_id": "ge-match-358245",
-        "date": "2026-11-21T22:00:00",
+        "date": "21-11-2026 22:00",
         "status": "finished",
         "venue": "American Airlines Center",
         "phase": "Temporada regular",
@@ -10090,7 +10091,7 @@
       },
       "match": {
         "source_id": "ge-match-358246",
-        "date": "2026-11-21T22:00:00",
+        "date": "21-11-2026 22:00",
         "status": "finished",
         "venue": "Target Center",
         "phase": "Temporada regular",
@@ -10131,7 +10132,7 @@
       },
       "match": {
         "source_id": "ge-match-358247",
-        "date": "2026-11-21T22:00:00",
+        "date": "21-11-2026 22:00",
         "status": "finished",
         "venue": "Frost Bank Center",
         "phase": "Temporada regular",
@@ -10172,7 +10173,7 @@
       },
       "match": {
         "source_id": "ge-match-358248",
-        "date": "2026-11-22T00:00:00",
+        "date": "22-11-2026 00:00",
         "status": "finished",
         "venue": "G1C",
         "phase": "Temporada regular",
@@ -10213,7 +10214,7 @@
       },
       "match": {
         "source_id": "ge-match-358249",
-        "date": "2026-11-22T17:30:00",
+        "date": "22-11-2026 17:30",
         "status": "finished",
         "venue": "State Farm Arena",
         "phase": "Temporada regular",
@@ -10254,7 +10255,7 @@
       },
       "match": {
         "source_id": "ge-match-358250",
-        "date": "2026-11-22T20:00:00",
+        "date": "22-11-2026 20:00",
         "status": "finished",
         "venue": "Kaseya Center",
         "phase": "Temporada regular",
@@ -10295,7 +10296,7 @@
       },
       "match": {
         "source_id": "ge-match-358251",
-        "date": "2026-11-22T21:00:00",
+        "date": "22-11-2026 21:00",
         "status": "finished",
         "venue": "Capital One Arena",
         "phase": "Temporada regular",
@@ -10336,7 +10337,7 @@
       },
       "match": {
         "source_id": "ge-match-358252",
-        "date": "2026-11-22T21:00:00",
+        "date": "22-11-2026 21:00",
         "status": "finished",
         "venue": "The Madhouse on Madison",
         "phase": "Temporada regular",
@@ -10377,7 +10378,7 @@
       },
       "match": {
         "source_id": "ge-match-358253",
-        "date": "2026-11-22T21:00:00",
+        "date": "22-11-2026 21:00",
         "status": "finished",
         "venue": "Delta Center",
         "phase": "Temporada regular",
@@ -10418,7 +10419,7 @@
       },
       "match": {
         "source_id": "ge-match-358254",
-        "date": "2026-11-22T22:00:00",
+        "date": "22-11-2026 22:00",
         "status": "finished",
         "venue": "Madison Square Garden",
         "phase": "Temporada regular",
@@ -10459,7 +10460,7 @@
       },
       "match": {
         "source_id": "ge-match-358255",
-        "date": "2026-11-22T22:30:00",
+        "date": "22-11-2026 22:30",
         "status": "finished",
         "venue": "Chase Center",
         "phase": "Temporada regular",
@@ -10500,7 +10501,7 @@
       },
       "match": {
         "source_id": "ge-match-358256",
-        "date": "2026-11-23T21:00:00",
+        "date": "23-11-2026 21:00",
         "status": "finished",
         "venue": "Spectrum Center",
         "phase": "Temporada regular",
@@ -10541,7 +10542,7 @@
       },
       "match": {
         "source_id": "ge-match-358257",
-        "date": "2026-11-23T21:00:00",
+        "date": "23-11-2026 21:00",
         "status": "finished",
         "venue": "Xfinity Mobile Arena",
         "phase": "Temporada regular",
@@ -10582,7 +10583,7 @@
       },
       "match": {
         "source_id": "ge-match-358258",
-        "date": "2026-11-23T21:30:00",
+        "date": "23-11-2026 21:30",
         "status": "finished",
         "venue": "Gainbridge Fieldhouse",
         "phase": "Temporada regular",
@@ -10623,7 +10624,7 @@
       },
       "match": {
         "source_id": "ge-match-358259",
-        "date": "2026-11-23T21:30:00",
+        "date": "23-11-2026 21:30",
         "status": "finished",
         "venue": "Scotiabank Arena",
         "phase": "Temporada regular",
@@ -10664,7 +10665,7 @@
       },
       "match": {
         "source_id": "ge-match-358260",
-        "date": "2026-11-23T21:30:00",
+        "date": "23-11-2026 21:30",
         "status": "finished",
         "venue": "Target Center",
         "phase": "Temporada regular",
@@ -10705,7 +10706,7 @@
       },
       "match": {
         "source_id": "ge-match-358261",
-        "date": "2026-11-23T22:00:00",
+        "date": "23-11-2026 22:00",
         "status": "finished",
         "venue": "The Madhouse on Madison",
         "phase": "Temporada regular",
@@ -10746,7 +10747,7 @@
       },
       "match": {
         "source_id": "ge-match-358262",
-        "date": "2026-11-23T22:00:00",
+        "date": "23-11-2026 22:00",
         "status": "finished",
         "venue": "The Blender",
         "phase": "Temporada regular",
@@ -10787,7 +10788,7 @@
       },
       "match": {
         "source_id": "ge-match-358263",
-        "date": "2026-11-23T22:30:00",
+        "date": "23-11-2026 22:30",
         "status": "finished",
         "venue": "Toyota Center",
         "phase": "Temporada regular",
@@ -10828,7 +10829,7 @@
       },
       "match": {
         "source_id": "ge-match-358264",
-        "date": "2026-11-24T00:00:00",
+        "date": "24-11-2026 00:00",
         "status": "finished",
         "venue": "The Crypt",
         "phase": "Temporada regular",
@@ -10869,7 +10870,7 @@
       },
       "match": {
         "source_id": "ge-match-358265",
-        "date": "2026-11-24T00:00:00",
+        "date": "24-11-2026 00:00",
         "status": "finished",
         "venue": "G1C",
         "phase": "Temporada regular",
@@ -10910,7 +10911,7 @@
       },
       "match": {
         "source_id": "ge-match-358266",
-        "date": "2026-11-24T21:00:00",
+        "date": "24-11-2026 21:00",
         "status": "finished",
         "venue": "Kia Center",
         "phase": "Temporada regular",
@@ -10951,7 +10952,7 @@
       },
       "match": {
         "source_id": "ge-match-358267",
-        "date": "2026-11-24T22:00:00",
+        "date": "24-11-2026 22:00",
         "status": "finished",
         "venue": "Capital One Arena",
         "phase": "Temporada regular",
@@ -10992,7 +10993,7 @@
       },
       "match": {
         "source_id": "ge-match-358268",
-        "date": "2026-11-25T00:00:00",
+        "date": "25-11-2026 00:00",
         "status": "finished",
         "venue": "Ball Arena",
         "phase": "Temporada regular",
@@ -11033,7 +11034,7 @@
       },
       "match": {
         "source_id": "ge-match-358269",
-        "date": "2026-11-25T19:00:00",
+        "date": "25-11-2026 19:00",
         "status": "finished",
         "venue": "Xfinity Mobile Arena",
         "phase": "Temporada regular",
@@ -11074,7 +11075,7 @@
       },
       "match": {
         "source_id": "ge-match-358270",
-        "date": "2026-11-25T21:00:00",
+        "date": "25-11-2026 21:00",
         "status": "finished",
         "venue": "Spectrum Center",
         "phase": "Temporada regular",
@@ -11115,7 +11116,7 @@
       },
       "match": {
         "source_id": "ge-match-358271",
-        "date": "2026-11-25T21:30:00",
+        "date": "25-11-2026 21:30",
         "status": "finished",
         "venue": "Madison Square Garden",
         "phase": "Temporada regular",
@@ -11156,7 +11157,7 @@
       },
       "match": {
         "source_id": "ge-match-358272",
-        "date": "2026-11-25T21:30:00",
+        "date": "25-11-2026 21:30",
         "status": "finished",
         "venue": "The ThunderDome",
         "phase": "Temporada regular",
@@ -11197,7 +11198,7 @@
       },
       "match": {
         "source_id": "ge-match-358273",
-        "date": "2026-11-25T22:00:00",
+        "date": "25-11-2026 22:00",
         "status": "finished",
         "venue": "FedExForum",
         "phase": "Temporada regular",
@@ -11238,7 +11239,7 @@
       },
       "match": {
         "source_id": "ge-match-358274",
-        "date": "2026-11-25T22:00:00",
+        "date": "25-11-2026 22:00",
         "status": "finished",
         "venue": "Four-One-Forum",
         "phase": "Temporada regular",
@@ -11279,7 +11280,7 @@
       },
       "match": {
         "source_id": "ge-match-358275",
-        "date": "2026-11-25T22:30:00",
+        "date": "25-11-2026 22:30",
         "status": "finished",
         "venue": "Toyota Center",
         "phase": "Temporada regular",
@@ -11320,7 +11321,7 @@
       },
       "match": {
         "source_id": "ge-match-358276",
-        "date": "2026-11-26T00:00:00",
+        "date": "26-11-2026 00:00",
         "status": "finished",
         "venue": "Chase Center",
         "phase": "Temporada regular",
@@ -11361,7 +11362,7 @@
       },
       "match": {
         "source_id": "ge-match-358277",
-        "date": "2026-11-26T00:00:00",
+        "date": "26-11-2026 00:00",
         "status": "finished",
         "venue": "Moda Center",
         "phase": "Temporada regular",
@@ -11402,7 +11403,7 @@
       },
       "match": {
         "source_id": "ge-match-358278",
-        "date": "2026-11-27T21:00:00",
+        "date": "27-11-2026 21:00",
         "status": "finished",
         "venue": "Madison Square Garden",
         "phase": "Temporada regular",
@@ -11443,7 +11444,7 @@
       },
       "match": {
         "source_id": "ge-match-358279",
-        "date": "2026-11-27T21:30:00",
+        "date": "27-11-2026 21:30",
         "status": "finished",
         "venue": "Little Caesars Arena",
         "phase": "Temporada regular",
@@ -11484,7 +11485,7 @@
       },
       "match": {
         "source_id": "ge-match-358280",
-        "date": "2026-11-27T21:30:00",
+        "date": "27-11-2026 21:30",
         "status": "finished",
         "venue": "Gainbridge Fieldhouse",
         "phase": "Temporada regular",
@@ -11525,7 +11526,7 @@
       },
       "match": {
         "source_id": "ge-match-358281",
-        "date": "2026-11-27T21:30:00",
+        "date": "27-11-2026 21:30",
         "status": "finished",
         "venue": "Scotiabank Arena",
         "phase": "Temporada regular",
@@ -11566,7 +11567,7 @@
       },
       "match": {
         "source_id": "ge-match-358282",
-        "date": "2026-11-27T22:00:00",
+        "date": "27-11-2026 22:00",
         "status": "finished",
         "venue": "TD Garden",
         "phase": "Temporada regular",
@@ -11607,7 +11608,7 @@
       },
       "match": {
         "source_id": "ge-match-358283",
-        "date": "2026-11-27T22:30:00",
+        "date": "27-11-2026 22:30",
         "status": "finished",
         "venue": "Target Center",
         "phase": "Temporada regular",
@@ -11648,7 +11649,7 @@
       },
       "match": {
         "source_id": "ge-match-358284",
-        "date": "2026-11-27T23:00:00",
+        "date": "27-11-2026 23:00",
         "status": "finished",
         "venue": "Mortgage Matchup Center",
         "phase": "Temporada regular",
@@ -11689,7 +11690,7 @@
       },
       "match": {
         "source_id": "ge-match-358285",
-        "date": "2026-11-27T23:30:00",
+        "date": "27-11-2026 23:30",
         "status": "finished",
         "venue": "Frost Bank Center",
         "phase": "Temporada regular",
@@ -11730,7 +11731,7 @@
       },
       "match": {
         "source_id": "ge-match-358286",
-        "date": "2026-11-27T23:30:00",
+        "date": "27-11-2026 23:30",
         "status": "finished",
         "venue": "Delta Center",
         "phase": "Temporada regular",
@@ -11771,7 +11772,7 @@
       },
       "match": {
         "source_id": "ge-match-358287",
-        "date": "2026-11-27T23:30:00",
+        "date": "27-11-2026 23:30",
         "status": "finished",
         "venue": "Intuit Dome",
         "phase": "Temporada regular",
@@ -11812,7 +11813,7 @@
       },
       "match": {
         "source_id": "ge-match-358288",
-        "date": "2026-11-27T23:30:00",
+        "date": "27-11-2026 23:30",
         "status": "finished",
         "venue": "Moda Center",
         "phase": "Temporada regular",
@@ -11853,7 +11854,7 @@
       },
       "match": {
         "source_id": "ge-match-358289",
-        "date": "2026-11-28T19:00:00",
+        "date": "28-11-2026 19:00",
         "status": "finished",
         "venue": "Capital One Arena",
         "phase": "Temporada regular",
@@ -11894,7 +11895,7 @@
       },
       "match": {
         "source_id": "ge-match-358290",
-        "date": "2026-11-28T20:00:00",
+        "date": "28-11-2026 20:00",
         "status": "finished",
         "venue": "Spectrum Center",
         "phase": "Temporada regular",
@@ -11935,7 +11936,7 @@
       },
       "match": {
         "source_id": "ge-match-358291",
-        "date": "2026-11-28T22:00:00",
+        "date": "28-11-2026 22:00",
         "status": "finished",
         "venue": "The Madhouse on Madison",
         "phase": "Temporada regular",
@@ -11976,7 +11977,7 @@
       },
       "match": {
         "source_id": "ge-match-358292",
-        "date": "2026-11-28T22:00:00",
+        "date": "28-11-2026 22:00",
         "status": "finished",
         "venue": "Four-One-Forum",
         "phase": "Temporada regular",
@@ -12017,7 +12018,7 @@
       },
       "match": {
         "source_id": "ge-match-358293",
-        "date": "2026-11-28T22:30:00",
+        "date": "28-11-2026 22:30",
         "status": "finished",
         "venue": "Toyota Center",
         "phase": "Temporada regular",

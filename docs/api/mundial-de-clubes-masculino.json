@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:23:41.253055+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "mundial de clubes masculino 2026",
     "slug": "mundial-de-clubes-masculino-2026",
@@ -106,7 +107,7 @@
       },
       "match": {
         "source_id": "ge-match-360927",
-        "date": "2026-12-19T11:00:00",
+        "date": "19-12-2026 11:00",
         "status": "finished",
         "venue": "Ginásio de Czestochowa",
         "phase": "Semifinal",
@@ -147,7 +148,7 @@
       },
       "match": {
         "source_id": "ge-match-360928",
-        "date": "2026-12-19T14:30:00",
+        "date": "19-12-2026 14:30",
         "status": "scheduled",
         "venue": "Ginásio de Czestochowa",
         "phase": "Semifinal",
@@ -188,7 +189,7 @@
       },
       "match": {
         "source_id": "ge-match-358876",
-        "date": "2026-12-17T12:00:00",
+        "date": "17-12-2026 12:00",
         "status": "finished",
         "venue": "Ginásio de Sosnowiec",
         "phase": "Primeira fase",
@@ -229,7 +230,7 @@
       },
       "match": {
         "source_id": "ge-match-358878",
-        "date": "2026-12-17T15:30:00",
+        "date": "17-12-2026 15:30",
         "status": "finished",
         "venue": "Ginásio de Sosnowiec",
         "phase": "Primeira fase",
@@ -270,7 +271,7 @@
       },
       "match": {
         "source_id": "ge-match-358877",
-        "date": "2026-12-17T13:00:00",
+        "date": "17-12-2026 13:00",
         "status": "finished",
         "venue": "Ginásio de Katowice",
         "phase": "Primeira fase",
@@ -311,7 +312,7 @@
       },
       "match": {
         "source_id": "ge-match-358879",
-        "date": "2026-12-17T16:30:00",
+        "date": "17-12-2026 16:30",
         "status": "finished",
         "venue": "Ginásio de Katowice",
         "phase": "Primeira fase",
@@ -352,7 +353,7 @@
       },
       "match": {
         "source_id": "ge-match-358872",
-        "date": "2026-12-16T12:00:00",
+        "date": "16-12-2026 12:00",
         "status": "finished",
         "venue": "Ginásio de Sosnowiec",
         "phase": "Primeira fase",
@@ -393,7 +394,7 @@
       },
       "match": {
         "source_id": "ge-match-358874",
-        "date": "2026-12-16T15:30:00",
+        "date": "16-12-2026 15:30",
         "status": "finished",
         "venue": "Ginásio de Sosnowiec",
         "phase": "Primeira fase",
@@ -434,7 +435,7 @@
       },
       "match": {
         "source_id": "ge-match-358873",
-        "date": "2026-12-16T13:00:00",
+        "date": "16-12-2026 13:00",
         "status": "finished",
         "venue": "Ginásio de Katowice",
         "phase": "Primeira fase",
@@ -475,7 +476,7 @@
       },
       "match": {
         "source_id": "ge-match-358875",
-        "date": "2026-12-16T16:30:00",
+        "date": "16-12-2026 16:30",
         "status": "finished",
         "venue": "Ginásio de Katowice",
         "phase": "Primeira fase",

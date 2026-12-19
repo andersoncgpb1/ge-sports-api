@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "copa do rei 2026",
     "slug": "copa-do-rei-2026",
@@ -296,7 +297,7 @@
       },
       "match": {
         "source_id": "ge-match-359352",
-        "date": "2026-12-15T15:00:00",
+        "date": "15-12-2026 15:00",
         "status": "finished",
         "venue": "Ruta de la Plata",
         "phase": "Terceira fase",
@@ -337,7 +338,7 @@
       },
       "match": {
         "source_id": "ge-match-359353",
-        "date": "2026-12-15T15:00:00",
+        "date": "15-12-2026 15:00",
         "status": "finished",
         "venue": "Nou Sardenya",
         "phase": "Terceira fase",
@@ -378,7 +379,7 @@
       },
       "match": {
         "source_id": "ge-match-359366",
-        "date": "2026-12-15T17:00:00",
+        "date": "15-12-2026 17:00",
         "status": "finished",
         "venue": "El Maulí",
         "phase": "Terceira fase",
@@ -419,7 +420,7 @@
       },
       "match": {
         "source_id": "ge-match-359354",
-        "date": "2026-12-15T17:00:00",
+        "date": "15-12-2026 17:00",
         "status": "finished",
         "venue": "Ibercaja",
         "phase": "Terceira fase",
@@ -460,7 +461,7 @@
       },
       "match": {
         "source_id": "ge-match-359355",
-        "date": "2026-12-15T17:00:00",
+        "date": "15-12-2026 17:00",
         "status": "finished",
         "venue": "Cartagonova",
         "phase": "Terceira fase",
@@ -501,7 +502,7 @@
       },
       "match": {
         "source_id": "ge-match-359356",
-        "date": "2026-12-16T15:00:00",
+        "date": "16-12-2026 15:00",
         "status": "finished",
         "venue": "Montilivi",
         "phase": "Terceira fase",
@@ -542,7 +543,7 @@
       },
       "match": {
         "source_id": "ge-match-359357",
-        "date": "2026-12-16T15:00:00",
+        "date": "16-12-2026 15:00",
         "status": "finished",
         "venue": "Nou Estadi Castàlia",
         "phase": "Terceira fase",
@@ -583,7 +584,7 @@
       },
       "match": {
         "source_id": "ge-match-359358",
-        "date": "2026-12-16T15:00:00",
+        "date": "16-12-2026 15:00",
         "status": "finished",
         "venue": "Municipal de Reus",
         "phase": "Terceira fase",
@@ -624,7 +625,7 @@
       },
       "match": {
         "source_id": "ge-match-359359",
-        "date": "2026-12-16T17:00:00",
+        "date": "16-12-2026 17:00",
         "status": "finished",
         "venue": "Anduva",
         "phase": "Terceira fase",
@@ -665,7 +666,7 @@
       },
       "match": {
         "source_id": "ge-match-359360",
-        "date": "2026-12-16T17:00:00",
+        "date": "16-12-2026 17:00",
         "status": "finished",
         "venue": "Estadio da Lomba",
         "phase": "Terceira fase",
@@ -706,7 +707,7 @@
       },
       "match": {
         "source_id": "ge-match-359361",
-        "date": "2026-12-16T17:00:00",
+        "date": "16-12-2026 17:00",
         "status": "finished",
         "venue": "Cerro del Espino",
         "phase": "Terceira fase",
@@ -747,7 +748,7 @@
       },
       "match": {
         "source_id": "ge-match-359362",
-        "date": "2026-12-16T17:00:00",
+        "date": "16-12-2026 17:00",
         "status": "finished",
         "venue": "Narcís Sala",
         "phase": "Terceira fase",
@@ -788,7 +789,7 @@
       },
       "match": {
         "source_id": "ge-match-359363",
-        "date": "2026-12-17T15:00:00",
+        "date": "17-12-2026 15:00",
         "status": "finished",
         "venue": "Nuevo Mirandilla",
         "phase": "Terceira fase",
@@ -829,7 +830,7 @@
       },
       "match": {
         "source_id": "ge-match-359364",
-        "date": "2026-12-17T17:00:00",
+        "date": "17-12-2026 17:00",
         "status": "finished",
         "venue": "Nuevo Los Cármenes ",
         "phase": "Terceira fase",
@@ -870,7 +871,7 @@
       },
       "match": {
         "source_id": "ge-match-359365",
-        "date": "2026-12-17T17:00:00",
+        "date": "17-12-2026 17:00",
         "status": "finished",
         "venue": "Adolfo Suárez",
         "phase": "Terceira fase",
@@ -911,7 +912,7 @@
       },
       "match": {
         "source_id": "ge-match-359367",
-        "date": "2026-12-17T15:00:00",
+        "date": "17-12-2026 15:00",
         "status": "finished",
         "venue": "Nacional de Andorra",
         "phase": "Terceira fase",

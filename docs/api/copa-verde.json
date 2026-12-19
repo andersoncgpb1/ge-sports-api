@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "Copa Verde 2026",
     "slug": "copa-verde-2026",
@@ -56,7 +57,7 @@
       },
       "match": {
         "source_id": "ge-match-353205",
-        "date": "2026-06-04T20:00",
+        "date": "04-06-2026 20:00",
         "status": "finished",
         "venue": "Jonas Duarte",
         "phase": "",
@@ -97,7 +98,7 @@
       },
       "match": {
         "source_id": "ge-match-353206",
-        "date": "2026-06-07T18:30",
+        "date": "07-06-2026 18:30",
         "status": "finished",
         "venue": "Mangueirão",
         "phase": "",

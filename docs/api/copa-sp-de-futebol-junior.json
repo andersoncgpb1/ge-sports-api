@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "Copa SP de Futebol Júnior 2027",
     "slug": "copa-sp-de-futebol-junior-2027",
@@ -1067,7 +1068,7 @@
       },
       "match": {
         "source_id": "ge-match-360611",
-        "date": "2027-01-03T16:00:00",
+        "date": "03-01-2027 16:00",
         "status": "scheduled",
         "venue": "Plínio Marin",
         "phase": "Fase de grupos",
@@ -1108,7 +1109,7 @@
       },
       "match": {
         "source_id": "ge-match-360612",
-        "date": "2027-01-03T18:15:00",
+        "date": "03-01-2027 18:15",
         "status": "scheduled",
         "venue": "Plínio Marin",
         "phase": "Fase de grupos",
@@ -1149,7 +1150,7 @@
       },
       "match": {
         "source_id": "ge-match-360613",
-        "date": "2027-01-03T12:45:00",
+        "date": "03-01-2027 12:45",
         "status": "scheduled",
         "venue": "Antônio Pereira Braga ",
         "phase": "Fase de grupos",
@@ -1190,7 +1191,7 @@
       },
       "match": {
         "source_id": "ge-match-360614",
-        "date": "2027-01-03T15:00:00",
+        "date": "03-01-2027 15:00",
         "status": "scheduled",
         "venue": "Antônio Pereira Braga ",
         "phase": "Fase de grupos",
@@ -1231,7 +1232,7 @@
       },
       "match": {
         "source_id": "ge-match-360615",
-        "date": "2027-01-02T12:45:00",
+        "date": "02-01-2027 12:45",
         "status": "scheduled",
         "venue": "Teixeirão (SP)",
         "phase": "Fase de grupos",
@@ -1272,7 +1273,7 @@
       },
       "match": {
         "source_id": "ge-match-360618",
-        "date": "2027-01-02T15:00:00",
+        "date": "02-01-2027 15:00",
         "status": "scheduled",
         "venue": "Teixeirão (SP)",
         "phase": "Fase de grupos",
@@ -1313,7 +1314,7 @@
       },
       "match": {
         "source_id": "ge-match-360616",
-        "date": "2027-01-03T17:45:00",
+        "date": "03-01-2027 17:45",
         "status": "scheduled",
         "venue": "Maria Tereza Breda ",
         "phase": "Fase de grupos",
@@ -1354,7 +1355,7 @@
       },
       "match": {
         "source_id": "ge-match-360617",
-        "date": "2027-01-03T20:00:00",
+        "date": "03-01-2027 20:00",
         "status": "scheduled",
         "venue": "Maria Tereza Breda ",
         "phase": "Fase de grupos",
@@ -1395,7 +1396,7 @@
       },
       "match": {
         "source_id": "ge-match-360619",
-        "date": "2027-01-03T16:00:00",
+        "date": "03-01-2027 16:00",
         "status": "scheduled",
         "venue": "Tonicão (SP)",
         "phase": "Fase de grupos",
@@ -1436,7 +1437,7 @@
       },
       "match": {
         "source_id": "ge-match-360620",
-        "date": "2027-01-03T18:15:00",
+        "date": "03-01-2027 18:15",
         "status": "scheduled",
         "venue": "Tonicão (SP)",
         "phase": "Fase de grupos",
@@ -1477,7 +1478,7 @@
       },
       "match": {
         "source_id": "ge-match-360641",
-        "date": "2027-01-03T15:00:00",
+        "date": "03-01-2027 15:00",
         "status": "scheduled",
         "venue": "Prudentão",
         "phase": "Fase de grupos",
@@ -1518,7 +1519,7 @@
       },
       "match": {
         "source_id": "ge-match-360642",
-        "date": "2027-01-03T17:15:00",
+        "date": "03-01-2027 17:15",
         "status": "scheduled",
         "venue": "Prudentão",
         "phase": "Fase de grupos",
@@ -1559,7 +1560,7 @@
       },
       "match": {
         "source_id": "ge-match-360647",
-        "date": "2027-01-03T15:00:00",
+        "date": "03-01-2027 15:00",
         "status": "scheduled",
         "venue": "Hermínio Espósito",
         "phase": "Fase de grupos",
@@ -1600,7 +1601,7 @@
       },
       "match": {
         "source_id": "ge-match-360648",
-        "date": "2027-01-03T17:15:00",
+        "date": "03-01-2027 17:15",
         "status": "scheduled",
         "venue": "Hermínio Espósito",
         "phase": "Fase de grupos",
@@ -1641,7 +1642,7 @@
       },
       "match": {
         "source_id": "ge-match-360663",
-        "date": "2027-01-03T08:45:00",
+        "date": "03-01-2027 08:45",
         "status": "scheduled",
         "venue": "Sorocaba",
         "phase": "Fase de grupos",
@@ -1682,7 +1683,7 @@
       },
       "match": {
         "source_id": "ge-match-360664",
-        "date": "2027-01-03T11:00:00",
+        "date": "03-01-2027 11:00",
         "status": "scheduled",
         "venue": "Sorocaba",
         "phase": "Fase de grupos",
@@ -1723,7 +1724,7 @@
       },
       "match": {
         "source_id": "ge-match-360677",
-        "date": "2027-01-02T19:00:00",
+        "date": "02-01-2027 19:00",
         "status": "scheduled",
         "venue": "José Lancha Filho",
         "phase": "Fase de grupos",
@@ -1764,7 +1765,7 @@
       },
       "match": {
         "source_id": "ge-match-360678",
-        "date": "2027-01-02T21:15:00",
+        "date": "02-01-2027 21:15",
         "status": "scheduled",
         "venue": "José Lancha Filho",
         "phase": "Fase de grupos",
@@ -1805,7 +1806,7 @@
       },
       "match": {
         "source_id": "ge-match-360684",
-        "date": "2027-01-03T12:45:00",
+        "date": "03-01-2027 12:45",
         "status": "scheduled",
         "venue": "Patrocínio Paulista",
         "phase": "Fase de grupos",
@@ -1846,7 +1847,7 @@
       },
       "match": {
         "source_id": "ge-match-360685",
-        "date": "2027-01-03T15:00:00",
+        "date": "03-01-2027 15:00",
         "status": "scheduled",
         "venue": "Patrocínio Paulista",
         "phase": "Fase de grupos",
@@ -1887,7 +1888,7 @@
       },
       "match": {
         "source_id": "ge-match-360691",
-        "date": "2027-01-04T18:45:00",
+        "date": "04-01-2027 18:45",
         "status": "scheduled",
         "venue": "Zezinho Magalhães",
         "phase": "Fase de grupos",
@@ -1928,7 +1929,7 @@
       },
       "match": {
         "source_id": "ge-match-360692",
-        "date": "2027-01-04T21:00:00",
+        "date": "04-01-2027 21:00",
         "status": "scheduled",
         "venue": "Zezinho Magalhães",
         "phase": "Fase de grupos",
@@ -1969,7 +1970,7 @@
       },
       "match": {
         "source_id": "ge-match-360697",
-        "date": "2027-01-03T12:45:00",
+        "date": "03-01-2027 12:45",
         "status": "scheduled",
         "venue": "José Ferreira Alves",
         "phase": "Fase de grupos",
@@ -2010,7 +2011,7 @@
       },
       "match": {
         "source_id": "ge-match-360698",
-        "date": "2027-01-03T15:00:00",
+        "date": "03-01-2027 15:00",
         "status": "scheduled",
         "venue": "José Ferreira Alves",
         "phase": "Fase de grupos",
@@ -2051,7 +2052,7 @@
       },
       "match": {
         "source_id": "ge-match-360703",
-        "date": "2027-01-03T18:45:00",
+        "date": "03-01-2027 18:45",
         "status": "scheduled",
         "venue": "Palma Travassos",
         "phase": "Fase de grupos",
@@ -2092,7 +2093,7 @@
       },
       "match": {
         "source_id": "ge-match-360704",
-        "date": "2027-01-03T21:00:00",
+        "date": "03-01-2027 21:00",
         "status": "scheduled",
         "venue": "Palma Travassos",
         "phase": "Fase de grupos",
@@ -2133,7 +2134,7 @@
       },
       "match": {
         "source_id": "ge-match-360709",
-        "date": "2027-01-03T16:45:00",
+        "date": "03-01-2027 16:45",
         "status": "scheduled",
         "venue": "Cravinhos",
         "phase": "Fase de grupos",
@@ -2174,7 +2175,7 @@
       },
       "match": {
         "source_id": "ge-match-360710",
-        "date": "2027-01-03T19:00:00",
+        "date": "03-01-2027 19:00",
         "status": "scheduled",
         "venue": "Cravinhos",
         "phase": "Fase de grupos",
@@ -2215,7 +2216,7 @@
       },
       "match": {
         "source_id": "ge-match-360715",
-        "date": "2027-01-04T16:45:00",
+        "date": "04-01-2027 16:45",
         "status": "scheduled",
         "venue": "Prof. Luís Augusto de Oliveira",
         "phase": "Fase de grupos",
@@ -2256,7 +2257,7 @@
       },
       "match": {
         "source_id": "ge-match-360716",
-        "date": "2027-01-04T19:00:00",
+        "date": "04-01-2027 19:00",
         "status": "scheduled",
         "venue": "Prof. Luís Augusto de Oliveira",
         "phase": "Fase de grupos",
@@ -2297,7 +2298,7 @@
       },
       "match": {
         "source_id": "ge-match-360721",
-        "date": "2027-01-03T12:45:00",
+        "date": "03-01-2027 12:45",
         "status": "scheduled",
         "venue": "Luís Perissinotto",
         "phase": "Fase de grupos",
@@ -2338,7 +2339,7 @@
       },
       "match": {
         "source_id": "ge-match-360722",
-        "date": "2027-01-03T15:00:00",
+        "date": "03-01-2027 15:00",
         "status": "scheduled",
         "venue": "Luís Perissinotto",
         "phase": "Fase de grupos",
@@ -2379,7 +2380,7 @@
       },
       "match": {
         "source_id": "ge-match-360727",
-        "date": "2027-01-04T12:45:00",
+        "date": "04-01-2027 12:45",
         "status": "scheduled",
         "venue": "Cosmópolis",
         "phase": "Fase de grupos",
@@ -2420,7 +2421,7 @@
       },
       "match": {
         "source_id": "ge-match-360728",
-        "date": "2027-01-04T15:00:00",
+        "date": "04-01-2027 15:00",
         "status": "scheduled",
         "venue": "Cosmópolis",
         "phase": "Fase de grupos",
@@ -2461,7 +2462,7 @@
       },
       "match": {
         "source_id": "ge-match-360733",
-        "date": "2027-01-03T19:00:00",
+        "date": "03-01-2027 19:00",
         "status": "scheduled",
         "venue": "Hermínio Ometto",
         "phase": "Fase de grupos",
@@ -2502,7 +2503,7 @@
       },
       "match": {
         "source_id": "ge-match-360734",
-        "date": "2027-01-03T21:15:00",
+        "date": "03-01-2027 21:15",
         "status": "scheduled",
         "venue": "Hermínio Ometto",
         "phase": "Fase de grupos",
@@ -2543,7 +2544,7 @@
       },
       "match": {
         "source_id": "ge-match-360739",
-        "date": "2027-01-04T12:45:00",
+        "date": "04-01-2027 12:45",
         "status": "scheduled",
         "venue": "Ninho do Corvo",
         "phase": "Fase de grupos",
@@ -2584,7 +2585,7 @@
       },
       "match": {
         "source_id": "ge-match-360740",
-        "date": "2027-01-04T15:00:00",
+        "date": "04-01-2027 15:00",
         "status": "scheduled",
         "venue": "Ninho do Corvo",
         "phase": "Fase de grupos",
@@ -2625,7 +2626,7 @@
       },
       "match": {
         "source_id": "ge-match-360745",
-        "date": "2027-01-04T16:45:00",
+        "date": "04-01-2027 16:45",
         "status": "scheduled",
         "venue": "Maria Felizarda",
         "phase": "Fase de grupos",
@@ -2666,7 +2667,7 @@
       },
       "match": {
         "source_id": "ge-match-360746",
-        "date": "2027-01-04T19:00:00",
+        "date": "04-01-2027 19:00",
         "status": "scheduled",
         "venue": "Maria Felizarda",
         "phase": "Fase de grupos",
@@ -2707,7 +2708,7 @@
       },
       "match": {
         "source_id": "ge-match-360751",
-        "date": "2027-01-03T08:45:00",
+        "date": "03-01-2027 08:45",
         "status": "scheduled",
         "venue": "Nogueirão (SP)",
         "phase": "Fase de grupos",
@@ -2748,7 +2749,7 @@
       },
       "match": {
         "source_id": "ge-match-360752",
-        "date": "2027-01-03T11:00:00",
+        "date": "03-01-2027 11:00",
         "status": "scheduled",
         "venue": "Nogueirão (SP)",
         "phase": "Fase de grupos",
@@ -2789,7 +2790,7 @@
       },
       "match": {
         "source_id": "ge-match-360757",
-        "date": "2027-01-04T12:45:00",
+        "date": "04-01-2027 12:45",
         "status": "scheduled",
         "venue": "Ildeu Silvestre do Carmo",
         "phase": "Fase de grupos",
@@ -2830,7 +2831,7 @@
       },
       "match": {
         "source_id": "ge-match-360758",
-        "date": "2027-01-04T15:00:00",
+        "date": "04-01-2027 15:00",
         "status": "scheduled",
         "venue": "Ildeu Silvestre do Carmo",
         "phase": "Fase de grupos",
@@ -2871,7 +2872,7 @@
       },
       "match": {
         "source_id": "ge-match-360763",
-        "date": "2027-01-04T17:15:00",
+        "date": "04-01-2027 17:15",
         "status": "scheduled",
         "venue": "Joaquinzão",
         "phase": "Fase de grupos",
@@ -2912,7 +2913,7 @@
       },
       "match": {
         "source_id": "ge-match-360764",
-        "date": "2027-01-04T19:30:00",
+        "date": "04-01-2027 19:30",
         "status": "scheduled",
         "venue": "Joaquinzão",
         "phase": "Fase de grupos",
@@ -2953,7 +2954,7 @@
       },
       "match": {
         "source_id": "ge-match-360769",
-        "date": "2027-01-04T12:45:00",
+        "date": "04-01-2027 12:45",
         "status": "scheduled",
         "venue": "Dario Rodrigues Leite",
         "phase": "Fase de grupos",
@@ -2994,7 +2995,7 @@
       },
       "match": {
         "source_id": "ge-match-360770",
-        "date": "2027-01-04T15:00:00",
+        "date": "04-01-2027 15:00",
         "status": "scheduled",
         "venue": "Dario Rodrigues Leite",
         "phase": "Fase de grupos",
@@ -3035,7 +3036,7 @@
       },
       "match": {
         "source_id": "ge-match-360775",
-        "date": "2027-01-05T18:45:00",
+        "date": "05-01-2027 18:45",
         "status": "scheduled",
         "venue": "Arena Barueri",
         "phase": "Fase de grupos",
@@ -3076,7 +3077,7 @@
       },
       "match": {
         "source_id": "ge-match-360776",
-        "date": "2027-01-05T21:00:00",
+        "date": "05-01-2027 21:00",
         "status": "scheduled",
         "venue": "Arena Barueri",
         "phase": "Fase de grupos",
@@ -3117,7 +3118,7 @@
       },
       "match": {
         "source_id": "ge-match-360781",
-        "date": "2027-01-04T16:45:00",
+        "date": "04-01-2027 16:45",
         "status": "scheduled",
         "venue": "Santana de Parnaíba",
         "phase": "Fase de grupos",
@@ -3158,7 +3159,7 @@
       },
       "match": {
         "source_id": "ge-match-360782",
-        "date": "2027-01-04T19:00:00",
+        "date": "04-01-2027 19:00",
         "status": "scheduled",
         "venue": "Santana de Parnaíba",
         "phase": "Fase de grupos",
@@ -3199,7 +3200,7 @@
       },
       "match": {
         "source_id": "ge-match-360787",
-        "date": "2027-01-04T18:45:00",
+        "date": "04-01-2027 18:45",
         "status": "scheduled",
         "venue": "Prefeito José Liberatti",
         "phase": "Fase de grupos",
@@ -3240,7 +3241,7 @@
       },
       "match": {
         "source_id": "ge-match-360788",
-        "date": "2027-01-04T21:00:00",
+        "date": "04-01-2027 21:00",
         "status": "scheduled",
         "venue": "Prefeito José Liberatti",
         "phase": "Fase de grupos",
@@ -3281,7 +3282,7 @@
       },
       "match": {
         "source_id": "ge-match-360793",
-        "date": "2027-01-04T16:45:00",
+        "date": "04-01-2027 16:45",
         "status": "scheduled",
         "venue": "CERET",
         "phase": "Fase de grupos",
@@ -3322,7 +3323,7 @@
       },
       "match": {
         "source_id": "ge-match-360794",
-        "date": "2027-01-04T19:00:00",
+        "date": "04-01-2027 19:00",
         "status": "scheduled",
         "venue": "CERET",
         "phase": "Fase de grupos",
@@ -3363,7 +3364,7 @@
       },
       "match": {
         "source_id": "ge-match-360799",
-        "date": "2027-01-04T08:45:00",
+        "date": "04-01-2027 08:45",
         "status": "scheduled",
         "venue": "Comendador Souza",
         "phase": "Fase de grupos",
@@ -3404,7 +3405,7 @@
       },
       "match": {
         "source_id": "ge-match-360800",
-        "date": "2027-01-04T11:00:00",
+        "date": "04-01-2027 11:00",
         "status": "scheduled",
         "venue": "Comendador Souza",
         "phase": "Fase de grupos",
@@ -3445,7 +3446,7 @@
       },
       "match": {
         "source_id": "ge-match-360805",
-        "date": "2027-01-03T12:45:00",
+        "date": "03-01-2027 12:45",
         "status": "scheduled",
         "venue": "Rua Javari",
         "phase": "Fase de grupos",
@@ -3486,7 +3487,7 @@
       },
       "match": {
         "source_id": "ge-match-360806",
-        "date": "2027-01-03T15:00:00",
+        "date": "03-01-2027 15:00",
         "status": "scheduled",
         "venue": "Rua Javari",
         "phase": "Fase de grupos",
@@ -3527,7 +3528,7 @@
       },
       "match": {
         "source_id": "ge-match-360811",
-        "date": "2027-01-05T15:00:00",
+        "date": "05-01-2027 15:00",
         "status": "scheduled",
         "venue": "Bruno José Daniel",
         "phase": "Fase de grupos",
@@ -3568,7 +3569,7 @@
       },
       "match": {
         "source_id": "ge-match-360812",
-        "date": "2027-01-05T17:15:00",
+        "date": "05-01-2027 17:15",
         "status": "scheduled",
         "venue": "Bruno José Daniel",
         "phase": "Fase de grupos",
@@ -3609,7 +3610,7 @@
       },
       "match": {
         "source_id": "ge-match-360817",
-        "date": "2026-01-04T12:45:00",
+        "date": "04-01-2026 12:45",
         "status": "scheduled",
         "venue": "Ibrachina Arena",
         "phase": "Fase de grupos",
@@ -3650,7 +3651,7 @@
       },
       "match": {
         "source_id": "ge-match-360818",
-        "date": "2026-01-04T15:00:00",
+        "date": "04-01-2026 15:00",
         "status": "scheduled",
         "venue": "Ibrachina Arena",
         "phase": "Fase de grupos",
@@ -3691,7 +3692,7 @@
       },
       "match": {
         "source_id": "ge-match-360621",
-        "date": "2027-01-06T18:45:00",
+        "date": "06-01-2027 18:45",
         "status": "scheduled",
         "venue": "Plínio Marin",
         "phase": "Fase de grupos",
@@ -3732,7 +3733,7 @@
       },
       "match": {
         "source_id": "ge-match-360622",
-        "date": "2027-01-06T21:00:00",
+        "date": "06-01-2027 21:00",
         "status": "scheduled",
         "venue": "Plínio Marin",
         "phase": "Fase de grupos",
@@ -3773,7 +3774,7 @@
       },
       "match": {
         "source_id": "ge-match-360625",
-        "date": "2027-01-06T08:45:00",
+        "date": "06-01-2027 08:45",
         "status": "scheduled",
         "venue": "Antônio Pereira Braga ",
         "phase": "Fase de grupos",
@@ -3814,7 +3815,7 @@
       },
       "match": {
         "source_id": "ge-match-360626",
-        "date": "2027-01-06T11:00:00",
+        "date": "06-01-2027 11:00",
         "status": "scheduled",
         "venue": "Antônio Pereira Braga ",
         "phase": "Fase de grupos",
@@ -3855,7 +3856,7 @@
       },
       "match": {
         "source_id": "ge-match-360629",
-        "date": "2027-01-05T08:45:00",
+        "date": "05-01-2027 08:45",
         "status": "scheduled",
         "venue": "Teixeirão (SP)",
         "phase": "Fase de grupos",
@@ -3896,7 +3897,7 @@
       },
       "match": {
         "source_id": "ge-match-360630",
-        "date": "2027-01-05T11:00:00",
+        "date": "05-01-2027 11:00",
         "status": "scheduled",
         "venue": "Teixeirão (SP)",
         "phase": "Fase de grupos",
@@ -3937,7 +3938,7 @@
       },
       "match": {
         "source_id": "ge-match-360633",
-        "date": "2027-01-06T16:45:00",
+        "date": "06-01-2027 16:45",
         "status": "scheduled",
         "venue": "Maria Tereza Breda ",
         "phase": "Fase de grupos",
@@ -3978,7 +3979,7 @@
       },
       "match": {
         "source_id": "ge-match-360634",
-        "date": "2027-01-06T19:00:00",
+        "date": "06-01-2027 19:00",
         "status": "scheduled",
         "venue": "Maria Tereza Breda ",
         "phase": "Fase de grupos",
@@ -4019,7 +4020,7 @@
       },
       "match": {
         "source_id": "ge-match-360637",
-        "date": "2027-01-06T16:00:00",
+        "date": "06-01-2027 16:00",
         "status": "scheduled",
         "venue": "Tonicão (SP)",
         "phase": "Fase de grupos",
@@ -4060,7 +4061,7 @@
       },
       "match": {
         "source_id": "ge-match-360638",
-        "date": "2027-01-06T18:45:00",
+        "date": "06-01-2027 18:45",
         "status": "scheduled",
         "venue": "Tonicão (SP)",
         "phase": "Fase de grupos",
@@ -4101,7 +4102,7 @@
       },
       "match": {
         "source_id": "ge-match-360643",
-        "date": "2027-01-06T18:45:00",
+        "date": "06-01-2027 18:45",
         "status": "scheduled",
         "venue": "Prudentão",
         "phase": "Fase de grupos",
@@ -4142,7 +4143,7 @@
       },
       "match": {
         "source_id": "ge-match-360644",
-        "date": "2027-01-06T21:00:00",
+        "date": "06-01-2027 21:00",
         "status": "scheduled",
         "venue": "Prudentão",
         "phase": "Fase de grupos",
@@ -4183,7 +4184,7 @@
       },
       "match": {
         "source_id": "ge-match-360652",
-        "date": "2027-01-06",
+        "date": "06-01-2027",
         "status": "scheduled",
         "venue": "Hermínio Espósito",
         "phase": "Fase de grupos",
@@ -4224,7 +4225,7 @@
       },
       "match": {
         "source_id": "ge-match-360653",
-        "date": "2027-01-06",
+        "date": "06-01-2027",
         "status": "scheduled",
         "venue": "Hermínio Espósito",
         "phase": "Fase de grupos",
@@ -4265,7 +4266,7 @@
       },
       "match": {
         "source_id": "ge-match-360671",
-        "date": "2027-01-06T18:45:00",
+        "date": "06-01-2027 18:45",
         "status": "scheduled",
         "venue": "Sorocaba",
         "phase": "Fase de grupos",
@@ -4306,7 +4307,7 @@
       },
       "match": {
         "source_id": "ge-match-360672",
-        "date": "2027-01-06T21:00:00",
+        "date": "06-01-2027 21:00",
         "status": "scheduled",
         "venue": "Sorocaba",
         "phase": "Fase de grupos",
@@ -4347,7 +4348,7 @@
       },
       "match": {
         "source_id": "ge-match-360680",
-        "date": "2027-01-05T18:45:00",
+        "date": "05-01-2027 18:45",
         "status": "scheduled",
         "venue": "José Lancha Filho",
         "phase": "Fase de grupos",
@@ -4388,7 +4389,7 @@
       },
       "match": {
         "source_id": "ge-match-360681",
-        "date": "2027-01-05T21:00:00",
+        "date": "05-01-2027 21:00",
         "status": "scheduled",
         "venue": "José Lancha Filho",
         "phase": "Fase de grupos",
@@ -4429,7 +4430,7 @@
       },
       "match": {
         "source_id": "ge-match-360686",
-        "date": "2027-01-06T12:45:00",
+        "date": "06-01-2027 12:45",
         "status": "scheduled",
         "venue": "Patrocínio Paulista",
         "phase": "Fase de grupos",
@@ -4470,7 +4471,7 @@
       },
       "match": {
         "source_id": "ge-match-360687",
-        "date": "2027-01-06T15:00:00",
+        "date": "06-01-2027 15:00",
         "status": "scheduled",
         "venue": "Patrocínio Paulista",
         "phase": "Fase de grupos",
@@ -4511,7 +4512,7 @@
       },
       "match": {
         "source_id": "ge-match-360693",
-        "date": "2027-01-07T16:45:00",
+        "date": "07-01-2027 16:45",
         "status": "scheduled",
         "venue": "Zezinho Magalhães",
         "phase": "Fase de grupos",
@@ -4552,7 +4553,7 @@
       },
       "match": {
         "source_id": "ge-match-360694",
-        "date": "2027-01-07T19:00:00",
+        "date": "07-01-2027 19:00",
         "status": "scheduled",
         "venue": "Zezinho Magalhães",
         "phase": "Fase de grupos",
@@ -4593,7 +4594,7 @@
       },
       "match": {
         "source_id": "ge-match-360699",
-        "date": "2027-01-06T12:45:00",
+        "date": "06-01-2027 12:45",
         "status": "scheduled",
         "venue": "José Ferreira Alves",
         "phase": "Fase de grupos",
@@ -4634,7 +4635,7 @@
       },
       "match": {
         "source_id": "ge-match-360700",
-        "date": "2027-01-06T15:00:00",
+        "date": "06-01-2027 15:00",
         "status": "scheduled",
         "venue": "José Ferreira Alves",
         "phase": "Fase de grupos",
@@ -4675,7 +4676,7 @@
       },
       "match": {
         "source_id": "ge-match-360705",
-        "date": "2027-01-06T16:45:00",
+        "date": "06-01-2027 16:45",
         "status": "scheduled",
         "venue": "Palma Travassos",
         "phase": "Fase de grupos",
@@ -4716,7 +4717,7 @@
       },
       "match": {
         "source_id": "ge-match-360706",
-        "date": "2027-01-06T19:00:00",
+        "date": "06-01-2027 19:00",
         "status": "scheduled",
         "venue": "Palma Travassos",
         "phase": "Fase de grupos",
@@ -4757,7 +4758,7 @@
       },
       "match": {
         "source_id": "ge-match-360711",
-        "date": "2027-01-06T18:45:00",
+        "date": "06-01-2027 18:45",
         "status": "scheduled",
         "venue": "Cravinhos",
         "phase": "Fase de grupos",
@@ -4798,7 +4799,7 @@
       },
       "match": {
         "source_id": "ge-match-360712",
-        "date": "2027-01-06T21:00:00",
+        "date": "06-01-2027 21:00",
         "status": "scheduled",
         "venue": "Cravinhos",
         "phase": "Fase de grupos",
@@ -4839,7 +4840,7 @@
       },
       "match": {
         "source_id": "ge-match-360717",
-        "date": "2027-01-07T17:00:00",
+        "date": "07-01-2027 17:00",
         "status": "scheduled",
         "venue": "Prof. Luís Augusto de Oliveira",
         "phase": "Fase de grupos",
@@ -4880,7 +4881,7 @@
       },
       "match": {
         "source_id": "ge-match-360718",
-        "date": "2027-01-07T19:15:00",
+        "date": "07-01-2027 19:15",
         "status": "scheduled",
         "venue": "Prof. Luís Augusto de Oliveira",
         "phase": "Fase de grupos",
@@ -4921,7 +4922,7 @@
       },
       "match": {
         "source_id": "ge-match-360723",
-        "date": "2027-01-06T12:45:00",
+        "date": "06-01-2027 12:45",
         "status": "scheduled",
         "venue": "Luís Perissinotto",
         "phase": "Fase de grupos",
@@ -4962,7 +4963,7 @@
       },
       "match": {
         "source_id": "ge-match-360724",
-        "date": "2027-01-06T15:00:00",
+        "date": "06-01-2027 15:00",
         "status": "scheduled",
         "venue": "Luís Perissinotto",
         "phase": "Fase de grupos",
@@ -5003,7 +5004,7 @@
       },
       "match": {
         "source_id": "ge-match-360729",
-        "date": "2027-01-07T12:45:00",
+        "date": "07-01-2027 12:45",
         "status": "scheduled",
         "venue": "Cosmópolis",
         "phase": "Fase de grupos",
@@ -5044,7 +5045,7 @@
       },
       "match": {
         "source_id": "ge-match-360730",
-        "date": "2027-01-07T15:00:00",
+        "date": "07-01-2027 15:00",
         "status": "scheduled",
         "venue": "Cosmópolis",
         "phase": "Fase de grupos",
@@ -5085,7 +5086,7 @@
       },
       "match": {
         "source_id": "ge-match-360735",
-        "date": "2027-01-06T15:15:00",
+        "date": "06-01-2027 15:15",
         "status": "scheduled",
         "venue": "Hermínio Ometto",
         "phase": "Fase de grupos",
@@ -5126,7 +5127,7 @@
       },
       "match": {
         "source_id": "ge-match-360736",
-        "date": "2027-01-06T17:30:00",
+        "date": "06-01-2027 17:30",
         "status": "scheduled",
         "venue": "Hermínio Ometto",
         "phase": "Fase de grupos",
@@ -5167,7 +5168,7 @@
       },
       "match": {
         "source_id": "ge-match-360741",
-        "date": "2027-01-07T12:45:00",
+        "date": "07-01-2027 12:45",
         "status": "scheduled",
         "venue": "Ninho do Corvo",
         "phase": "Fase de grupos",
@@ -5208,7 +5209,7 @@
       },
       "match": {
         "source_id": "ge-match-360742",
-        "date": "2027-01-07T15:00:00",
+        "date": "07-01-2027 15:00",
         "status": "scheduled",
         "venue": "Ninho do Corvo",
         "phase": "Fase de grupos",
@@ -5249,7 +5250,7 @@
       },
       "match": {
         "source_id": "ge-match-360747",
-        "date": "2027-01-07T16:45:00",
+        "date": "07-01-2027 16:45",
         "status": "scheduled",
         "venue": "Maria Felizarda",
         "phase": "Fase de grupos",
@@ -5290,7 +5291,7 @@
       },
       "match": {
         "source_id": "ge-match-360748",
-        "date": "2027-01-07T19:00:00",
+        "date": "07-01-2027 19:00",
         "status": "scheduled",
         "venue": "Maria Felizarda",
         "phase": "Fase de grupos",
@@ -5331,7 +5332,7 @@
       },
       "match": {
         "source_id": "ge-match-360753",
-        "date": "2027-01-06T12:45:00",
+        "date": "06-01-2027 12:45",
         "status": "scheduled",
         "venue": "Nogueirão (SP)",
         "phase": "Fase de grupos",
@@ -5372,7 +5373,7 @@
       },
       "match": {
         "source_id": "ge-match-360754",
-        "date": "2027-01-06T15:00:00",
+        "date": "06-01-2027 15:00",
         "status": "scheduled",
         "venue": "Nogueirão (SP)",
         "phase": "Fase de grupos",
@@ -5413,7 +5414,7 @@
       },
       "match": {
         "source_id": "ge-match-360759",
-        "date": "2027-01-07T12:45:00",
+        "date": "07-01-2027 12:45",
         "status": "scheduled",
         "venue": "Ildeu Silvestre do Carmo",
         "phase": "Fase de grupos",
@@ -5454,7 +5455,7 @@
       },
       "match": {
         "source_id": "ge-match-360760",
-        "date": "2027-01-07T15:00:00",
+        "date": "07-01-2027 15:00",
         "status": "scheduled",
         "venue": "Ildeu Silvestre do Carmo",
         "phase": "Fase de grupos",
@@ -5495,7 +5496,7 @@
       },
       "match": {
         "source_id": "ge-match-360765",
-        "date": "2027-01-07T18:45:00",
+        "date": "07-01-2027 18:45",
         "status": "scheduled",
         "venue": "Joaquinzão",
         "phase": "Fase de grupos",
@@ -5536,7 +5537,7 @@
       },
       "match": {
         "source_id": "ge-match-360766",
-        "date": "2027-01-07T21:00:00",
+        "date": "07-01-2027 21:00",
         "status": "scheduled",
         "venue": "Joaquinzão",
         "phase": "Fase de grupos",
@@ -5577,7 +5578,7 @@
       },
       "match": {
         "source_id": "ge-match-360771",
-        "date": "2027-01-07T12:45:00",
+        "date": "07-01-2027 12:45",
         "status": "scheduled",
         "venue": "Dario Rodrigues Leite",
         "phase": "Fase de grupos",
@@ -5618,7 +5619,7 @@
       },
       "match": {
         "source_id": "ge-match-360772",
-        "date": "2027-01-07T15:00:00",
+        "date": "07-01-2027 15:00",
         "status": "scheduled",
         "venue": "Dario Rodrigues Leite",
         "phase": "Fase de grupos",
@@ -5659,7 +5660,7 @@
       },
       "match": {
         "source_id": "ge-match-360777",
-        "date": "2027-01-08T18:45:00",
+        "date": "08-01-2027 18:45",
         "status": "scheduled",
         "venue": "Arena Barueri",
         "phase": "Fase de grupos",
@@ -5700,7 +5701,7 @@
       },
       "match": {
         "source_id": "ge-match-360778",
-        "date": "2027-01-08T21:00:00",
+        "date": "08-01-2027 21:00",
         "status": "scheduled",
         "venue": "Arena Barueri",
         "phase": "Fase de grupos",
@@ -5741,7 +5742,7 @@
       },
       "match": {
         "source_id": "ge-match-360783",
-        "date": "2027-01-07T16:45:00",
+        "date": "07-01-2027 16:45",
         "status": "scheduled",
         "venue": "Santana de Parnaíba",
         "phase": "Fase de grupos",
@@ -5782,7 +5783,7 @@
       },
       "match": {
         "source_id": "ge-match-360784",
-        "date": "2027-01-07T19:00:00",
+        "date": "07-01-2027 19:00",
         "status": "scheduled",
         "venue": "Santana de Parnaíba",
         "phase": "Fase de grupos",
@@ -5823,7 +5824,7 @@
       },
       "match": {
         "source_id": "ge-match-360789",
-        "date": "2027-01-07T19:00:00",
+        "date": "07-01-2027 19:00",
         "status": "scheduled",
         "venue": "Prefeito José Liberatti",
         "phase": "Fase de grupos",
@@ -5864,7 +5865,7 @@
       },
       "match": {
         "source_id": "ge-match-360790",
-        "date": "2027-01-07T21:15:00",
+        "date": "07-01-2027 21:15",
         "status": "scheduled",
         "venue": "Prefeito José Liberatti",
         "phase": "Fase de grupos",
@@ -5905,7 +5906,7 @@
       },
       "match": {
         "source_id": "ge-match-360795",
-        "date": "2027-01-07T18:45:00",
+        "date": "07-01-2027 18:45",
         "status": "scheduled",
         "venue": "CERET",
         "phase": "Fase de grupos",
@@ -5946,7 +5947,7 @@
       },
       "match": {
         "source_id": "ge-match-360796",
-        "date": "2027-01-07T21:00:00",
+        "date": "07-01-2027 21:00",
         "status": "scheduled",
         "venue": "CERET",
         "phase": "Fase de grupos",
@@ -5987,7 +5988,7 @@
       },
       "match": {
         "source_id": "ge-match-360801",
-        "date": "2027-01-07T12:45:00",
+        "date": "07-01-2027 12:45",
         "status": "scheduled",
         "venue": "Comendador Souza",
         "phase": "Fase de grupos",
@@ -6028,7 +6029,7 @@
       },
       "match": {
         "source_id": "ge-match-360802",
-        "date": "2027-01-07T15:00:00",
+        "date": "07-01-2027 15:00",
         "status": "scheduled",
         "venue": "Comendador Souza",
         "phase": "Fase de grupos",
@@ -6069,7 +6070,7 @@
       },
       "match": {
         "source_id": "ge-match-360807",
-        "date": "2027-01-06T08:45:00",
+        "date": "06-01-2027 08:45",
         "status": "scheduled",
         "venue": "Rua Javari",
         "phase": "Fase de grupos",
@@ -6110,7 +6111,7 @@
       },
       "match": {
         "source_id": "ge-match-360808",
-        "date": "2027-01-06T11:00:00",
+        "date": "06-01-2027 11:00",
         "status": "scheduled",
         "venue": "Rua Javari",
         "phase": "Fase de grupos",
@@ -6151,7 +6152,7 @@
       },
       "match": {
         "source_id": "ge-match-360813",
-        "date": "2027-01-08T16:45:00",
+        "date": "08-01-2027 16:45",
         "status": "scheduled",
         "venue": "Bruno José Daniel",
         "phase": "Fase de grupos",
@@ -6192,7 +6193,7 @@
       },
       "match": {
         "source_id": "ge-match-360814",
-        "date": "2027-01-08T19:00:00",
+        "date": "08-01-2027 19:00",
         "status": "scheduled",
         "venue": "Bruno José Daniel",
         "phase": "Fase de grupos",
@@ -6233,7 +6234,7 @@
       },
       "match": {
         "source_id": "ge-match-360819",
-        "date": "2026-01-07T12:45:00",
+        "date": "07-01-2026 12:45",
         "status": "scheduled",
         "venue": "Ibrachina Arena",
         "phase": "Fase de grupos",
@@ -6274,7 +6275,7 @@
       },
       "match": {
         "source_id": "ge-match-360820",
-        "date": "2026-01-07T15:00:00",
+        "date": "07-01-2026 15:00",
         "status": "scheduled",
         "venue": "Ibrachina Arena",
         "phase": "Fase de grupos",
@@ -6315,7 +6316,7 @@
       },
       "match": {
         "source_id": "ge-match-360623",
-        "date": "2027-01-09T16:00:00",
+        "date": "09-01-2027 16:00",
         "status": "scheduled",
         "venue": "Plínio Marin",
         "phase": "Fase de grupos",
@@ -6356,7 +6357,7 @@
       },
       "match": {
         "source_id": "ge-match-360624",
-        "date": "2027-01-09T18:15:00",
+        "date": "09-01-2027 18:15",
         "status": "scheduled",
         "venue": "Plínio Marin",
         "phase": "Fase de grupos",
@@ -6397,7 +6398,7 @@
       },
       "match": {
         "source_id": "ge-match-360627",
-        "date": "2027-01-09T12:45:00",
+        "date": "09-01-2027 12:45",
         "status": "scheduled",
         "venue": "Antônio Pereira Braga ",
         "phase": "Fase de grupos",
@@ -6438,7 +6439,7 @@
       },
       "match": {
         "source_id": "ge-match-360628",
-        "date": "2027-01-09T15:00:00",
+        "date": "09-01-2027 15:00",
         "status": "scheduled",
         "venue": "Antônio Pereira Braga ",
         "phase": "Fase de grupos",
@@ -6479,7 +6480,7 @@
       },
       "match": {
         "source_id": "ge-match-360631",
-        "date": "2027-01-08T08:45:00",
+        "date": "08-01-2027 08:45",
         "status": "scheduled",
         "venue": "Teixeirão (SP)",
         "phase": "Fase de grupos",
@@ -6520,7 +6521,7 @@
       },
       "match": {
         "source_id": "ge-match-360632",
-        "date": "2027-01-08T11:00:00",
+        "date": "08-01-2027 11:00",
         "status": "scheduled",
         "venue": "Teixeirão (SP)",
         "phase": "Fase de grupos",
@@ -6561,7 +6562,7 @@
       },
       "match": {
         "source_id": "ge-match-360635",
-        "date": "2027-01-09T18:45:00",
+        "date": "09-01-2027 18:45",
         "status": "scheduled",
         "venue": "Maria Tereza Breda ",
         "phase": "Fase de grupos",
@@ -6602,7 +6603,7 @@
       },
       "match": {
         "source_id": "ge-match-360636",
-        "date": "2027-01-09T21:00:00",
+        "date": "09-01-2027 21:00",
         "status": "scheduled",
         "venue": "Maria Tereza Breda ",
         "phase": "Fase de grupos",
@@ -6643,7 +6644,7 @@
       },
       "match": {
         "source_id": "ge-match-360639",
-        "date": "2027-01-09T16:00:00",
+        "date": "09-01-2027 16:00",
         "status": "scheduled",
         "venue": "Tonicão (SP)",
         "phase": "Fase de grupos",
@@ -6684,7 +6685,7 @@
       },
       "match": {
         "source_id": "ge-match-360640",
-        "date": "2027-01-09T18:15:00",
+        "date": "09-01-2027 18:15",
         "status": "scheduled",
         "venue": "Tonicão (SP)",
         "phase": "Fase de grupos",
@@ -6725,7 +6726,7 @@
       },
       "match": {
         "source_id": "ge-match-360645",
-        "date": "2027-01-09T15:00:00",
+        "date": "09-01-2027 15:00",
         "status": "scheduled",
         "venue": "Prudentão",
         "phase": "Fase de grupos",
@@ -6766,7 +6767,7 @@
       },
       "match": {
         "source_id": "ge-match-360646",
-        "date": "2027-01-09T17:15:00",
+        "date": "09-01-2027 17:15",
         "status": "scheduled",
         "venue": "Prudentão",
         "phase": "Fase de grupos",
@@ -6807,7 +6808,7 @@
       },
       "match": {
         "source_id": "ge-match-360657",
-        "date": "2027-01-09T15:00:00",
+        "date": "09-01-2027 15:00",
         "status": "scheduled",
         "venue": "Hermínio Espósito",
         "phase": "Fase de grupos",
@@ -6848,7 +6849,7 @@
       },
       "match": {
         "source_id": "ge-match-360658",
-        "date": "2027-01-09T17:15:00",
+        "date": "09-01-2027 17:15",
         "status": "scheduled",
         "venue": "Hermínio Espósito",
         "phase": "Fase de grupos",
@@ -6889,7 +6890,7 @@
       },
       "match": {
         "source_id": "ge-match-360674",
-        "date": "2027-01-09T10:00:00",
+        "date": "09-01-2027 10:00",
         "status": "scheduled",
         "venue": "Sorocaba",
         "phase": "Fase de grupos",
@@ -6930,7 +6931,7 @@
       },
       "match": {
         "source_id": "ge-match-360675",
-        "date": "2027-01-09T12:45:00",
+        "date": "09-01-2027 12:45",
         "status": "scheduled",
         "venue": "Sorocaba",
         "phase": "Fase de grupos",
@@ -6971,7 +6972,7 @@
       },
       "match": {
         "source_id": "ge-match-360682",
-        "date": "2027-01-08T18:00:00",
+        "date": "08-01-2027 18:00",
         "status": "scheduled",
         "venue": "José Lancha Filho",
         "phase": "Fase de grupos",
@@ -7012,7 +7013,7 @@
       },
       "match": {
         "source_id": "ge-match-360683",
-        "date": "2027-01-08T20:15:00",
+        "date": "08-01-2027 20:15",
         "status": "scheduled",
         "venue": "José Lancha Filho",
         "phase": "Fase de grupos",
@@ -7053,7 +7054,7 @@
       },
       "match": {
         "source_id": "ge-match-360688",
-        "date": "2027-01-09T12:45:00",
+        "date": "09-01-2027 12:45",
         "status": "scheduled",
         "venue": "Patrocínio Paulista",
         "phase": "Fase de grupos",
@@ -7094,7 +7095,7 @@
       },
       "match": {
         "source_id": "ge-match-360689",
-        "date": "2027-01-09T15:00:00",
+        "date": "09-01-2027 15:00",
         "status": "scheduled",
         "venue": "Patrocínio Paulista",
         "phase": "Fase de grupos",
@@ -7135,7 +7136,7 @@
       },
       "match": {
         "source_id": "ge-match-360695",
-        "date": "2027-01-10T15:00:00",
+        "date": "10-01-2027 15:00",
         "status": "scheduled",
         "venue": "Zezinho Magalhães",
         "phase": "Fase de grupos",
@@ -7176,7 +7177,7 @@
       },
       "match": {
         "source_id": "ge-match-360696",
-        "date": "2027-01-10T17:15:00",
+        "date": "10-01-2027 17:15",
         "status": "scheduled",
         "venue": "Zezinho Magalhães",
         "phase": "Fase de grupos",
@@ -7217,7 +7218,7 @@
       },
       "match": {
         "source_id": "ge-match-360701",
-        "date": "2027-01-09T12:45:00",
+        "date": "09-01-2027 12:45",
         "status": "scheduled",
         "venue": "José Ferreira Alves",
         "phase": "Fase de grupos",
@@ -7258,7 +7259,7 @@
       },
       "match": {
         "source_id": "ge-match-360702",
-        "date": "2027-01-09T15:00:00",
+        "date": "09-01-2027 15:00",
         "status": "scheduled",
         "venue": "José Ferreira Alves",
         "phase": "Fase de grupos",
@@ -7299,7 +7300,7 @@
       },
       "match": {
         "source_id": "ge-match-360707",
-        "date": "2027-01-09T10:00:00",
+        "date": "09-01-2027 10:00",
         "status": "scheduled",
         "venue": "Palma Travassos",
         "phase": "Fase de grupos",
@@ -7340,7 +7341,7 @@
       },
       "match": {
         "source_id": "ge-match-360708",
-        "date": "2027-01-09T12:45:00",
+        "date": "09-01-2027 12:45",
         "status": "scheduled",
         "venue": "Palma Travassos",
         "phase": "Fase de grupos",
@@ -7381,7 +7382,7 @@
       },
       "match": {
         "source_id": "ge-match-360713",
-        "date": "2027-01-09T16:45:00",
+        "date": "09-01-2027 16:45",
         "status": "scheduled",
         "venue": "Cravinhos",
         "phase": "Fase de grupos",
@@ -7422,7 +7423,7 @@
       },
       "match": {
         "source_id": "ge-match-360714",
-        "date": "2027-01-09T19:00:00",
+        "date": "09-01-2027 19:00",
         "status": "scheduled",
         "venue": "Cravinhos",
         "phase": "Fase de grupos",
@@ -7463,7 +7464,7 @@
       },
       "match": {
         "source_id": "ge-match-360719",
-        "date": "2027-01-10T08:45:00",
+        "date": "10-01-2027 08:45",
         "status": "scheduled",
         "venue": "Prof. Luís Augusto de Oliveira",
         "phase": "Fase de grupos",
@@ -7504,7 +7505,7 @@
       },
       "match": {
         "source_id": "ge-match-360720",
-        "date": "2027-01-10T11:00:00",
+        "date": "10-01-2027 11:00",
         "status": "scheduled",
         "venue": "Prof. Luís Augusto de Oliveira",
         "phase": "Fase de grupos",
@@ -7545,7 +7546,7 @@
       },
       "match": {
         "source_id": "ge-match-360725",
-        "date": "2027-01-09T12:45:00",
+        "date": "09-01-2027 12:45",
         "status": "scheduled",
         "venue": "Luís Perissinotto",
         "phase": "Fase de grupos",
@@ -7586,7 +7587,7 @@
       },
       "match": {
         "source_id": "ge-match-360726",
-        "date": "2027-01-09T15:00:00",
+        "date": "09-01-2027 15:00",
         "status": "scheduled",
         "venue": "Luís Perissinotto",
         "phase": "Fase de grupos",
@@ -7627,7 +7628,7 @@
       },
       "match": {
         "source_id": "ge-match-360731",
-        "date": "2027-01-10T12:45:00",
+        "date": "10-01-2027 12:45",
         "status": "scheduled",
         "venue": "Cosmópolis",
         "phase": "Fase de grupos",
@@ -7668,7 +7669,7 @@
       },
       "match": {
         "source_id": "ge-match-360732",
-        "date": "2027-01-10T15:00:00",
+        "date": "10-01-2027 15:00",
         "status": "scheduled",
         "venue": "Cosmópolis",
         "phase": "Fase de grupos",
@@ -7709,7 +7710,7 @@
       },
       "match": {
         "source_id": "ge-match-360737",
-        "date": "2027-01-09T16:45:00",
+        "date": "09-01-2027 16:45",
         "status": "scheduled",
         "venue": "Hermínio Ometto",
         "phase": "Fase de grupos",
@@ -7750,7 +7751,7 @@
       },
       "match": {
         "source_id": "ge-match-360738",
-        "date": "2027-01-09T19:00:00",
+        "date": "09-01-2027 19:00",
         "status": "scheduled",
         "venue": "Hermínio Ometto",
         "phase": "Fase de grupos",
@@ -7791,7 +7792,7 @@
       },
       "match": {
         "source_id": "ge-match-360743",
-        "date": "2027-01-10T12:45:00",
+        "date": "10-01-2027 12:45",
         "status": "scheduled",
         "venue": "Ninho do Corvo",
         "phase": "Fase de grupos",
@@ -7832,7 +7833,7 @@
       },
       "match": {
         "source_id": "ge-match-360744",
-        "date": "2027-01-10T15:00:00",
+        "date": "10-01-2027 15:00",
         "status": "scheduled",
         "venue": "Ninho do Corvo",
         "phase": "Fase de grupos",
@@ -7873,7 +7874,7 @@
       },
       "match": {
         "source_id": "ge-match-360749",
-        "date": "2027-01-10T08:45:00",
+        "date": "10-01-2027 08:45",
         "status": "scheduled",
         "venue": "Maria Felizarda",
         "phase": "Fase de grupos",
@@ -7914,7 +7915,7 @@
       },
       "match": {
         "source_id": "ge-match-360750",
-        "date": "2027-01-10T11:00:00",
+        "date": "10-01-2027 11:00",
         "status": "scheduled",
         "venue": "Maria Felizarda",
         "phase": "Fase de grupos",
@@ -7955,7 +7956,7 @@
       },
       "match": {
         "source_id": "ge-match-360755",
-        "date": "2027-01-09T10:30:00",
+        "date": "09-01-2027 10:30",
         "status": "scheduled",
         "venue": "Nogueirão (SP)",
         "phase": "Fase de grupos",
@@ -7996,7 +7997,7 @@
       },
       "match": {
         "source_id": "ge-match-360756",
-        "date": "2027-01-09T12:45:00",
+        "date": "09-01-2027 12:45",
         "status": "scheduled",
         "venue": "Nogueirão (SP)",
         "phase": "Fase de grupos",
@@ -8037,7 +8038,7 @@
       },
       "match": {
         "source_id": "ge-match-360761",
-        "date": "2027-01-10T08:45:00",
+        "date": "10-01-2027 08:45",
         "status": "scheduled",
         "venue": "Ildeu Silvestre do Carmo",
         "phase": "Fase de grupos",
@@ -8078,7 +8079,7 @@
       },
       "match": {
         "source_id": "ge-match-360762",
-        "date": "2027-01-10T11:00:00",
+        "date": "10-01-2027 11:00",
         "status": "scheduled",
         "venue": "Ildeu Silvestre do Carmo",
         "phase": "Fase de grupos",
@@ -8119,7 +8120,7 @@
       },
       "match": {
         "source_id": "ge-match-360767",
-        "date": "2027-01-10T16:45:00",
+        "date": "10-01-2027 16:45",
         "status": "scheduled",
         "venue": "Joaquinzão",
         "phase": "Fase de grupos",
@@ -8160,7 +8161,7 @@
       },
       "match": {
         "source_id": "ge-match-360768",
-        "date": "2027-01-10T19:00:00",
+        "date": "10-01-2027 19:00",
         "status": "scheduled",
         "venue": "Joaquinzão",
         "phase": "Fase de grupos",
@@ -8201,7 +8202,7 @@
       },
       "match": {
         "source_id": "ge-match-360773",
-        "date": "2027-01-10T08:45:00",
+        "date": "10-01-2027 08:45",
         "status": "scheduled",
         "venue": "Dario Rodrigues Leite",
         "phase": "Fase de grupos",
@@ -8242,7 +8243,7 @@
       },
       "match": {
         "source_id": "ge-match-360774",
-        "date": "2027-01-10T11:00:00",
+        "date": "10-01-2027 11:00",
         "status": "scheduled",
         "venue": "Dario Rodrigues Leite",
         "phase": "Fase de grupos",
@@ -8283,7 +8284,7 @@
       },
       "match": {
         "source_id": "ge-match-360779",
-        "date": "2027-01-11T16:45:00",
+        "date": "11-01-2027 16:45",
         "status": "scheduled",
         "venue": "Arena Barueri",
         "phase": "Fase de grupos",
@@ -8324,7 +8325,7 @@
       },
       "match": {
         "source_id": "ge-match-360780",
-        "date": "2027-01-11T19:00:00",
+        "date": "11-01-2027 19:00",
         "status": "scheduled",
         "venue": "Arena Barueri",
         "phase": "Fase de grupos",
@@ -8365,7 +8366,7 @@
       },
       "match": {
         "source_id": "ge-match-360785",
-        "date": "2027-01-10T15:00:00",
+        "date": "10-01-2027 15:00",
         "status": "scheduled",
         "venue": "Santana de Parnaíba",
         "phase": "Fase de grupos",
@@ -8406,7 +8407,7 @@
       },
       "match": {
         "source_id": "ge-match-360786",
-        "date": "2027-01-10T17:15:00",
+        "date": "10-01-2027 17:15",
         "status": "scheduled",
         "venue": "Santana de Parnaíba",
         "phase": "Fase de grupos",
@@ -8447,7 +8448,7 @@
       },
       "match": {
         "source_id": "ge-match-360791",
-        "date": "2027-01-10T08:45:00",
+        "date": "10-01-2027 08:45",
         "status": "scheduled",
         "venue": "Prefeito José Liberatti",
         "phase": "Fase de grupos",
@@ -8488,7 +8489,7 @@
       },
       "match": {
         "source_id": "ge-match-360792",
-        "date": "2027-01-10T11:00:00",
+        "date": "10-01-2027 11:00",
         "status": "scheduled",
         "venue": "Prefeito José Liberatti",
         "phase": "Fase de grupos",
@@ -8529,7 +8530,7 @@
       },
       "match": {
         "source_id": "ge-match-360797",
-        "date": "2027-01-10T15:00:00",
+        "date": "10-01-2027 15:00",
         "status": "scheduled",
         "venue": "CERET",
         "phase": "Fase de grupos",
@@ -8570,7 +8571,7 @@
       },
       "match": {
         "source_id": "ge-match-360798",
-        "date": "2027-01-10T17:15:00",
+        "date": "10-01-2027 17:15",
         "status": "scheduled",
         "venue": "CERET",
         "phase": "Fase de grupos",
@@ -8611,7 +8612,7 @@
       },
       "match": {
         "source_id": "ge-match-360803",
-        "date": "2027-01-10T12:45:00",
+        "date": "10-01-2027 12:45",
         "status": "scheduled",
         "venue": "Comendador Souza",
         "phase": "Fase de grupos",
@@ -8652,7 +8653,7 @@
       },
       "match": {
         "source_id": "ge-match-360804",
-        "date": "2027-01-10T15:00:00",
+        "date": "10-01-2027 15:00",
         "status": "scheduled",
         "venue": "Comendador Souza",
         "phase": "Fase de grupos",
@@ -8693,7 +8694,7 @@
       },
       "match": {
         "source_id": "ge-match-360809",
-        "date": "2027-01-09T12:45:00",
+        "date": "09-01-2027 12:45",
         "status": "scheduled",
         "venue": "Rua Javari",
         "phase": "Fase de grupos",
@@ -8734,7 +8735,7 @@
       },
       "match": {
         "source_id": "ge-match-360810",
-        "date": "2027-01-09T15:00:00",
+        "date": "09-01-2027 15:00",
         "status": "scheduled",
         "venue": "Rua Javari",
         "phase": "Fase de grupos",
@@ -8775,7 +8776,7 @@
       },
       "match": {
         "source_id": "ge-match-360815",
-        "date": "2027-01-11T18:45:00",
+        "date": "11-01-2027 18:45",
         "status": "scheduled",
         "venue": "Bruno José Daniel",
         "phase": "Fase de grupos",
@@ -8816,7 +8817,7 @@
       },
       "match": {
         "source_id": "ge-match-360816",
-        "date": "2027-01-11T21:00:00",
+        "date": "11-01-2027 21:00",
         "status": "scheduled",
         "venue": "Bruno José Daniel",
         "phase": "Fase de grupos",
@@ -8857,7 +8858,7 @@
       },
       "match": {
         "source_id": "ge-match-360821",
-        "date": "2026-01-10T08:45:00",
+        "date": "10-01-2026 08:45",
         "status": "scheduled",
         "venue": "Ibrachina Arena",
         "phase": "Fase de grupos",
@@ -8898,7 +8899,7 @@
       },
       "match": {
         "source_id": "ge-match-360822",
-        "date": "2026-01-10T11:00:00",
+        "date": "10-01-2026 11:00",
         "status": "scheduled",
         "venue": "Ibrachina Arena",
         "phase": "Fase de grupos",

@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "Supercopa Rei do Brasil 2027",
     "slug": "supercopa-rei-do-brasil-2027",
@@ -56,7 +57,7 @@
       },
       "match": {
         "source_id": "ge-match-359372",
-        "date": "2027-01-24",
+        "date": "24-01-2027",
         "status": "scheduled",
         "venue": "",
         "phase": "Final",

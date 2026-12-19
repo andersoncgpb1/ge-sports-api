@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "copa do mundo de clubes 2025",
     "slug": "copa-do-mundo-de-clubes-2025",
@@ -56,7 +57,7 @@
       },
       "match": {
         "source_id": "ge-match-340216",
-        "date": "2025-07-13T16:00",
+        "date": "13-07-2025 16:00",
         "status": "finished",
         "venue": "Nova Jersey",
         "phase": "",

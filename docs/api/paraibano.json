@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:16:37.958954+00:00",
+  "generated_at": "19-12-2026 14:25:49",
+  "timezone": "UTC-3",
   "competition": {
     "name": "paraibano 2027",
     "slug": "paraibano-2027",
@@ -129,7 +130,7 @@
       },
       "match": {
         "source_id": "ge-match-359727",
-        "date": "2027-01-16",
+        "date": "16-01-2027",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -170,7 +171,7 @@
       },
       "match": {
         "source_id": "ge-match-359728",
-        "date": "2027-01-16",
+        "date": "16-01-2027",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -211,7 +212,7 @@
       },
       "match": {
         "source_id": "ge-match-359729",
-        "date": "2027-01-16",
+        "date": "16-01-2027",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -252,7 +253,7 @@
       },
       "match": {
         "source_id": "ge-match-359730",
-        "date": "2027-01-16",
+        "date": "16-01-2027",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -293,7 +294,7 @@
       },
       "match": {
         "source_id": "ge-match-359731",
-        "date": "2027-01-16",
+        "date": "16-01-2027",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2022,119 +2023,119 @@
           "position": 1,
           "team": "Atlético Santa Rita",
           "values": {
-            "gols-contra": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Atlético-PB",
           "values": {
-            "aproveitamento": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0,
-            "gols-contra": 0,
             "jogos": 0,
-            "pontos": 0
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Botafogo-PB",
           "values": {
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "derrotas": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
+            "derrotas": 0,
+            "empates": 0,
             "jogos": 0,
             "pontos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
-            "empates": 0
+            "aproveitamento": 0
           }
         },
         {
           "position": 1,
           "team": "Campinense",
           "values": {
-            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
-            "vitorias": 0
+            "jogos": 0,
+            "vitorias": 0,
+            "empates": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Cruzeiro-PB",
           "values": {
-            "jogos": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "aproveitamento": 0,
             "gols-pro": 0,
-            "vitorias": 0
+            "jogos": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Esporte de Patos",
           "values": {
-            "jogos": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
+            "vitorias": 0,
             "empates": 0,
             "gols-pro": 0,
-            "gols-contra": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0
+            "jogos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Nacional de Patos",
           "values": {
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "derrotas": 0,
-            "gols-pro": 0
+            "aproveitamento": 0
           }
         },
         {
           "position": 1,
           "team": "Serra Branca",
           "values": {
-            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0,
-            "vitorias": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
             "saldo-de-gols": 0
           }
         },
@@ -2142,30 +2143,30 @@
           "position": 1,
           "team": "Sousa",
           "values": {
-            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
-            "derrotas": 0,
             "pontos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-pro": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Treze",
           "values": {
-            "empates": 0,
-            "gols-pro": 0,
-            "vitorias": 0,
-            "pontos": 0,
+            "gols-contra": 0,
             "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "gols-contra": 0,
-            "jogos": 0
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0
           }
         }
       ]
