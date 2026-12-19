@@ -1,6 +1,6 @@
 {
   "api_version": "2.0",
-  "generated_at": "2026-12-19T01:07:57.955080+00:00",
+  "generated_at": "2026-12-19T06:20:12.507970+00:00",
   "competition": {
     "name": "Pernambucano 2026",
     "slug": "pernambucano-2026",
@@ -4952,90 +4952,90 @@
           "position": 1,
           "team": "Petrolina",
           "values": {
-            "derrotas": 0,
+            "vitorias": 4,
             "empates": 1,
             "gols-contra": 2,
             "gols-pro": 12,
             "jogos": 5,
-            "pontos": 13,
-            "saldo-de-gols": 10,
             "aproveitamento": 86.67,
-            "vitorias": 4
+            "derrotas": 0,
+            "pontos": 13,
+            "saldo-de-gols": 10
           }
         },
         {
           "position": 2,
           "team": "FácilNet",
           "values": {
-            "gols-contra": 3,
-            "derrotas": 0,
-            "empates": 1,
-            "jogos": 5,
             "pontos": 13,
             "saldo-de-gols": 9,
             "vitorias": 4,
             "aproveitamento": 86.67,
-            "gols-pro": 12
+            "derrotas": 0,
+            "empates": 1,
+            "gols-contra": 3,
+            "gols-pro": 12,
+            "jogos": 5
           }
         },
         {
           "position": 3,
           "team": "Afogados",
           "values": {
-            "gols-pro": 7,
+            "derrotas": 3,
+            "empates": 0,
             "jogos": 5,
             "pontos": 6,
+            "saldo-de-gols": 1,
             "vitorias": 2,
             "aproveitamento": 40,
-            "empates": 0,
-            "saldo-de-gols": 1,
-            "derrotas": 3,
-            "gols-contra": 6
+            "gols-contra": 6,
+            "gols-pro": 7
           }
         },
         {
           "position": 4,
           "team": "Salgueiro",
           "values": {
-            "aproveitamento": 33.33,
-            "empates": 2,
             "jogos": 5,
+            "pontos": 5,
             "saldo-de-gols": -1,
             "vitorias": 1,
             "derrotas": 2,
-            "gols-contra": 6,
+            "empates": 2,
             "gols-pro": 5,
-            "pontos": 5
+            "aproveitamento": 33.33,
+            "gols-contra": 6
           }
         },
         {
           "position": 5,
           "team": "1º de Maio-PE",
           "values": {
-            "saldo-de-gols": -5,
             "aproveitamento": 26.67,
             "derrotas": 3,
-            "gols-contra": 11,
+            "jogos": 5,
             "pontos": 4,
-            "vitorias": 1,
             "empates": 1,
+            "gols-contra": 11,
             "gols-pro": 6,
-            "jogos": 5
+            "saldo-de-gols": -5,
+            "vitorias": 1
           }
         },
         {
           "position": 6,
           "team": "Ferroviário do Cabo",
           "values": {
+            "saldo-de-gols": -14,
+            "vitorias": 0,
             "aproveitamento": 6.67,
             "empates": 1,
             "gols-contra": 18,
             "gols-pro": 4,
             "jogos": 5,
-            "saldo-de-gols": -14,
-            "derrotas": 4,
             "pontos": 1,
-            "vitorias": 0
+            "derrotas": 4
           }
         }
       ]
@@ -5105,58 +5105,58 @@
           "position": 1,
           "team": "Central",
           "values": {
-            "saldo-de-gols": 5,
+            "gols-contra": 4,
+            "pontos": 12,
             "vitorias": 4,
+            "derrotas": 1,
             "empates": 0,
             "jogos": 5,
-            "gols-contra": 4,
-            "gols-pro": 9,
-            "pontos": 12,
+            "saldo-de-gols": 5,
             "aproveitamento": 80,
-            "derrotas": 1
+            "gols-pro": 9
           }
         },
         {
           "position": 2,
           "team": "Ypiranga-PE",
           "values": {
-            "vitorias": 2,
-            "gols-contra": 5,
-            "pontos": 7,
-            "saldo-de-gols": 0,
-            "gols-pro": 5,
-            "jogos": 5,
             "aproveitamento": 46.67,
             "derrotas": 2,
-            "empates": 1
+            "empates": 1,
+            "pontos": 7,
+            "vitorias": 2,
+            "gols-contra": 5,
+            "gols-pro": 5,
+            "jogos": 5,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 3,
           "team": "Belo Jardim",
           "values": {
-            "pontos": 6,
-            "saldo-de-gols": 2,
+            "vitorias": 1,
             "derrotas": 1,
             "empates": 3,
+            "gols-pro": 6,
+            "pontos": 6,
+            "aproveitamento": 40,
             "gols-contra": 4,
             "jogos": 5,
-            "aproveitamento": 40,
-            "gols-pro": 6,
-            "vitorias": 1
+            "saldo-de-gols": 2
           }
         },
         {
           "position": 4,
           "team": "Chã Grande",
           "values": {
-            "derrotas": 1,
-            "gols-pro": 4,
-            "jogos": 5,
-            "pontos": 6,
             "aproveitamento": 40,
-            "empates": 3,
+            "derrotas": 1,
             "gols-contra": 4,
+            "jogos": 5,
+            "empates": 3,
+            "gols-pro": 4,
+            "pontos": 6,
             "saldo-de-gols": 0,
             "vitorias": 1
           }
@@ -5165,30 +5165,30 @@
           "position": 5,
           "team": "Pesqueira",
           "values": {
-            "jogos": 5,
-            "saldo-de-gols": -1,
-            "derrotas": 2,
+            "gols-pro": 4,
+            "vitorias": 1,
+            "aproveitamento": 33.33,
             "empates": 2,
             "gols-contra": 5,
-            "gols-pro": 4,
+            "jogos": 5,
             "pontos": 5,
-            "vitorias": 1,
-            "aproveitamento": 33.33
+            "saldo-de-gols": -1,
+            "derrotas": 2
           }
         },
         {
           "position": 6,
           "team": "Porto-PE",
           "values": {
-            "aproveitamento": 26.67,
-            "pontos": 4,
-            "saldo-de-gols": -6,
-            "gols-pro": 4,
-            "jogos": 5,
-            "vitorias": 1,
             "derrotas": 3,
             "empates": 1,
-            "gols-contra": 10
+            "gols-contra": 10,
+            "gols-pro": 4,
+            "jogos": 5,
+            "pontos": 4,
+            "aproveitamento": 26.67,
+            "saldo-de-gols": -6,
+            "vitorias": 1
           }
         }
       ]
@@ -5258,59 +5258,59 @@
           "position": 1,
           "team": "Jaguar",
           "values": {
-            "jogos": 5,
-            "pontos": 10,
-            "saldo-de-gols": 5,
             "empates": 1,
-            "derrotas": 1,
-            "gols-contra": 6,
             "gols-pro": 11,
+            "jogos": 5,
             "vitorias": 3,
-            "aproveitamento": 66.67
+            "aproveitamento": 66.67,
+            "derrotas": 1,
+            "saldo-de-gols": 5,
+            "gols-contra": 6,
+            "pontos": 10
           }
         },
         {
           "position": 2,
           "team": "Atlético-PE",
           "values": {
-            "jogos": 5,
+            "gols-pro": 5,
             "pontos": 9,
             "saldo-de-gols": 2,
-            "derrotas": 2,
-            "empates": 0,
             "gols-contra": 3,
-            "gols-pro": 5,
+            "jogos": 5,
             "vitorias": 3,
-            "aproveitamento": 60
+            "aproveitamento": 60,
+            "derrotas": 2,
+            "empates": 0
           }
         },
         {
           "position": 3,
           "team": "Centro Limoeirense",
           "values": {
+            "empates": 2,
+            "gols-pro": 4,
+            "pontos": 8,
+            "saldo-de-gols": 0,
+            "vitorias": 2,
             "aproveitamento": 53.33,
             "derrotas": 1,
             "gols-contra": 4,
-            "pontos": 8,
-            "vitorias": 2,
-            "empates": 2,
-            "gols-pro": 4,
-            "jogos": 5,
-            "saldo-de-gols": 0
+            "jogos": 5
           }
         },
         {
           "position": 4,
           "team": "Serrano-PE",
           "values": {
+            "vitorias": 1,
             "aproveitamento": 33.33,
-            "derrotas": 2,
+            "empates": 2,
+            "gols-pro": 6,
             "jogos": 5,
             "saldo-de-gols": -1,
-            "vitorias": 1,
-            "empates": 2,
+            "derrotas": 2,
             "gols-contra": 7,
-            "gols-pro": 6,
             "pontos": 5
           }
         },
@@ -5318,30 +5318,30 @@
           "position": 5,
           "team": "Santa Fé-PE",
           "values": {
-            "gols-contra": 8,
-            "gols-pro": 5,
+            "saldo-de-gols": -3,
+            "vitorias": 1,
+            "aproveitamento": 33.33,
             "jogos": 5,
             "pontos": 5,
-            "saldo-de-gols": -3,
-            "aproveitamento": 33.33,
+            "gols-pro": 5,
             "derrotas": 2,
             "empates": 2,
-            "vitorias": 1
+            "gols-contra": 8
           }
         },
         {
           "position": 6,
           "team": "Águia",
           "values": {
-            "gols-contra": 5,
-            "gols-pro": 2,
-            "jogos": 5,
-            "saldo-de-gols": -3,
             "vitorias": 1,
             "aproveitamento": 26.67,
-            "empates": 1,
             "derrotas": 3,
-            "pontos": 4
+            "gols-contra": 5,
+            "pontos": 4,
+            "saldo-de-gols": -3,
+            "empates": 1,
+            "gols-pro": 2,
+            "jogos": 5
           }
         }
       ]
@@ -5412,89 +5412,89 @@
           "team": "América-PE",
           "values": {
             "aproveitamento": 73.33,
-            "vitorias": 3,
-            "saldo-de-gols": 10,
+            "gols-pro": 11,
+            "jogos": 5,
             "derrotas": 0,
             "empates": 2,
             "gols-contra": 1,
-            "gols-pro": 11,
-            "jogos": 5,
-            "pontos": 11
+            "pontos": 11,
+            "saldo-de-gols": 10,
+            "vitorias": 3
           }
         },
         {
           "position": 2,
           "team": "Íbis",
           "values": {
-            "jogos": 5,
-            "aproveitamento": 60,
-            "empates": 3,
-            "gols-contra": 5,
             "gols-pro": 9,
             "pontos": 9,
             "saldo-de-gols": 4,
+            "aproveitamento": 60,
+            "derrotas": 0,
+            "jogos": 5,
             "vitorias": 2,
-            "derrotas": 0
+            "empates": 3,
+            "gols-contra": 5
           }
         },
         {
           "position": 3,
           "team": "Ipojuca",
           "values": {
+            "gols-pro": 4,
+            "jogos": 5,
+            "pontos": 6,
+            "saldo-de-gols": 0,
+            "vitorias": 1,
+            "empates": 3,
             "derrotas": 1,
             "gols-contra": 4,
-            "saldo-de-gols": 0,
-            "pontos": 6,
-            "vitorias": 1,
-            "aproveitamento": 40,
-            "empates": 3,
-            "gols-pro": 4,
-            "jogos": 5
+            "aproveitamento": 40
           }
         },
         {
           "position": 4,
           "team": "Vera Cruz",
           "values": {
-            "pontos": 5,
-            "saldo-de-gols": 0,
             "aproveitamento": 33.33,
-            "derrotas": 2,
             "empates": 2,
-            "vitorias": 1,
+            "jogos": 5,
+            "derrotas": 2,
             "gols-contra": 4,
             "gols-pro": 4,
-            "jogos": 5
+            "pontos": 5,
+            "saldo-de-gols": 0,
+            "vitorias": 1
           }
         },
         {
           "position": 5,
           "team": "Guarany de Camaragibe",
           "values": {
-            "gols-contra": 13,
-            "pontos": 3,
-            "saldo-de-gols": -9,
+            "aproveitamento": 40,
             "derrotas": 3,
             "empates": 0,
+            "gols-contra": 13,
             "gols-pro": 4,
             "jogos": 5,
-            "vitorias": 2,
-            "aproveitamento": 40
+            "pontos": 3,
+            "saldo-de-gols": -9,
+            "vitorias": 2
           }
         },
         {
           "position": 6,
           "team": "Sete de Setembro-PE",
           "values": {
-            "derrotas": 3,
-            "jogos": 5,
-            "pontos": 2,
-            "saldo-de-gols": -5,
-            "vitorias": 0,
             "aproveitamento": 13.33,
+            "derrotas": 3,
             "empates": 2,
+            "gols-pro": 3,
+            "pontos": 2,
             "gols-contra": 8,
-            "gols-pro": 3
+            "jogos": 5,
+            "saldo-de-gols": -5,
+            "vitorias": 0
           }
         }
       ]
@@ -5564,30 +5564,30 @@
           "position": 1,
           "team": "Central",
           "values": {
-            "saldo-de-gols": 3,
-            "vitorias": 2,
             "aproveitamento": 66.67,
             "derrotas": 1,
             "empates": 0,
-            "pontos": 6,
+            "jogos": 3,
+            "saldo-de-gols": 3,
+            "vitorias": 2,
             "gols-contra": 3,
             "gols-pro": 6,
-            "jogos": 3
+            "pontos": 6
           }
         },
         {
           "position": 2,
           "team": "Íbis",
           "values": {
-            "gols-pro": 4,
-            "jogos": 3,
-            "gols-contra": 5,
             "pontos": 4,
             "saldo-de-gols": -1,
-            "vitorias": 1,
             "aproveitamento": 44.44,
             "derrotas": 1,
-            "empates": 1
+            "empates": 1,
+            "gols-contra": 5,
+            "gols-pro": 4,
+            "jogos": 3,
+            "vitorias": 1
           }
         },
         {
@@ -5596,27 +5596,27 @@
           "values": {
             "aproveitamento": 44.44,
             "derrotas": 1,
-            "pontos": 4,
-            "saldo-de-gols": -1,
             "empates": 1,
-            "gols-contra": 4,
             "gols-pro": 3,
+            "saldo-de-gols": -1,
+            "vitorias": 1,
+            "gols-contra": 4,
             "jogos": 3,
-            "vitorias": 1
+            "pontos": 4
           }
         },
         {
           "position": 4,
           "team": "América-PE",
           "values": {
-            "aproveitamento": 33.33,
-            "empates": 0,
-            "gols-pro": 4,
-            "pontos": 3,
-            "vitorias": 1,
-            "derrotas": 2,
             "gols-contra": 5,
+            "gols-pro": 4,
             "jogos": 3,
+            "vitorias": 1,
+            "aproveitamento": 33.33,
+            "derrotas": 2,
+            "empates": 0,
+            "pontos": 3,
             "saldo-de-gols": -1
           }
         }
@@ -5687,74 +5687,74 @@
           "position": 1,
           "team": "Decisão",
           "values": {
-            "derrotas": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
             "aproveitamento": 0,
-            "empates": 0,
-            "jogos": 0,
+            "gols-contra": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Maguary",
           "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Náutico",
           "values": {
-            "aproveitamento": 0,
-            "empates": 0,
-            "gols-contra": 0,
+            "jogos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "derrotas": 0,
             "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0
+            "gols-contra": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Retrô",
           "values": {
-            "gols-pro": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
-            "empates": 0,
-            "gols-contra": 0,
             "jogos": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0
+            "derrotas": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Santa Cruz",
           "values": {
-            "gols-contra": 0,
-            "pontos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
+            "vitorias": 0,
+            "empates": 0,
             "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0
           }
         },
@@ -5762,75 +5762,75 @@
           "position": 1,
           "team": "Sport",
           "values": {
-            "gols-pro": 0,
-            "vitorias": 0,
-            "derrotas": 0,
+            "aproveitamento": 0,
             "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
+            "derrotas": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "gols-contra": 0
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Vitória-PE",
           "values": {
-            "aproveitamento": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
+            "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0
+            "pontos": 0
           }
         },
         {
           "position": 8,
           "team": "Íbis",
           "values": {
-            "gols-pro": 0,
-            "pontos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
             "empates": 0,
-            "gols-contra": 0
+            "vitorias": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 9,
           "team": "Central",
           "values": {
+            "derrotas": 0,
+            "gols-contra": 0,
+            "jogos": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
             "pontos": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0
+            "saldo-de-gols": 0,
+            "empates": 0
           }
         },
         {
           "position": 10,
           "team": "Petrolina",
           "values": {
-            "aproveitamento": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
             "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "jogos": 0
           }
         }
       ]

@@ -1,6 +1,6 @@
 {
   "api_version": "2.0",
-  "generated_at": "2026-12-19T01:07:57.955080+00:00",
+  "generated_at": "2026-12-19T06:20:12.507970+00:00",
   "competition": {
     "name": "NBB 2026/27",
     "slug": "nbb-2026-27-2026",
@@ -19,7 +19,7 @@
     "matches": 250,
     "standings": 1,
     "live": 0,
-    "today": 4
+    "today": 1
   },
   "captured_endpoints": [
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-nbb-2026-2027%22%2C%22championshipSlug%22%3A%22nbb%22%2C%22championshipEditionSlug%22%3A%22nbb-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A10%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
@@ -329,12 +329,12 @@
       "match": {
         "source_id": "ge-match-357939",
         "date": "2026-12-18T20:15:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Nilson Nelson",
         "phase": "Primeira fase",
         "round": "18ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 84,
+        "away_score": 90,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -10991,14 +10991,14 @@
           "position": 1,
           "team": "Minas",
           "values": {
-            "pontos": 25,
-            "saldo-cestas": 238,
-            "vitorias": 12,
-            "aproveitamento": 96.15,
             "cestas-contra": 869,
             "cestas-pro": 1107,
             "derrotas": 1,
-            "jogos": 13
+            "jogos": 13,
+            "pontos": 25,
+            "saldo-cestas": 238,
+            "vitorias": 12,
+            "aproveitamento": 96.15
           }
         },
         {
@@ -11019,42 +11019,42 @@
           "position": 3,
           "team": "Unifacisa",
           "values": {
-            "pontos": 27,
-            "saldo-cestas": 113,
             "vitorias": 12,
             "aproveitamento": 90,
             "cestas-contra": 1125,
             "cestas-pro": 1238,
             "derrotas": 3,
-            "jogos": 15
+            "jogos": 15,
+            "pontos": 27,
+            "saldo-cestas": 113
           }
         },
         {
           "position": 4,
           "team": "Franca",
           "values": {
-            "cestas-pro": 1054,
-            "derrotas": 3,
-            "jogos": 13,
-            "pontos": 23,
             "saldo-cestas": 158,
             "vitorias": 10,
             "aproveitamento": 88.46,
-            "cestas-contra": 896
+            "cestas-contra": 896,
+            "cestas-pro": 1054,
+            "derrotas": 3,
+            "jogos": 13,
+            "pontos": 23
           }
         },
         {
           "position": 5,
           "team": "Pinheiros",
           "values": {
-            "cestas-contra": 896,
-            "cestas-pro": 987,
+            "vitorias": 10,
+            "aproveitamento": 88.46,
+            "cestas-contra": 980,
+            "cestas-pro": 1077,
             "derrotas": 3,
-            "jogos": 12,
-            "pontos": 21,
-            "saldo-cestas": 91,
-            "vitorias": 9,
-            "aproveitamento": 87.5
+            "jogos": 13,
+            "pontos": 23,
+            "saldo-cestas": 97
           }
         },
         {
@@ -11075,14 +11075,14 @@
           "position": 7,
           "team": "Flamengo",
           "values": {
-            "cestas-pro": 1081,
-            "derrotas": 5,
-            "jogos": 13,
-            "pontos": 21,
             "saldo-cestas": 82,
             "vitorias": 8,
             "aproveitamento": 80.77,
-            "cestas-contra": 999
+            "cestas-contra": 999,
+            "cestas-pro": 1081,
+            "derrotas": 5,
+            "jogos": 13,
+            "pontos": 21
           }
         },
         {
@@ -11090,13 +11090,13 @@
           "team": "Brasília",
           "values": {
             "vitorias": 7,
-            "aproveitamento": 79.17,
-            "cestas-contra": 911,
-            "cestas-pro": 945,
-            "derrotas": 5,
-            "jogos": 12,
-            "pontos": 19,
-            "saldo-cestas": 34
+            "aproveitamento": 76.92,
+            "cestas-contra": 1001,
+            "cestas-pro": 1029,
+            "derrotas": 6,
+            "jogos": 13,
+            "pontos": 20,
+            "saldo-cestas": 28
           }
         },
         {
@@ -11117,14 +11117,14 @@
           "position": 10,
           "team": "Cruzeiro",
           "values": {
-            "cestas-pro": 1005,
-            "derrotas": 8,
             "jogos": 13,
             "pontos": 18,
             "saldo-cestas": -28,
             "vitorias": 5,
             "aproveitamento": 69.23,
-            "cestas-contra": 1033
+            "cestas-contra": 1033,
+            "cestas-pro": 1005,
+            "derrotas": 8
           }
         },
         {
@@ -11145,14 +11145,14 @@
           "position": 12,
           "team": "Bauru",
           "values": {
-            "aproveitamento": 67.86,
-            "cestas-contra": 1135,
-            "cestas-pro": 1114,
             "derrotas": 9,
             "jogos": 14,
             "pontos": 19,
             "saldo-cestas": -21,
-            "vitorias": 5
+            "vitorias": 5,
+            "aproveitamento": 67.86,
+            "cestas-contra": 1135,
+            "cestas-pro": 1114
           }
         },
         {
@@ -11173,42 +11173,42 @@
           "position": 14,
           "team": "São José",
           "values": {
+            "cestas-contra": 1182,
+            "cestas-pro": 1081,
+            "derrotas": 10,
             "jogos": 14,
             "pontos": 18,
             "saldo-cestas": -101,
             "vitorias": 4,
-            "aproveitamento": 64.29,
-            "cestas-contra": 1182,
-            "cestas-pro": 1081,
-            "derrotas": 10
+            "aproveitamento": 64.29
           }
         },
         {
           "position": 15,
           "team": "Pato Basquete",
           "values": {
-            "cestas-contra": 1121,
-            "cestas-pro": 1017,
             "derrotas": 10,
             "jogos": 14,
             "pontos": 18,
             "saldo-cestas": -104,
             "vitorias": 4,
-            "aproveitamento": 64.29
+            "aproveitamento": 64.29,
+            "cestas-contra": 1121,
+            "cestas-pro": 1017
           }
         },
         {
           "position": 16,
           "team": "Osasco",
           "values": {
-            "cestas-pro": 939,
-            "derrotas": 10,
-            "jogos": 13,
-            "pontos": 16,
             "saldo-cestas": -128,
             "vitorias": 3,
             "aproveitamento": 61.54,
-            "cestas-contra": 1067
+            "cestas-contra": 1067,
+            "cestas-pro": 939,
+            "derrotas": 10,
+            "jogos": 13,
+            "pontos": 16
           }
         },
         {
@@ -11229,14 +11229,14 @@
           "position": 18,
           "team": "Basquete Cearense",
           "values": {
-            "jogos": 15,
-            "pontos": 17,
-            "saldo-cestas": -258,
             "vitorias": 2,
             "aproveitamento": 56.67,
             "cestas-contra": 1258,
             "cestas-pro": 1000,
-            "derrotas": 13
+            "derrotas": 13,
+            "jogos": 15,
+            "pontos": 17,
+            "saldo-cestas": -258
           }
         }
       ]
