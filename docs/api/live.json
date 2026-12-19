@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 14:32:56",
+  "generated_at": "19-12-2026 14:36:07",
   "timezone": "UTC-3",
   "total": 4,
   "matches": [
@@ -150,8 +150,8 @@
         "venue": "Anfield",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/19-12-2026/Liverpool-Tottenham.ghtml"
