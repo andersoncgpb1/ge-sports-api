@@ -1,6 +1,48 @@
 {
-  "generated_at": "20-12-2026 03:33:45",
+  "generated_at": "20-12-2026 09:49:09",
   "timezone": "UTC-3",
-  "total": 0,
-  "matches": []
+  "total": 1,
+  "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-2619",
+        "slug": "fiorentina-2619",
+        "name": "Fiorentina",
+        "short_name": "FIO",
+        "abbreviation": "FIO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/08/25/fiorentina-svg-54872.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2618",
+        "slug": "bologna-2618",
+        "name": "Bologna",
+        "short_name": "BOL",
+        "abbreviation": "BOL",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/05/17/Bologna_ITA-01.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355431",
+        "date": "20-12-2026 08:30",
+        "status": "live",
+        "venue": "Artemio Franchi (Florença)",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Italiano 2026",
+        "slug": "campeonato-italiano-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-italiano-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
+      }
+    }
+  ]
 }

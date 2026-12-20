@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "campeonato": "Campeonato Italiano 2026",
+    "rodada": "",
+    "status": "live",
+    "data": "20-12-2026",
+    "hora": "08:30",
+    "data_hora": "20-12-2026 08:30",
+    "estadio": "Artemio Franchi (Florença)",
+    "mandante": "Fiorentina",
+    "mandante_sigla": "FIO",
+    "mandante_escudo": "https://s.sde.globo.com/media/organizations/2022/08/25/fiorentina-svg-54872.svg",
+    "gols_mandante": "",
+    "visitante": "Bologna",
+    "visitante_sigla": "BOL",
+    "visitante_escudo": "https://s.sde.globo.com/media/teams/2024/05/17/Bologna_ITA-01.svg",
+    "gols_visitante": "",
+    "placar": "x"
+  }
+]

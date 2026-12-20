@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 03:33:45",
+  "generated_at": "20-12-2026 09:49:09",
   "timezone": "UTC-3",
   "competition": {
     "name": "Copa Mato Grosso do Sul 2026",
@@ -798,14 +798,14 @@
           "position": 1,
           "team": "Dourados",
           "values": {
+            "jogos": 4,
             "aproveitamento": 100,
             "derrotas": 0,
             "empates": 0,
-            "gols-contra": 3,
-            "jogos": 4,
-            "saldo-de-gols": 10,
             "gols-pro": 13,
+            "gols-contra": 3,
             "pontos": 12,
+            "saldo-de-gols": 10,
             "vitorias": 4
           }
         },
@@ -813,30 +813,30 @@
           "position": 2,
           "team": "Naviraiense",
           "values": {
-            "derrotas": 3,
+            "gols-pro": 6,
             "pontos": 3,
             "saldo-de-gols": -2,
-            "jogos": 4,
             "vitorias": 1,
-            "aproveitamento": 25,
+            "derrotas": 3,
             "empates": 0,
             "gols-contra": 8,
-            "gols-pro": 6
+            "aproveitamento": 25,
+            "jogos": 4
           }
         },
         {
           "position": 3,
           "team": "Sete de Dourados",
           "values": {
-            "aproveitamento": 25,
-            "gols-pro": 3,
-            "saldo-de-gols": -8,
+            "vitorias": 1,
+            "empates": 0,
             "jogos": 4,
             "pontos": 3,
-            "vitorias": 1,
+            "saldo-de-gols": -8,
+            "aproveitamento": 25,
             "derrotas": 3,
-            "empates": 0,
-            "gols-contra": 11
+            "gols-contra": 11,
+            "gols-pro": 3
           }
         }
       ]
@@ -907,28 +907,28 @@
           "team": "Pantanal",
           "values": {
             "derrotas": 1,
-            "gols-contra": 2,
-            "jogos": 4,
+            "gols-pro": 5,
             "saldo-de-gols": 3,
-            "vitorias": 1,
             "aproveitamento": 41.67,
             "empates": 2,
-            "gols-pro": 5,
-            "pontos": 5
+            "gols-contra": 2,
+            "jogos": 4,
+            "pontos": 5,
+            "vitorias": 1
           }
         },
         {
           "position": 2,
           "team": "União ABC",
           "values": {
-            "saldo-de-gols": -3,
-            "vitorias": 1,
-            "aproveitamento": 41.67,
-            "derrotas": 1,
-            "gols-pro": 4,
             "jogos": 4,
+            "saldo-de-gols": -3,
+            "derrotas": 1,
             "empates": 2,
             "gols-contra": 7,
+            "vitorias": 1,
+            "aproveitamento": 41.67,
+            "gols-pro": 4,
             "pontos": 5
           }
         },
@@ -936,15 +936,15 @@
           "position": 3,
           "team": "São Gabriel-MS",
           "values": {
-            "empates": 4,
+            "derrotas": 0,
             "gols-contra": 4,
             "gols-pro": 4,
-            "pontos": 4,
-            "aproveitamento": 33.33,
-            "jogos": 4,
             "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0
+            "aproveitamento": 33.33,
+            "empates": 4,
+            "jogos": 4,
+            "pontos": 4,
+            "vitorias": 0
           }
         }
       ]

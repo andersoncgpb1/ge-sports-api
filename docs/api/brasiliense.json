@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 03:33:45",
+  "generated_at": "20-12-2026 09:49:09",
   "timezone": "UTC-3",
   "competition": {
     "name": "brasiliense 2027",
@@ -2023,15 +2023,15 @@
           "position": 1,
           "team": "Brasiliense",
           "values": {
-            "aproveitamento": 0,
-            "empates": 0,
-            "gols-pro": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
             "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0
           }
         },
         {
@@ -2039,57 +2039,57 @@
           "team": "Canaã-DF",
           "values": {
             "aproveitamento": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "derrotas": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Capital-DF",
           "values": {
+            "derrotas": 0,
             "gols-contra": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "empates": 0,
             "gols-pro": 0,
             "pontos": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "empates": 0,
-            "jogos": 0
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Ceilândia",
           "values": {
-            "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "vitorias": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0
+            "vitorias": 0,
+            "derrotas": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Gama",
           "values": {
-            "aproveitamento": 0,
             "empates": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
             "pontos": 0,
             "vitorias": 0
           }
@@ -2098,30 +2098,30 @@
           "position": 1,
           "team": "Paranoá",
           "values": {
-            "empates": 0,
-            "vitorias": 0,
             "derrotas": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Real Brasília",
           "values": {
-            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "pontos": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "derrotas": 0
+            "vitorias": 0
           }
         },
         {
@@ -2130,11 +2130,11 @@
           "values": {
             "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
+            "derrotas": 0,
+            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0
           }
@@ -2143,30 +2143,30 @@
           "position": 1,
           "team": "Sobradinho",
           "values": {
-            "empates": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "empates": 0,
             "jogos": 0,
             "pontos": 0,
-            "gols-contra": 0,
-            "gols-pro": 0
+            "aproveitamento": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Taguatinga",
           "values": {
-            "empates": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "empates": 0,
+            "gols-contra": 0,
             "jogos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0
           }
         }
       ]
