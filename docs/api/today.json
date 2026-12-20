@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 09:49:09",
+  "generated_at": "20-12-2026 09:52:58",
   "timezone": "UTC-3",
   "date": "20-12-2026",
   "total": 34,
@@ -129,88 +129,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-4436",
-        "slug": "brighton-4436",
-        "name": "Brighton",
-        "short_name": "BFC",
-        "abbreviation": "BFC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/04/25/Brighton_xcDfo4Q.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6400",
-        "slug": "ipswich-6400",
-        "name": "Ipswich",
-        "short_name": "IPT",
-        "abbreviation": "IPT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/03/ipswich-town-svg-81975.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354586",
-        "date": "20-12-2026 11:00",
-        "status": "scheduled",
-        "venue": "Falmer Stadium",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Premier League 2026",
-        "slug": "premier-league-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-premier-league-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2674",
-        "slug": "sunderland-2674",
-        "name": "Sunderland",
-        "short_name": "SUN",
-        "abbreviation": "SUN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-3675",
-        "slug": "crystal-palace-3675",
-        "name": "Crystal Palace",
-        "short_name": "CPA",
-        "abbreviation": "CPA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354592",
-        "date": "20-12-2026 11:00",
-        "status": "scheduled",
-        "venue": "Stadium of Light",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Premier League 2026",
-        "slug": "premier-league-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-premier-league-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-3521",
         "slug": "torino-3521",
         "name": "Torino",
@@ -289,6 +207,88 @@
         "source_id": "ge-api-campeonato-italiano-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4436",
+        "slug": "brighton-4436",
+        "name": "Brighton",
+        "short_name": "BFC",
+        "abbreviation": "BFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/04/25/Brighton_xcDfo4Q.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6400",
+        "slug": "ipswich-6400",
+        "name": "Ipswich",
+        "short_name": "IPT",
+        "abbreviation": "IPT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/03/ipswich-town-svg-81975.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354586",
+        "date": "20-12-2026 11:00",
+        "status": "scheduled",
+        "venue": "Falmer Stadium",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2674",
+        "slug": "sunderland-2674",
+        "name": "Sunderland",
+        "short_name": "SUN",
+        "abbreviation": "SUN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3675",
+        "slug": "crystal-palace-3675",
+        "name": "Crystal Palace",
+        "short_name": "CPA",
+        "abbreviation": "CPA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354592",
+        "date": "20-12-2026 11:00",
+        "status": "scheduled",
+        "venue": "Stadium of Light",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
       }
     },
     {
@@ -498,47 +498,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-2663",
-        "slug": "arsenal-2663",
-        "name": "Arsenal",
-        "short_name": "ARS",
-        "abbreviation": "ARS",
-        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/arsenal.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2662",
-        "slug": "manchester-united-2662",
-        "name": "Manchester United",
-        "short_name": "MAN",
-        "abbreviation": "MAN",
-        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/manchester-united.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354583",
-        "date": "20-12-2026 13:30",
-        "status": "scheduled",
-        "venue": "Arsenal Stadium",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/20-12-2026/Arsenal-Manchesterunited.ghtml"
-      },
-      "competition": {
-        "name": "Premier League 2026",
-        "slug": "premier-league-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-premier-league-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-4833",
         "slug": "union-berlin-4833",
         "name": "Union Berlin",
@@ -576,6 +535,47 @@
         "source_id": "ge-api-bundesliga-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2663",
+        "slug": "arsenal-2663",
+        "name": "Arsenal",
+        "short_name": "ARS",
+        "abbreviation": "ARS",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/arsenal.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2662",
+        "slug": "manchester-united-2662",
+        "name": "Manchester United",
+        "short_name": "MAN",
+        "abbreviation": "MAN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/manchester-united.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354583",
+        "date": "20-12-2026 13:30",
+        "status": "scheduled",
+        "venue": "Arsenal Stadium",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/20-12-2026/Arsenal-Manchesterunited.ghtml"
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
       }
     },
     {
