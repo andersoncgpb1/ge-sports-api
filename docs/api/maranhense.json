@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 19:24:31",
+  "generated_at": "19-12-2026 22:16:16",
   "timezone": "UTC-3",
   "competition": {
     "name": "maranhense 2027",
@@ -1308,45 +1308,45 @@
           "position": 1,
           "team": "Araioses",
           "values": {
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "vitorias": 0,
-            "empates": 0,
-            "gols-contra": 0
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "IAPE",
           "values": {
-            "gols-contra": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "vitorias": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "saldo-de-gols": 0
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Imperatriz",
           "values": {
-            "derrotas": 0,
-            "empates": 0,
+            "gols-pro": 0,
+            "aproveitamento": 0,
             "gols-contra": 0,
             "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
-            "gols-pro": 0,
-            "pontos": 0
+            "derrotas": 0,
+            "empates": 0
           }
         },
         {
@@ -1354,29 +1354,29 @@
           "team": "Lago Verde",
           "values": {
             "gols-pro": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "empates": 0,
-            "gols-contra": 0,
+            "derrotas": 0,
             "jogos": 0,
-            "pontos": 0,
             "vitorias": 0,
-            "derrotas": 0
+            "empates": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Luminense",
           "values": {
-            "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "pontos": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
             "saldo-de-gols": 0,
-            "gols-contra": 0
+            "aproveitamento": 0
           }
         },
         {
@@ -1384,44 +1384,44 @@
           "team": "Maranhão",
           "values": {
             "gols-contra": 0,
+            "gols-pro": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
             "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "aproveitamento": 0,
-            "gols-pro": 0
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Moto Club",
           "values": {
+            "empates": 0,
             "gols-contra": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
+            "jogos": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
             "gols-pro": 0,
-            "jogos": 0,
-            "vitorias": 0
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Sampaio Corrêa",
           "values": {
-            "gols-contra": 0,
-            "pontos": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
             "empates": 0,
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "pontos": 0
           }
         }
       ]
