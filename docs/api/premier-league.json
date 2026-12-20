@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 14:42:22",
+  "generated_at": "20-12-2026 14:45:32",
   "timezone": "UTC-3",
   "competition": {
     "name": "Premier League 2026",
@@ -535,7 +535,7 @@
         "phase": "",
         "round": "",
         "home_score": 3,
-        "away_score": 1,
+        "away_score": 2,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/20-12-2026/Arsenal-Manchesterunited.ghtml"
@@ -609,13 +609,13 @@
             "cor": "#0000ff"
           },
           "faixa_classificacao_cor": "#0000ff",
-          "gols_contra": 13,
+          "gols_contra": 14,
           "gols_pro": 28,
           "jogos": 16,
           "nome_popular": "Arsenal",
           "ordem": 1,
           "pontos": 37,
-          "saldo_gols": 15,
+          "saldo_gols": 14,
           "sigla": "ARS",
           "ultimos_jogos": [
             "e",
@@ -1142,12 +1142,12 @@
           },
           "faixa_classificacao_cor": "#ff0000",
           "gols_contra": 35,
-          "gols_pro": 20,
+          "gols_pro": 21,
           "jogos": 16,
           "nome_popular": "Manchester United",
           "ordem": 20,
           "pontos": 11,
-          "saldo_gols": -15,
+          "saldo_gols": -14,
           "sigla": "MAN",
           "ultimos_jogos": [
             "d",
