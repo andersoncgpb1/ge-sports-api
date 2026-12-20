@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 17:55:24",
+  "generated_at": "20-12-2026 20:51:53",
   "timezone": "UTC-3",
   "competition": {
     "name": "La Liga 2026",
@@ -16,7 +16,7 @@
     "teams": 20,
     "matches": 10,
     "standings": 1,
-    "live": 1
+    "live": 0
   },
   "captured_endpoints": [],
   "teams": [
@@ -530,12 +530,12 @@
       "match": {
         "source_id": "ge-match-353840",
         "date": "20-12-2026 17:00",
-        "status": "live",
+        "status": "finished",
         "venue": "Riazor",
         "phase": "",
         "round": "",
         "home_score": 0,
-        "away_score": 1,
+        "away_score": 3,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/jogo/20-12-2026/Deportivolacoruna-realmadrid.ghtml"
@@ -638,12 +638,12 @@
           },
           "faixa_classificacao_cor": "#0000ff",
           "gols_contra": 14,
-          "gols_pro": 45,
+          "gols_pro": 47,
           "jogos": 18,
           "nome_popular": "Real Madrid",
           "ordem": 2,
           "pontos": 43,
-          "saldo_gols": 31,
+          "saldo_gols": 33,
           "sigla": "MAD",
           "ultimos_jogos": [
             "d",
@@ -945,13 +945,13 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 25,
+          "gols_contra": 27,
           "gols_pro": 20,
           "jogos": 17,
           "nome_popular": "Deportivo La Coruña",
           "ordem": 13,
           "pontos": 19,
-          "saldo_gols": -5,
+          "saldo_gols": -7,
           "sigla": "DEP",
           "ultimos_jogos": [
             "d",

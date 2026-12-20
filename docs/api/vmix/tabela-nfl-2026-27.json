@@ -17,7 +17,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 2,
@@ -37,7 +37,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 3,
@@ -57,7 +57,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 4,
@@ -65,10 +65,10 @@
     "sigla": "MIA",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/MIA.svg",
     "pontos": 0,
-    "jogos": 13,
+    "jogos": 14,
     "vitorias": 1,
     "empates": 0,
-    "derrotas": 12,
+    "derrotas": 13,
     "gols_pro": 0,
     "gols_contra": 0,
     "saldo_gols": 0,
@@ -77,7 +77,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 1,
@@ -97,7 +97,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 2,
@@ -117,7 +117,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 3,
@@ -137,7 +137,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 4,
@@ -157,7 +157,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 1,
@@ -165,28 +165,8 @@
     "sigla": "CIN",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/CIN.svg",
     "pontos": 0,
-    "jogos": 13,
+    "jogos": 14,
     "vitorias": 9,
-    "empates": 0,
-    "derrotas": 4,
-    "gols_pro": 0,
-    "gols_contra": 0,
-    "saldo_gols": 0,
-    "aproveitamento": "0.0",
-    "grupo": "AFC Norte",
-    "fase": "Temporada regular",
-    "campeonato": "NFL 2026/27",
-    "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
-  },
-  {
-    "posicao": 2,
-    "time": "Cleveland Browns",
-    "sigla": "CLE",
-    "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/CLE.svg",
-    "pontos": 0,
-    "jogos": 13,
-    "vitorias": 8,
     "empates": 0,
     "derrotas": 5,
     "gols_pro": 0,
@@ -197,17 +177,17 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
-    "posicao": 3,
+    "posicao": 2,
     "time": "Pittsburgh Steelers",
     "sigla": "PIT",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/PIT.svg",
     "pontos": 0,
-    "jogos": 13,
+    "jogos": 14,
     "vitorias": 8,
-    "empates": 0,
+    "empates": 1,
     "derrotas": 5,
     "gols_pro": 0,
     "gols_contra": 0,
@@ -217,7 +197,27 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
+  },
+  {
+    "posicao": 3,
+    "time": "Cleveland Browns",
+    "sigla": "CLE",
+    "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/CLE.svg",
+    "pontos": 0,
+    "jogos": 14,
+    "vitorias": 8,
+    "empates": 0,
+    "derrotas": 6,
+    "gols_pro": 0,
+    "gols_contra": 0,
+    "saldo_gols": 0,
+    "aproveitamento": "0.0",
+    "grupo": "AFC Norte",
+    "fase": "Temporada regular",
+    "campeonato": "NFL 2026/27",
+    "temporada": "2026",
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 4,
@@ -225,9 +225,9 @@
     "sigla": "BAL",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/Baltimore-Ravens.svg",
     "pontos": 0,
-    "jogos": 13,
+    "jogos": 14,
     "vitorias": 4,
-    "empates": 0,
+    "empates": 1,
     "derrotas": 9,
     "gols_pro": 0,
     "gols_contra": 0,
@@ -237,7 +237,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 1,
@@ -245,8 +245,8 @@
     "sigla": "JAX",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/JAX.svg",
     "pontos": 0,
-    "jogos": 13,
-    "vitorias": 9,
+    "jogos": 14,
+    "vitorias": 10,
     "empates": 0,
     "derrotas": 4,
     "gols_pro": 0,
@@ -257,7 +257,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 2,
@@ -265,28 +265,8 @@
     "sigla": "HOU",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/HOU.svg",
     "pontos": 0,
-    "jogos": 13,
+    "jogos": 14,
     "vitorias": 5,
-    "empates": 0,
-    "derrotas": 8,
-    "gols_pro": 0,
-    "gols_contra": 0,
-    "saldo_gols": 0,
-    "aproveitamento": "0.0",
-    "grupo": "AFC Sul",
-    "fase": "Temporada regular",
-    "campeonato": "NFL 2026/27",
-    "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
-  },
-  {
-    "posicao": 3,
-    "time": "Indianapolis Colts",
-    "sigla": "IND",
-    "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/IND.svg",
-    "pontos": 0,
-    "jogos": 13,
-    "vitorias": 4,
     "empates": 0,
     "derrotas": 9,
     "gols_pro": 0,
@@ -297,7 +277,27 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
+  },
+  {
+    "posicao": 3,
+    "time": "Indianapolis Colts",
+    "sigla": "IND",
+    "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/IND.svg",
+    "pontos": 0,
+    "jogos": 14,
+    "vitorias": 4,
+    "empates": 0,
+    "derrotas": 10,
+    "gols_pro": 0,
+    "gols_contra": 0,
+    "saldo_gols": 0,
+    "aproveitamento": "0.0",
+    "grupo": "AFC Sul",
+    "fase": "Temporada regular",
+    "campeonato": "NFL 2026/27",
+    "temporada": "2026",
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 4,
@@ -305,8 +305,8 @@
     "sigla": "TEN",
     "escudo": "https://s.sde.globo.com/media/organizations/2026/08/12/Titans.svg",
     "pontos": 0,
-    "jogos": 13,
-    "vitorias": 2,
+    "jogos": 14,
+    "vitorias": 3,
     "empates": 0,
     "derrotas": 11,
     "gols_pro": 0,
@@ -317,7 +317,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 1,
@@ -325,8 +325,8 @@
     "sigla": "NYG",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/NYG.svg",
     "pontos": 0,
-    "jogos": 13,
-    "vitorias": 7,
+    "jogos": 14,
+    "vitorias": 8,
     "empates": 1,
     "derrotas": 5,
     "gols_pro": 0,
@@ -337,7 +337,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 2,
@@ -345,10 +345,10 @@
     "sigla": "WAS",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/WAS.svg",
     "pontos": 0,
-    "jogos": 13,
+    "jogos": 14,
     "vitorias": 6,
     "empates": 1,
-    "derrotas": 6,
+    "derrotas": 7,
     "gols_pro": 0,
     "gols_contra": 0,
     "saldo_gols": 0,
@@ -357,7 +357,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 3,
@@ -377,7 +377,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 4,
@@ -397,7 +397,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 1,
@@ -417,7 +417,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 2,
@@ -437,7 +437,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 3,
@@ -457,7 +457,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 4,
@@ -477,7 +477,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 1,
@@ -497,7 +497,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 2,
@@ -517,7 +517,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 3,
@@ -537,7 +537,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 4,
@@ -545,8 +545,8 @@
     "sigla": "GBP",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/GB.svg",
     "pontos": 0,
-    "jogos": 13,
-    "vitorias": 7,
+    "jogos": 14,
+    "vitorias": 8,
     "empates": 0,
     "derrotas": 6,
     "gols_pro": 0,
@@ -557,7 +557,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 1,
@@ -565,8 +565,8 @@
     "sigla": "CAR",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/CAR.svg",
     "pontos": 0,
-    "jogos": 13,
-    "vitorias": 7,
+    "jogos": 14,
+    "vitorias": 8,
     "empates": 0,
     "derrotas": 6,
     "gols_pro": 0,
@@ -577,7 +577,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 2,
@@ -585,10 +585,10 @@
     "sigla": "TBB",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/TB.svg",
     "pontos": 0,
-    "jogos": 13,
+    "jogos": 14,
     "vitorias": 5,
     "empates": 0,
-    "derrotas": 8,
+    "derrotas": 9,
     "gols_pro": 0,
     "gols_contra": 0,
     "saldo_gols": 0,
@@ -597,7 +597,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 3,
@@ -605,8 +605,8 @@
     "sigla": "ATL",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/ATL.svg",
     "pontos": 0,
-    "jogos": 13,
-    "vitorias": 3,
+    "jogos": 14,
+    "vitorias": 4,
     "empates": 0,
     "derrotas": 10,
     "gols_pro": 0,
@@ -617,7 +617,7 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   },
   {
     "posicao": 4,
@@ -625,8 +625,8 @@
     "sigla": "NOS",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/12/24/NO.svg",
     "pontos": 0,
-    "jogos": 13,
-    "vitorias": 3,
+    "jogos": 14,
+    "vitorias": 4,
     "empates": 0,
     "derrotas": 10,
     "gols_pro": 0,
@@ -637,6 +637,6 @@
     "fase": "Temporada regular",
     "campeonato": "NFL 2026/27",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 17:55:24"
+    "atualizado_em": "20-12-2026 20:51:53"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 17:55:24",
+  "generated_at": "20-12-2026 20:51:53",
   "timezone": "UTC-3",
   "competition": {
     "name": "Bundesliga 2026",
@@ -514,12 +514,12 @@
       "match": {
         "source_id": "ge-match-354194",
         "date": "20-12-2026 15:30",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Arena Schalke",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -963,7 +963,7 @@
           "vitorias": 3
         },
         {
-          "aproveitamento": 25,
+          "aproveitamento": 30,
           "derrotas": 7,
           "empates": 4,
           "equipe_id": 2684,
@@ -972,23 +972,23 @@
             "cor": "#ff8000"
           },
           "faixa_classificacao_cor": "#ff8000",
-          "gols_contra": 21,
-          "gols_pro": 9,
-          "jogos": 13,
+          "gols_contra": 22,
+          "gols_pro": 11,
+          "jogos": 14,
           "nome_popular": "Schalke 04",
           "ordem": 16,
-          "pontos": 10,
-          "saldo_gols": -12,
+          "pontos": 13,
+          "saldo_gols": -11,
           "sigla": "SCH",
           "ultimos_jogos": [
-            "d",
             "e",
             "d",
             "d",
+            "v",
             "v"
           ],
           "variacao": 0,
-          "vitorias": 2
+          "vitorias": 3
         },
         {
           "aproveitamento": 16,
@@ -1019,8 +1019,8 @@
           "vitorias": 1
         },
         {
-          "aproveitamento": 15,
-          "derrotas": 9,
+          "aproveitamento": 14,
+          "derrotas": 10,
           "empates": 3,
           "equipe_id": 2694,
           "escudo": "https://s.sde.globo.com/media/organizations/2023/08/18/Borussia_Monchengladbach.svg",
@@ -1028,20 +1028,20 @@
             "cor": "#ff0000"
           },
           "faixa_classificacao_cor": "#ff0000",
-          "gols_contra": 34,
-          "gols_pro": 18,
-          "jogos": 13,
+          "gols_contra": 36,
+          "gols_pro": 19,
+          "jogos": 14,
           "nome_popular": "Borussia Mönchengladbach",
           "ordem": 18,
           "pontos": 6,
-          "saldo_gols": -16,
+          "saldo_gols": -17,
           "sigla": "BMG",
           "ultimos_jogos": [
             "d",
-            "d",
             "e",
             "d",
-            "e"
+            "e",
+            "d"
           ],
           "variacao": 0,
           "vitorias": 1

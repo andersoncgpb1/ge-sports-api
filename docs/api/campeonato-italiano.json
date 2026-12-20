@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 17:55:24",
+  "generated_at": "20-12-2026 20:51:53",
   "timezone": "UTC-3",
   "competition": {
     "name": "Campeonato Italiano 2026",
@@ -16,7 +16,7 @@
     "teams": 20,
     "matches": 10,
     "standings": 1,
-    "live": 1
+    "live": 0
   },
   "captured_endpoints": [],
   "teams": [
@@ -571,12 +571,12 @@
       "match": {
         "source_id": "ge-match-355430",
         "date": "20-12-2026 16:45",
-        "status": "live",
+        "status": "finished",
         "venue": "Atleti Azzurri d'Italia",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 2,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -824,56 +824,56 @@
           "vitorias": 7
         },
         {
-          "aproveitamento": 48,
+          "aproveitamento": 47,
           "derrotas": 5,
-          "empates": 4,
+          "empates": 5,
           "equipe_id": 2963,
           "escudo": "https://s.sde.globo.com/media/organizations/2026/07/21/atalanda-svg-81759.svg",
           "faixa_classificacao": {
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 27,
-          "gols_pro": 28,
-          "jogos": 15,
+          "gols_contra": 29,
+          "gols_pro": 30,
+          "jogos": 16,
           "nome_popular": "Atalanta",
           "ordem": 9,
-          "pontos": 22,
+          "pontos": 23,
           "saldo_gols": 1,
           "sigla": "ATA",
           "ultimos_jogos": [
-            "v",
             "e",
             "v",
             "e",
-            "v"
+            "v",
+            "e"
           ],
           "variacao": 0,
           "vitorias": 6
         },
         {
-          "aproveitamento": 44,
+          "aproveitamento": 43,
           "derrotas": 5,
-          "empates": 5,
+          "empates": 6,
           "equipe_id": 2632,
           "escudo": "https://s.sde.globo.com/media/organizations/2024/07/05/napoli-svg-70751_zoSpRjw.svg",
           "faixa_classificacao": {
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 16,
-          "gols_pro": 20,
-          "jogos": 15,
+          "gols_contra": 18,
+          "gols_pro": 22,
+          "jogos": 16,
           "nome_popular": "Napoli",
           "ordem": 10,
-          "pontos": 20,
+          "pontos": 21,
           "saldo_gols": 4,
           "sigla": "NAP",
           "ultimos_jogos": [
-            "e",
             "v",
             "e",
             "d",
+            "e",
             "e"
           ],
           "variacao": 0,
