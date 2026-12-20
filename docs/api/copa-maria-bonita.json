@@ -1,5 +1,5 @@
 {
-  "generated_at": "19-12-2026 22:16:16",
+  "generated_at": "20-12-2026 03:33:45",
   "timezone": "UTC-3",
   "competition": {
     "name": "copa maria bonita 2026",
@@ -11,26 +11,17 @@
     "provider": "ge-github-api",
     "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-maria-bonita/"
   },
-  "phase": "Primeira fase",
+  "phase": "Semifinal",
   "counts": {
     "teams": 9,
-    "matches": 9,
+    "matches": 8,
     "standings": 3,
     "live": 0
   },
   "captured_endpoints": [
-    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-copa-maria-bonita-2026%22%2C%22championshipSlug%22%3A%22copa-maria-bonita%22%2C%22championshipEditionSlug%22%3A%22copa-maria-bonita-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22futebol-feminino%22%2C%22round%22%3A1%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-copa-maria-bonita-2026%22%2C%22championshipSlug%22%3A%22copa-maria-bonita%22%2C%22championshipEditionSlug%22%3A%22copa-maria-bonita-2026%22%2C%22sportSlug%22%3A%22futebol%22%2C%22modalitySlug%22%3A%22futebol_de_campo%22%2C%22categorySlug%22%3A%22futebol-feminino%22%2C%22round%22%3A2%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
   ],
   "teams": [
-    {
-      "source_id": "ge-team-4734",
-      "slug": "mixto-pb-4734",
-      "name": "Mixto-PB",
-      "short_name": "MIX",
-      "abbreviation": "MIX",
-      "crest_url": "https://s.sde.globo.com/media/teams/2024/11/13/mixto-svg.svg"
-    },
     {
       "source_id": "ge-team-4459",
       "slug": "sport-4459",
@@ -40,20 +31,44 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sport.svg"
     },
     {
-      "source_id": "ge-team-4312",
-      "slug": "vitoria-4312",
-      "name": "Vitória",
-      "short_name": "VIT",
-      "abbreviation": "VIT",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/18/Vitoria_2025.svg"
-    },
-    {
       "source_id": "ge-team-4613",
       "slug": "sampaio-correa-4613",
       "name": "Sampaio Corrêa",
       "short_name": "SCO",
       "abbreviation": "SCO",
       "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/sampaio-correa.svg"
+    },
+    {
+      "source_id": "ge-team-6302",
+      "slug": "abc-6302",
+      "name": "ABC",
+      "short_name": "ABC",
+      "abbreviation": "ABC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2022/11/14/ABC-RN.svg"
+    },
+    {
+      "source_id": "ge-team-10020",
+      "slug": "piripiri-10020",
+      "name": "Piripiri",
+      "short_name": "PIR",
+      "abbreviation": "PIR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/10/10/PIRIPIRI.svg"
+    },
+    {
+      "source_id": "ge-team-4734",
+      "slug": "mixto-pb-4734",
+      "name": "Mixto-PB",
+      "short_name": "MIX",
+      "abbreviation": "MIX",
+      "crest_url": "https://s.sde.globo.com/media/teams/2024/11/13/mixto-svg.svg"
+    },
+    {
+      "source_id": "ge-team-4312",
+      "slug": "vitoria-4312",
+      "name": "Vitória",
+      "short_name": "VIT",
+      "abbreviation": "VIT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/12/18/Vitoria_2025.svg"
     },
     {
       "source_id": "ge-team-9297",
@@ -78,25 +93,91 @@
       "short_name": "CRB",
       "abbreviation": "CRB",
       "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/crb.svg"
-    },
-    {
-      "source_id": "ge-team-10020",
-      "slug": "piripiri-10020",
-      "name": "Piripiri",
-      "short_name": "PIR",
-      "abbreviation": "PIR",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/10/10/PIRIPIRI.svg"
-    },
-    {
-      "source_id": "ge-team-6302",
-      "slug": "abc-6302",
-      "name": "ABC",
-      "short_name": "ABC",
-      "abbreviation": "ABC",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2022/11/14/ABC-RN.svg"
     }
   ],
   "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-4459",
+        "slug": "sport-4459",
+        "name": "Sport",
+        "short_name": "SPT",
+        "abbreviation": "SPT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sport.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4613",
+        "slug": "sampaio-correa-4613",
+        "name": "Sampaio Corrêa",
+        "short_name": "SCO",
+        "abbreviation": "SCO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/sampaio-correa.svg"
+      },
+      "match": {
+        "source_id": "ge-match-361360",
+        "date": "21-12-2026 15:30",
+        "status": "scheduled",
+        "venue": "Ilha do Retiro",
+        "phase": "Semifinal",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa maria bonita 2026",
+        "slug": "copa-maria-bonita-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-maria-bonita-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-maria-bonita/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6302",
+        "slug": "abc-6302",
+        "name": "ABC",
+        "short_name": "ABC",
+        "abbreviation": "ABC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/11/14/ABC-RN.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10020",
+        "slug": "piripiri-10020",
+        "name": "Piripiri",
+        "short_name": "PIR",
+        "abbreviation": "PIR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/10/10/PIRIPIRI.svg"
+      },
+      "match": {
+        "source_id": "ge-match-361361",
+        "date": "21-12-2026 20:30",
+        "status": "scheduled",
+        "venue": "Ilha do Retiro",
+        "phase": "Semifinal",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "copa maria bonita 2026",
+        "slug": "copa-maria-bonita-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-maria-bonita-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-maria-bonita/"
+      }
+    },
     {
       "home_team": {
         "source_id": "ge-team-4734",
@@ -205,129 +286,6 @@
         "round": "3ª rodada",
         "home_score": 1,
         "away_score": 1,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "copa maria bonita 2026",
-        "slug": "copa-maria-bonita-2026",
-        "season": "2026",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-copa-maria-bonita-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-maria-bonita/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4459",
-        "slug": "sport-4459",
-        "name": "Sport",
-        "short_name": "SPT",
-        "abbreviation": "SPT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sport.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-5641",
-        "slug": "crb-5641",
-        "name": "CRB",
-        "short_name": "CRB",
-        "abbreviation": "CRB",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/crb.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359250",
-        "date": "14-12-2026 15:30",
-        "status": "finished",
-        "venue": "Ilha do Retiro",
-        "phase": "Primeira fase",
-        "round": "1ª rodada",
-        "home_score": 6,
-        "away_score": 0,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": "https://ge.globo.com/pe/futebol/futebol-feminino/copa-maria-bonita/jogo/14-12-2026/sport-feminino-crb-feminino.ghtml"
-      },
-      "competition": {
-        "name": "copa maria bonita 2026",
-        "slug": "copa-maria-bonita-2026",
-        "season": "2026",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-copa-maria-bonita-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-maria-bonita/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4613",
-        "slug": "sampaio-correa-4613",
-        "name": "Sampaio Corrêa",
-        "short_name": "SCO",
-        "abbreviation": "SCO",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/sampaio-correa.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-10020",
-        "slug": "piripiri-10020",
-        "name": "Piripiri",
-        "short_name": "PIR",
-        "abbreviation": "PIR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/10/10/PIRIPIRI.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359252",
-        "date": "15-12-2026 20:00",
-        "status": "finished",
-        "venue": "Ilha do Retiro",
-        "phase": "Primeira fase",
-        "round": "1ª rodada",
-        "home_score": 0,
-        "away_score": 1,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "copa maria bonita 2026",
-        "slug": "copa-maria-bonita-2026",
-        "season": "2026",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-copa-maria-bonita-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-maria-bonita/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6302",
-        "slug": "abc-6302",
-        "name": "ABC",
-        "short_name": "ABC",
-        "abbreviation": "ABC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2022/11/14/ABC-RN.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-9297",
-        "slug": "juventude-se-9297",
-        "name": "Juventude-SE",
-        "short_name": "JUV",
-        "abbreviation": "JUV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/11/juv-se.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359251",
-        "date": "15-12-2026 15:00",
-        "status": "finished",
-        "venue": "Ilha do Retiro",
-        "phase": "Primeira fase",
-        "round": "1ª rodada",
-        "home_score": 1,
-        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -533,14 +491,14 @@
           "position": 1,
           "team": "Sport",
           "values": {
-            "gols-pro": 10,
-            "aproveitamento": 100,
-            "derrotas": 0,
-            "empates": 0,
             "gols-contra": 0,
+            "gols-pro": 10,
             "jogos": 2,
             "pontos": 6,
             "saldo-de-gols": 10,
+            "aproveitamento": 100,
+            "derrotas": 0,
+            "empates": 0,
             "vitorias": 2
           }
         },
@@ -548,30 +506,30 @@
           "position": 2,
           "team": "Mixto-PB",
           "values": {
-            "saldo-de-gols": -3,
             "vitorias": 1,
-            "jogos": 2,
-            "pontos": 3,
-            "aproveitamento": 50,
             "derrotas": 1,
             "empates": 0,
+            "gols-pro": 1,
+            "jogos": 2,
+            "aproveitamento": 50,
             "gols-contra": 4,
-            "gols-pro": 1
+            "pontos": 3,
+            "saldo-de-gols": -3
           }
         },
         {
           "position": 3,
           "team": "CRB",
           "values": {
-            "derrotas": 2,
-            "empates": 0,
-            "gols-contra": 7,
-            "jogos": 2,
             "saldo-de-gols": -7,
+            "vitorias": 0,
             "aproveitamento": 0,
+            "gols-contra": 7,
             "gols-pro": 0,
             "pontos": 0,
-            "vitorias": 0
+            "derrotas": 2,
+            "empates": 0,
+            "jogos": 2
           }
         }
       ]
@@ -641,45 +599,45 @@
           "position": 1,
           "team": "Piripiri",
           "values": {
-            "aproveitamento": 66.67,
-            "derrotas": 0,
-            "gols-contra": 1,
+            "gols-pro": 2,
             "jogos": 2,
             "saldo-de-gols": 1,
+            "vitorias": 1,
+            "aproveitamento": 66.67,
+            "derrotas": 0,
             "empates": 1,
-            "gols-pro": 2,
-            "pontos": 4,
-            "vitorias": 1
+            "gols-contra": 1,
+            "pontos": 4
           }
         },
         {
           "position": 2,
           "team": "Sampaio Corrêa",
           "values": {
-            "gols-contra": 1,
-            "jogos": 2,
-            "pontos": 3,
-            "vitorias": 1,
             "aproveitamento": 50,
+            "gols-contra": 1,
+            "pontos": 3,
+            "saldo-de-gols": 6,
+            "vitorias": 1,
             "derrotas": 1,
             "empates": 0,
             "gols-pro": 7,
-            "saldo-de-gols": 6
+            "jogos": 2
           }
         },
         {
           "position": 3,
           "team": "Vitória",
           "values": {
-            "aproveitamento": 16.67,
-            "empates": 1,
-            "gols-contra": 8,
-            "pontos": 1,
-            "derrotas": 1,
             "gols-pro": 1,
             "jogos": 2,
-            "saldo-de-gols": -7,
-            "vitorias": 0
+            "pontos": 1,
+            "vitorias": 0,
+            "aproveitamento": 16.67,
+            "derrotas": 1,
+            "gols-contra": 8,
+            "empates": 1,
+            "saldo-de-gols": -7
           }
         }
       ]
@@ -749,45 +707,45 @@
           "position": 1,
           "team": "ABC",
           "values": {
-            "empates": 1,
+            "vitorias": 1,
             "gols-contra": 1,
-            "saldo-de-gols": 1,
-            "aproveitamento": 66.67,
-            "derrotas": 0,
             "gols-pro": 2,
             "jogos": 2,
             "pontos": 4,
-            "vitorias": 1
+            "saldo-de-gols": 1,
+            "aproveitamento": 66.67,
+            "derrotas": 0,
+            "empates": 1
           }
         },
         {
           "position": 2,
           "team": "Ceará",
           "values": {
-            "empates": 2,
-            "gols-contra": 2,
             "gols-pro": 2,
-            "jogos": 2,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
             "aproveitamento": 33.33,
             "derrotas": 0,
-            "pontos": 2
+            "empates": 2,
+            "gols-contra": 2,
+            "jogos": 2,
+            "pontos": 2,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 3,
           "team": "Juventude-SE",
           "values": {
-            "derrotas": 1,
             "empates": 1,
             "gols-pro": 1,
             "pontos": 1,
-            "saldo-de-gols": -1,
+            "vitorias": 0,
             "aproveitamento": 16.67,
+            "derrotas": 1,
+            "saldo-de-gols": -1,
             "gols-contra": 2,
-            "jogos": 2,
-            "vitorias": 0
+            "jogos": 2
           }
         }
       ]
