@@ -1,5 +1,12 @@
 [
   {
+    "key": "la-liga",
+    "campeonato": "La Liga 2026",
+    "temporada": "2026",
+    "tabelas": 1,
+    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-la-liga.json"
+  },
+  {
     "key": "campeonato-italiano",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
@@ -348,13 +355,6 @@
     "temporada": "2027",
     "tabelas": 1,
     "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-brasileirao-serie-a.json"
-  },
-  {
-    "key": "la-liga",
-    "campeonato": "La Liga 2026",
-    "temporada": "2026",
-    "tabelas": 1,
-    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-la-liga.json"
   },
   {
     "key": "campeonato-frances",

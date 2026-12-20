@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 14:31:57",
+  "generated_at": "20-12-2026 14:35:48",
   "timezone": "UTC-3",
   "competition": {
     "name": "La Liga 2026",
@@ -16,7 +16,7 @@
     "teams": 20,
     "matches": 10,
     "standings": 1,
-    "live": 0
+    "live": 2
   },
   "captured_endpoints": [],
   "teams": [
@@ -448,7 +448,7 @@
       "match": {
         "source_id": "ge-match-353837",
         "date": "20-12-2026 14:30",
-        "status": "scheduled",
+        "status": "live",
         "venue": "Mendizorrotza",
         "phase": "",
         "round": "",
@@ -489,7 +489,7 @@
       "match": {
         "source_id": "ge-match-353842",
         "date": "20-12-2026 14:30",
-        "status": "scheduled",
+        "status": "live",
         "venue": "Coliseum Alfonso Pérez",
         "phase": "",
         "round": "",

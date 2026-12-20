@@ -52,5 +52,41 @@
     "visitante_escudo": "https://s.sde.globo.com/media/organizations/2019/08/25/Udinese_Calcio_2010.svg",
     "gols_visitante": "",
     "placar": "x"
+  },
+  {
+    "campeonato": "La Liga 2026",
+    "rodada": "",
+    "status": "live",
+    "data": "20-12-2026",
+    "hora": "14:30",
+    "data_hora": "20-12-2026 14:30",
+    "estadio": "Mendizorrotza",
+    "mandante": "Alavés",
+    "mandante_sigla": "ALV",
+    "mandante_escudo": "https://s.sde.globo.com/media/organizations/2025/04/12/Alavés_SVG.svg",
+    "gols_mandante": "",
+    "visitante": "Elche",
+    "visitante_sigla": "ELC",
+    "visitante_escudo": "https://s.sde.globo.com/media/organizations/2025/07/03/Elche_CF.svg",
+    "gols_visitante": "",
+    "placar": "x"
+  },
+  {
+    "campeonato": "La Liga 2026",
+    "rodada": "",
+    "status": "live",
+    "data": "20-12-2026",
+    "hora": "14:30",
+    "data_hora": "20-12-2026 14:30",
+    "estadio": "Coliseum Alfonso Pérez",
+    "mandante": "Getafe",
+    "mandante_sigla": "GET",
+    "mandante_escudo": "https://s.sde.globo.com/media/organizations/2024/09/24/Getafe.svg",
+    "gols_mandante": "",
+    "visitante": "Levante",
+    "visitante_sigla": "LEV",
+    "visitante_escudo": "https://s.sde.globo.com/media/organizations/2025/07/03/Levante.svg",
+    "gols_visitante": "",
+    "placar": "x"
   }
 ]

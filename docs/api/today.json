@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 14:31:57",
+  "generated_at": "20-12-2026 14:35:48",
   "timezone": "UTC-3",
   "date": "20-12-2026",
   "total": 43,
@@ -129,6 +129,88 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-4356",
+        "slug": "alaves-4356",
+        "name": "Alavés",
+        "short_name": "ALV",
+        "abbreviation": "ALV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/12/Alavés_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3685",
+        "slug": "elche-3685",
+        "name": "Elche",
+        "short_name": "ELC",
+        "abbreviation": "ELC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/03/Elche_CF.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353837",
+        "date": "20-12-2026 14:30",
+        "status": "live",
+        "venue": "Mendizorrotza",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "La Liga 2026",
+        "slug": "la-liga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-la-liga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2641",
+        "slug": "getafe-2641",
+        "name": "Getafe",
+        "short_name": "GET",
+        "abbreviation": "GET",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/24/Getafe.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2654",
+        "slug": "levante-2654",
+        "name": "Levante",
+        "short_name": "LEV",
+        "abbreviation": "LEV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/03/Levante.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353842",
+        "date": "20-12-2026 14:30",
+        "status": "live",
+        "venue": "Coliseum Alfonso Pérez",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "La Liga 2026",
+        "slug": "la-liga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-la-liga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-2619",
         "slug": "fiorentina-2619",
         "name": "Fiorentina",
@@ -252,88 +334,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-4436",
-        "slug": "brighton-4436",
-        "name": "Brighton",
-        "short_name": "BFC",
-        "abbreviation": "BFC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/04/25/Brighton_xcDfo4Q.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6400",
-        "slug": "ipswich-6400",
-        "name": "Ipswich",
-        "short_name": "IPT",
-        "abbreviation": "IPT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/03/ipswich-town-svg-81975.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354586",
-        "date": "20-12-2026 11:00",
-        "status": "finished",
-        "venue": "Falmer Stadium",
-        "phase": "",
-        "round": "",
-        "home_score": 4,
-        "away_score": 0,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Premier League 2026",
-        "slug": "premier-league-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-premier-league-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2674",
-        "slug": "sunderland-2674",
-        "name": "Sunderland",
-        "short_name": "SUN",
-        "abbreviation": "SUN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-3675",
-        "slug": "crystal-palace-3675",
-        "name": "Crystal Palace",
-        "short_name": "CPA",
-        "abbreviation": "CPA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354592",
-        "date": "20-12-2026 11:00",
-        "status": "finished",
-        "venue": "Stadium of Light",
-        "phase": "",
-        "round": "",
-        "home_score": 2,
-        "away_score": 2,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Premier League 2026",
-        "slug": "premier-league-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-premier-league-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-3521",
         "slug": "torino-3521",
         "name": "Torino",
@@ -412,6 +412,88 @@
         "source_id": "ge-api-campeonato-italiano-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4436",
+        "slug": "brighton-4436",
+        "name": "Brighton",
+        "short_name": "BFC",
+        "abbreviation": "BFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/04/25/Brighton_xcDfo4Q.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6400",
+        "slug": "ipswich-6400",
+        "name": "Ipswich",
+        "short_name": "IPT",
+        "abbreviation": "IPT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/03/ipswich-town-svg-81975.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354586",
+        "date": "20-12-2026 11:00",
+        "status": "finished",
+        "venue": "Falmer Stadium",
+        "phase": "",
+        "round": "",
+        "home_score": 4,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2674",
+        "slug": "sunderland-2674",
+        "name": "Sunderland",
+        "short_name": "SUN",
+        "abbreviation": "SUN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3675",
+        "slug": "crystal-palace-3675",
+        "name": "Crystal Palace",
+        "short_name": "CPA",
+        "abbreviation": "CPA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354592",
+        "date": "20-12-2026 11:00",
+        "status": "finished",
+        "venue": "Stadium of Light",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
       }
     },
     {
@@ -658,88 +740,6 @@
         "source_id": "ge-api-mundial-de-clubes-masculino-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/volei/mundial-masculino-de-clubes/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4356",
-        "slug": "alaves-4356",
-        "name": "Alavés",
-        "short_name": "ALV",
-        "abbreviation": "ALV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/12/Alavés_SVG.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-3685",
-        "slug": "elche-3685",
-        "name": "Elche",
-        "short_name": "ELC",
-        "abbreviation": "ELC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/03/Elche_CF.svg"
-      },
-      "match": {
-        "source_id": "ge-match-353837",
-        "date": "20-12-2026 14:30",
-        "status": "scheduled",
-        "venue": "Mendizorrotza",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "La Liga 2026",
-        "slug": "la-liga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-la-liga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2641",
-        "slug": "getafe-2641",
-        "name": "Getafe",
-        "short_name": "GET",
-        "abbreviation": "GET",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/24/Getafe.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2654",
-        "slug": "levante-2654",
-        "name": "Levante",
-        "short_name": "LEV",
-        "abbreviation": "LEV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/03/Levante.svg"
-      },
-      "match": {
-        "source_id": "ge-match-353842",
-        "date": "20-12-2026 14:30",
-        "status": "scheduled",
-        "venue": "Coliseum Alfonso Pérez",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "La Liga 2026",
-        "slug": "la-liga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-la-liga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
       }
     },
     {

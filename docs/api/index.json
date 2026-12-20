@@ -1,13 +1,27 @@
 {
-  "generated_at": "20-12-2026 14:31:57",
+  "generated_at": "20-12-2026 14:35:48",
   "timezone": "UTC-3",
   "total_competitions": 137,
   "total_matches": 3282,
-  "live_matches": 3,
+  "live_matches": 5,
   "today_matches": 43,
   "live_endpoint": "./live.json",
   "today_endpoint": "./today.json",
   "competitions": [
+    {
+      "key": "la-liga",
+      "name": "La Liga 2026",
+      "season": "2026",
+      "group": "Campeonatos internacionais 2026/2027",
+      "sport": "football",
+      "matches": 10,
+      "live": 2,
+      "teams": 20,
+      "standings": 1,
+      "endpoint": "./la-liga.json",
+      "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/",
+      "updated_at": "20-12-2026 14:35:48"
+    },
     {
       "key": "campeonato-italiano",
       "name": "Campeonato Italiano 2026",
@@ -20,7 +34,7 @@
       "standings": 1,
       "endpoint": "./campeonato-italiano.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/",
-      "updated_at": "20-12-2026 14:31:57"
+      "updated_at": "20-12-2026 14:35:48"
     },
     {
       "key": "premier-league",
@@ -34,7 +48,7 @@
       "standings": 1,
       "endpoint": "./premier-league.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/",
-      "updated_at": "20-12-2026 14:31:57"
+      "updated_at": "20-12-2026 14:35:48"
     },
     {
       "key": "bundesliga",
@@ -48,7 +62,7 @@
       "standings": 1,
       "endpoint": "./bundesliga.json",
       "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/",
-      "updated_at": "20-12-2026 14:31:57"
+      "updated_at": "20-12-2026 14:35:48"
     },
     {
       "key": "nba-2026-27",
@@ -62,7 +76,7 @@
       "standings": 2,
       "endpoint": "./nba-2026-27.json",
       "source_url": "https://ge.globo.com/basquete/nba/classificacao/",
-      "updated_at": "20-12-2026 14:31:57"
+      "updated_at": "20-12-2026 14:35:48"
     },
     {
       "key": "nfl-2026-27",
@@ -76,7 +90,7 @@
       "standings": 8,
       "endpoint": "./nfl-2026-27.json",
       "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/",
-      "updated_at": "20-12-2026 14:31:57"
+      "updated_at": "20-12-2026 14:35:48"
     },
     {
       "key": "nbb-2026-27",
@@ -90,7 +104,7 @@
       "standings": 1,
       "endpoint": "./nbb-2026-27.json",
       "source_url": "https://ge.globo.com/basquete/nbb/",
-      "updated_at": "20-12-2026 14:31:57"
+      "updated_at": "20-12-2026 14:35:48"
     },
     {
       "key": "copa-sp-de-futebol-junior",
@@ -118,7 +132,7 @@
       "standings": 1,
       "endpoint": "./superliga-feminina-de-volei.json",
       "source_url": "https://ge.globo.com/volei/superliga-feminina/",
-      "updated_at": "20-12-2026 14:31:57"
+      "updated_at": "20-12-2026 14:35:48"
     },
     {
       "key": "superliga-masculina-de-volei",
@@ -216,7 +230,7 @@
       "standings": 1,
       "endpoint": "./paulistao.json",
       "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/",
-      "updated_at": "20-12-2026 14:31:57"
+      "updated_at": "20-12-2026 14:35:48"
     },
     {
       "key": "sergipano",
@@ -790,7 +804,7 @@
       "standings": 2,
       "endpoint": "./mundial-de-clubes-masculino.json",
       "source_url": "https://ge.globo.com/volei/mundial-masculino-de-clubes/",
-      "updated_at": "20-12-2026 14:31:57"
+      "updated_at": "20-12-2026 14:35:48"
     },
     {
       "key": "brasileirao-serie-a",
@@ -804,20 +818,6 @@
       "standings": 1,
       "endpoint": "./brasileirao-serie-a.json",
       "source_url": "https://ge.globo.com/futebol/brasileirao-serie-a/",
-      "updated_at": "20-12-2026 14:31:57"
-    },
-    {
-      "key": "la-liga",
-      "name": "La Liga 2026",
-      "season": "2026",
-      "group": "Campeonatos internacionais 2026/2027",
-      "sport": "football",
-      "matches": 10,
-      "live": 0,
-      "teams": 20,
-      "standings": 1,
-      "endpoint": "./la-liga.json",
-      "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/",
       "updated_at": "20-12-2026 14:31:57"
     },
     {
@@ -1406,7 +1406,7 @@
       "standings": 0,
       "endpoint": "./paulistao-feminino.json",
       "source_url": "https://ge.globo.com/sp/futebol/paulista-feminino/",
-      "updated_at": "20-12-2026 14:31:57"
+      "updated_at": "20-12-2026 14:35:48"
     },
     {
       "key": "potiguar",
@@ -1854,7 +1854,7 @@
       "standings": 0,
       "endpoint": "./nba.json",
       "source_url": "https://ge.globo.com/basquete/nba/",
-      "updated_at": "20-12-2026 14:31:57"
+      "updated_at": "20-12-2026 14:35:48"
     },
     {
       "key": "nfl",
@@ -1868,7 +1868,7 @@
       "standings": 0,
       "endpoint": "./nfl.json",
       "source_url": "https://ge.globo.com/futebol-americano/nfl/",
-      "updated_at": "20-12-2026 14:31:57"
+      "updated_at": "20-12-2026 14:35:48"
     },
     {
       "key": "selecao-brasileira",
