@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 14:45:32",
+  "generated_at": "20-12-2026 17:41:41",
   "timezone": "UTC-3",
   "competition": {
     "name": "Paulistão Feminino 2026",
@@ -99,12 +99,12 @@
       "match": {
         "source_id": "ge-match-360342",
         "date": "20-12-2026 15:30",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Fonte Luminosa",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 3,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/futebol-feminino/paulista-feminino/jogo/20-12-2026/ferroviaria-feminino-palmeiras.ghtml"

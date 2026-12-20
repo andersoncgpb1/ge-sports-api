@@ -17,7 +17,7 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 2,
@@ -37,7 +37,7 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 3,
@@ -57,7 +57,7 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 4,
@@ -77,7 +77,7 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 5,
@@ -97,7 +97,7 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 6,
@@ -117,7 +117,7 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 7,
@@ -137,7 +137,7 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 8,
@@ -157,7 +157,7 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 9,
@@ -177,7 +177,7 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 10,
@@ -197,7 +197,7 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 11,
@@ -217,7 +217,7 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 12,
@@ -237,30 +237,10 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 13,
-    "time": "Genoa",
-    "sigla": "GEN",
-    "escudo": "https://s.sde.globo.com/media/organizations/2025/07/09/Genoa_Cricket_and_Football_Club.svg",
-    "pontos": 17,
-    "jogos": 15,
-    "vitorias": 5,
-    "empates": 2,
-    "derrotas": 8,
-    "gols_pro": 15,
-    "gols_contra": 25,
-    "saldo_gols": -10,
-    "aproveitamento": "37",
-    "grupo": "Geral",
-    "fase": "Classificação",
-    "campeonato": "Campeonato Italiano 2026",
-    "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
-  },
-  {
-    "posicao": 14,
     "time": "Cagliari",
     "sigla": "CGL",
     "escudo": "https://s.sde.globo.com/media/organizations/2025/07/09/Cagliari.svg",
@@ -277,7 +257,27 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
+  },
+  {
+    "posicao": 14,
+    "time": "Genoa",
+    "sigla": "GEN",
+    "escudo": "https://s.sde.globo.com/media/organizations/2025/07/09/Genoa_Cricket_and_Football_Club.svg",
+    "pontos": 17,
+    "jogos": 16,
+    "vitorias": 5,
+    "empates": 2,
+    "derrotas": 9,
+    "gols_pro": 15,
+    "gols_contra": 27,
+    "saldo_gols": -12,
+    "aproveitamento": "35",
+    "grupo": "Geral",
+    "fase": "Classificação",
+    "campeonato": "Campeonato Italiano 2026",
+    "temporada": "2026",
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 15,
@@ -297,7 +297,7 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 16,
@@ -317,7 +317,7 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 17,
@@ -337,10 +337,30 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
     "posicao": 18,
+    "time": "Udinese",
+    "sigla": "UDI",
+    "escudo": "https://s.sde.globo.com/media/organizations/2019/08/25/Udinese_Calcio_2010.svg",
+    "pontos": 12,
+    "jogos": 16,
+    "vitorias": 3,
+    "empates": 3,
+    "derrotas": 10,
+    "gols_pro": 18,
+    "gols_contra": 33,
+    "saldo_gols": -15,
+    "aproveitamento": "25",
+    "grupo": "Geral",
+    "fase": "Classificação",
+    "campeonato": "Campeonato Italiano 2026",
+    "temporada": "2026",
+    "atualizado_em": "20-12-2026 17:41:41"
+  },
+  {
+    "posicao": 19,
     "time": "Venezia",
     "sigla": "VFC",
     "escudo": "https://s.sde.globo.com/media/organizations/2022/09/01/venezia-svg-55019.svg",
@@ -357,10 +377,10 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   },
   {
-    "posicao": 19,
+    "posicao": 20,
     "time": "Parma",
     "sigla": "PAR",
     "escudo": "https://s.sde.globo.com/media/organizations/2025/07/09/Parma_Football_Club.svg",
@@ -377,26 +397,6 @@
     "fase": "Classificação",
     "campeonato": "Campeonato Italiano 2026",
     "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
-  },
-  {
-    "posicao": 20,
-    "time": "Udinese",
-    "sigla": "UDI",
-    "escudo": "https://s.sde.globo.com/media/organizations/2019/08/25/Udinese_Calcio_2010.svg",
-    "pontos": 9,
-    "jogos": 15,
-    "vitorias": 2,
-    "empates": 3,
-    "derrotas": 10,
-    "gols_pro": 16,
-    "gols_contra": 33,
-    "saldo_gols": -17,
-    "aproveitamento": "20",
-    "grupo": "Geral",
-    "fase": "Classificação",
-    "campeonato": "Campeonato Italiano 2026",
-    "temporada": "2026",
-    "atualizado_em": "20-12-2026 14:45:32"
+    "atualizado_em": "20-12-2026 17:41:41"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 14:45:32",
+  "generated_at": "20-12-2026 17:41:41",
   "timezone": "UTC-3",
   "competition": {
     "name": "La Liga 2026",
@@ -16,7 +16,7 @@
     "teams": 20,
     "matches": 10,
     "standings": 1,
-    "live": 2
+    "live": 1
   },
   "captured_endpoints": [],
   "teams": [
@@ -407,12 +407,12 @@
       "match": {
         "source_id": "ge-match-353839",
         "date": "20-12-2026 12:15",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Balaídos",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 2,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -448,12 +448,12 @@
       "match": {
         "source_id": "ge-match-353837",
         "date": "20-12-2026 14:30",
-        "status": "live",
+        "status": "finished",
         "venue": "Mendizorrotza",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -489,12 +489,12 @@
       "match": {
         "source_id": "ge-match-353842",
         "date": "20-12-2026 14:30",
-        "status": "live",
+        "status": "finished",
         "venue": "Coliseum Alfonso Pérez",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -530,12 +530,12 @@
       "match": {
         "source_id": "ge-match-353840",
         "date": "20-12-2026 17:00",
-        "status": "scheduled",
+        "status": "live",
         "venue": "Riazor",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/jogo/20-12-2026/Deportivolacoruna-realmadrid.ghtml"
@@ -628,7 +628,7 @@
           "vitorias": 17
         },
         {
-          "aproveitamento": 78,
+          "aproveitamento": 79,
           "derrotas": 3,
           "empates": 1,
           "equipe_id": 2637,
@@ -638,25 +638,25 @@
           },
           "faixa_classificacao_cor": "#0000ff",
           "gols_contra": 14,
-          "gols_pro": 44,
-          "jogos": 17,
+          "gols_pro": 45,
+          "jogos": 18,
           "nome_popular": "Real Madrid",
           "ordem": 2,
-          "pontos": 40,
-          "saldo_gols": 30,
+          "pontos": 43,
+          "saldo_gols": 31,
           "sigla": "MAD",
           "ultimos_jogos": [
-            "v",
             "d",
             "e",
+            "v",
             "v",
             "v"
           ],
           "variacao": 0,
-          "vitorias": 13
+          "vitorias": 14
         },
         {
-          "aproveitamento": 68,
+          "aproveitamento": 70,
           "derrotas": 4,
           "empates": 2,
           "equipe_id": 2615,
@@ -666,22 +666,22 @@
           },
           "faixa_classificacao_cor": "#0000ff",
           "gols_contra": 22,
-          "gols_pro": 37,
-          "jogos": 17,
+          "gols_pro": 39,
+          "jogos": 18,
           "nome_popular": "Atlético de Madrid",
           "ordem": 3,
-          "pontos": 35,
-          "saldo_gols": 15,
+          "pontos": 38,
+          "saldo_gols": 17,
           "sigla": "ATL",
           "ultimos_jogos": [
             "v",
-            "v",
             "d",
             "e",
+            "v",
             "d"
           ],
           "variacao": 0,
-          "vitorias": 11
+          "vitorias": 12
         },
         {
           "aproveitamento": 64,
@@ -796,6 +796,34 @@
           "vitorias": 8
         },
         {
+          "aproveitamento": 47,
+          "derrotas": 5,
+          "empates": 6,
+          "equipe_id": 4356,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/04/12/Alavés_SVG.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 24,
+          "gols_pro": 27,
+          "jogos": 17,
+          "nome_popular": "Alavés",
+          "ordem": 8,
+          "pontos": 24,
+          "saldo_gols": 3,
+          "sigla": "ALV",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "e",
+            "e",
+            "v"
+          ],
+          "variacao": 0,
+          "vitorias": 6
+        },
+        {
           "aproveitamento": 46,
           "derrotas": 4,
           "empates": 6,
@@ -809,7 +837,7 @@
           "gols_pro": 21,
           "jogos": 15,
           "nome_popular": "Athletic Bilbao",
-          "ordem": 8,
+          "ordem": 9,
           "pontos": 21,
           "saldo_gols": 4,
           "sigla": "ATH",
@@ -837,7 +865,7 @@
           "gols_pro": 19,
           "jogos": 17,
           "nome_popular": "Espanyol",
-          "ordem": 9,
+          "ordem": 10,
           "pontos": 21,
           "saldo_gols": 2,
           "sigla": "ESP",
@@ -847,34 +875,6 @@
             "e",
             "e",
             "v"
-          ],
-          "variacao": 0,
-          "vitorias": 5
-        },
-        {
-          "aproveitamento": 43,
-          "derrotas": 5,
-          "empates": 6,
-          "equipe_id": 4356,
-          "escudo": "https://s.sde.globo.com/media/organizations/2025/04/12/Alavés_SVG.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 24,
-          "gols_pro": 25,
-          "jogos": 16,
-          "nome_popular": "Alavés",
-          "ordem": 10,
-          "pontos": 21,
-          "saldo_gols": 1,
-          "sigla": "ALV",
-          "ultimos_jogos": [
-            "e",
-            "v",
-            "v",
-            "e",
-            "e"
           ],
           "variacao": 0,
           "vitorias": 5
@@ -936,8 +936,8 @@
           "vitorias": 6
         },
         {
-          "aproveitamento": 39,
-          "derrotas": 5,
+          "aproveitamento": 37,
+          "derrotas": 6,
           "empates": 7,
           "equipe_id": 2645,
           "escudo": "https://s.sde.globo.com/media/organizations/2026/01/14/Deportivo_La_Coruna_hNscHrp.svg",
@@ -945,20 +945,20 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 24,
+          "gols_contra": 25,
           "gols_pro": 20,
-          "jogos": 16,
+          "jogos": 17,
           "nome_popular": "Deportivo La Coruña",
           "ordem": 13,
           "pontos": 19,
-          "saldo_gols": -4,
+          "saldo_gols": -5,
           "sigla": "DEP",
           "ultimos_jogos": [
-            "e",
             "d",
             "d",
             "v",
-            "e"
+            "e",
+            "d"
           ],
           "variacao": 0,
           "vitorias": 4
@@ -1020,8 +1020,36 @@
           "vitorias": 4
         },
         {
-          "aproveitamento": 29,
-          "derrotas": 6,
+          "aproveitamento": 31,
+          "derrotas": 9,
+          "empates": 4,
+          "equipe_id": 2641,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/09/24/Getafe.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 26,
+          "gols_pro": 9,
+          "jogos": 17,
+          "nome_popular": "Getafe",
+          "ordem": 16,
+          "pontos": 16,
+          "saldo_gols": -17,
+          "sigla": "GET",
+          "ultimos_jogos": [
+            "d",
+            "e",
+            "d",
+            "d",
+            "v"
+          ],
+          "variacao": 0,
+          "vitorias": 4
+        },
+        {
+          "aproveitamento": 27,
+          "derrotas": 7,
           "empates": 8,
           "equipe_id": 3516,
           "escudo": "https://s.sde.globo.com/media/organizations/2024/10/18/Celta_de_Vigo.svg",
@@ -1029,83 +1057,55 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 19,
+          "gols_contra": 21,
           "gols_pro": 14,
-          "jogos": 16,
+          "jogos": 17,
           "nome_popular": "Celta",
-          "ordem": 16,
+          "ordem": 17,
           "pontos": 14,
-          "saldo_gols": -5,
+          "saldo_gols": -7,
           "sigla": "CVI",
           "ultimos_jogos": [
-            "e",
             "d",
-            "d",
-            "d",
-            "e"
-          ],
-          "variacao": 0,
-          "vitorias": 2
-        },
-        {
-          "aproveitamento": 27,
-          "derrotas": 7,
-          "empates": 7,
-          "equipe_id": 2654,
-          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/03/Levante.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 30,
-          "gols_pro": 22,
-          "jogos": 16,
-          "nome_popular": "Levante",
-          "ordem": 17,
-          "pontos": 13,
-          "saldo_gols": -8,
-          "sigla": "LEV",
-          "ultimos_jogos": [
-            "e",
-            "e",
-            "d",
-            "d",
-            "e"
-          ],
-          "variacao": 0,
-          "vitorias": 2
-        },
-        {
-          "aproveitamento": 27,
-          "derrotas": 9,
-          "empates": 4,
-          "equipe_id": 2641,
-          "escudo": "https://s.sde.globo.com/media/organizations/2024/09/24/Getafe.svg",
-          "faixa_classificacao": {
-            "cor": "#ff0000"
-          },
-          "faixa_classificacao_cor": "#ff0000",
-          "gols_contra": 26,
-          "gols_pro": 8,
-          "jogos": 16,
-          "nome_popular": "Getafe",
-          "ordem": 18,
-          "pontos": 13,
-          "saldo_gols": -18,
-          "sigla": "GET",
-          "ultimos_jogos": [
             "d",
             "d",
             "e",
-            "d",
             "d"
           ],
           "variacao": 0,
-          "vitorias": 3
+          "vitorias": 2
         },
         {
           "aproveitamento": 25,
           "derrotas": 8,
+          "empates": 7,
+          "equipe_id": 2654,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/03/Levante.svg",
+          "faixa_classificacao": {
+            "cor": "#ff0000"
+          },
+          "faixa_classificacao_cor": "#ff0000",
+          "gols_contra": 31,
+          "gols_pro": 22,
+          "jogos": 17,
+          "nome_popular": "Levante",
+          "ordem": 18,
+          "pontos": 13,
+          "saldo_gols": -9,
+          "sigla": "LEV",
+          "ultimos_jogos": [
+            "e",
+            "d",
+            "d",
+            "e",
+            "d"
+          ],
+          "variacao": 0,
+          "vitorias": 2
+        },
+        {
+          "aproveitamento": 23,
+          "derrotas": 9,
           "empates": 6,
           "equipe_id": 3685,
           "escudo": "https://s.sde.globo.com/media/organizations/2025/07/03/Elche_CF.svg",
@@ -1113,20 +1113,20 @@
             "cor": "#ff0000"
           },
           "faixa_classificacao_cor": "#ff0000",
-          "gols_contra": 26,
+          "gols_contra": 28,
           "gols_pro": 17,
-          "jogos": 16,
+          "jogos": 17,
           "nome_popular": "Elche",
           "ordem": 19,
           "pontos": 12,
-          "saldo_gols": -9,
+          "saldo_gols": -11,
           "sigla": "ELC",
           "ultimos_jogos": [
-            "d",
             "e",
             "d",
             "d",
-            "e"
+            "e",
+            "d"
           ],
           "variacao": 0,
           "vitorias": 2

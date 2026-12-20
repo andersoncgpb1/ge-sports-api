@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 14:31:57",
+  "generated_at": "20-12-2026 17:41:41",
   "timezone": "UTC-3",
   "competition": {
     "name": "sul-mato-grossense 2027",
@@ -2023,59 +2023,59 @@
           "position": 1,
           "team": "Bataguassu",
           "values": {
+            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
             "empates": 0,
             "gols-contra": 0,
-            "saldo-de-gols": 0
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "CRA",
           "values": {
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
+            "jogos": 0,
+            "pontos": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Comercial-MS",
           "values": {
-            "aproveitamento": 0,
             "derrotas": 0,
             "gols-contra": 0,
-            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
+            "aproveitamento": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Corumbaense",
           "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
             "derrotas": 0,
-            "empates": 0,
+            "jogos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
             "pontos": 0
           }
         },
@@ -2083,28 +2083,28 @@
           "position": 1,
           "team": "Dourados",
           "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
+            "pontos": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Ivinhema",
           "values": {
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "saldo-de-gols": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0
           }
@@ -2113,60 +2113,60 @@
           "position": 1,
           "team": "Misto-MS",
           "values": {
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0
+            "jogos": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Naviraiense",
           "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
+            "gols-pro": 0,
             "derrotas": 0,
-            "empates": 0
+            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0
           }
         },
         {
           "position": 1,
           "team": "Operário-MS",
           "values": {
-            "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
-            "saldo-de-gols": 0
+            "gols-contra": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Pantanal",
           "values": {
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0
           }
         }
       ]

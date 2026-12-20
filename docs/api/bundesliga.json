@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 14:45:32",
+  "generated_at": "20-12-2026 17:41:41",
   "timezone": "UTC-3",
   "competition": {
     "name": "Bundesliga 2026",
@@ -16,7 +16,7 @@
     "teams": 18,
     "matches": 9,
     "standings": 1,
-    "live": 1
+    "live": 0
   },
   "captured_endpoints": [],
   "teams": [
@@ -432,12 +432,12 @@
       "match": {
         "source_id": "ge-match-354190",
         "date": "20-12-2026 11:30",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Europa-Park Stadion",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -473,12 +473,12 @@
       "match": {
         "source_id": "ge-match-354193",
         "date": "20-12-2026 13:30",
-        "status": "live",
+        "status": "finished",
         "venue": "Alte Försterei",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 5,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -574,6 +574,34 @@
           "aproveitamento": 71,
           "derrotas": 2,
           "empates": 3,
+          "equipe_id": 2697,
+          "escudo": "https://s.sde.globo.com/media/organizations/2023/08/18/Freiburg.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 15,
+          "gols_pro": 30,
+          "jogos": 14,
+          "nome_popular": "Freiburg",
+          "ordem": 2,
+          "pontos": 30,
+          "saldo_gols": 15,
+          "sigla": "FRB",
+          "ultimos_jogos": [
+            "v",
+            "e",
+            "e",
+            "v",
+            "v"
+          ],
+          "variacao": 1,
+          "vitorias": 9
+        },
+        {
+          "aproveitamento": 71,
+          "derrotas": 2,
+          "empates": 3,
           "equipe_id": 2687,
           "escudo": "https://s.sde.globo.com/media/teams/2018/03/11/borussia-dortmund.svg",
           "faixa_classificacao": {
@@ -584,7 +612,7 @@
           "gols_pro": 23,
           "jogos": 14,
           "nome_popular": "Borussia Dortmund",
-          "ordem": 2,
+          "ordem": 3,
           "pontos": 30,
           "saldo_gols": 10,
           "sigla": "BRD",
@@ -595,7 +623,7 @@
             "v",
             "d"
           ],
-          "variacao": -1,
+          "variacao": -2,
           "vitorias": 9
         },
         {
@@ -612,7 +640,7 @@
           "gols_pro": 34,
           "jogos": 14,
           "nome_popular": "Bayern de Munique",
-          "ordem": 3,
+          "ordem": 4,
           "pontos": 29,
           "saldo_gols": 21,
           "sigla": "BAY",
@@ -623,35 +651,7 @@
             "d",
             "v"
           ],
-          "variacao": 1,
-          "vitorias": 8
-        },
-        {
-          "aproveitamento": 69,
-          "derrotas": 2,
-          "empates": 3,
-          "equipe_id": 2697,
-          "escudo": "https://s.sde.globo.com/media/organizations/2023/08/18/Freiburg.svg",
-          "faixa_classificacao": {
-            "cor": "#0000ff"
-          },
-          "faixa_classificacao_cor": "#0000ff",
-          "gols_contra": 14,
-          "gols_pro": 28,
-          "jogos": 13,
-          "nome_popular": "Freiburg",
-          "ordem": 4,
-          "pontos": 27,
-          "saldo_gols": 14,
-          "sigla": "FRB",
-          "ultimos_jogos": [
-            "v",
-            "v",
-            "e",
-            "e",
-            "v"
-          ],
-          "variacao": -1,
+          "variacao": 0,
           "vitorias": 8
         },
         {
@@ -795,6 +795,34 @@
           "vitorias": 5
         },
         {
+          "aproveitamento": 45,
+          "derrotas": 7,
+          "empates": 1,
+          "equipe_id": 2693,
+          "escudo": "https://s.sde.globo.com/media/organizations/2023/08/18/Hoffenheim.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 25,
+          "gols_pro": 25,
+          "jogos": 14,
+          "nome_popular": "Hoffenheim",
+          "ordem": 10,
+          "pontos": 19,
+          "saldo_gols": 0,
+          "sigla": "HFN",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "e",
+            "v",
+            "v"
+          ],
+          "variacao": 3,
+          "vitorias": 6
+        },
+        {
           "aproveitamento": 40,
           "derrotas": 5,
           "empates": 5,
@@ -808,7 +836,7 @@
           "gols_pro": 22,
           "jogos": 14,
           "nome_popular": "Colônia",
-          "ordem": 10,
+          "ordem": 11,
           "pontos": 17,
           "saldo_gols": 2,
           "sigla": "COL",
@@ -819,36 +847,8 @@
             "v",
             "e"
           ],
-          "variacao": 1,
+          "variacao": 0,
           "vitorias": 4
-        },
-        {
-          "aproveitamento": 43,
-          "derrotas": 6,
-          "empates": 2,
-          "equipe_id": 2688,
-          "escudo": "https://s.sde.globo.com/media/organizations/2025/09/02/stuttgard-svg.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 23,
-          "gols_pro": 21,
-          "jogos": 13,
-          "nome_popular": "Stuttgart",
-          "ordem": 11,
-          "pontos": 17,
-          "saldo_gols": -2,
-          "sigla": "STG",
-          "ultimos_jogos": [
-            "v",
-            "e",
-            "e",
-            "d",
-            "v"
-          ],
-          "variacao": -1,
-          "vitorias": 5
         },
         {
           "aproveitamento": 40,
@@ -882,6 +882,34 @@
           "aproveitamento": 40,
           "derrotas": 7,
           "empates": 2,
+          "equipe_id": 2688,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/09/02/stuttgard-svg.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 25,
+          "gols_pro": 22,
+          "jogos": 14,
+          "nome_popular": "Stuttgart",
+          "ordem": 13,
+          "pontos": 17,
+          "saldo_gols": -3,
+          "sigla": "STG",
+          "ultimos_jogos": [
+            "e",
+            "e",
+            "d",
+            "v",
+            "d"
+          ],
+          "variacao": -3,
+          "vitorias": 5
+        },
+        {
+          "aproveitamento": 40,
+          "derrotas": 7,
+          "empates": 2,
           "equipe_id": 2689,
           "escudo": "https://s.sde.globo.com/media/organizations/2025/07/11/Hamburger_SV_1.svg",
           "faixa_classificacao": {
@@ -892,7 +920,7 @@
           "gols_pro": 14,
           "jogos": 14,
           "nome_popular": "Hamburgo",
-          "ordem": 13,
+          "ordem": 14,
           "pontos": 17,
           "saldo_gols": -15,
           "sigla": "HSV",
@@ -903,35 +931,7 @@
             "d",
             "e"
           ],
-          "variacao": 1,
-          "vitorias": 5
-        },
-        {
-          "aproveitamento": 41,
-          "derrotas": 7,
-          "empates": 1,
-          "equipe_id": 2693,
-          "escudo": "https://s.sde.globo.com/media/organizations/2023/08/18/Hoffenheim.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 24,
-          "gols_pro": 20,
-          "jogos": 13,
-          "nome_popular": "Hoffenheim",
-          "ordem": 14,
-          "pontos": 16,
-          "saldo_gols": -4,
-          "sigla": "HFN",
-          "ultimos_jogos": [
-            "v",
-            "d",
-            "d",
-            "e",
-            "v"
-          ],
-          "variacao": -1,
+          "variacao": 0,
           "vitorias": 5
         },
         {
@@ -991,8 +991,8 @@
           "vitorias": 2
         },
         {
-          "aproveitamento": 17,
-          "derrotas": 8,
+          "aproveitamento": 16,
+          "derrotas": 9,
           "empates": 4,
           "equipe_id": 4833,
           "escudo": "https://s.sde.globo.com/media/organizations/2023/08/18/FC_Union.svg",
@@ -1000,13 +1000,13 @@
             "cor": "#ff0000"
           },
           "faixa_classificacao_cor": "#ff0000",
-          "gols_contra": 32,
-          "gols_pro": 11,
-          "jogos": 13,
+          "gols_contra": 37,
+          "gols_pro": 12,
+          "jogos": 14,
           "nome_popular": "Union Berlin",
           "ordem": 17,
           "pontos": 7,
-          "saldo_gols": -21,
+          "saldo_gols": -25,
           "sigla": "UNB",
           "ultimos_jogos": [
             "d",

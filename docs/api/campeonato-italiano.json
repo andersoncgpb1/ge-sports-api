@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 14:45:32",
+  "generated_at": "20-12-2026 17:41:41",
   "timezone": "UTC-3",
   "competition": {
     "name": "Campeonato Italiano 2026",
@@ -530,12 +530,12 @@
       "match": {
         "source_id": "ge-match-355433",
         "date": "20-12-2026 14:00",
-        "status": "live",
+        "status": "finished",
         "venue": "Luigi Ferraris",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 2,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -571,7 +571,7 @@
       "match": {
         "source_id": "ge-match-355430",
         "date": "20-12-2026 16:45",
-        "status": "scheduled",
+        "status": "live",
         "venue": "Atleti Azzurri d'Italia",
         "phase": "",
         "round": "",
@@ -936,34 +936,6 @@
           "vitorias": 6
         },
         {
-          "aproveitamento": 37,
-          "derrotas": 8,
-          "empates": 2,
-          "equipe_id": 2622,
-          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/09/Genoa_Cricket_and_Football_Club.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 25,
-          "gols_pro": 15,
-          "jogos": 15,
-          "nome_popular": "Genoa",
-          "ordem": 13,
-          "pontos": 17,
-          "saldo_gols": -10,
-          "sigla": "GEN",
-          "ultimos_jogos": [
-            "d",
-            "v",
-            "d",
-            "e",
-            "d"
-          ],
-          "variacao": -2,
-          "vitorias": 5
-        },
-        {
           "aproveitamento": 35,
           "derrotas": 9,
           "empates": 2,
@@ -977,7 +949,7 @@
           "gols_pro": 11,
           "jogos": 16,
           "nome_popular": "Cagliari",
-          "ordem": 14,
+          "ordem": 13,
           "pontos": 17,
           "saldo_gols": -11,
           "sigla": "CGL",
@@ -988,7 +960,35 @@
             "e",
             "d"
           ],
-          "variacao": -2,
+          "variacao": -1,
+          "vitorias": 5
+        },
+        {
+          "aproveitamento": 35,
+          "derrotas": 9,
+          "empates": 2,
+          "equipe_id": 2622,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/09/Genoa_Cricket_and_Football_Club.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 27,
+          "gols_pro": 15,
+          "jogos": 16,
+          "nome_popular": "Genoa",
+          "ordem": 14,
+          "pontos": 17,
+          "saldo_gols": -12,
+          "sigla": "GEN",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "e",
+            "d",
+            "d"
+          ],
+          "variacao": -3,
           "vitorias": 5
         },
         {
@@ -1076,6 +1076,34 @@
           "vitorias": 3
         },
         {
+          "aproveitamento": 25,
+          "derrotas": 10,
+          "empates": 3,
+          "equipe_id": 2634,
+          "escudo": "https://s.sde.globo.com/media/organizations/2019/08/25/Udinese_Calcio_2010.svg",
+          "faixa_classificacao": {
+            "cor": "#ff0000"
+          },
+          "faixa_classificacao_cor": "#ff0000",
+          "gols_contra": 33,
+          "gols_pro": 18,
+          "jogos": 16,
+          "nome_popular": "Udinese",
+          "ordem": 18,
+          "pontos": 12,
+          "saldo_gols": -15,
+          "sigla": "UDI",
+          "ultimos_jogos": [
+            "e",
+            "v",
+            "d",
+            "d",
+            "v"
+          ],
+          "variacao": 2,
+          "vitorias": 3
+        },
+        {
           "aproveitamento": 22,
           "derrotas": 11,
           "empates": 2,
@@ -1089,7 +1117,7 @@
           "gols_pro": 11,
           "jogos": 16,
           "nome_popular": "Venezia",
-          "ordem": 18,
+          "ordem": 19,
           "pontos": 11,
           "saldo_gols": -17,
           "sigla": "VFC",
@@ -1100,7 +1128,7 @@
             "e",
             "d"
           ],
-          "variacao": 1,
+          "variacao": 0,
           "vitorias": 3
         },
         {
@@ -1117,7 +1145,7 @@
           "gols_pro": 12,
           "jogos": 16,
           "nome_popular": "Parma",
-          "ordem": 19,
+          "ordem": 20,
           "pontos": 11,
           "saldo_gols": -18,
           "sigla": "PAR",
@@ -1128,36 +1156,8 @@
             "v",
             "d"
           ],
-          "variacao": -1,
+          "variacao": -2,
           "vitorias": 3
-        },
-        {
-          "aproveitamento": 20,
-          "derrotas": 10,
-          "empates": 3,
-          "equipe_id": 2634,
-          "escudo": "https://s.sde.globo.com/media/organizations/2019/08/25/Udinese_Calcio_2010.svg",
-          "faixa_classificacao": {
-            "cor": "#ff0000"
-          },
-          "faixa_classificacao_cor": "#ff0000",
-          "gols_contra": 33,
-          "gols_pro": 16,
-          "jogos": 15,
-          "nome_popular": "Udinese",
-          "ordem": 20,
-          "pontos": 9,
-          "saldo_gols": -17,
-          "sigla": "UDI",
-          "ultimos_jogos": [
-            "d",
-            "e",
-            "v",
-            "d",
-            "d"
-          ],
-          "variacao": 0,
-          "vitorias": 2
         }
       ]
     }
