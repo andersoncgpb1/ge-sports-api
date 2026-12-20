@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 14:38:58",
+  "generated_at": "20-12-2026 14:42:22",
   "timezone": "UTC-3",
   "competition": {
     "name": "Premier League 2026",
@@ -534,7 +534,7 @@
         "venue": "Arsenal Stadium",
         "phase": "",
         "round": "",
-        "home_score": 2,
+        "home_score": 3,
         "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
@@ -610,12 +610,12 @@
           },
           "faixa_classificacao_cor": "#0000ff",
           "gols_contra": 13,
-          "gols_pro": 27,
+          "gols_pro": 28,
           "jogos": 16,
           "nome_popular": "Arsenal",
           "ordem": 1,
           "pontos": 37,
-          "saldo_gols": 14,
+          "saldo_gols": 15,
           "sigla": "ARS",
           "ultimos_jogos": [
             "e",
@@ -1141,13 +1141,13 @@
             "cor": "#ff0000"
           },
           "faixa_classificacao_cor": "#ff0000",
-          "gols_contra": 34,
+          "gols_contra": 35,
           "gols_pro": 20,
           "jogos": 16,
           "nome_popular": "Manchester United",
           "ordem": 20,
           "pontos": 11,
-          "saldo_gols": -14,
+          "saldo_gols": -15,
           "sigla": "MAN",
           "ultimos_jogos": [
             "d",
