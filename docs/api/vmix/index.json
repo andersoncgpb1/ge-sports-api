@@ -84,6 +84,13 @@
     "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-mundial-sub-17.json"
   },
   {
+    "key": "paulistao",
+    "campeonato": "Paulistão 2027",
+    "temporada": "2027",
+    "tabelas": 1,
+    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-paulistao.json"
+  },
+  {
     "key": "sergipano",
     "campeonato": "sergipano 2027",
     "temporada": "2027",
