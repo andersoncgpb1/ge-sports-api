@@ -1,30 +1,112 @@
 {
-  "generated_at": "20-12-2026 10:02:38",
+  "generated_at": "20-12-2026 14:31:57",
   "timezone": "UTC-3",
-  "total": 1,
+  "total": 3,
   "matches": [
     {
       "home_team": {
-        "source_id": "ge-team-2619",
-        "slug": "fiorentina-2619",
-        "name": "Fiorentina",
-        "short_name": "FIO",
-        "abbreviation": "FIO",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2022/08/25/fiorentina-svg-54872.svg"
+        "source_id": "ge-team-4833",
+        "slug": "union-berlin-4833",
+        "name": "Union Berlin",
+        "short_name": "UNB",
+        "abbreviation": "UNB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/FC_Union.svg"
       },
       "away_team": {
-        "source_id": "ge-team-2618",
-        "slug": "bologna-2618",
-        "name": "Bologna",
-        "short_name": "BOL",
-        "abbreviation": "BOL",
-        "crest_url": "https://s.sde.globo.com/media/teams/2024/05/17/Bologna_ITA-01.svg"
+        "source_id": "ge-team-2693",
+        "slug": "hoffenheim-2693",
+        "name": "Hoffenheim",
+        "short_name": "HFN",
+        "abbreviation": "HFN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Hoffenheim.svg"
       },
       "match": {
-        "source_id": "ge-match-355431",
-        "date": "20-12-2026 08:30",
+        "source_id": "ge-match-354193",
+        "date": "20-12-2026 13:30",
         "status": "live",
-        "venue": "Artemio Franchi (Florença)",
+        "venue": "Alte Försterei",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2663",
+        "slug": "arsenal-2663",
+        "name": "Arsenal",
+        "short_name": "ARS",
+        "abbreviation": "ARS",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/arsenal.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2662",
+        "slug": "manchester-united-2662",
+        "name": "Manchester United",
+        "short_name": "MAN",
+        "abbreviation": "MAN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/manchester-united.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354583",
+        "date": "20-12-2026 13:30",
+        "status": "live",
+        "venue": "Arsenal Stadium",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/20-12-2026/Arsenal-Manchesterunited.ghtml"
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2622",
+        "slug": "genoa-2622",
+        "name": "Genoa",
+        "short_name": "GEN",
+        "abbreviation": "GEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Genoa_Cricket_and_Football_Club.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2634",
+        "slug": "udinese-2634",
+        "name": "Udinese",
+        "short_name": "UDI",
+        "abbreviation": "UDI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/08/25/Udinese_Calcio_2010.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355433",
+        "date": "20-12-2026 14:00",
+        "status": "live",
+        "venue": "Luigi Ferraris",
         "phase": "",
         "round": "",
         "home_score": null,

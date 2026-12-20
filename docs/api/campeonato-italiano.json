@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 10:02:38",
+  "generated_at": "20-12-2026 14:31:57",
   "timezone": "UTC-3",
   "competition": {
     "name": "Campeonato Italiano 2026",
@@ -407,12 +407,12 @@
       "match": {
         "source_id": "ge-match-355431",
         "date": "20-12-2026 08:30",
-        "status": "live",
+        "status": "finished",
         "venue": "Artemio Franchi (Florença)",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 3,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -448,12 +448,12 @@
       "match": {
         "source_id": "ge-match-355438",
         "date": "20-12-2026 11:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Olímpico Grande Torino",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -489,12 +489,12 @@
       "match": {
         "source_id": "ge-match-355439",
         "date": "20-12-2026 11:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Pier Luigi Penzo",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 2,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -530,7 +530,7 @@
       "match": {
         "source_id": "ge-match-355433",
         "date": "20-12-2026 14:00",
-        "status": "scheduled",
+        "status": "live",
         "venue": "Luigi Ferraris",
         "phase": "",
         "round": "",
@@ -796,7 +796,7 @@
           "vitorias": 8
         },
         {
-          "aproveitamento": 48,
+          "aproveitamento": 52,
           "derrotas": 5,
           "empates": 4,
           "equipe_id": 2618,
@@ -805,23 +805,23 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 17,
-          "gols_pro": 19,
-          "jogos": 15,
+          "gols_contra": 18,
+          "gols_pro": 22,
+          "jogos": 16,
           "nome_popular": "Bologna",
           "ordem": 8,
-          "pontos": 22,
-          "saldo_gols": 2,
+          "pontos": 25,
+          "saldo_gols": 4,
           "sigla": "BOL",
           "ultimos_jogos": [
-            "v",
             "e",
             "e",
             "v",
-            "d"
+            "d",
+            "v"
           ],
           "variacao": 0,
-          "vitorias": 6
+          "vitorias": 7
         },
         {
           "aproveitamento": 48,
@@ -880,6 +880,62 @@
           "vitorias": 5
         },
         {
+          "aproveitamento": 39,
+          "derrotas": 7,
+          "empates": 4,
+          "equipe_id": 3521,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/09/Torino_Football_Club.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 25,
+          "gols_pro": 22,
+          "jogos": 16,
+          "nome_popular": "Torino",
+          "ordem": 11,
+          "pontos": 19,
+          "saldo_gols": -3,
+          "sigla": "TOR",
+          "ultimos_jogos": [
+            "d",
+            "d",
+            "e",
+            "e",
+            "v"
+          ],
+          "variacao": 2,
+          "vitorias": 5
+        },
+        {
+          "aproveitamento": 39,
+          "derrotas": 9,
+          "empates": 1,
+          "equipe_id": 5657,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/21/monza-svg.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 31,
+          "gols_pro": 26,
+          "jogos": 16,
+          "nome_popular": "Monza",
+          "ordem": 12,
+          "pontos": 19,
+          "saldo_gols": -5,
+          "sigla": "MON",
+          "ultimos_jogos": [
+            "v",
+            "d",
+            "v",
+            "v",
+            "v"
+          ],
+          "variacao": 2,
+          "vitorias": 6
+        },
+        {
           "aproveitamento": 37,
           "derrotas": 8,
           "empates": 2,
@@ -893,7 +949,7 @@
           "gols_pro": 15,
           "jogos": 15,
           "nome_popular": "Genoa",
-          "ordem": 11,
+          "ordem": 13,
           "pontos": 17,
           "saldo_gols": -10,
           "sigla": "GEN",
@@ -904,12 +960,12 @@
             "e",
             "d"
           ],
-          "variacao": 0,
+          "variacao": -2,
           "vitorias": 5
         },
         {
-          "aproveitamento": 37,
-          "derrotas": 8,
+          "aproveitamento": 35,
+          "derrotas": 9,
           "empates": 2,
           "equipe_id": 2630,
           "escudo": "https://s.sde.globo.com/media/organizations/2025/07/09/Cagliari.svg",
@@ -917,78 +973,22 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 21,
+          "gols_contra": 22,
           "gols_pro": 11,
-          "jogos": 15,
+          "jogos": 16,
           "nome_popular": "Cagliari",
-          "ordem": 12,
+          "ordem": 14,
           "pontos": 17,
-          "saldo_gols": -10,
+          "saldo_gols": -11,
           "sigla": "CGL",
           "ultimos_jogos": [
-            "v",
             "d",
-            "d",
-            "d",
-            "e"
-          ],
-          "variacao": 0,
-          "vitorias": 5
-        },
-        {
-          "aproveitamento": 35,
-          "derrotas": 7,
-          "empates": 4,
-          "equipe_id": 3521,
-          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/09/Torino_Football_Club.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 25,
-          "gols_pro": 21,
-          "jogos": 15,
-          "nome_popular": "Torino",
-          "ordem": 13,
-          "pontos": 16,
-          "saldo_gols": -4,
-          "sigla": "TOR",
-          "ultimos_jogos": [
-            "e",
             "d",
             "d",
             "e",
-            "e"
+            "d"
           ],
-          "variacao": 0,
-          "vitorias": 4
-        },
-        {
-          "aproveitamento": 35,
-          "derrotas": 9,
-          "empates": 1,
-          "equipe_id": 5657,
-          "escudo": "https://s.sde.globo.com/media/organizations/2026/08/21/monza-svg.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 30,
-          "gols_pro": 24,
-          "jogos": 15,
-          "nome_popular": "Monza",
-          "ordem": 14,
-          "pontos": 16,
-          "saldo_gols": -6,
-          "sigla": "MON",
-          "ultimos_jogos": [
-            "d",
-            "v",
-            "d",
-            "v",
-            "v"
-          ],
-          "variacao": 0,
+          "variacao": -2,
           "vitorias": 5
         },
         {
@@ -1048,8 +1048,8 @@
           "vitorias": 4
         },
         {
-          "aproveitamento": 26,
-          "derrotas": 9,
+          "aproveitamento": 25,
+          "derrotas": 10,
           "empates": 3,
           "equipe_id": 2619,
           "escudo": "https://s.sde.globo.com/media/organizations/2022/08/25/fiorentina-svg-54872.svg",
@@ -1057,27 +1057,27 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 31,
-          "gols_pro": 20,
-          "jogos": 15,
+          "gols_contra": 34,
+          "gols_pro": 21,
+          "jogos": 16,
           "nome_popular": "Fiorentina",
           "ordem": 17,
           "pontos": 12,
-          "saldo_gols": -11,
+          "saldo_gols": -13,
           "sigla": "FIO",
           "ultimos_jogos": [
-            "e",
             "d",
             "d",
             "v",
+            "d",
             "d"
           ],
           "variacao": -1,
           "vitorias": 3
         },
         {
-          "aproveitamento": 24,
-          "derrotas": 10,
+          "aproveitamento": 22,
+          "derrotas": 11,
           "empates": 2,
           "equipe_id": 5464,
           "escudo": "https://s.sde.globo.com/media/organizations/2022/09/01/venezia-svg-55019.svg",
@@ -1085,20 +1085,20 @@
             "cor": "#ff0000"
           },
           "faixa_classificacao_cor": "#ff0000",
-          "gols_contra": 26,
-          "gols_pro": 10,
-          "jogos": 15,
+          "gols_contra": 28,
+          "gols_pro": 11,
+          "jogos": 16,
           "nome_popular": "Venezia",
           "ordem": 18,
           "pontos": 11,
-          "saldo_gols": -16,
+          "saldo_gols": -17,
           "sigla": "VFC",
           "ultimos_jogos": [
-            "v",
             "d",
             "e",
             "v",
-            "e"
+            "e",
+            "d"
           ],
           "variacao": 1,
           "vitorias": 3

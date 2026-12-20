@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 10:02:38",
+  "generated_at": "20-12-2026 14:31:57",
   "timezone": "UTC-3",
   "competition": {
     "name": "Bundesliga 2026",
@@ -16,7 +16,7 @@
     "teams": 18,
     "matches": 9,
     "standings": 1,
-    "live": 0
+    "live": 1
   },
   "captured_endpoints": [],
   "teams": [
@@ -473,7 +473,7 @@
       "match": {
         "source_id": "ge-match-354193",
         "date": "20-12-2026 13:30",
-        "status": "scheduled",
+        "status": "live",
         "venue": "Alte Försterei",
         "phase": "",
         "round": "",

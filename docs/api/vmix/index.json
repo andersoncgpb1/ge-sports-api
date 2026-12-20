@@ -7,6 +7,20 @@
     "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-campeonato-italiano.json"
   },
   {
+    "key": "premier-league",
+    "campeonato": "Premier League 2026",
+    "temporada": "2026",
+    "tabelas": 1,
+    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-premier-league.json"
+  },
+  {
+    "key": "bundesliga",
+    "campeonato": "Bundesliga 2026",
+    "temporada": "2026",
+    "tabelas": 1,
+    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-bundesliga.json"
+  },
+  {
     "key": "nba-2026-27",
     "campeonato": "NBA 2026/27",
     "temporada": "2026",
@@ -341,20 +355,6 @@
     "temporada": "2026",
     "tabelas": 1,
     "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-la-liga.json"
-  },
-  {
-    "key": "premier-league",
-    "campeonato": "Premier League 2026",
-    "temporada": "2026",
-    "tabelas": 1,
-    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-premier-league.json"
-  },
-  {
-    "key": "bundesliga",
-    "campeonato": "Bundesliga 2026",
-    "temporada": "2026",
-    "tabelas": 1,
-    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-bundesliga.json"
   },
   {
     "key": "campeonato-frances",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 10:02:38",
+  "generated_at": "20-12-2026 14:31:57",
   "timezone": "UTC-3",
   "competition": {
     "name": "Premier League 2026",
@@ -16,7 +16,7 @@
     "teams": 20,
     "matches": 10,
     "standings": 1,
-    "live": 0
+    "live": 1
   },
   "captured_endpoints": [],
   "teams": [
@@ -407,12 +407,12 @@
       "match": {
         "source_id": "ge-match-354586",
         "date": "20-12-2026 11:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Falmer Stadium",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 4,
+        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -448,12 +448,12 @@
       "match": {
         "source_id": "ge-match-354592",
         "date": "20-12-2026 11:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Stadium of Light",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 2,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -489,12 +489,12 @@
       "match": {
         "source_id": "ge-match-354591",
         "date": "20-12-2026 12:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "City Ground",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -530,12 +530,12 @@
       "match": {
         "source_id": "ge-match-354583",
         "date": "20-12-2026 13:30",
-        "status": "scheduled",
+        "status": "live",
         "venue": "Arsenal Stadium",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/20-12-2026/Arsenal-Manchesterunited.ghtml"
@@ -600,7 +600,7 @@
       "name": "",
       "rows": [
         {
-          "aproveitamento": 75,
+          "aproveitamento": 77,
           "derrotas": 1,
           "empates": 4,
           "equipe_id": 2663,
@@ -609,23 +609,23 @@
             "cor": "#0000ff"
           },
           "faixa_classificacao_cor": "#0000ff",
-          "gols_contra": 12,
-          "gols_pro": 25,
-          "jogos": 15,
+          "gols_contra": 13,
+          "gols_pro": 27,
+          "jogos": 16,
           "nome_popular": "Arsenal",
           "ordem": 1,
-          "pontos": 34,
-          "saldo_gols": 13,
+          "pontos": 37,
+          "saldo_gols": 14,
           "sigla": "ARS",
           "ultimos_jogos": [
             "e",
             "e",
             "e",
-            "e",
+            "v",
             "v"
           ],
           "variacao": 0,
-          "vitorias": 10
+          "vitorias": 11
         },
         {
           "aproveitamento": 64,
@@ -656,6 +656,34 @@
           "vitorias": 9
         },
         {
+          "aproveitamento": 62,
+          "derrotas": 4,
+          "empates": 3,
+          "equipe_id": 4436,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/04/25/Brighton_xcDfo4Q.svg",
+          "faixa_classificacao": {
+            "cor": "#0000ff"
+          },
+          "faixa_classificacao_cor": "#0000ff",
+          "gols_contra": 11,
+          "gols_pro": 32,
+          "jogos": 16,
+          "nome_popular": "Brighton",
+          "ordem": 3,
+          "pontos": 30,
+          "saldo_gols": 21,
+          "sigla": "BFC",
+          "ultimos_jogos": [
+            "d",
+            "e",
+            "e",
+            "v",
+            "v"
+          ],
+          "variacao": 0,
+          "vitorias": 9
+        },
+        {
           "aproveitamento": 60,
           "derrotas": 3,
           "empates": 5,
@@ -669,7 +697,7 @@
           "gols_pro": 23,
           "jogos": 16,
           "nome_popular": "Liverpool",
-          "ordem": 3,
+          "ordem": 4,
           "pontos": 29,
           "saldo_gols": 7,
           "sigla": "LIV",
@@ -680,35 +708,7 @@
             "e",
             "v"
           ],
-          "variacao": 1,
-          "vitorias": 8
-        },
-        {
-          "aproveitamento": 60,
-          "derrotas": 4,
-          "empates": 3,
-          "equipe_id": 4436,
-          "escudo": "https://s.sde.globo.com/media/organizations/2024/04/25/Brighton_xcDfo4Q.svg",
-          "faixa_classificacao": {
-            "cor": "#0000ff"
-          },
-          "faixa_classificacao_cor": "#0000ff",
-          "gols_contra": 11,
-          "gols_pro": 28,
-          "jogos": 15,
-          "nome_popular": "Brighton",
-          "ordem": 4,
-          "pontos": 27,
-          "saldo_gols": 17,
-          "sigla": "BFC",
-          "ultimos_jogos": [
-            "d",
-            "d",
-            "e",
-            "e",
-            "v"
-          ],
-          "variacao": -1,
+          "variacao": 0,
           "vitorias": 8
         },
         {
@@ -936,8 +936,36 @@
           "vitorias": 5
         },
         {
-          "aproveitamento": 40,
-          "derrotas": 5,
+          "aproveitamento": 37,
+          "derrotas": 6,
+          "empates": 6,
+          "equipe_id": 3971,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/02/27/nottingham_forest.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 21,
+          "gols_pro": 17,
+          "jogos": 16,
+          "nome_popular": "Nottingham Forest",
+          "ordem": 13,
+          "pontos": 18,
+          "saldo_gols": -4,
+          "sigla": "NOT",
+          "ultimos_jogos": [
+            "v",
+            "e",
+            "e",
+            "e",
+            "v"
+          ],
+          "variacao": 1,
+          "vitorias": 4
+        },
+        {
+          "aproveitamento": 37,
+          "derrotas": 6,
           "empates": 6,
           "equipe_id": 2668,
           "escudo": "https://s.sde.globo.com/media/organizations/2025/02/11/everton-svg.svg",
@@ -945,22 +973,22 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 21,
-          "gols_pro": 17,
-          "jogos": 15,
+          "gols_contra": 23,
+          "gols_pro": 18,
+          "jogos": 16,
           "nome_popular": "Everton",
-          "ordem": 13,
+          "ordem": 14,
           "pontos": 18,
-          "saldo_gols": -4,
+          "saldo_gols": -5,
           "sigla": "EVE",
           "ultimos_jogos": [
-            "d",
             "e",
             "d",
             "e",
+            "d",
             "d"
           ],
-          "variacao": 0,
+          "variacao": -1,
           "vitorias": 4
         },
         {
@@ -977,7 +1005,7 @@
           "gols_pro": 17,
           "jogos": 16,
           "nome_popular": "Coventry City",
-          "ordem": 14,
+          "ordem": 15,
           "pontos": 16,
           "saldo_gols": -17,
           "sigla": "CVC",
@@ -988,35 +1016,35 @@
             "d",
             "e"
           ],
-          "variacao": 1,
+          "variacao": 0,
           "vitorias": 5
         },
         {
-          "aproveitamento": 33,
-          "derrotas": 6,
-          "empates": 6,
-          "equipe_id": 3971,
-          "escudo": "https://s.sde.globo.com/media/organizations/2024/02/27/nottingham_forest.svg",
+          "aproveitamento": 29,
+          "derrotas": 8,
+          "empates": 5,
+          "equipe_id": 2674,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg",
           "faixa_classificacao": {
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 20,
-          "gols_pro": 15,
-          "jogos": 15,
-          "nome_popular": "Nottingham Forest",
-          "ordem": 15,
-          "pontos": 15,
-          "saldo_gols": -5,
-          "sigla": "NOT",
+          "gols_contra": 25,
+          "gols_pro": 14,
+          "jogos": 16,
+          "nome_popular": "Sunderland",
+          "ordem": 16,
+          "pontos": 14,
+          "saldo_gols": -11,
+          "sigla": "SUN",
           "ultimos_jogos": [
+            "d",
             "d",
             "v",
             "e",
-            "e",
             "e"
           ],
-          "variacao": -1,
+          "variacao": 1,
           "vitorias": 3
         },
         {
@@ -1033,7 +1061,7 @@
           "gols_pro": 15,
           "jogos": 16,
           "nome_popular": "Fulham",
-          "ordem": 16,
+          "ordem": 17,
           "pontos": 13,
           "saldo_gols": -8,
           "sigla": "FUL",
@@ -1044,40 +1072,40 @@
             "d",
             "d"
           ],
-          "variacao": 0,
+          "variacao": -1,
           "vitorias": 2
         },
         {
-          "aproveitamento": 28,
-          "derrotas": 8,
-          "empates": 4,
-          "equipe_id": 2674,
-          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg",
+          "aproveitamento": 25,
+          "derrotas": 10,
+          "empates": 3,
+          "equipe_id": 3675,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg",
           "faixa_classificacao": {
-            "cor": null
+            "cor": "#ff0000"
           },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 23,
-          "gols_pro": 12,
-          "jogos": 15,
-          "nome_popular": "Sunderland",
-          "ordem": 17,
-          "pontos": 13,
-          "saldo_gols": -11,
-          "sigla": "SUN",
+          "faixa_classificacao_cor": "#ff0000",
+          "gols_contra": 38,
+          "gols_pro": 22,
+          "jogos": 16,
+          "nome_popular": "Crystal Palace",
+          "ordem": 18,
+          "pontos": 12,
+          "saldo_gols": -16,
+          "sigla": "CPA",
           "ultimos_jogos": [
+            "d",
+            "d",
             "e",
-            "d",
-            "d",
             "v",
             "e"
           ],
-          "variacao": 0,
+          "variacao": 2,
           "vitorias": 3
         },
         {
-          "aproveitamento": 26,
-          "derrotas": 9,
+          "aproveitamento": 25,
+          "derrotas": 10,
           "empates": 3,
           "equipe_id": 6400,
           "escudo": "https://s.sde.globo.com/media/organizations/2026/08/03/ipswich-town-svg-81975.svg",
@@ -1085,27 +1113,27 @@
             "cor": "#ff0000"
           },
           "faixa_classificacao_cor": "#ff0000",
-          "gols_contra": 31,
+          "gols_contra": 35,
           "gols_pro": 18,
-          "jogos": 15,
+          "jogos": 16,
           "nome_popular": "Ipswich",
-          "ordem": 18,
+          "ordem": 19,
           "pontos": 12,
-          "saldo_gols": -13,
+          "saldo_gols": -17,
           "sigla": "IPT",
           "ultimos_jogos": [
-            "d",
             "e",
+            "d",
             "d",
             "d",
             "d"
           ],
-          "variacao": 0,
+          "variacao": -1,
           "vitorias": 3
         },
         {
-          "aproveitamento": 24,
-          "derrotas": 8,
+          "aproveitamento": 22,
+          "derrotas": 9,
           "empates": 5,
           "equipe_id": 2662,
           "escudo": "https://s.sde.globo.com/media/teams/2018/03/11/manchester-united.svg",
@@ -1113,51 +1141,23 @@
             "cor": "#ff0000"
           },
           "faixa_classificacao_cor": "#ff0000",
-          "gols_contra": 32,
-          "gols_pro": 19,
-          "jogos": 15,
+          "gols_contra": 34,
+          "gols_pro": 20,
+          "jogos": 16,
           "nome_popular": "Manchester United",
-          "ordem": 19,
+          "ordem": 20,
           "pontos": 11,
-          "saldo_gols": -13,
+          "saldo_gols": -14,
           "sigla": "MAN",
           "ultimos_jogos": [
             "d",
             "d",
-            "d",
             "v",
+            "d",
             "d"
           ],
-          "variacao": 0,
+          "variacao": -1,
           "vitorias": 2
-        },
-        {
-          "aproveitamento": 24,
-          "derrotas": 10,
-          "empates": 2,
-          "equipe_id": 3675,
-          "escudo": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg",
-          "faixa_classificacao": {
-            "cor": "#ff0000"
-          },
-          "faixa_classificacao_cor": "#ff0000",
-          "gols_contra": 36,
-          "gols_pro": 20,
-          "jogos": 15,
-          "nome_popular": "Crystal Palace",
-          "ordem": 20,
-          "pontos": 11,
-          "saldo_gols": -16,
-          "sigla": "CPA",
-          "ultimos_jogos": [
-            "d",
-            "d",
-            "d",
-            "e",
-            "v"
-          ],
-          "variacao": 0,
-          "vitorias": 3
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 10:02:38",
+  "generated_at": "20-12-2026 14:31:57",
   "timezone": "UTC-3",
   "competition": {
     "name": "La Liga 2026",
@@ -366,12 +366,12 @@
       "match": {
         "source_id": "ge-match-353844",
         "date": "20-12-2026 10:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Vallecas",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 2,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -880,6 +880,34 @@
           "vitorias": 5
         },
         {
+          "aproveitamento": 43,
+          "derrotas": 7,
+          "empates": 3,
+          "equipe_id": 3139,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/03/Rayo_Vallecano.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 27,
+          "gols_pro": 21,
+          "jogos": 16,
+          "nome_popular": "Rayo Vallecano",
+          "ordem": 11,
+          "pontos": 21,
+          "saldo_gols": -6,
+          "sigla": "RVL",
+          "ultimos_jogos": [
+            "d",
+            "v",
+            "v",
+            "d",
+            "v"
+          ],
+          "variacao": 0,
+          "vitorias": 6
+        },
+        {
           "aproveitamento": 41,
           "derrotas": 8,
           "empates": 3,
@@ -893,7 +921,7 @@
           "gols_pro": 25,
           "jogos": 17,
           "nome_popular": "Racing Santander",
-          "ordem": 11,
+          "ordem": 12,
           "pontos": 21,
           "saldo_gols": -15,
           "sigla": "RAC",
@@ -921,7 +949,7 @@
           "gols_pro": 20,
           "jogos": 16,
           "nome_popular": "Deportivo La Coruña",
-          "ordem": 12,
+          "ordem": 13,
           "pontos": 19,
           "saldo_gols": -4,
           "sigla": "DEP",
@@ -949,7 +977,7 @@
           "gols_pro": 17,
           "jogos": 17,
           "nome_popular": "Osasuna",
-          "ordem": 13,
+          "ordem": 14,
           "pontos": 19,
           "saldo_gols": -15,
           "sigla": "OSA",
@@ -958,34 +986,6 @@
             "e",
             "v",
             "d",
-            "d"
-          ],
-          "variacao": 0,
-          "vitorias": 5
-        },
-        {
-          "aproveitamento": 40,
-          "derrotas": 7,
-          "empates": 3,
-          "equipe_id": 3139,
-          "escudo": "https://s.sde.globo.com/media/organizations/2025/07/03/Rayo_Vallecano.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 25,
-          "gols_pro": 18,
-          "jogos": 15,
-          "nome_popular": "Rayo Vallecano",
-          "ordem": 14,
-          "pontos": 18,
-          "saldo_gols": -7,
-          "sigla": "RVL",
-          "ultimos_jogos": [
-            "d",
-            "d",
-            "v",
-            "v",
             "d"
           ],
           "variacao": 0,
@@ -1132,8 +1132,8 @@
           "vitorias": 2
         },
         {
-          "aproveitamento": 10,
-          "derrotas": 11,
+          "aproveitamento": 9,
+          "derrotas": 12,
           "empates": 5,
           "equipe_id": 2652,
           "escudo": "https://s.sde.globo.com/media/organizations/2026/07/29/malaga-svg-81892.svg",
@@ -1141,13 +1141,13 @@
             "cor": "#ff0000"
           },
           "faixa_classificacao_cor": "#ff0000",
-          "gols_contra": 40,
-          "gols_pro": 13,
-          "jogos": 16,
+          "gols_contra": 43,
+          "gols_pro": 15,
+          "jogos": 17,
           "nome_popular": "Málaga",
           "ordem": 20,
           "pontos": 5,
-          "saldo_gols": -27,
+          "saldo_gols": -28,
           "sigla": "MLG",
           "ultimos_jogos": [
             "d",
