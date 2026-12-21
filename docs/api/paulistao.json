@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 23:45:25",
+  "generated_at": "21-12-2026 06:45:47",
   "timezone": "UTC-3",
   "competition": {
     "name": "Paulistão 2027",
@@ -2849,30 +2849,30 @@
           "position": 1,
           "team": "Botafogo-SP",
           "values": {
-            "aproveitamento": 0,
-            "empates": 0,
-            "pontos": 0,
+            "gols-pro": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "derrotas": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0
+            "jogos": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Bragantino",
           "values": {
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
@@ -2882,24 +2882,24 @@
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "jogos": 0,
-            "pontos": 0
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Corinthians",
           "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
+            "jogos": 0,
             "pontos": 0,
+            "gols-contra": 0,
             "derrotas": 0,
             "empates": 0,
-            "jogos": 0,
+            "gols-pro": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0
@@ -2909,45 +2909,45 @@
           "position": 1,
           "team": "Ferroviária",
           "values": {
-            "gols-contra": 0,
+            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0,
+            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-pro": 0,
-            "jogos": 0,
-            "vitorias": 0
+            "aproveitamento": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Guarani",
           "values": {
-            "jogos": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
-            "vitorias": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "empates": 0,
+            "pontos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Juventus-SP",
           "values": {
-            "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
             "vitorias": 0,
             "derrotas": 0,
-            "gols-pro": 0,
+            "empates": 0,
+            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0
+            "aproveitamento": 0,
+            "gols-pro": 0
           }
         },
         {
@@ -2955,14 +2955,14 @@
           "team": "Mirassol",
           "values": {
             "empates": 0,
-            "gols-contra": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
-            "derrotas": 0,
-            "pontos": 0,
             "vitorias": 0,
-            "aproveitamento": 0
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0
           }
         },
         {
@@ -2970,14 +2970,14 @@
           "team": "Noroeste",
           "values": {
             "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0
           }
         },
         {
@@ -2985,74 +2985,74 @@
           "team": "Novorizontino",
           "values": {
             "aproveitamento": 0,
-            "empates": 0,
-            "saldo-de-gols": 0,
-            "derrotas": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Palmeiras",
           "values": {
-            "empates": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
+            "pontos": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Portuguesa",
           "values": {
-            "pontos": 0,
             "aproveitamento": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "derrotas": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "Primavera-SP",
           "values": {
-            "pontos": 0,
-            "saldo-de-gols": 0,
             "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "aproveitamento": 0,
-            "empates": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Santos",
           "values": {
-            "jogos": 0,
-            "saldo-de-gols": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "pontos": 0
+            "gols-contra": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0
           }
         },
         {
@@ -3062,25 +3062,25 @@
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "São Paulo",
           "values": {
-            "aproveitamento": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "vitorias": 0,
-            "derrotas": 0,
             "jogos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "pontos": 0,
             "saldo-de-gols": 0
           }
