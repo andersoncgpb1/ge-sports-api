@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 20:51:53",
+  "generated_at": "20-12-2026 23:45:25",
   "timezone": "UTC-3",
   "competition": {
     "name": "amazonense 2027",
@@ -1308,42 +1308,57 @@
           "position": 1,
           "team": "Amazonas",
           "values": {
-            "jogos": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "vitorias": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Fast",
           "values": {
-            "gols-pro": 0,
-            "pontos": 0,
-            "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "Itacoatiara",
           "values": {
-            "pontos": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
+            "pontos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Manauara",
+          "values": {
+            "gols-contra": 0,
+            "pontos": 0,
             "vitorias": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0
@@ -1351,14 +1366,29 @@
         },
         {
           "position": 1,
-          "team": "Manauara",
+          "team": "Manaus",
           "values": {
-            "aproveitamento": 0,
             "derrotas": 0,
-            "gols-pro": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "empates": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Nacional-AM",
+          "values": {
+            "gols-pro": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
             "empates": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "gols-contra": 0,
             "jogos": 0,
             "pontos": 0
@@ -1366,62 +1396,32 @@
         },
         {
           "position": 1,
-          "team": "Manaus",
-          "values": {
-            "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "gols-pro": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Nacional-AM",
-          "values": {
-            "vitorias": 0,
-            "derrotas": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "empates": 0,
-            "gols-pro": 0
-          }
-        },
-        {
-          "position": 1,
           "team": "Parintins",
           "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-pro": 0,
+            "empates": 0,
+            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "empates": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "vitorias": 0
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "Princesa do Solimões",
           "values": {
-            "gols-contra": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
             "empates": 0,
             "pontos": 0,
-            "derrotas": 0,
-            "gols-pro": 0
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0
           }
         }
       ]

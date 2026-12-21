@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 20:51:53",
+  "generated_at": "20-12-2026 23:45:25",
   "timezone": "UTC-3",
   "date": "20-12-2026",
   "total": 43,
@@ -129,88 +129,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-4436",
-        "slug": "brighton-4436",
-        "name": "Brighton",
-        "short_name": "BFC",
-        "abbreviation": "BFC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/04/25/Brighton_xcDfo4Q.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6400",
-        "slug": "ipswich-6400",
-        "name": "Ipswich",
-        "short_name": "IPT",
-        "abbreviation": "IPT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/03/ipswich-town-svg-81975.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354586",
-        "date": "20-12-2026 11:00",
-        "status": "finished",
-        "venue": "Falmer Stadium",
-        "phase": "",
-        "round": "",
-        "home_score": 4,
-        "away_score": 0,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Premier League 2026",
-        "slug": "premier-league-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-premier-league-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2674",
-        "slug": "sunderland-2674",
-        "name": "Sunderland",
-        "short_name": "SUN",
-        "abbreviation": "SUN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-3675",
-        "slug": "crystal-palace-3675",
-        "name": "Crystal Palace",
-        "short_name": "CPA",
-        "abbreviation": "CPA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354592",
-        "date": "20-12-2026 11:00",
-        "status": "finished",
-        "venue": "Stadium of Light",
-        "phase": "",
-        "round": "",
-        "home_score": 2,
-        "away_score": 2,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Premier League 2026",
-        "slug": "premier-league-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-premier-league-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-3521",
         "slug": "torino-3521",
         "name": "Torino",
@@ -289,6 +207,88 @@
         "source_id": "ge-api-campeonato-italiano-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4436",
+        "slug": "brighton-4436",
+        "name": "Brighton",
+        "short_name": "BFC",
+        "abbreviation": "BFC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/04/25/Brighton_xcDfo4Q.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6400",
+        "slug": "ipswich-6400",
+        "name": "Ipswich",
+        "short_name": "IPT",
+        "abbreviation": "IPT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/03/ipswich-town-svg-81975.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354586",
+        "date": "20-12-2026 11:00",
+        "status": "finished",
+        "venue": "Falmer Stadium",
+        "phase": "",
+        "round": "",
+        "home_score": 4,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2674",
+        "slug": "sunderland-2674",
+        "name": "Sunderland",
+        "short_name": "SUN",
+        "abbreviation": "SUN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/08/Logo_Sunderland.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3675",
+        "slug": "crystal-palace-3675",
+        "name": "Crystal Palace",
+        "short_name": "CPA",
+        "abbreviation": "CPA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/20/Crystal_Palace_FC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354592",
+        "date": "20-12-2026 11:00",
+        "status": "finished",
+        "venue": "Stadium of Light",
+        "phase": "",
+        "round": "",
+        "home_score": 2,
+        "away_score": 2,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Premier League 2026",
+        "slug": "premier-league-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-premier-league-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
       }
     },
     {
@@ -1377,12 +1377,12 @@
       "match": {
         "source_id": "ge-match-356112",
         "date": "20-12-2026 18:05",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Glendale",
         "phase": "Temporada regular",
         "round": "15ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 14,
+        "away_score": 35,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -1418,12 +1418,12 @@
       "match": {
         "source_id": "ge-match-356113",
         "date": "20-12-2026 18:25",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Los Angeles",
         "phase": "Temporada regular",
         "round": "15ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 30,
+        "away_score": 23,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -1459,12 +1459,12 @@
       "match": {
         "source_id": "ge-match-356118",
         "date": "20-12-2026 18:25",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Las Vegas",
         "phase": "Temporada regular",
         "round": "15ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 30,
+        "away_score": 31,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -1500,12 +1500,12 @@
       "match": {
         "source_id": "ge-match-358396",
         "date": "20-12-2026 20:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Rocket Arena",
         "phase": "Temporada regular",
         "round": "58ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 119,
+        "away_score": 115,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -1541,12 +1541,12 @@
       "match": {
         "source_id": "ge-match-358397",
         "date": "20-12-2026 20:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Kaseya Center",
         "phase": "Temporada regular",
         "round": "58ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 119,
+        "away_score": 107,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -1582,12 +1582,12 @@
       "match": {
         "source_id": "ge-match-358398",
         "date": "20-12-2026 21:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "State Farm Arena",
         "phase": "Temporada regular",
         "round": "58ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 110,
+        "away_score": 120,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -1623,12 +1623,12 @@
       "match": {
         "source_id": "ge-match-358399",
         "date": "20-12-2026 21:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "The Blender",
         "phase": "Temporada regular",
         "round": "58ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 96,
+        "away_score": 109,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""

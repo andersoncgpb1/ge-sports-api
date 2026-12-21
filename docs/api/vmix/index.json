@@ -203,6 +203,13 @@
     "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-champions-league-das-americas.json"
   },
   {
+    "key": "acreano",
+    "campeonato": "acreano 2027",
+    "temporada": "2027",
+    "tabelas": 1,
+    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-acreano.json"
+  },
+  {
     "key": "alagoano",
     "campeonato": "alagoano 2027",
     "temporada": "2027",

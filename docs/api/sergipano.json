@@ -1,5 +1,5 @@
 {
-  "generated_at": "20-12-2026 20:51:53",
+  "generated_at": "20-12-2026 23:45:25",
   "timezone": "UTC-3",
   "competition": {
     "name": "sergipano 2027",
@@ -2230,41 +2230,41 @@
           "team": "América de Propriá",
           "values": {
             "derrotas": 0,
-            "jogos": 0,
-            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
+            "aproveitamento": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Atlético Gloriense",
           "values": {
-            "derrotas": 0,
-            "vitorias": 0,
-            "jogos": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0,
+            "derrotas": 0,
             "empates": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
             "gols-contra": 0,
-            "gols-pro": 0
+            "jogos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Confiança",
           "values": {
-            "aproveitamento": 0,
+            "empates": 0,
             "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
             "gols-pro": 0,
             "saldo-de-gols": 0,
             "vitorias": 0
@@ -2274,30 +2274,30 @@
           "position": 1,
           "team": "Lagarto",
           "values": {
-            "jogos": 0,
+            "pontos": 0,
             "aproveitamento": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0,
             "gols-contra": 0,
-            "pontos": 0
+            "gols-pro": 0,
+            "jogos": 0,
+            "derrotas": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Maruinense",
           "values": {
-            "gols-pro": 0,
-            "jogos": 0,
+            "pontos": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0,
-            "vitorias": 0,
+            "gols-pro": 0,
+            "jogos": 0,
             "aproveitamento": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         }
       ]
@@ -2367,41 +2367,56 @@
           "position": 1,
           "team": "Falcon",
           "values": {
-            "gols-contra": 0,
-            "pontos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0
+            "gols-contra": 0,
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "Freipaulistano",
           "values": {
-            "vitorias": 0,
-            "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
-            "empates": 0,
-            "gols-pro": 0
+            "derrotas": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Guarany-SE",
           "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
+            "aproveitamento": 0,
             "empates": 0,
-            "derrotas": 0,
+            "gols-pro": 0,
             "jogos": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Itabaiana",
+          "values": {
+            "jogos": 0,
+            "gols-contra": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
@@ -2410,32 +2425,17 @@
         },
         {
           "position": 1,
-          "team": "Itabaiana",
-          "values": {
-            "derrotas": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
-          }
-        },
-        {
-          "position": 1,
           "team": "Sergipe",
           "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
             "empates": 0,
             "gols-contra": 0,
-            "saldo-de-gols": 0
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "jogos": 0,
+            "vitorias": 0
           }
         }
       ]
