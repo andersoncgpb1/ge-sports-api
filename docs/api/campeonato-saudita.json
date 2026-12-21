@@ -1,5 +1,5 @@
 {
-  "generated_at": "21-12-2026 06:45:47",
+  "generated_at": "21-12-2026 16:30:19",
   "timezone": "UTC-3",
   "competition": {
     "name": "Campeonato Saudita 2026",
@@ -543,7 +543,7 @@
       "name": "",
       "rows": [
         {
-          "aproveitamento": 88,
+          "aproveitamento": 89,
           "derrotas": 1,
           "empates": 1,
           "equipe_id": 2935,
@@ -553,12 +553,12 @@
           },
           "faixa_classificacao_cor": "#0000ff",
           "gols_contra": 12,
-          "gols_pro": 41,
-          "jogos": 15,
+          "gols_pro": 45,
+          "jogos": 16,
           "nome_popular": "Al-Hilal",
           "ordem": 1,
-          "pontos": 40,
-          "saldo_gols": 29,
+          "pontos": 43,
+          "saldo_gols": 33,
           "sigla": "HIL",
           "ultimos_jogos": [
             "v",
@@ -568,7 +568,7 @@
             "v"
           ],
           "variacao": 0,
-          "vitorias": 13
+          "vitorias": 14
         },
         {
           "aproveitamento": 83,
@@ -935,8 +935,8 @@
           "vitorias": 3
         },
         {
-          "aproveitamento": 28,
-          "derrotas": 8,
+          "aproveitamento": 27,
+          "derrotas": 9,
           "empates": 4,
           "equipe_id": 6604,
           "escudo": "https://s.sde.globo.com/media/organizations/2025/07/14/Al-Riyadh_SC.svg.svg",
@@ -944,13 +944,13 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 34,
+          "gols_contra": 38,
           "gols_pro": 13,
-          "jogos": 15,
+          "jogos": 16,
           "nome_popular": "Al-Riyadh",
           "ordem": 15,
           "pontos": 13,
-          "saldo_gols": -21,
+          "saldo_gols": -25,
           "sigla": "RIY",
           "ultimos_jogos": [
             "d",

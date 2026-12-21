@@ -1,5 +1,12 @@
 [
   {
+    "key": "copa-maria-bonita",
+    "campeonato": "copa maria bonita 2026",
+    "temporada": "2026",
+    "tabelas": 3,
+    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-copa-maria-bonita.json"
+  },
+  {
     "key": "nba-2026-27",
     "campeonato": "NBA 2026/27",
     "temporada": "2026",
@@ -315,6 +322,13 @@
     "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-pre-olimpico-masculino.json"
   },
   {
+    "key": "mundial-de-clubes-feminino",
+    "campeonato": "mundial de clubes feminino 2026",
+    "temporada": "2026",
+    "tabelas": 2,
+    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-mundial-de-clubes-feminino.json"
+  },
+  {
     "key": "mundial-de-clubes-masculino",
     "campeonato": "mundial de clubes masculino 2026",
     "temporada": "2026",
@@ -371,13 +385,6 @@
     "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-campeonato-saudita.json"
   },
   {
-    "key": "copa-maria-bonita",
-    "campeonato": "copa maria bonita 2026",
-    "temporada": "2026",
-    "tabelas": 3,
-    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-copa-maria-bonita.json"
-  },
-  {
     "key": "catarinense-2a-divisao",
     "campeonato": "catarinense 2ª divisão 2026",
     "temporada": "2026",
@@ -390,12 +397,5 @@
     "temporada": "2026",
     "tabelas": 1,
     "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-eliminatorias-america-do-sul.json"
-  },
-  {
-    "key": "mundial-de-clubes-feminino",
-    "campeonato": "mundial de clubes feminino 2026",
-    "temporada": "2026",
-    "tabelas": 2,
-    "tabela_json": "https://andersoncgpb1.github.io/ge-sports-api/api/vmix/tabela-mundial-de-clubes-feminino.json"
   }
 ]

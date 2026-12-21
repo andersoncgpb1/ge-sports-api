@@ -1,5 +1,5 @@
 {
-  "generated_at": "21-12-2026 06:45:47",
+  "generated_at": "21-12-2026 16:30:19",
   "timezone": "UTC-3",
   "competition": {
     "name": "sergipano 2027",
@@ -47,6 +47,22 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/09/masvg.svg"
     },
     {
+      "source_id": "ge-team-3329",
+      "slug": "lagarto-3329",
+      "name": "Lagarto",
+      "short_name": "LAG",
+      "abbreviation": "LAG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/08/01/LagartoFC_2CuR1U4.svg"
+    },
+    {
+      "source_id": "ge-team-5517",
+      "slug": "falcon-5517",
+      "name": "Falcon",
+      "short_name": "FAL",
+      "abbreviation": "FAL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Falcon_FC.svg"
+    },
+    {
       "source_id": "ge-team-2945",
       "slug": "guarany-se-2945",
       "name": "Guarany-SE",
@@ -61,22 +77,6 @@
       "short_name": "GLO",
       "abbreviation": "GLO",
       "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/08/image2vector_1.svg"
-    },
-    {
-      "source_id": "ge-team-337",
-      "slug": "confianca-337",
-      "name": "Confiança",
-      "short_name": "CON",
-      "abbreviation": "CON",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Confianca.svg"
-    },
-    {
-      "source_id": "ge-team-4424",
-      "slug": "freipaulistano-4424",
-      "name": "Freipaulistano",
-      "short_name": "FRP",
-      "abbreviation": "FRP",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/09/freisvg.svg"
     },
     {
       "source_id": "ge-team-1412",
@@ -95,20 +95,20 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/itabaiana.svg"
     },
     {
-      "source_id": "ge-team-3329",
-      "slug": "lagarto-3329",
-      "name": "Lagarto",
-      "short_name": "LAG",
-      "abbreviation": "LAG",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/08/01/LagartoFC_2CuR1U4.svg"
+      "source_id": "ge-team-337",
+      "slug": "confianca-337",
+      "name": "Confiança",
+      "short_name": "CON",
+      "abbreviation": "CON",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Confianca.svg"
     },
     {
-      "source_id": "ge-team-5517",
-      "slug": "falcon-5517",
-      "name": "Falcon",
-      "short_name": "FAL",
-      "abbreviation": "FAL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Falcon_FC.svg"
+      "source_id": "ge-team-4424",
+      "slug": "freipaulistano-4424",
+      "name": "Freipaulistano",
+      "short_name": "FRP",
+      "abbreviation": "FRP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/09/freisvg.svg"
     }
   ],
   "matches": [
@@ -131,132 +131,9 @@
       },
       "match": {
         "source_id": "ge-match-359677",
-        "date": "09-01-2027",
+        "date": "09-01-2027 16:00",
         "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "1ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "sergipano 2027",
-        "slug": "sergipano-2027",
-        "season": "2027",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-sergipano-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/se/futebol/campeonato-sergipano/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2945",
-        "slug": "guarany-se-2945",
-        "name": "Guarany-SE",
-        "short_name": "GSE",
-        "abbreviation": "GSE",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/09/Guarani-SE.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-5367",
-        "slug": "atletico-gloriense-5367",
-        "name": "Atlético Gloriense",
-        "short_name": "GLO",
-        "abbreviation": "GLO",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/08/image2vector_1.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359678",
-        "date": "09-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "1ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "sergipano 2027",
-        "slug": "sergipano-2027",
-        "season": "2027",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-sergipano-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/se/futebol/campeonato-sergipano/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-337",
-        "slug": "confianca-337",
-        "name": "Confiança",
-        "short_name": "CON",
-        "abbreviation": "CON",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Confianca.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4424",
-        "slug": "freipaulistano-4424",
-        "name": "Freipaulistano",
-        "short_name": "FRP",
-        "abbreviation": "FRP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/09/freisvg.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359679",
-        "date": "09-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "1ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "sergipano 2027",
-        "slug": "sergipano-2027",
-        "season": "2027",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-sergipano-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/se/futebol/campeonato-sergipano/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-1412",
-        "slug": "america-de-propria-1412",
-        "name": "América de Propriá",
-        "short_name": "APR",
-        "abbreviation": "APR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/08/AmericaSE.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-338",
-        "slug": "itabaiana-338",
-        "name": "Itabaiana",
-        "short_name": "ITA",
-        "abbreviation": "ITA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/itabaiana.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359680",
-        "date": "09-01-2027",
-        "status": "scheduled",
-        "venue": "",
+        "venue": "Batistão (SE)",
         "phase": "Primeira fase",
         "round": "1ª rodada",
         "home_score": null,
@@ -295,9 +172,132 @@
       },
       "match": {
         "source_id": "ge-match-359681",
-        "date": "09-01-2027",
+        "date": "09-01-2027 19:00",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Barretão (SE)",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "sergipano 2027",
+        "slug": "sergipano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-sergipano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/se/futebol/campeonato-sergipano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2945",
+        "slug": "guarany-se-2945",
+        "name": "Guarany-SE",
+        "short_name": "GSE",
+        "abbreviation": "GSE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/09/Guarani-SE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5367",
+        "slug": "atletico-gloriense-5367",
+        "name": "Atlético Gloriense",
+        "short_name": "GLO",
+        "abbreviation": "GLO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/08/image2vector_1.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359678",
+        "date": "10-01-2027 15:30",
+        "status": "scheduled",
+        "venue": "Caio Feitosa",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "sergipano 2027",
+        "slug": "sergipano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-sergipano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/se/futebol/campeonato-sergipano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1412",
+        "slug": "america-de-propria-1412",
+        "name": "América de Propriá",
+        "short_name": "APR",
+        "abbreviation": "APR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/08/AmericaSE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-338",
+        "slug": "itabaiana-338",
+        "name": "Itabaiana",
+        "short_name": "ITA",
+        "abbreviation": "ITA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/itabaiana.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359680",
+        "date": "10-01-2027 15:30",
+        "status": "scheduled",
+        "venue": "Durval Feitosa",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "sergipano 2027",
+        "slug": "sergipano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-sergipano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/se/futebol/campeonato-sergipano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-337",
+        "slug": "confianca-337",
+        "name": "Confiança",
+        "short_name": "CON",
+        "abbreviation": "CON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Confianca.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4424",
+        "slug": "freipaulistano-4424",
+        "name": "Freipaulistano",
+        "short_name": "FRP",
+        "abbreviation": "FRP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/09/freisvg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359679",
+        "date": "10-01-2027 17:00",
+        "status": "scheduled",
+        "venue": "Batistão (SE)",
         "phase": "Primeira fase",
         "round": "1ª rodada",
         "home_score": null,
@@ -336,50 +336,9 @@
       },
       "match": {
         "source_id": "ge-match-359682",
-        "date": "13-01-2027",
+        "date": "13-01-2027 15:30",
         "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "2ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "sergipano 2027",
-        "slug": "sergipano-2027",
-        "season": "2027",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-sergipano-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/se/futebol/campeonato-sergipano/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2945",
-        "slug": "guarany-se-2945",
-        "name": "Guarany-SE",
-        "short_name": "GSE",
-        "abbreviation": "GSE",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/09/Guarani-SE.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-337",
-        "slug": "confianca-337",
-        "name": "Confiança",
-        "short_name": "CON",
-        "abbreviation": "CON",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Confianca.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359683",
-        "date": "13-01-2027",
-        "status": "scheduled",
-        "venue": "",
+        "venue": "Editon Oliveira",
         "phase": "Primeira fase",
         "round": "2ª rodada",
         "home_score": null,
@@ -418,9 +377,9 @@
       },
       "match": {
         "source_id": "ge-match-359684",
-        "date": "13-01-2027",
+        "date": "13-01-2027 15:30",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Ariston Azevedo",
         "phase": "Primeira fase",
         "round": "2ª rodada",
         "home_score": null,
@@ -459,9 +418,50 @@
       },
       "match": {
         "source_id": "ge-match-359685",
-        "date": "13-01-2027",
+        "date": "13-01-2027 15:30",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Etelvino Mendonça",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "sergipano 2027",
+        "slug": "sergipano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-sergipano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/se/futebol/campeonato-sergipano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2945",
+        "slug": "guarany-se-2945",
+        "name": "Guarany-SE",
+        "short_name": "GSE",
+        "abbreviation": "GSE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/09/Guarani-SE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-337",
+        "slug": "confianca-337",
+        "name": "Confiança",
+        "short_name": "CON",
+        "abbreviation": "CON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Confianca.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359683",
+        "date": "14-01-2027 15:30",
+        "status": "scheduled",
+        "venue": "Caio Feitosa",
         "phase": "Primeira fase",
         "round": "2ª rodada",
         "home_score": null,
@@ -500,9 +500,9 @@
       },
       "match": {
         "source_id": "ge-match-359686",
-        "date": "13-01-2027",
+        "date": "14-01-2027 19:00",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Batistão (SE)",
         "phase": "Primeira fase",
         "round": "2ª rodada",
         "home_score": null,
@@ -524,26 +524,26 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-337",
-        "slug": "confianca-337",
-        "name": "Confiança",
-        "short_name": "CON",
-        "abbreviation": "CON",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Confianca.svg"
+        "source_id": "ge-team-3329",
+        "slug": "lagarto-3329",
+        "name": "Lagarto",
+        "short_name": "LAG",
+        "abbreviation": "LAG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/08/01/LagartoFC_2CuR1U4.svg"
       },
       "away_team": {
-        "source_id": "ge-team-339",
-        "slug": "sergipe-339",
-        "name": "Sergipe",
-        "short_name": "SER",
-        "abbreviation": "SER",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/04/13/sergipe-escudo-69370.svg"
+        "source_id": "ge-team-4424",
+        "slug": "freipaulistano-4424",
+        "name": "Freipaulistano",
+        "short_name": "FRP",
+        "abbreviation": "FRP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/09/freisvg.svg"
       },
       "match": {
-        "source_id": "ge-match-359687",
-        "date": "17-01-2027",
+        "source_id": "ge-match-359689",
+        "date": "16-01-2027 16:00",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Barretão (SE)",
         "phase": "Primeira fase",
         "round": "3ª rodada",
         "home_score": null,
@@ -582,50 +582,9 @@
       },
       "match": {
         "source_id": "ge-match-359688",
-        "date": "17-01-2027",
+        "date": "17-01-2027 15:30",
         "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "3ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "sergipano 2027",
-        "slug": "sergipano-2027",
-        "season": "2027",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-sergipano-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/se/futebol/campeonato-sergipano/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3329",
-        "slug": "lagarto-3329",
-        "name": "Lagarto",
-        "short_name": "LAG",
-        "abbreviation": "LAG",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/08/01/LagartoFC_2CuR1U4.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4424",
-        "slug": "freipaulistano-4424",
-        "name": "Freipaulistano",
-        "short_name": "FRP",
-        "abbreviation": "FRP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/09/freisvg.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359689",
-        "date": "17-01-2027",
-        "status": "scheduled",
-        "venue": "",
+        "venue": "Durval Feitosa",
         "phase": "Primeira fase",
         "round": "3ª rodada",
         "home_score": null,
@@ -664,9 +623,9 @@
       },
       "match": {
         "source_id": "ge-match-359690",
-        "date": "17-01-2027",
+        "date": "17-01-2027 15:30",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Roberto Silva",
         "phase": "Primeira fase",
         "round": "3ª rodada",
         "home_score": null,
@@ -705,9 +664,9 @@
       },
       "match": {
         "source_id": "ge-match-359691",
-        "date": "17-01-2027",
+        "date": "17-01-2027 15:30",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Editon Oliveira",
         "phase": "Primeira fase",
         "round": "3ª rodada",
         "home_score": null,
@@ -729,6 +688,14 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-337",
+        "slug": "confianca-337",
+        "name": "Confiança",
+        "short_name": "CON",
+        "abbreviation": "CON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Confianca.svg"
+      },
+      "away_team": {
         "source_id": "ge-team-339",
         "slug": "sergipe-339",
         "name": "Sergipe",
@@ -736,21 +703,13 @@
         "abbreviation": "SER",
         "crest_url": "https://s.sde.globo.com/media/organizations/2024/04/13/sergipe-escudo-69370.svg"
       },
-      "away_team": {
-        "source_id": "ge-team-1412",
-        "slug": "america-de-propria-1412",
-        "name": "América de Propriá",
-        "short_name": "APR",
-        "abbreviation": "APR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/08/AmericaSE.svg"
-      },
       "match": {
-        "source_id": "ge-match-359692",
-        "date": "20-01-2027",
+        "source_id": "ge-match-359687",
+        "date": "17-01-2027 17:00",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Batistão (SE)",
         "phase": "Primeira fase",
-        "round": "4ª rodada",
+        "round": "3ª rodada",
         "home_score": null,
         "away_score": null,
         "home_penalties": null,
@@ -787,9 +746,9 @@
       },
       "match": {
         "source_id": "ge-match-359693",
-        "date": "20-01-2027",
+        "date": "20-01-2027 15:30",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Caio Feitosa",
         "phase": "Primeira fase",
         "round": "4ª rodada",
         "home_score": null,
@@ -811,26 +770,26 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-4424",
-        "slug": "freipaulistano-4424",
-        "name": "Freipaulistano",
-        "short_name": "FRP",
-        "abbreviation": "FRP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/09/freisvg.svg"
+        "source_id": "ge-team-339",
+        "slug": "sergipe-339",
+        "name": "Sergipe",
+        "short_name": "SER",
+        "abbreviation": "SER",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/04/13/sergipe-escudo-69370.svg"
       },
       "away_team": {
-        "source_id": "ge-team-3529",
-        "slug": "maruinense-3529",
-        "name": "Maruinense",
-        "short_name": "MAR",
-        "abbreviation": "MAR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/09/masvg.svg"
+        "source_id": "ge-team-1412",
+        "slug": "america-de-propria-1412",
+        "name": "América de Propriá",
+        "short_name": "APR",
+        "abbreviation": "APR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/02/08/AmericaSE.svg"
       },
       "match": {
-        "source_id": "ge-match-359694",
-        "date": "20-01-2027",
+        "source_id": "ge-match-359692",
+        "date": "20-01-2027 20:00",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Batistão (SE)",
         "phase": "Primeira fase",
         "round": "4ª rodada",
         "home_score": null,
@@ -869,9 +828,50 @@
       },
       "match": {
         "source_id": "ge-match-359695",
-        "date": "20-01-2027",
+        "date": "20-01-2027 20:00",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Etelvino Mendonça",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "sergipano 2027",
+        "slug": "sergipano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-sergipano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/se/futebol/campeonato-sergipano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4424",
+        "slug": "freipaulistano-4424",
+        "name": "Freipaulistano",
+        "short_name": "FRP",
+        "abbreviation": "FRP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/09/freisvg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3529",
+        "slug": "maruinense-3529",
+        "name": "Maruinense",
+        "short_name": "MAR",
+        "abbreviation": "MAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/12/09/masvg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359694",
+        "date": "21-01-2027 15:30",
+        "status": "scheduled",
+        "venue": "Ariston Azevedo",
         "phase": "Primeira fase",
         "round": "4ª rodada",
         "home_score": null,
@@ -910,9 +910,9 @@
       },
       "match": {
         "source_id": "ge-match-359696",
-        "date": "20-01-2027",
+        "date": "21-01-2027 20:00",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Batistão (SE)",
         "phase": "Primeira fase",
         "round": "4ª rodada",
         "home_score": null,
@@ -951,9 +951,9 @@
       },
       "match": {
         "source_id": "ge-match-359697",
-        "date": "24-01-2027",
+        "date": "23-01-2027 16:00",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Barretão (SE)",
         "phase": "Primeira fase",
         "round": "5ª rodada",
         "home_score": null,
@@ -992,9 +992,9 @@
       },
       "match": {
         "source_id": "ge-match-359698",
-        "date": "24-01-2027",
+        "date": "24-01-2027 15:30",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Roberto Silva",
         "phase": "Primeira fase",
         "round": "5ª rodada",
         "home_score": null,
@@ -1033,50 +1033,9 @@
       },
       "match": {
         "source_id": "ge-match-359699",
-        "date": "24-01-2027",
+        "date": "24-01-2027 15:30",
         "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "5ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "sergipano 2027",
-        "slug": "sergipano-2027",
-        "season": "2027",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-sergipano-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/se/futebol/campeonato-sergipano/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-337",
-        "slug": "confianca-337",
-        "name": "Confiança",
-        "short_name": "CON",
-        "abbreviation": "CON",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Confianca.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-338",
-        "slug": "itabaiana-338",
-        "name": "Itabaiana",
-        "short_name": "ITA",
-        "abbreviation": "ITA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/itabaiana.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359700",
-        "date": "24-01-2027",
-        "status": "scheduled",
-        "venue": "",
+        "venue": "Editon Oliveira",
         "phase": "Primeira fase",
         "round": "5ª rodada",
         "home_score": null,
@@ -1115,9 +1074,50 @@
       },
       "match": {
         "source_id": "ge-match-359701",
-        "date": "24-01-2027",
+        "date": "24-01-2027 15:30",
         "status": "scheduled",
-        "venue": "",
+        "venue": "Durval Feitosa",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "sergipano 2027",
+        "slug": "sergipano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-sergipano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/se/futebol/campeonato-sergipano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-337",
+        "slug": "confianca-337",
+        "name": "Confiança",
+        "short_name": "CON",
+        "abbreviation": "CON",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/09/10/Confianca.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-338",
+        "slug": "itabaiana-338",
+        "name": "Itabaiana",
+        "short_name": "ITA",
+        "abbreviation": "ITA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/28/itabaiana.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359700",
+        "date": "24-01-2027 17:00",
+        "status": "scheduled",
+        "venue": "Batistão (SE)",
         "phase": "Primeira fase",
         "round": "5ª rodada",
         "home_score": null,
@@ -2229,60 +2229,60 @@
           "position": 1,
           "team": "América de Propriá",
           "values": {
-            "derrotas": 0,
+            "vitorias": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
-            "empates": 0,
             "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Atlético Gloriense",
           "values": {
-            "derrotas": 0,
-            "empates": 0,
+            "jogos": 0,
+            "aproveitamento": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "vitorias": 0,
-            "jogos": 0
+            "derrotas": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Confiança",
           "values": {
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
+            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
+            "vitorias": 0,
+            "derrotas": 0,
             "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
-            "derrotas": 0
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Lagarto",
           "values": {
-            "pontos": 0,
-            "vitorias": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
-            "empates": 0,
-            "gols-contra": 0
+            "pontos": 0,
+            "vitorias": 0
           }
         },
         {
@@ -2290,14 +2290,14 @@
           "team": "Maruinense",
           "values": {
             "gols-contra": 0,
-            "gols-pro": 0,
-            "pontos": 0,
+            "jogos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "jogos": 0
+            "gols-pro": 0,
+            "pontos": 0
           }
         }
       ]
@@ -2367,29 +2367,29 @@
           "position": 1,
           "team": "Falcon",
           "values": {
-            "jogos": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "vitorias": 0,
+            "jogos": 0,
             "derrotas": 0,
             "empates": 0,
-            "saldo-de-gols": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Freipaulistano",
           "values": {
-            "pontos": 0,
-            "vitorias": 0,
-            "derrotas": 0,
-            "empates": 0,
+            "gols-contra": 0,
             "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "gols-contra": 0,
+            "empates": 0,
+            "vitorias": 0,
+            "derrotas": 0,
             "gols-pro": 0
           }
         },
@@ -2397,13 +2397,13 @@
           "position": 1,
           "team": "Guarany-SE",
           "values": {
-            "empates": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0,
             "pontos": 0,
             "vitorias": 0
           }
@@ -2412,30 +2412,30 @@
           "position": 1,
           "team": "Itabaiana",
           "values": {
-            "gols-pro": 0,
-            "pontos": 0,
-            "gols-contra": 0,
-            "derrotas": 0,
             "empates": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
-            "aproveitamento": 0
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Sergipe",
           "values": {
+            "aproveitamento": 0,
             "gols-contra": 0,
             "saldo-de-gols": 0,
-            "empates": 0,
+            "vitorias": 0,
             "derrotas": 0,
+            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0
+            "pontos": 0
           }
         }
       ]

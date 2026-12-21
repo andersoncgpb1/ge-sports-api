@@ -1,5 +1,5 @@
 {
-  "generated_at": "21-12-2026 06:45:47",
+  "generated_at": "21-12-2026 16:30:19",
   "timezone": "UTC-3",
   "competition": {
     "name": "Campeonato Italiano 2026",
@@ -21,12 +21,28 @@
   "captured_endpoints": [],
   "teams": [
     {
-      "source_id": "ge-team-4235",
-      "slug": "frosinone-4235",
-      "name": "Frosinone",
-      "short_name": "FRO",
-      "abbreviation": "FRO",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/frosinone-svg.svg"
+      "source_id": "ge-team-2630",
+      "slug": "cagliari-2630",
+      "name": "Cagliari",
+      "short_name": "CGL",
+      "abbreviation": "CGL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Cagliari.svg"
+    },
+    {
+      "source_id": "ge-team-2622",
+      "slug": "genoa-2622",
+      "name": "Genoa",
+      "short_name": "GEN",
+      "abbreviation": "GEN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Genoa_Cricket_and_Football_Club.svg"
+    },
+    {
+      "source_id": "ge-team-2619",
+      "slug": "fiorentina-2619",
+      "name": "Fiorentina",
+      "short_name": "FIO",
+      "abbreviation": "FIO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2022/08/25/fiorentina-svg-54872.svg"
     },
     {
       "source_id": "ge-team-2625",
@@ -37,12 +53,52 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Lazio.svg"
     },
     {
-      "source_id": "ge-team-2629",
-      "slug": "lecce-2629",
-      "name": "Lecce",
-      "short_name": "LEC",
-      "abbreviation": "LEC",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Unione_Sportiva_Lecce.svg"
+      "source_id": "ge-team-3521",
+      "slug": "torino-3521",
+      "name": "Torino",
+      "short_name": "TOR",
+      "abbreviation": "TOR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Torino_Football_Club.svg"
+    },
+    {
+      "source_id": "ge-team-5464",
+      "slug": "venezia-5464",
+      "name": "Venezia",
+      "short_name": "VFC",
+      "abbreviation": "VFC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2022/09/01/venezia-svg-55019.svg"
+    },
+    {
+      "source_id": "ge-team-2613",
+      "slug": "roma-2613",
+      "name": "Roma",
+      "short_name": "ROM",
+      "abbreviation": "ROM",
+      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/12/roma.svg"
+    },
+    {
+      "source_id": "ge-team-4235",
+      "slug": "frosinone-4235",
+      "name": "Frosinone",
+      "short_name": "FRO",
+      "abbreviation": "FRO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/frosinone-svg.svg"
+    },
+    {
+      "source_id": "ge-team-5657",
+      "slug": "monza-5657",
+      "name": "Monza",
+      "short_name": "MON",
+      "abbreviation": "MON",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/monza-svg.svg"
+    },
+    {
+      "source_id": "ge-team-2633",
+      "slug": "milan-2633",
+      "name": "Milan",
+      "short_name": "MIL",
+      "abbreviation": "MIL",
+      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/milan.svg"
     },
     {
       "source_id": "ge-team-2606",
@@ -61,22 +117,6 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Unione_Sportiva_Sassuolo_Calcio.svg"
     },
     {
-      "source_id": "ge-team-2636",
-      "slug": "parma-2636",
-      "name": "Parma",
-      "short_name": "PAR",
-      "abbreviation": "PAR",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Parma_Football_Club.svg"
-    },
-    {
-      "source_id": "ge-team-2633",
-      "slug": "milan-2633",
-      "name": "Milan",
-      "short_name": "MIL",
-      "abbreviation": "MIL",
-      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/milan.svg"
-    },
-    {
       "source_id": "ge-team-6589",
       "slug": "como-6589",
       "name": "Como",
@@ -85,76 +125,12 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Como_1907.svg"
     },
     {
-      "source_id": "ge-team-2613",
-      "slug": "roma-2613",
-      "name": "Roma",
-      "short_name": "ROM",
-      "abbreviation": "ROM",
-      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/12/roma.svg"
-    },
-    {
-      "source_id": "ge-team-2623",
-      "slug": "juventus-2623",
-      "name": "Juventus",
-      "short_name": "JUV",
-      "abbreviation": "JUV",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/06/27/Juventus.svg"
-    },
-    {
-      "source_id": "ge-team-2619",
-      "slug": "fiorentina-2619",
-      "name": "Fiorentina",
-      "short_name": "FIO",
-      "abbreviation": "FIO",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2022/08/25/fiorentina-svg-54872.svg"
-    },
-    {
-      "source_id": "ge-team-2618",
-      "slug": "bologna-2618",
-      "name": "Bologna",
-      "short_name": "BOL",
-      "abbreviation": "BOL",
-      "crest_url": "https://s.sde.globo.com/media/teams/2024/05/17/Bologna_ITA-01.svg"
-    },
-    {
-      "source_id": "ge-team-3521",
-      "slug": "torino-3521",
-      "name": "Torino",
-      "short_name": "TOR",
-      "abbreviation": "TOR",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Torino_Football_Club.svg"
-    },
-    {
-      "source_id": "ge-team-2630",
-      "slug": "cagliari-2630",
-      "name": "Cagliari",
-      "short_name": "CGL",
-      "abbreviation": "CGL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Cagliari.svg"
-    },
-    {
-      "source_id": "ge-team-5464",
-      "slug": "venezia-5464",
-      "name": "Venezia",
-      "short_name": "VFC",
-      "abbreviation": "VFC",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2022/09/01/venezia-svg-55019.svg"
-    },
-    {
-      "source_id": "ge-team-5657",
-      "slug": "monza-5657",
-      "name": "Monza",
-      "short_name": "MON",
-      "abbreviation": "MON",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/monza-svg.svg"
-    },
-    {
-      "source_id": "ge-team-2622",
-      "slug": "genoa-2622",
-      "name": "Genoa",
-      "short_name": "GEN",
-      "abbreviation": "GEN",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Genoa_Cricket_and_Football_Club.svg"
+      "source_id": "ge-team-2629",
+      "slug": "lecce-2629",
+      "name": "Lecce",
+      "short_name": "LEC",
+      "abbreviation": "LEC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Unione_Sportiva_Lecce.svg"
     },
     {
       "source_id": "ge-team-2634",
@@ -173,205 +149,65 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/atalanda-svg-81759.svg"
     },
     {
+      "source_id": "ge-team-2636",
+      "slug": "parma-2636",
+      "name": "Parma",
+      "short_name": "PAR",
+      "abbreviation": "PAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Parma_Football_Club.svg"
+    },
+    {
       "source_id": "ge-team-2632",
       "slug": "napoli-2632",
       "name": "Napoli",
       "short_name": "NAP",
       "abbreviation": "NAP",
       "crest_url": "https://s.sde.globo.com/media/organizations/2024/07/05/napoli-svg-70751_zoSpRjw.svg"
+    },
+    {
+      "source_id": "ge-team-2618",
+      "slug": "bologna-2618",
+      "name": "Bologna",
+      "short_name": "BOL",
+      "abbreviation": "BOL",
+      "crest_url": "https://s.sde.globo.com/media/teams/2024/05/17/Bologna_ITA-01.svg"
+    },
+    {
+      "source_id": "ge-team-2623",
+      "slug": "juventus-2623",
+      "name": "Juventus",
+      "short_name": "JUV",
+      "abbreviation": "JUV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/06/27/Juventus.svg"
     }
   ],
   "matches": [
     {
       "home_team": {
-        "source_id": "ge-team-4235",
-        "slug": "frosinone-4235",
-        "name": "Frosinone",
-        "short_name": "FRO",
-        "abbreviation": "FRO",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/frosinone-svg.svg"
+        "source_id": "ge-team-2630",
+        "slug": "cagliari-2630",
+        "name": "Cagliari",
+        "short_name": "CGL",
+        "abbreviation": "CGL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Cagliari.svg"
       },
       "away_team": {
-        "source_id": "ge-team-2625",
-        "slug": "lazio-2625",
-        "name": "Lazio",
-        "short_name": "LAZ",
-        "abbreviation": "LAZ",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Lazio.svg"
+        "source_id": "ge-team-2622",
+        "slug": "genoa-2622",
+        "name": "Genoa",
+        "short_name": "GEN",
+        "abbreviation": "GEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Genoa_Cricket_and_Football_Club.svg"
       },
       "match": {
-        "source_id": "ge-match-355432",
-        "date": "18-12-2026 14:30",
-        "status": "finished",
-        "venue": "Benito Stirpe",
+        "source_id": "ge-match-355441",
+        "date": "02-01-2027 08:30",
+        "status": "scheduled",
+        "venue": "Sant'Elia",
         "phase": "",
         "round": "",
-        "home_score": 2,
-        "away_score": 6,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Italiano 2026",
-        "slug": "campeonato-italiano-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-italiano-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2629",
-        "slug": "lecce-2629",
-        "name": "Lecce",
-        "short_name": "LEC",
-        "abbreviation": "LEC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Unione_Sportiva_Lecce.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2606",
-        "slug": "internazionale-2606",
-        "name": "Internazionale",
-        "short_name": "INT",
-        "abbreviation": "INT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2021/03/31/Inter_de_Milão_2021.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355434",
-        "date": "18-12-2026 16:45",
-        "status": "finished",
-        "venue": "Via del Mare",
-        "phase": "",
-        "round": "",
-        "home_score": 1,
-        "away_score": 5,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Italiano 2026",
-        "slug": "campeonato-italiano-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-italiano-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3695",
-        "slug": "sassuolo-3695",
-        "name": "Sassuolo",
-        "short_name": "SAS",
-        "abbreviation": "SAS",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Unione_Sportiva_Sassuolo_Calcio.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2636",
-        "slug": "parma-2636",
-        "name": "Parma",
-        "short_name": "PAR",
-        "abbreviation": "PAR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Parma_Football_Club.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355437",
-        "date": "19-12-2026 11:00",
-        "status": "finished",
-        "venue": "Città del Tricolore",
-        "phase": "",
-        "round": "",
-        "home_score": 4,
-        "away_score": 1,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Italiano 2026",
-        "slug": "campeonato-italiano-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-italiano-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2633",
-        "slug": "milan-2633",
-        "name": "Milan",
-        "short_name": "MIL",
-        "abbreviation": "MIL",
-        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/milan.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6589",
-        "slug": "como-6589",
-        "name": "Como",
-        "short_name": "COM",
-        "abbreviation": "COM",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Como_1907.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355435",
-        "date": "19-12-2026 14:00",
-        "status": "finished",
-        "venue": "San Siro",
-        "phase": "",
-        "round": "",
-        "home_score": 1,
-        "away_score": 1,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Italiano 2026",
-        "slug": "campeonato-italiano-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-italiano-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2613",
-        "slug": "roma-2613",
-        "name": "Roma",
-        "short_name": "ROM",
-        "abbreviation": "ROM",
-        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/12/roma.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2623",
-        "slug": "juventus-2623",
-        "name": "Juventus",
-        "short_name": "JUV",
-        "abbreviation": "JUV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/06/27/Juventus.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355436",
-        "date": "19-12-2026 16:45",
-        "status": "finished",
-        "venue": "Olímpico de Roma",
-        "phase": "",
-        "round": "",
-        "home_score": 0,
-        "away_score": 3,
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -397,22 +233,22 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2022/08/25/fiorentina-svg-54872.svg"
       },
       "away_team": {
-        "source_id": "ge-team-2618",
-        "slug": "bologna-2618",
-        "name": "Bologna",
-        "short_name": "BOL",
-        "abbreviation": "BOL",
-        "crest_url": "https://s.sde.globo.com/media/teams/2024/05/17/Bologna_ITA-01.svg"
+        "source_id": "ge-team-2625",
+        "slug": "lazio-2625",
+        "name": "Lazio",
+        "short_name": "LAZ",
+        "abbreviation": "LAZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Lazio.svg"
       },
       "match": {
-        "source_id": "ge-match-355431",
-        "date": "20-12-2026 08:30",
-        "status": "finished",
+        "source_id": "ge-match-355443",
+        "date": "02-01-2027 11:00",
+        "status": "scheduled",
         "venue": "Artemio Franchi (Florença)",
         "phase": "",
         "round": "",
-        "home_score": 1,
-        "away_score": 3,
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -438,39 +274,6 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Torino_Football_Club.svg"
       },
       "away_team": {
-        "source_id": "ge-team-2630",
-        "slug": "cagliari-2630",
-        "name": "Cagliari",
-        "short_name": "CGL",
-        "abbreviation": "CGL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Cagliari.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355438",
-        "date": "20-12-2026 11:00",
-        "status": "finished",
-        "venue": "Olímpico Grande Torino",
-        "phase": "",
-        "round": "",
-        "home_score": 1,
-        "away_score": 0,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Campeonato Italiano 2026",
-        "slug": "campeonato-italiano-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-campeonato-italiano-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-5464",
         "slug": "venezia-5464",
         "name": "Venezia",
@@ -478,7 +281,73 @@
         "abbreviation": "VFC",
         "crest_url": "https://s.sde.globo.com/media/organizations/2022/09/01/venezia-svg-55019.svg"
       },
+      "match": {
+        "source_id": "ge-match-355448",
+        "date": "02-01-2027 11:00",
+        "status": "scheduled",
+        "venue": "Olímpico Grande Torino",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Italiano 2026",
+        "slug": "campeonato-italiano-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-italiano-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2613",
+        "slug": "roma-2613",
+        "name": "Roma",
+        "short_name": "ROM",
+        "abbreviation": "ROM",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/12/roma.svg"
+      },
       "away_team": {
+        "source_id": "ge-team-4235",
+        "slug": "frosinone-4235",
+        "name": "Frosinone",
+        "short_name": "FRO",
+        "abbreviation": "FRO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/frosinone-svg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355447",
+        "date": "02-01-2027 14:00",
+        "status": "scheduled",
+        "venue": "Olímpico de Roma",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Italiano 2026",
+        "slug": "campeonato-italiano-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-italiano-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-5657",
         "slug": "monza-5657",
         "name": "Monza",
@@ -486,15 +355,23 @@
         "abbreviation": "MON",
         "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/21/monza-svg.svg"
       },
+      "away_team": {
+        "source_id": "ge-team-2633",
+        "slug": "milan-2633",
+        "name": "Milan",
+        "short_name": "MIL",
+        "abbreviation": "MIL",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/milan.svg"
+      },
       "match": {
-        "source_id": "ge-match-355439",
-        "date": "20-12-2026 11:00",
-        "status": "finished",
-        "venue": "Pier Luigi Penzo",
+        "source_id": "ge-match-355445",
+        "date": "02-01-2027 16:45",
+        "status": "scheduled",
+        "venue": "Stadio Brianteo",
         "phase": "",
         "round": "",
-        "home_score": 1,
-        "away_score": 2,
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -512,14 +389,88 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-2622",
-        "slug": "genoa-2622",
-        "name": "Genoa",
-        "short_name": "GEN",
-        "abbreviation": "GEN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Genoa_Cricket_and_Football_Club.svg"
+        "source_id": "ge-team-2606",
+        "slug": "internazionale-2606",
+        "name": "Internazionale",
+        "short_name": "INT",
+        "abbreviation": "INT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/03/31/Inter_de_Milão_2021.svg"
       },
       "away_team": {
+        "source_id": "ge-team-3695",
+        "slug": "sassuolo-3695",
+        "name": "Sassuolo",
+        "short_name": "SAS",
+        "abbreviation": "SAS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Unione_Sportiva_Sassuolo_Calcio.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355444",
+        "date": "03-01-2027 08:30",
+        "status": "scheduled",
+        "venue": "San Siro",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Italiano 2026",
+        "slug": "campeonato-italiano-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-italiano-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6589",
+        "slug": "como-6589",
+        "name": "Como",
+        "short_name": "COM",
+        "abbreviation": "COM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Como_1907.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2629",
+        "slug": "lecce-2629",
+        "name": "Lecce",
+        "short_name": "LEC",
+        "abbreviation": "LEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Unione_Sportiva_Lecce.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355442",
+        "date": "03-01-2027 11:00",
+        "status": "scheduled",
+        "venue": "Giuseppe Sinigaglia",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Italiano 2026",
+        "slug": "campeonato-italiano-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-italiano-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-2634",
         "slug": "udinese-2634",
         "name": "Udinese",
@@ -527,15 +478,23 @@
         "abbreviation": "UDI",
         "crest_url": "https://s.sde.globo.com/media/organizations/2019/08/25/Udinese_Calcio_2010.svg"
       },
+      "away_team": {
+        "source_id": "ge-team-2963",
+        "slug": "atalanta-2963",
+        "name": "Atalanta",
+        "short_name": "ATA",
+        "abbreviation": "ATA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/atalanda-svg-81759.svg"
+      },
       "match": {
-        "source_id": "ge-match-355433",
-        "date": "20-12-2026 14:00",
-        "status": "finished",
-        "venue": "Luigi Ferraris",
+        "source_id": "ge-match-355449",
+        "date": "03-01-2027 11:00",
+        "status": "scheduled",
+        "venue": "Friuli",
         "phase": "",
         "round": "",
-        "home_score": 0,
-        "away_score": 2,
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -553,12 +512,12 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-2963",
-        "slug": "atalanta-2963",
-        "name": "Atalanta",
-        "short_name": "ATA",
-        "abbreviation": "ATA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/21/atalanda-svg-81759.svg"
+        "source_id": "ge-team-2636",
+        "slug": "parma-2636",
+        "name": "Parma",
+        "short_name": "PAR",
+        "abbreviation": "PAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/09/Parma_Football_Club.svg"
       },
       "away_team": {
         "source_id": "ge-team-2632",
@@ -569,14 +528,55 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2024/07/05/napoli-svg-70751_zoSpRjw.svg"
       },
       "match": {
-        "source_id": "ge-match-355430",
-        "date": "20-12-2026 16:45",
-        "status": "finished",
-        "venue": "Atleti Azzurri d'Italia",
+        "source_id": "ge-match-355446",
+        "date": "03-01-2027 14:00",
+        "status": "scheduled",
+        "venue": "Ennio Tardini",
         "phase": "",
         "round": "",
-        "home_score": 2,
-        "away_score": 2,
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Campeonato Italiano 2026",
+        "slug": "campeonato-italiano-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-campeonato-italiano-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2618",
+        "slug": "bologna-2618",
+        "name": "Bologna",
+        "short_name": "BOL",
+        "abbreviation": "BOL",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/05/17/Bologna_ITA-01.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2623",
+        "slug": "juventus-2623",
+        "name": "Juventus",
+        "short_name": "JUV",
+        "abbreviation": "JUV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/06/27/Juventus.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355440",
+        "date": "03-01-2027 16:45",
+        "status": "scheduled",
+        "venue": "Renato Dall'ara",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""

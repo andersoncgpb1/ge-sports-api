@@ -1,5 +1,5 @@
 {
-  "generated_at": "21-12-2026 06:45:47",
+  "generated_at": "21-12-2026 16:30:19",
   "timezone": "UTC-3",
   "competition": {
     "name": "Bundesliga 2026",
@@ -21,6 +21,110 @@
   "captured_endpoints": [],
   "teams": [
     {
+      "source_id": "ge-team-2687",
+      "slug": "borussia-dortmund-2687",
+      "name": "Borussia Dortmund",
+      "short_name": "BRD",
+      "abbreviation": "BRD",
+      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/borussia-dortmund.svg"
+    },
+    {
+      "source_id": "ge-team-2691",
+      "slug": "mainz-2691",
+      "name": "Mainz",
+      "short_name": "MAZ",
+      "abbreviation": "MAZ",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/22/escudos-03-76978.svg"
+    },
+    {
+      "source_id": "ge-team-2688",
+      "slug": "stuttgart-2688",
+      "name": "Stuttgart",
+      "short_name": "STG",
+      "abbreviation": "STG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/02/stuttgard-svg.svg"
+    },
+    {
+      "source_id": "ge-team-3125",
+      "slug": "augsburg-3125",
+      "name": "Augsburg",
+      "short_name": "AUG",
+      "abbreviation": "AUG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Augsburg.svg"
+    },
+    {
+      "source_id": "ge-team-2693",
+      "slug": "hoffenheim-2693",
+      "name": "Hoffenheim",
+      "short_name": "HFN",
+      "abbreviation": "HFN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Hoffenheim.svg"
+    },
+    {
+      "source_id": "ge-team-6618",
+      "slug": "elversberg-6618",
+      "name": "Elversberg",
+      "short_name": "ELV",
+      "abbreviation": "ELV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/10/sv-elversberg.svg"
+    },
+    {
+      "source_id": "ge-team-2692",
+      "slug": "eintracht-frankfurt-2692",
+      "name": "Eintracht Frankfurt",
+      "short_name": "EFT",
+      "abbreviation": "EFT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Eintracht_Frankfurt.svg"
+    },
+    {
+      "source_id": "ge-team-2684",
+      "slug": "schalke-04-2684",
+      "name": "Schalke 04",
+      "short_name": "SCH",
+      "abbreviation": "SCH",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/02/schalke-svg-81948.svg"
+    },
+    {
+      "source_id": "ge-team-2695",
+      "slug": "colonia-2695",
+      "name": "Colônia",
+      "short_name": "COL",
+      "abbreviation": "COL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/FC_KOln.svg"
+    },
+    {
+      "source_id": "ge-team-2697",
+      "slug": "freiburg-2697",
+      "name": "Freiburg",
+      "short_name": "FRB",
+      "abbreviation": "FRB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Freiburg.svg"
+    },
+    {
+      "source_id": "ge-team-4025",
+      "slug": "paderborn-4025",
+      "name": "Paderborn",
+      "short_name": "PAD",
+      "abbreviation": "PAD",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/21/paderborn-svg-81240.svg"
+    },
+    {
+      "source_id": "ge-team-4352",
+      "slug": "rb-leipzig-4352",
+      "name": "RB Leipzig",
+      "short_name": "RBL",
+      "abbreviation": "RBL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/rbsvg.svg"
+    },
+    {
+      "source_id": "ge-team-2694",
+      "slug": "borussia-monchengladbach-2694",
+      "name": "Borussia Mönchengladbach",
+      "short_name": "BMG",
+      "abbreviation": "BMG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Borussia_Monchengladbach.svg"
+    },
+    {
       "source_id": "ge-team-2607",
       "slug": "bayern-de-munique-2607",
       "name": "Bayern de Munique",
@@ -37,60 +141,12 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/werdersvg.svg"
     },
     {
-      "source_id": "ge-team-2686",
-      "slug": "bayer-leverkusen-2686",
-      "name": "Bayer Leverkusen",
-      "short_name": "BYL",
-      "abbreviation": "BYL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/bayersvg.svg"
-    },
-    {
-      "source_id": "ge-team-2692",
-      "slug": "eintracht-frankfurt-2692",
-      "name": "Eintracht Frankfurt",
-      "short_name": "EFT",
-      "abbreviation": "EFT",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Eintracht_Frankfurt.svg"
-    },
-    {
-      "source_id": "ge-team-3125",
-      "slug": "augsburg-3125",
-      "name": "Augsburg",
-      "short_name": "AUG",
-      "abbreviation": "AUG",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Augsburg.svg"
-    },
-    {
-      "source_id": "ge-team-4025",
-      "slug": "paderborn-4025",
-      "name": "Paderborn",
-      "short_name": "PAD",
-      "abbreviation": "PAD",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/21/paderborn-svg-81240.svg"
-    },
-    {
-      "source_id": "ge-team-2691",
-      "slug": "mainz-2691",
-      "name": "Mainz",
-      "short_name": "MAZ",
-      "abbreviation": "MAZ",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/22/escudos-03-76978.svg"
-    },
-    {
-      "source_id": "ge-team-2695",
-      "slug": "colonia-2695",
-      "name": "Colônia",
-      "short_name": "COL",
-      "abbreviation": "COL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/FC_KOln.svg"
-    },
-    {
-      "source_id": "ge-team-6618",
-      "slug": "elversberg-6618",
-      "name": "Elversberg",
-      "short_name": "ELV",
-      "abbreviation": "ELV",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/10/sv-elversberg.svg"
+      "source_id": "ge-team-4833",
+      "slug": "union-berlin-4833",
+      "name": "Union Berlin",
+      "short_name": "UNB",
+      "abbreviation": "UNB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/FC_Union.svg"
     },
     {
       "source_id": "ge-team-2689",
@@ -101,286 +157,17 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Hamburger_SV_1.svg"
     },
     {
-      "source_id": "ge-team-4352",
-      "slug": "rb-leipzig-4352",
-      "name": "RB Leipzig",
-      "short_name": "RBL",
-      "abbreviation": "RBL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/rbsvg.svg"
-    },
-    {
-      "source_id": "ge-team-2687",
-      "slug": "borussia-dortmund-2687",
-      "name": "Borussia Dortmund",
-      "short_name": "BRD",
-      "abbreviation": "BRD",
-      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/borussia-dortmund.svg"
-    },
-    {
-      "source_id": "ge-team-2697",
-      "slug": "freiburg-2697",
-      "name": "Freiburg",
-      "short_name": "FRB",
-      "abbreviation": "FRB",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Freiburg.svg"
-    },
-    {
-      "source_id": "ge-team-2688",
-      "slug": "stuttgart-2688",
-      "name": "Stuttgart",
-      "short_name": "STG",
-      "abbreviation": "STG",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/02/stuttgard-svg.svg"
-    },
-    {
-      "source_id": "ge-team-4833",
-      "slug": "union-berlin-4833",
-      "name": "Union Berlin",
-      "short_name": "UNB",
-      "abbreviation": "UNB",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/FC_Union.svg"
-    },
-    {
-      "source_id": "ge-team-2693",
-      "slug": "hoffenheim-2693",
-      "name": "Hoffenheim",
-      "short_name": "HFN",
-      "abbreviation": "HFN",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Hoffenheim.svg"
-    },
-    {
-      "source_id": "ge-team-2684",
-      "slug": "schalke-04-2684",
-      "name": "Schalke 04",
-      "short_name": "SCH",
-      "abbreviation": "SCH",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/02/schalke-svg-81948.svg"
-    },
-    {
-      "source_id": "ge-team-2694",
-      "slug": "borussia-monchengladbach-2694",
-      "name": "Borussia Mönchengladbach",
-      "short_name": "BMG",
-      "abbreviation": "BMG",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Borussia_Monchengladbach.svg"
+      "source_id": "ge-team-2686",
+      "slug": "bayer-leverkusen-2686",
+      "name": "Bayer Leverkusen",
+      "short_name": "BYL",
+      "abbreviation": "BYL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/bayersvg.svg"
     }
   ],
   "matches": [
     {
       "home_team": {
-        "source_id": "ge-team-2607",
-        "slug": "bayern-de-munique-2607",
-        "name": "Bayern de Munique",
-        "short_name": "BAY",
-        "abbreviation": "BAY",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/bayern-de-munique.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2685",
-        "slug": "werder-bremen-2685",
-        "name": "Werder Bremen",
-        "short_name": "WDB",
-        "abbreviation": "WDB",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/werdersvg.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354187",
-        "date": "18-12-2026 16:30",
-        "status": "finished",
-        "venue": "Arena de Munique",
-        "phase": "",
-        "round": "",
-        "home_score": 2,
-        "away_score": 0,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2686",
-        "slug": "bayer-leverkusen-2686",
-        "name": "Bayer Leverkusen",
-        "short_name": "BYL",
-        "abbreviation": "BYL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/bayersvg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2692",
-        "slug": "eintracht-frankfurt-2692",
-        "name": "Eintracht Frankfurt",
-        "short_name": "EFT",
-        "abbreviation": "EFT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Eintracht_Frankfurt.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354189",
-        "date": "19-12-2026 11:30",
-        "status": "finished",
-        "venue": "Leverkusen Arena",
-        "phase": "",
-        "round": "",
-        "home_score": 4,
-        "away_score": 1,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3125",
-        "slug": "augsburg-3125",
-        "name": "Augsburg",
-        "short_name": "AUG",
-        "abbreviation": "AUG",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Augsburg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4025",
-        "slug": "paderborn-4025",
-        "name": "Paderborn",
-        "short_name": "PAD",
-        "abbreviation": "PAD",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/21/paderborn-svg-81240.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354191",
-        "date": "19-12-2026 11:30",
-        "status": "finished",
-        "venue": "WWK Arena",
-        "phase": "",
-        "round": "",
-        "home_score": 3,
-        "away_score": 2,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2691",
-        "slug": "mainz-2691",
-        "name": "Mainz",
-        "short_name": "MAZ",
-        "abbreviation": "MAZ",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/22/escudos-03-76978.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2695",
-        "slug": "colonia-2695",
-        "name": "Colônia",
-        "short_name": "COL",
-        "abbreviation": "COL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/FC_KOln.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354192",
-        "date": "19-12-2026 11:30",
-        "status": "finished",
-        "venue": "Mainz Arena",
-        "phase": "",
-        "round": "",
-        "home_score": 2,
-        "away_score": 2,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6618",
-        "slug": "elversberg-6618",
-        "name": "Elversberg",
-        "short_name": "ELV",
-        "abbreviation": "ELV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/10/sv-elversberg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2689",
-        "slug": "hamburgo-2689",
-        "name": "Hamburgo",
-        "short_name": "HSV",
-        "abbreviation": "HSV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Hamburger_SV_1.svg"
-      },
-      "match": {
-        "source_id": "ge-match-354195",
-        "date": "19-12-2026 12:00",
-        "status": "finished",
-        "venue": "Waldstadion an der Kaiserlinde",
-        "phase": "",
-        "round": "",
-        "home_score": 1,
-        "away_score": 1,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Bundesliga 2026",
-        "slug": "bundesliga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-bundesliga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4352",
-        "slug": "rb-leipzig-4352",
-        "name": "RB Leipzig",
-        "short_name": "RBL",
-        "abbreviation": "RBL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/rbsvg.svg"
-      },
-      "away_team": {
         "source_id": "ge-team-2687",
         "slug": "borussia-dortmund-2687",
         "name": "Borussia Dortmund",
@@ -388,15 +175,23 @@
         "abbreviation": "BRD",
         "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/borussia-dortmund.svg"
       },
+      "away_team": {
+        "source_id": "ge-team-2691",
+        "slug": "mainz-2691",
+        "name": "Mainz",
+        "short_name": "MAZ",
+        "abbreviation": "MAZ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/22/escudos-03-76978.svg"
+      },
       "match": {
-        "source_id": "ge-match-354188",
-        "date": "19-12-2026 14:30",
-        "status": "finished",
-        "venue": "Arena Leipzig",
+        "source_id": "ge-match-354196",
+        "date": "08-01-2027 16:30",
+        "status": "scheduled",
+        "venue": "BVB Stadion Dortmund",
         "phase": "",
         "round": "",
-        "home_score": 2,
-        "away_score": 0,
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -414,14 +209,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-2697",
-        "slug": "freiburg-2697",
-        "name": "Freiburg",
-        "short_name": "FRB",
-        "abbreviation": "FRB",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Freiburg.svg"
-      },
-      "away_team": {
         "source_id": "ge-team-2688",
         "slug": "stuttgart-2688",
         "name": "Stuttgart",
@@ -429,15 +216,23 @@
         "abbreviation": "STG",
         "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/02/stuttgard-svg.svg"
       },
+      "away_team": {
+        "source_id": "ge-team-3125",
+        "slug": "augsburg-3125",
+        "name": "Augsburg",
+        "short_name": "AUG",
+        "abbreviation": "AUG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Augsburg.svg"
+      },
       "match": {
-        "source_id": "ge-match-354190",
-        "date": "20-12-2026 11:30",
-        "status": "finished",
-        "venue": "Europa-Park Stadion",
+        "source_id": "ge-match-354197",
+        "date": "09-01-2027 11:30",
+        "status": "scheduled",
+        "venue": "Arena Stuttgart",
         "phase": "",
         "round": "",
-        "home_score": 2,
-        "away_score": 1,
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -455,14 +250,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-4833",
-        "slug": "union-berlin-4833",
-        "name": "Union Berlin",
-        "short_name": "UNB",
-        "abbreviation": "UNB",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/FC_Union.svg"
-      },
-      "away_team": {
         "source_id": "ge-team-2693",
         "slug": "hoffenheim-2693",
         "name": "Hoffenheim",
@@ -470,15 +257,23 @@
         "abbreviation": "HFN",
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Hoffenheim.svg"
       },
+      "away_team": {
+        "source_id": "ge-team-6618",
+        "slug": "elversberg-6618",
+        "name": "Elversberg",
+        "short_name": "ELV",
+        "abbreviation": "ELV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/10/sv-elversberg.svg"
+      },
       "match": {
-        "source_id": "ge-match-354193",
-        "date": "20-12-2026 13:30",
-        "status": "finished",
-        "venue": "Alte Försterei",
+        "source_id": "ge-match-354198",
+        "date": "09-01-2027 11:30",
+        "status": "scheduled",
+        "venue": "Sinsheim",
         "phase": "",
         "round": "",
-        "home_score": 1,
-        "away_score": 5,
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -496,6 +291,14 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-2692",
+        "slug": "eintracht-frankfurt-2692",
+        "name": "Eintracht Frankfurt",
+        "short_name": "EFT",
+        "abbreviation": "EFT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Eintracht_Frankfurt.svg"
+      },
+      "away_team": {
         "source_id": "ge-team-2684",
         "slug": "schalke-04-2684",
         "name": "Schalke 04",
@@ -503,7 +306,114 @@
         "abbreviation": "SCH",
         "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/02/schalke-svg-81948.svg"
       },
+      "match": {
+        "source_id": "ge-match-354199",
+        "date": "09-01-2027 11:30",
+        "status": "scheduled",
+        "venue": "Frankfurt Stadion",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2695",
+        "slug": "colonia-2695",
+        "name": "Colônia",
+        "short_name": "COL",
+        "abbreviation": "COL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/FC_KOln.svg"
+      },
       "away_team": {
+        "source_id": "ge-team-2697",
+        "slug": "freiburg-2697",
+        "name": "Freiburg",
+        "short_name": "FRB",
+        "abbreviation": "FRB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Freiburg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354202",
+        "date": "09-01-2027 11:30",
+        "status": "scheduled",
+        "venue": "Colônia",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4025",
+        "slug": "paderborn-4025",
+        "name": "Paderborn",
+        "short_name": "PAD",
+        "abbreviation": "PAD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/21/paderborn-svg-81240.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4352",
+        "slug": "rb-leipzig-4352",
+        "name": "RB Leipzig",
+        "short_name": "RBL",
+        "abbreviation": "RBL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/rbsvg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354204",
+        "date": "09-01-2027 11:30",
+        "status": "scheduled",
+        "venue": "Paderborn Arena",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-2694",
         "slug": "borussia-monchengladbach-2694",
         "name": "Borussia Mönchengladbach",
@@ -511,15 +421,105 @@
         "abbreviation": "BMG",
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/Borussia_Monchengladbach.svg"
       },
+      "away_team": {
+        "source_id": "ge-team-2607",
+        "slug": "bayern-de-munique-2607",
+        "name": "Bayern de Munique",
+        "short_name": "BAY",
+        "abbreviation": "BAY",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/bayern-de-munique.svg"
+      },
       "match": {
-        "source_id": "ge-match-354194",
-        "date": "20-12-2026 15:30",
-        "status": "finished",
-        "venue": "Arena Schalke",
+        "source_id": "ge-match-354200",
+        "date": "09-01-2027 14:30",
+        "status": "scheduled",
+        "venue": "Borussia-Park",
         "phase": "",
         "round": "",
-        "home_score": 2,
-        "away_score": 1,
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2685",
+        "slug": "werder-bremen-2685",
+        "name": "Werder Bremen",
+        "short_name": "WDB",
+        "abbreviation": "WDB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/werdersvg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4833",
+        "slug": "union-berlin-4833",
+        "name": "Union Berlin",
+        "short_name": "UNB",
+        "abbreviation": "UNB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/FC_Union.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354203",
+        "date": "10-01-2027 11:30",
+        "status": "scheduled",
+        "venue": "Weserstadion",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Bundesliga 2026",
+        "slug": "bundesliga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-bundesliga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2689",
+        "slug": "hamburgo-2689",
+        "name": "Hamburgo",
+        "short_name": "HSV",
+        "abbreviation": "HSV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/11/Hamburger_SV_1.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2686",
+        "slug": "bayer-leverkusen-2686",
+        "name": "Bayer Leverkusen",
+        "short_name": "BYL",
+        "abbreviation": "BYL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/08/18/bayersvg.svg"
+      },
+      "match": {
+        "source_id": "ge-match-354201",
+        "date": "10-01-2027 13:30",
+        "status": "scheduled",
+        "venue": "Volkspark",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
