@@ -1,5 +1,5 @@
 {
-  "generated_at": "21-12-2026 16:41:07",
+  "generated_at": "21-12-2026 16:44:23",
   "timezone": "UTC-3",
   "date": "21-12-2026",
   "total": 15,
@@ -88,47 +88,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-2643",
-        "slug": "athletic-bilbao-2643",
-        "name": "Athletic Bilbao",
-        "short_name": "ATH",
-        "abbreviation": "ATH",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Athletic_Club_Bilbao.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2939",
-        "slug": "betis-2939",
-        "name": "Betis",
-        "short_name": "BET",
-        "abbreviation": "BET",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/15/Real_betis_logo.svg"
-      },
-      "match": {
-        "source_id": "ge-match-353838",
-        "date": "21-12-2026 17:00",
-        "status": "scheduled",
-        "venue": "San Mamés",
-        "phase": "",
-        "round": "",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "La Liga 2026",
-        "slug": "la-liga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-la-liga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-2661",
         "slug": "chelsea-2661",
         "name": "Chelsea",
@@ -166,6 +125,47 @@
         "source_id": "ge-api-premier-league-2026",
         "provider": "ge-github-api",
         "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2643",
+        "slug": "athletic-bilbao-2643",
+        "name": "Athletic Bilbao",
+        "short_name": "ATH",
+        "abbreviation": "ATH",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Athletic_Club_Bilbao.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2939",
+        "slug": "betis-2939",
+        "name": "Betis",
+        "short_name": "BET",
+        "abbreviation": "BET",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/15/Real_betis_logo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353838",
+        "date": "21-12-2026 17:00",
+        "status": "scheduled",
+        "venue": "San Mamés",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "La Liga 2026",
+        "slug": "la-liga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-la-liga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
       }
     },
     {
