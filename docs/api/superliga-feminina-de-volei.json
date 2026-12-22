@@ -1,5 +1,5 @@
 {
-  "generated_at": "21-12-2026 22:27:57",
+  "generated_at": "22-12-2026 04:22:06",
   "timezone": "UTC-3",
   "competition": {
     "name": "Superliga Feminina de Vôlei 2026",
@@ -20,6 +20,7 @@
   },
   "captured_endpoints": [
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-feminina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-feminina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-feminina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-feminino%22%2C%22round%22%3A10%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-feminina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-feminina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-feminina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-feminino%22%2C%22round%22%3A11%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-feminina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-feminina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-feminina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-feminino%22%2C%22round%22%3A12%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-feminina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-feminina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-feminina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-feminino%22%2C%22round%22%3A13%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-feminina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-feminina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-feminina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-feminino%22%2C%22round%22%3A14%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
@@ -27,10 +28,57 @@
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-feminina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-feminina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-feminina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-feminino%22%2C%22round%22%3A16%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-feminina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-feminina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-feminina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-feminino%22%2C%22round%22%3A17%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-feminina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-feminina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-feminina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-feminino%22%2C%22round%22%3A18%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
-    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-feminina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-feminina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-feminina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-feminino%22%2C%22round%22%3A19%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
-    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-feminina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-feminina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-feminina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-feminino%22%2C%22round%22%3A2%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-superliga-feminina-de-volei-2026-2027%22%2C%22championshipSlug%22%3A%22superliga-feminina-de-volei%22%2C%22championshipEditionSlug%22%3A%22superliga-feminina-de-volei-2026-2027%22%2C%22sportSlug%22%3A%22volei%22%2C%22modalitySlug%22%3A%22volei-de-quadra%22%2C%22categorySlug%22%3A%22volei-feminino%22%2C%22round%22%3A19%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
   ],
   "teams": [
+    {
+      "source_id": "ge-team-6749",
+      "slug": "praia-clube-6749",
+      "name": "Praia Clube",
+      "short_name": "PRA",
+      "abbreviation": "PRA",
+      "crest_url": "https://s.sde.globo.com/media/teams/2024/03/21/dentil-praia-clube-svg-65076.svg"
+    },
+    {
+      "source_id": "ge-team-6750",
+      "slug": "osasco-6750",
+      "name": "Osasco",
+      "short_name": "OSA",
+      "abbreviation": "OSA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/Osasco.svg"
+    },
+    {
+      "source_id": "ge-team-9105",
+      "slug": "mackenzie-9105",
+      "name": "Mackenzie",
+      "short_name": "MAC",
+      "abbreviation": "MAC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/BATAVO-MACKENZIE.svg"
+    },
+    {
+      "source_id": "ge-team-6733",
+      "slug": "pinheiros-6733",
+      "name": "Pinheiros",
+      "short_name": "PIN",
+      "abbreviation": "PIN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/esporte-clube-pinheiros-78272.svg"
+    },
+    {
+      "source_id": "ge-team-6736",
+      "slug": "minas-6736",
+      "name": "Minas",
+      "short_name": "MIN",
+      "abbreviation": "MIN",
+      "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/gerdau-minas-svg-65080.svg"
+    },
+    {
+      "source_id": "ge-team-6738",
+      "slug": "sesc-flamengo-6738",
+      "name": "Sesc-Flamengo",
+      "short_name": "FLA",
+      "abbreviation": "FLA",
+      "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesc-flamengo-svg-65096.svg"
+    },
     {
       "source_id": "ge-team-6753",
       "slug": "brasilia-6753",
@@ -40,20 +88,20 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/brasilia-svg-65072.svg"
     },
     {
-      "source_id": "ge-team-6743",
-      "slug": "sesi-bauru-6743",
-      "name": "Sesi-Bauru",
-      "short_name": "BAU",
-      "abbreviation": "BAU",
-      "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-svg-65105.svg"
+      "source_id": "ge-team-10000",
+      "slug": "londrina-10000",
+      "name": "Londrina",
+      "short_name": "SVL",
+      "abbreviation": "SVL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/28/londrina-sancor-volei-svg-82437.svg"
     },
     {
-      "source_id": "ge-team-9105",
-      "slug": "mackenzie-9105",
-      "name": "Mackenzie",
-      "short_name": "MAC",
-      "abbreviation": "MAC",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/BATAVO-MACKENZIE.svg"
+      "source_id": "ge-team-6751",
+      "slug": "paulistano-barueri-6751",
+      "name": "Paulistano Barueri",
+      "short_name": "PBR",
+      "abbreviation": "PBR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/barueri-svg-65064.svg"
     },
     {
       "source_id": "ge-team-6732",
@@ -72,92 +120,44 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/Brusque.svg"
     },
     {
-      "source_id": "ge-team-6738",
-      "slug": "sesc-flamengo-6738",
-      "name": "Sesc-Flamengo",
-      "short_name": "FLA",
-      "abbreviation": "FLA",
-      "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesc-flamengo-svg-65096.svg"
-    },
-    {
-      "source_id": "ge-team-6751",
-      "slug": "paulistano-barueri-6751",
-      "name": "Paulistano Barueri",
-      "short_name": "PBR",
-      "abbreviation": "PBR",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/barueri-svg-65064.svg"
-    },
-    {
-      "source_id": "ge-team-6750",
-      "slug": "osasco-6750",
-      "name": "Osasco",
-      "short_name": "OSA",
-      "abbreviation": "OSA",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/Osasco.svg"
-    },
-    {
-      "source_id": "ge-team-6733",
-      "slug": "pinheiros-6733",
-      "name": "Pinheiros",
-      "short_name": "PIN",
-      "abbreviation": "PIN",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/esporte-clube-pinheiros-78272.svg"
-    },
-    {
-      "source_id": "ge-team-10000",
-      "slug": "londrina-10000",
-      "name": "Londrina",
-      "short_name": "SVL",
-      "abbreviation": "SVL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/28/londrina-sancor-volei-svg-82437.svg"
-    },
-    {
-      "source_id": "ge-team-6736",
-      "slug": "minas-6736",
-      "name": "Minas",
-      "short_name": "MIN",
-      "abbreviation": "MIN",
-      "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/gerdau-minas-svg-65080.svg"
-    },
-    {
-      "source_id": "ge-team-6749",
-      "slug": "praia-clube-6749",
-      "name": "Praia Clube",
-      "short_name": "PRA",
-      "abbreviation": "PRA",
-      "crest_url": "https://s.sde.globo.com/media/teams/2024/03/21/dentil-praia-clube-svg-65076.svg"
+      "source_id": "ge-team-6743",
+      "slug": "sesi-bauru-6743",
+      "name": "Sesi-Bauru",
+      "short_name": "BAU",
+      "abbreviation": "BAU",
+      "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-svg-65105.svg"
     }
   ],
   "matches": [
     {
       "home_team": {
-        "source_id": "ge-team-6753",
-        "slug": "brasilia-6753",
-        "name": "Brasília",
-        "short_name": "BRA",
-        "abbreviation": "BRA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/brasilia-svg-65072.svg"
+        "source_id": "ge-team-6749",
+        "slug": "praia-clube-6749",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/03/21/dentil-praia-clube-svg-65076.svg"
       },
       "away_team": {
-        "source_id": "ge-team-6743",
-        "slug": "sesi-bauru-6743",
-        "name": "Sesi-Bauru",
-        "short_name": "BAU",
-        "abbreviation": "BAU",
-        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-svg-65105.svg"
+        "source_id": "ge-team-6750",
+        "slug": "osasco-6750",
+        "name": "Osasco",
+        "short_name": "OSA",
+        "abbreviation": "OSA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/Osasco.svg"
       },
       "match": {
-        "source_id": "ge-match-357554",
-        "date": "18-12-2026 21:00",
+        "source_id": "ge-match-357542",
+        "date": "27-11-2026 21:00",
         "status": "finished",
-        "venue": "Ginásio FVDF",
+        "venue": "Ginásio do UTC",
         "phase": "Primeira fase",
-        "round": "11ª rodada",
-        "home_score": 0,
-        "away_score": 3,
+        "round": "9ª rodada",
+        "home_score": 3,
+        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
-        "ge_match_url": ""
+        "ge_match_url": "https://ge.globo.com/mg/triangulo-mineiro/volei/jogo/27-11-2026/praia-clube-osasco.ghtml"
       },
       "competition": {
         "name": "Superliga Feminina de Vôlei 2026",
@@ -180,6 +180,129 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/BATAVO-MACKENZIE.svg"
       },
       "away_team": {
+        "source_id": "ge-team-6733",
+        "slug": "pinheiros-6733",
+        "name": "Pinheiros",
+        "short_name": "PIN",
+        "abbreviation": "PIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/esporte-clube-pinheiros-78272.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357543",
+        "date": "08-12-2026 18:30",
+        "status": "finished",
+        "venue": "Mackenzie (MG)",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Feminina de Vôlei 2026",
+        "slug": "superliga-feminina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-feminina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6736",
+        "slug": "minas-6736",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/gerdau-minas-svg-65080.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6738",
+        "slug": "sesc-flamengo-6738",
+        "name": "Sesc-Flamengo",
+        "short_name": "FLA",
+        "abbreviation": "FLA",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesc-flamengo-svg-65096.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357544",
+        "date": "08-12-2026 21:00",
+        "status": "finished",
+        "venue": "Arena UniBH",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Feminina de Vôlei 2026",
+        "slug": "superliga-feminina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-feminina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6753",
+        "slug": "brasilia-6753",
+        "name": "Brasília",
+        "short_name": "BRA",
+        "abbreviation": "BRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/brasilia-svg-65072.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10000",
+        "slug": "londrina-10000",
+        "name": "Londrina",
+        "short_name": "SVL",
+        "abbreviation": "SVL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/28/londrina-sancor-volei-svg-82437.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357545",
+        "date": "09-12-2026 18:30",
+        "status": "finished",
+        "venue": "Ginásio FVDF",
+        "phase": "Primeira fase",
+        "round": "9ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/pr/volei/jogo/09-12-2026/brasilia-londrina.ghtml"
+      },
+      "competition": {
+        "name": "Superliga Feminina de Vôlei 2026",
+        "slug": "superliga-feminina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-feminina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6751",
+        "slug": "paulistano-barueri-6751",
+        "name": "Paulistano Barueri",
+        "short_name": "PBR",
+        "abbreviation": "PBR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/barueri-svg-65064.svg"
+      },
+      "away_team": {
         "source_id": "ge-team-6732",
         "slug": "fluminense-6732",
         "name": "Fluminense",
@@ -188,12 +311,12 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/fluminense.svg"
       },
       "match": {
-        "source_id": "ge-match-357555",
-        "date": "19-12-2026 16:30",
+        "source_id": "ge-match-357546",
+        "date": "09-12-2026 21:00",
         "status": "finished",
-        "venue": "Mackenzie (MG)",
+        "venue": "Ginásio Sportville",
         "phase": "Primeira fase",
-        "round": "11ª rodada",
+        "round": "9ª rodada",
         "home_score": 0,
         "away_score": 3,
         "home_penalties": null,
@@ -221,143 +344,20 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/Brusque.svg"
       },
       "away_team": {
-        "source_id": "ge-team-6738",
-        "slug": "sesc-flamengo-6738",
-        "name": "Sesc-Flamengo",
-        "short_name": "FLA",
-        "abbreviation": "FLA",
-        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesc-flamengo-svg-65096.svg"
+        "source_id": "ge-team-6743",
+        "slug": "sesi-bauru-6743",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-svg-65105.svg"
       },
       "match": {
-        "source_id": "ge-match-357556",
-        "date": "19-12-2026 18:30",
-        "status": "finished",
+        "source_id": "ge-match-357547",
+        "date": "22-12-2026 18:30",
+        "status": "scheduled",
         "venue": "SESI Brusque",
         "phase": "Primeira fase",
-        "round": "11ª rodada",
-        "home_score": 0,
-        "away_score": 3,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Superliga Feminina de Vôlei 2026",
-        "slug": "superliga-feminina-de-volei-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "volleyball",
-        "source_id": "ge-api-superliga-feminina-de-volei-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6751",
-        "slug": "paulistano-barueri-6751",
-        "name": "Paulistano Barueri",
-        "short_name": "PBR",
-        "abbreviation": "PBR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/barueri-svg-65064.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6750",
-        "slug": "osasco-6750",
-        "name": "Osasco",
-        "short_name": "OSA",
-        "abbreviation": "OSA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/Osasco.svg"
-      },
-      "match": {
-        "source_id": "ge-match-357557",
-        "date": "19-12-2026 21:00",
-        "status": "finished",
-        "venue": "Ginásio Sportville",
-        "phase": "Primeira fase",
-        "round": "11ª rodada",
-        "home_score": 1,
-        "away_score": 3,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Superliga Feminina de Vôlei 2026",
-        "slug": "superliga-feminina-de-volei-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "volleyball",
-        "source_id": "ge-api-superliga-feminina-de-volei-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6733",
-        "slug": "pinheiros-6733",
-        "name": "Pinheiros",
-        "short_name": "PIN",
-        "abbreviation": "PIN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/esporte-clube-pinheiros-78272.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-10000",
-        "slug": "londrina-10000",
-        "name": "Londrina",
-        "short_name": "SVL",
-        "abbreviation": "SVL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/28/londrina-sancor-volei-svg-82437.svg"
-      },
-      "match": {
-        "source_id": "ge-match-357558",
-        "date": "20-12-2026 11:00",
-        "status": "finished",
-        "venue": "Henrique Villaboim",
-        "phase": "Primeira fase",
-        "round": "11ª rodada",
-        "home_score": 0,
-        "away_score": 3,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Superliga Feminina de Vôlei 2026",
-        "slug": "superliga-feminina-de-volei-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "volleyball",
-        "source_id": "ge-api-superliga-feminina-de-volei-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6736",
-        "slug": "minas-6736",
-        "name": "Minas",
-        "short_name": "MIN",
-        "abbreviation": "MIN",
-        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/gerdau-minas-svg-65080.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6749",
-        "slug": "praia-clube-6749",
-        "name": "Praia Clube",
-        "short_name": "PRA",
-        "abbreviation": "PRA",
-        "crest_url": "https://s.sde.globo.com/media/teams/2024/03/21/dentil-praia-clube-svg-65076.svg"
-      },
-      "match": {
-        "source_id": "ge-match-357559",
-        "date": "21-12-2026 21:00",
-        "status": "scheduled",
-        "venue": "Arena UniBH",
-        "phase": "Primeira fase",
-        "round": "11ª rodada",
+        "round": "9ª rodada",
         "home_score": null,
         "away_score": null,
         "home_penalties": null,
@@ -2099,252 +2099,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-6749",
-        "slug": "praia-clube-6749",
-        "name": "Praia Clube",
-        "short_name": "PRA",
-        "abbreviation": "PRA",
-        "crest_url": "https://s.sde.globo.com/media/teams/2024/03/21/dentil-praia-clube-svg-65076.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6750",
-        "slug": "osasco-6750",
-        "name": "Osasco",
-        "short_name": "OSA",
-        "abbreviation": "OSA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/Osasco.svg"
-      },
-      "match": {
-        "source_id": "ge-match-357542",
-        "date": "27-11-2026 21:00",
-        "status": "finished",
-        "venue": "Ginásio do UTC",
-        "phase": "Primeira fase",
-        "round": "9ª rodada",
-        "home_score": 3,
-        "away_score": 0,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": "https://ge.globo.com/mg/triangulo-mineiro/volei/jogo/27-11-2026/praia-clube-osasco.ghtml"
-      },
-      "competition": {
-        "name": "Superliga Feminina de Vôlei 2026",
-        "slug": "superliga-feminina-de-volei-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "volleyball",
-        "source_id": "ge-api-superliga-feminina-de-volei-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-9105",
-        "slug": "mackenzie-9105",
-        "name": "Mackenzie",
-        "short_name": "MAC",
-        "abbreviation": "MAC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/BATAVO-MACKENZIE.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6733",
-        "slug": "pinheiros-6733",
-        "name": "Pinheiros",
-        "short_name": "PIN",
-        "abbreviation": "PIN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/esporte-clube-pinheiros-78272.svg"
-      },
-      "match": {
-        "source_id": "ge-match-357543",
-        "date": "08-12-2026 18:30",
-        "status": "finished",
-        "venue": "Mackenzie (MG)",
-        "phase": "Primeira fase",
-        "round": "9ª rodada",
-        "home_score": 3,
-        "away_score": 1,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Superliga Feminina de Vôlei 2026",
-        "slug": "superliga-feminina-de-volei-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "volleyball",
-        "source_id": "ge-api-superliga-feminina-de-volei-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6736",
-        "slug": "minas-6736",
-        "name": "Minas",
-        "short_name": "MIN",
-        "abbreviation": "MIN",
-        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/gerdau-minas-svg-65080.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6738",
-        "slug": "sesc-flamengo-6738",
-        "name": "Sesc-Flamengo",
-        "short_name": "FLA",
-        "abbreviation": "FLA",
-        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesc-flamengo-svg-65096.svg"
-      },
-      "match": {
-        "source_id": "ge-match-357544",
-        "date": "08-12-2026 21:00",
-        "status": "finished",
-        "venue": "Arena UniBH",
-        "phase": "Primeira fase",
-        "round": "9ª rodada",
-        "home_score": 1,
-        "away_score": 3,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Superliga Feminina de Vôlei 2026",
-        "slug": "superliga-feminina-de-volei-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "volleyball",
-        "source_id": "ge-api-superliga-feminina-de-volei-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6753",
-        "slug": "brasilia-6753",
-        "name": "Brasília",
-        "short_name": "BRA",
-        "abbreviation": "BRA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/brasilia-svg-65072.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-10000",
-        "slug": "londrina-10000",
-        "name": "Londrina",
-        "short_name": "SVL",
-        "abbreviation": "SVL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/28/londrina-sancor-volei-svg-82437.svg"
-      },
-      "match": {
-        "source_id": "ge-match-357545",
-        "date": "09-12-2026 18:30",
-        "status": "finished",
-        "venue": "Ginásio FVDF",
-        "phase": "Primeira fase",
-        "round": "9ª rodada",
-        "home_score": 3,
-        "away_score": 1,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": "https://ge.globo.com/pr/volei/jogo/09-12-2026/brasilia-londrina.ghtml"
-      },
-      "competition": {
-        "name": "Superliga Feminina de Vôlei 2026",
-        "slug": "superliga-feminina-de-volei-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "volleyball",
-        "source_id": "ge-api-superliga-feminina-de-volei-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6751",
-        "slug": "paulistano-barueri-6751",
-        "name": "Paulistano Barueri",
-        "short_name": "PBR",
-        "abbreviation": "PBR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/barueri-svg-65064.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6732",
-        "slug": "fluminense-6732",
-        "name": "Fluminense",
-        "short_name": "FLU",
-        "abbreviation": "FLU",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/fluminense.svg"
-      },
-      "match": {
-        "source_id": "ge-match-357546",
-        "date": "09-12-2026 21:00",
-        "status": "finished",
-        "venue": "Ginásio Sportville",
-        "phase": "Primeira fase",
-        "round": "9ª rodada",
-        "home_score": 0,
-        "away_score": 3,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Superliga Feminina de Vôlei 2026",
-        "slug": "superliga-feminina-de-volei-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "volleyball",
-        "source_id": "ge-api-superliga-feminina-de-volei-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-9104",
-        "slug": "brusque-9104",
-        "name": "Brusque",
-        "short_name": "BRQ",
-        "abbreviation": "BRQ",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/Brusque.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6743",
-        "slug": "sesi-bauru-6743",
-        "name": "Sesi-Bauru",
-        "short_name": "BAU",
-        "abbreviation": "BAU",
-        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-svg-65105.svg"
-      },
-      "match": {
-        "source_id": "ge-match-357547",
-        "date": "22-12-2026 18:30",
-        "status": "scheduled",
-        "venue": "SESI Brusque",
-        "phase": "Primeira fase",
-        "round": "9ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Superliga Feminina de Vôlei 2026",
-        "slug": "superliga-feminina-de-volei-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "volleyball",
-        "source_id": "ge-api-superliga-feminina-de-volei-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-6751",
         "slug": "paulistano-barueri-6751",
         "name": "Paulistano Barueri",
@@ -2572,6 +2326,252 @@
         "venue": "Gin. José Liberatti",
         "phase": "Primeira fase",
         "round": "10ª rodada",
+        "home_score": 3,
+        "away_score": 1,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Feminina de Vôlei 2026",
+        "slug": "superliga-feminina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-feminina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6753",
+        "slug": "brasilia-6753",
+        "name": "Brasília",
+        "short_name": "BRA",
+        "abbreviation": "BRA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/brasilia-svg-65072.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6743",
+        "slug": "sesi-bauru-6743",
+        "name": "Sesi-Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesi-svg-65105.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357554",
+        "date": "18-12-2026 21:00",
+        "status": "finished",
+        "venue": "Ginásio FVDF",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Feminina de Vôlei 2026",
+        "slug": "superliga-feminina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-feminina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9105",
+        "slug": "mackenzie-9105",
+        "name": "Mackenzie",
+        "short_name": "MAC",
+        "abbreviation": "MAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/BATAVO-MACKENZIE.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6732",
+        "slug": "fluminense-6732",
+        "name": "Fluminense",
+        "short_name": "FLU",
+        "abbreviation": "FLU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/fluminense.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357555",
+        "date": "19-12-2026 16:30",
+        "status": "finished",
+        "venue": "Mackenzie (MG)",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Feminina de Vôlei 2026",
+        "slug": "superliga-feminina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-feminina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-9104",
+        "slug": "brusque-9104",
+        "name": "Brusque",
+        "short_name": "BRQ",
+        "abbreviation": "BRQ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/Brusque.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6738",
+        "slug": "sesc-flamengo-6738",
+        "name": "Sesc-Flamengo",
+        "short_name": "FLA",
+        "abbreviation": "FLA",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/sesc-flamengo-svg-65096.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357556",
+        "date": "19-12-2026 18:30",
+        "status": "finished",
+        "venue": "SESI Brusque",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Feminina de Vôlei 2026",
+        "slug": "superliga-feminina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-feminina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6751",
+        "slug": "paulistano-barueri-6751",
+        "name": "Paulistano Barueri",
+        "short_name": "PBR",
+        "abbreviation": "PBR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/11/13/barueri-svg-65064.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6750",
+        "slug": "osasco-6750",
+        "name": "Osasco",
+        "short_name": "OSA",
+        "abbreviation": "OSA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/15/Osasco.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357557",
+        "date": "19-12-2026 21:00",
+        "status": "finished",
+        "venue": "Ginásio Sportville",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
+        "home_score": 1,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Feminina de Vôlei 2026",
+        "slug": "superliga-feminina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-feminina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6733",
+        "slug": "pinheiros-6733",
+        "name": "Pinheiros",
+        "short_name": "PIN",
+        "abbreviation": "PIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/esporte-clube-pinheiros-78272.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10000",
+        "slug": "londrina-10000",
+        "name": "Londrina",
+        "short_name": "SVL",
+        "abbreviation": "SVL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/09/28/londrina-sancor-volei-svg-82437.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357558",
+        "date": "20-12-2026 11:00",
+        "status": "finished",
+        "venue": "Henrique Villaboim",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
+        "home_score": 0,
+        "away_score": 3,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Superliga Feminina de Vôlei 2026",
+        "slug": "superliga-feminina-de-volei-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "volleyball",
+        "source_id": "ge-api-superliga-feminina-de-volei-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/volei/superliga-feminina/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6736",
+        "slug": "minas-6736",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/teams/2023/11/13/gerdau-minas-svg-65080.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6749",
+        "slug": "praia-clube-6749",
+        "name": "Praia Clube",
+        "short_name": "PRA",
+        "abbreviation": "PRA",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/03/21/dentil-praia-clube-svg-65076.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357559",
+        "date": "21-12-2026 21:00",
+        "status": "finished",
+        "venue": "Arena UniBH",
+        "phase": "Primeira fase",
+        "round": "11ª rodada",
         "home_score": 3,
         "away_score": 1,
         "home_penalties": null,
@@ -5404,264 +5404,264 @@
           "position": 1,
           "team": "Sesc-Flamengo",
           "values": {
-            "2-3": 0,
             "3-1": 3,
+            "pontos-feitos": 880,
+            "pontos-sofridos": 711,
+            "vitorias": 11,
+            "3-2": 0,
+            "media-sets": 11,
+            "pontos": 33,
+            "sets-ganhos": 33,
+            "2-3": 0,
+            "jogos": 11,
+            "media-pontos": 1.24,
             "sets-perdidos": 3,
             "0-3": 0,
             "1-3": 0,
-            "3-2": 0,
-            "media-sets": 11,
-            "pontos-feitos": 880,
-            "sets-ganhos": 33,
             "3-0": 8,
-            "jogos": 11,
-            "pontos-sofridos": 711,
-            "derrotas": 0,
-            "media-pontos": 1.24,
-            "pontos": 33,
-            "vitorias": 11
+            "derrotas": 0
           }
         },
         {
           "position": 2,
           "team": "Sesi-Bauru",
           "values": {
-            "3-1": 1,
-            "3-2": 2,
             "media-sets": 3.38,
-            "pontos": 25,
+            "pontos-sofridos": 679,
+            "vitorias": 9,
             "3-0": 6,
+            "jogos": 10,
+            "media-pontos": 1.21,
+            "pontos": 25,
             "sets-ganhos": 27,
             "sets-perdidos": 8,
-            "vitorias": 9,
-            "1-3": 0,
-            "derrotas": 1,
-            "media-pontos": 1.21,
-            "pontos-sofridos": 679,
             "0-3": 1,
             "2-3": 0,
-            "jogos": 10,
+            "3-1": 1,
+            "3-2": 2,
+            "derrotas": 1,
+            "1-3": 0,
             "pontos-feitos": 822
           }
         },
         {
           "position": 3,
-          "team": "Osasco",
+          "team": "Minas",
           "values": {
-            "sets-ganhos": 27,
+            "3-0": 6,
+            "3-1": 1,
+            "media-sets": 2.33,
             "vitorias": 8,
-            "1-3": 1,
             "2-3": 1,
-            "3-1": 4,
-            "pontos-feitos": 964,
             "3-2": 1,
-            "sets-perdidos": 15,
-            "0-3": 1,
-            "3-0": 3,
+            "0-3": 0,
             "jogos": 11,
-            "media-sets": 1.8,
-            "derrotas": 3,
-            "media-pontos": 1.1,
+            "media-pontos": 1.08,
             "pontos": 24,
-            "pontos-sofridos": 876
+            "pontos-sofridos": 846,
+            "sets-ganhos": 28,
+            "sets-perdidos": 12,
+            "1-3": 2,
+            "pontos-feitos": 913,
+            "derrotas": 3
           }
         },
         {
           "position": 4,
-          "team": "Minas",
+          "team": "Osasco",
           "values": {
-            "3-0": 6,
-            "derrotas": 3,
-            "jogos": 10,
-            "pontos": 21,
-            "0-3": 0,
+            "1-3": 1,
+            "pontos": 24,
+            "vitorias": 8,
             "2-3": 1,
-            "media-pontos": 1.07,
-            "sets-ganhos": 25,
             "3-2": 1,
-            "vitorias": 7,
-            "pontos-sofridos": 761,
-            "sets-perdidos": 11,
-            "1-3": 2,
-            "3-1": 0,
-            "media-sets": 2.27,
-            "pontos-feitos": 814
+            "derrotas": 3,
+            "pontos-sofridos": 876,
+            "sets-ganhos": 27,
+            "3-0": 3,
+            "jogos": 11,
+            "media-sets": 1.8,
+            "0-3": 1,
+            "3-1": 4,
+            "media-pontos": 1.1,
+            "pontos-feitos": 964,
+            "sets-perdidos": 15
           }
         },
         {
           "position": 5,
           "team": "Praia Clube",
           "values": {
-            "1-3": 2,
-            "3-1": 2,
-            "pontos": 20,
             "0-3": 1,
+            "1-3": 3,
             "2-3": 0,
-            "media-sets": 1.77,
             "3-0": 4,
-            "pontos-sofridos": 767,
-            "sets-ganhos": 23,
+            "jogos": 11,
+            "media-sets": 1.5,
+            "pontos": 20,
+            "pontos-sofridos": 866,
             "vitorias": 7,
+            "3-1": 2,
+            "derrotas": 4,
+            "media-pontos": 1.08,
+            "pontos-feitos": 935,
             "3-2": 1,
-            "derrotas": 3,
-            "jogos": 10,
-            "media-pontos": 1.11,
-            "pontos-feitos": 850,
-            "sets-perdidos": 13
+            "sets-ganhos": 24,
+            "sets-perdidos": 16
           }
         },
         {
           "position": 6,
           "team": "Fluminense",
           "values": {
+            "sets-perdidos": 21,
             "0-3": 3,
-            "media-pontos": 0.99,
-            "media-sets": 1,
-            "derrotas": 6,
-            "jogos": 11,
-            "pontos-sofridos": 914,
-            "2-3": 3,
             "3-0": 3,
-            "3-2": 1,
+            "pontos-feitos": 908,
+            "pontos": 17,
+            "pontos-sofridos": 914,
+            "sets-ganhos": 21,
             "1-3": 0,
             "3-1": 1,
-            "sets-perdidos": 21,
-            "vitorias": 5,
-            "pontos": 17,
-            "pontos-feitos": 908,
-            "sets-ganhos": 21
+            "jogos": 11,
+            "3-2": 1,
+            "derrotas": 6,
+            "media-pontos": 0.99,
+            "2-3": 3,
+            "media-sets": 1,
+            "vitorias": 5
           }
         },
         {
           "position": 7,
           "team": "Mackenzie",
           "values": {
-            "vitorias": 5,
-            "1-3": 1,
-            "2-3": 0,
-            "3-1": 3,
-            "3-2": 0,
-            "sets-perdidos": 21,
-            "derrotas": 6,
-            "pontos-feitos": 875,
-            "0-3": 5,
-            "3-0": 2,
-            "jogos": 11,
-            "media-pontos": 1,
-            "sets-ganhos": 16,
             "media-sets": 0.76,
+            "sets-ganhos": 16,
+            "sets-perdidos": 21,
+            "jogos": 11,
+            "3-2": 0,
             "pontos": 15,
-            "pontos-sofridos": 875
+            "pontos-sofridos": 875,
+            "2-3": 0,
+            "3-0": 2,
+            "3-1": 3,
+            "media-pontos": 1,
+            "pontos-feitos": 875,
+            "vitorias": 5,
+            "0-3": 5,
+            "1-3": 1,
+            "derrotas": 6
           }
         },
         {
           "position": 8,
           "team": "Brusque",
           "values": {
-            "vitorias": 3,
-            "3-2": 0,
+            "media-sets": 0.7,
             "sets-perdidos": 23,
-            "derrotas": 7,
-            "media-pontos": 0.98,
+            "vitorias": 3,
+            "pontos": 11,
             "sets-ganhos": 16,
             "1-3": 3,
-            "3-1": 2,
-            "media-sets": 0.7,
-            "pontos": 11,
-            "pontos-feitos": 872,
             "2-3": 2,
-            "3-0": 1,
-            "pontos-sofridos": 892,
+            "3-2": 0,
+            "media-pontos": 0.98,
             "0-3": 2,
-            "jogos": 10
+            "derrotas": 7,
+            "pontos-feitos": 872,
+            "3-0": 1,
+            "3-1": 2,
+            "jogos": 10,
+            "pontos-sofridos": 892
           }
         },
         {
           "position": 9,
           "team": "Pinheiros",
           "values": {
-            "3-0": 0,
-            "pontos-feitos": 852,
-            "sets-perdidos": 28,
-            "1-3": 1,
-            "3-1": 1,
-            "derrotas": 7,
-            "jogos": 11,
             "media-pontos": 0.87,
-            "sets-ganhos": 13,
+            "3-0": 0,
+            "jogos": 11,
+            "pontos-sofridos": 974,
             "vitorias": 4,
+            "1-3": 1,
             "2-3": 0,
-            "3-2": 3,
+            "3-1": 1,
             "media-sets": 0.46,
             "pontos": 9,
-            "pontos-sofridos": 974,
-            "0-3": 6
+            "pontos-feitos": 852,
+            "sets-perdidos": 28,
+            "0-3": 6,
+            "3-2": 3,
+            "derrotas": 7,
+            "sets-ganhos": 13
           }
         },
         {
           "position": 10,
           "team": "Londrina",
           "values": {
-            "pontos-sofridos": 916,
-            "sets-perdidos": 27,
-            "3-1": 0,
-            "derrotas": 9,
-            "media-sets": 0.41,
-            "pontos": 7,
-            "sets-ganhos": 11,
-            "0-3": 5,
-            "2-3": 1,
-            "media-pontos": 0.87,
             "1-3": 3,
             "3-0": 2,
-            "3-2": 0,
+            "media-sets": 0.41,
+            "vitorias": 2,
+            "0-3": 5,
+            "media-pontos": 0.87,
+            "pontos": 7,
+            "pontos-sofridos": 916,
             "jogos": 11,
             "pontos-feitos": 801,
-            "vitorias": 2
+            "sets-ganhos": 11,
+            "sets-perdidos": 27,
+            "3-2": 0,
+            "3-1": 0,
+            "derrotas": 9,
+            "2-3": 1
           }
         },
         {
           "position": 11,
           "team": "Paulistano Barueri",
           "values": {
-            "vitorias": 2,
-            "pontos-feitos": 803,
-            "1-3": 3,
-            "3-1": 1,
-            "pontos-sofridos": 923,
-            "0-3": 5,
-            "3-2": 0,
-            "jogos": 11,
             "media-pontos": 0.87,
+            "pontos": 7,
+            "pontos-feitos": 803,
+            "media-sets": 0.39,
             "sets-ganhos": 11,
             "sets-perdidos": 28,
-            "3-0": 1,
+            "0-3": 5,
+            "1-3": 3,
+            "2-3": 1,
+            "3-2": 0,
             "derrotas": 9,
-            "media-sets": 0.39,
-            "pontos": 7,
-            "2-3": 1
+            "jogos": 11,
+            "3-0": 1,
+            "3-1": 1,
+            "pontos-sofridos": 923,
+            "vitorias": 2
           }
         },
         {
           "position": 12,
           "team": "Brasília",
           "values": {
-            "sets-perdidos": 31,
-            "1-3": 3,
-            "3-1": 1,
-            "media-pontos": 0.83,
-            "pontos-feitos": 760,
-            "pontos": 3,
-            "pontos-sofridos": 913,
-            "vitorias": 1,
-            "2-3": 0,
-            "3-0": 0,
-            "3-2": 0,
-            "jogos": 11,
             "0-3": 7,
-            "derrotas": 10,
+            "media-pontos": 0.83,
+            "sets-perdidos": 31,
+            "2-3": 0,
             "media-sets": 0.19,
-            "sets-ganhos": 6
+            "pontos-sofridos": 913,
+            "pontos": 3,
+            "pontos-feitos": 760,
+            "vitorias": 1,
+            "1-3": 3,
+            "3-0": 0,
+            "3-1": 1,
+            "sets-ganhos": 6,
+            "3-2": 0,
+            "derrotas": 10,
+            "jogos": 11
           }
         }
       ]
