@@ -286,7 +286,11 @@ def main() -> None:
     with ThreadPoolExecutor(max_workers=8) as pool:
         futures = {pool.submit(sync_one, comp, now_iso, today_ymd): comp["key"] for comp in all_comps}
         for fut in as_completed(futures):
-            result = fut.result()
+            try:
+                result = fut.result(timeout=45)
+            except Exception as exc:
+                print(f"[sync] TIMEOUT/ERRO em {futures.get(fut)}: {exc}")
+                result = None
             if result:
                 meta, live_rows, today_rows = result
                 index_items.append(meta)
