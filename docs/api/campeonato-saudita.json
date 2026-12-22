@@ -1,5 +1,5 @@
 {
-  "generated_at": "21-12-2026 16:30:19",
+  "generated_at": "21-12-2026 21:56:03",
   "timezone": "UTC-3",
   "competition": {
     "name": "Campeonato Saudita 2026",
@@ -655,21 +655,21 @@
           "vitorias": 11
         },
         {
-          "aproveitamento": 71,
+          "aproveitamento": 68,
           "derrotas": 1,
-          "empates": 5,
+          "empates": 6,
           "equipe_id": 3398,
           "escudo": "https://s.sde.globo.com/media/organizations/2023/08/24/svg-al-ittihad-63380.svg",
           "faixa_classificacao": {
             "cor": "#0000ff"
           },
           "faixa_classificacao_cor": "#0000ff",
-          "gols_contra": 14,
-          "gols_pro": 27,
-          "jogos": 15,
+          "gols_contra": 18,
+          "gols_pro": 31,
+          "jogos": 16,
           "nome_popular": "Al-Ittihad",
           "ordem": 5,
-          "pontos": 32,
+          "pontos": 33,
           "saldo_gols": 13,
           "sigla": "ITT",
           "ultimos_jogos": [
@@ -681,6 +681,34 @@
           ],
           "variacao": 0,
           "vitorias": 9
+        },
+        {
+          "aproveitamento": 50,
+          "derrotas": 4,
+          "empates": 6,
+          "equipe_id": 5294,
+          "escudo": "https://s.sde.globo.com/media/organizations/2024/08/23/al-shabab-svg-71742.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 23,
+          "gols_pro": 31,
+          "jogos": 16,
+          "nome_popular": "Al-Shabab",
+          "ordem": 6,
+          "pontos": 24,
+          "saldo_gols": 8,
+          "sigla": "SHA",
+          "ultimos_jogos": [
+            "v",
+            "v",
+            "v",
+            "d",
+            "v"
+          ],
+          "variacao": 2,
+          "vitorias": 6
         },
         {
           "aproveitamento": 47,
@@ -696,7 +724,7 @@
           "gols_pro": 27,
           "jogos": 16,
           "nome_popular": "Al-Kholood",
-          "ordem": 6,
+          "ordem": 7,
           "pontos": 23,
           "saldo_gols": -5,
           "sigla": "ALK",
@@ -705,34 +733,6 @@
             "v",
             "v",
             "e",
-            "v"
-          ],
-          "variacao": 2,
-          "vitorias": 6
-        },
-        {
-          "aproveitamento": 51,
-          "derrotas": 4,
-          "empates": 5,
-          "equipe_id": 5294,
-          "escudo": "https://s.sde.globo.com/media/organizations/2024/08/23/al-shabab-svg-71742.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 19,
-          "gols_pro": 27,
-          "jogos": 15,
-          "nome_popular": "Al-Shabab",
-          "ordem": 7,
-          "pontos": 23,
-          "saldo_gols": 8,
-          "sigla": "SHA",
-          "ultimos_jogos": [
-            "v",
-            "v",
-            "v",
-            "d",
             "v"
           ],
           "variacao": 2,

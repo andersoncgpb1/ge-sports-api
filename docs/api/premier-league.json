@@ -1,5 +1,5 @@
 {
-  "generated_at": "21-12-2026 16:44:23",
+  "generated_at": "21-12-2026 21:56:03",
   "timezone": "UTC-3",
   "competition": {
     "name": "Premier League 2026",
@@ -571,12 +571,12 @@
       "match": {
         "source_id": "ge-match-354587",
         "date": "21-12-2026 17:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Stamford Bridge",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 2,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/21-12-2026/Chelsea-Astonvilla.ghtml"
@@ -769,6 +769,34 @@
         },
         {
           "aproveitamento": 52,
+          "derrotas": 3,
+          "empates": 7,
+          "equipe_id": 2666,
+          "escudo": "https://s.sde.globo.com/media/organizations/2025/04/15/aston-villa-75878.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 23,
+          "gols_pro": 29,
+          "jogos": 16,
+          "nome_popular": "Aston Villa",
+          "ordem": 7,
+          "pontos": 25,
+          "saldo_gols": 6,
+          "sigla": "ASV",
+          "ultimos_jogos": [
+            "e",
+            "v",
+            "e",
+            "v",
+            "v"
+          ],
+          "variacao": 2,
+          "vitorias": 6
+        },
+        {
+          "aproveitamento": 52,
           "derrotas": 5,
           "empates": 4,
           "equipe_id": 2680,
@@ -781,7 +809,7 @@
           "gols_pro": 25,
           "jogos": 16,
           "nome_popular": "Newcastle",
-          "ordem": 7,
+          "ordem": 8,
           "pontos": 25,
           "saldo_gols": 4,
           "sigla": "NEW",
@@ -792,7 +820,7 @@
             "v",
             "v"
           ],
-          "variacao": 3,
+          "variacao": 2,
           "vitorias": 7
         },
         {
@@ -809,7 +837,7 @@
           "gols_pro": 22,
           "jogos": 16,
           "nome_popular": "Hull City",
-          "ordem": 8,
+          "ordem": 9,
           "pontos": 24,
           "saldo_gols": 6,
           "sigla": "HUL",
@@ -820,12 +848,12 @@
             "v",
             "d"
           ],
-          "variacao": -2,
+          "variacao": -3,
           "vitorias": 6
         },
         {
-          "aproveitamento": 51,
-          "derrotas": 6,
+          "aproveitamento": 47,
+          "derrotas": 7,
           "empates": 2,
           "equipe_id": 2661,
           "escudo": "https://s.sde.globo.com/media/teams/2018/03/11/chelsea.svg",
@@ -833,22 +861,22 @@
             "cor": null
           },
           "faixa_classificacao_cor": null,
-          "gols_contra": 27,
+          "gols_contra": 29,
           "gols_pro": 30,
-          "jogos": 15,
+          "jogos": 16,
           "nome_popular": "Chelsea",
-          "ordem": 9,
+          "ordem": 10,
           "pontos": 23,
-          "saldo_gols": 3,
+          "saldo_gols": 1,
           "sigla": "CHE",
           "ultimos_jogos": [
             "d",
-            "d",
             "v",
             "v",
-            "e"
+            "e",
+            "d"
           ],
-          "variacao": -1,
+          "variacao": -2,
           "vitorias": 7
         },
         {
@@ -865,7 +893,7 @@
           "gols_pro": 22,
           "jogos": 16,
           "nome_popular": "Bournemouth",
-          "ordem": 10,
+          "ordem": 11,
           "pontos": 23,
           "saldo_gols": 0,
           "sigla": "BOU",
@@ -876,36 +904,8 @@
             "d",
             "e"
           ],
-          "variacao": 1,
+          "variacao": 0,
           "vitorias": 6
-        },
-        {
-          "aproveitamento": 48,
-          "derrotas": 3,
-          "empates": 7,
-          "equipe_id": 2666,
-          "escudo": "https://s.sde.globo.com/media/organizations/2025/04/15/aston-villa-75878.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 23,
-          "gols_pro": 27,
-          "jogos": 15,
-          "nome_popular": "Aston Villa",
-          "ordem": 11,
-          "pontos": 22,
-          "saldo_gols": 4,
-          "sigla": "ASV",
-          "ultimos_jogos": [
-            "e",
-            "e",
-            "v",
-            "e",
-            "v"
-          ],
-          "variacao": -2,
-          "vitorias": 5
         },
         {
           "aproveitamento": 41,

@@ -1,48 +1,6 @@
 {
-  "generated_at": "21-12-2026 16:44:23",
+  "generated_at": "21-12-2026 21:56:03",
   "timezone": "UTC-3",
-  "total": 1,
-  "matches": [
-    {
-      "home_team": {
-        "source_id": "ge-team-4459",
-        "slug": "sport-4459",
-        "name": "Sport",
-        "short_name": "SPT",
-        "abbreviation": "SPT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sport.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4613",
-        "slug": "sampaio-correa-4613",
-        "name": "Sampaio Corrêa",
-        "short_name": "SCO",
-        "abbreviation": "SCO",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/sampaio-correa.svg"
-      },
-      "match": {
-        "source_id": "ge-match-361360",
-        "date": "21-12-2026 15:30",
-        "status": "live",
-        "venue": "Ilha do Retiro",
-        "phase": "Semifinal",
-        "round": "",
-        "home_score": 1,
-        "away_score": 0,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": "https://ge.globo.com/pe/futebol/futebol-feminino/copa-maria-bonita/jogo/21-12-2026/sport-feminino-sampaio-correa-feminino.ghtml"
-      },
-      "competition": {
-        "name": "copa maria bonita 2026",
-        "slug": "copa-maria-bonita-2026",
-        "season": "2026",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-copa-maria-bonita-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-maria-bonita/"
-      }
-    }
-  ]
+  "total": 0,
+  "matches": []
 }

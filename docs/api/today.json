@@ -1,50 +1,9 @@
 {
-  "generated_at": "21-12-2026 16:44:23",
+  "generated_at": "21-12-2026 21:56:03",
   "timezone": "UTC-3",
   "date": "21-12-2026",
   "total": 15,
   "matches": [
-    {
-      "home_team": {
-        "source_id": "ge-team-4459",
-        "slug": "sport-4459",
-        "name": "Sport",
-        "short_name": "SPT",
-        "abbreviation": "SPT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sport.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4613",
-        "slug": "sampaio-correa-4613",
-        "name": "Sampaio Corrêa",
-        "short_name": "SCO",
-        "abbreviation": "SCO",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/sampaio-correa.svg"
-      },
-      "match": {
-        "source_id": "ge-match-361360",
-        "date": "21-12-2026 15:30",
-        "status": "live",
-        "venue": "Ilha do Retiro",
-        "phase": "Semifinal",
-        "round": "",
-        "home_score": 1,
-        "away_score": 0,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": "https://ge.globo.com/pe/futebol/futebol-feminino/copa-maria-bonita/jogo/21-12-2026/sport-feminino-sampaio-correa-feminino.ghtml"
-      },
-      "competition": {
-        "name": "copa maria bonita 2026",
-        "slug": "copa-maria-bonita-2026",
-        "season": "2026",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-copa-maria-bonita-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-maria-bonita/"
-      }
-    },
     {
       "home_team": {
         "source_id": "ge-team-4668",
@@ -88,6 +47,47 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-4459",
+        "slug": "sport-4459",
+        "name": "Sport",
+        "short_name": "SPT",
+        "abbreviation": "SPT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sport.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4613",
+        "slug": "sampaio-correa-4613",
+        "name": "Sampaio Corrêa",
+        "short_name": "SCO",
+        "abbreviation": "SCO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/sampaio-correa.svg"
+      },
+      "match": {
+        "source_id": "ge-match-361360",
+        "date": "21-12-2026 15:30",
+        "status": "finished",
+        "venue": "Ilha do Retiro",
+        "phase": "Semifinal",
+        "round": "",
+        "home_score": 1,
+        "away_score": 0,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": "https://ge.globo.com/pe/futebol/futebol-feminino/copa-maria-bonita/jogo/21-12-2026/sport-feminino-sampaio-correa-feminino.ghtml"
+      },
+      "competition": {
+        "name": "copa maria bonita 2026",
+        "slug": "copa-maria-bonita-2026",
+        "season": "2026",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-copa-maria-bonita-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-feminino/copa-maria-bonita/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-2661",
         "slug": "chelsea-2661",
         "name": "Chelsea",
@@ -106,12 +106,12 @@
       "match": {
         "source_id": "ge-match-354587",
         "date": "21-12-2026 17:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Stamford Bridge",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 0,
+        "away_score": 2,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/21-12-2026/Chelsea-Astonvilla.ghtml"
@@ -147,12 +147,12 @@
       "match": {
         "source_id": "ge-match-353838",
         "date": "21-12-2026 17:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "San Mamés",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -188,12 +188,12 @@
       "match": {
         "source_id": "ge-match-357695",
         "date": "21-12-2026 18:30",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Ginásio Raul Belém",
         "phase": "Primeira fase",
         "round": "11ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -229,12 +229,12 @@
       "match": {
         "source_id": "ge-match-357696",
         "date": "21-12-2026 18:30",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Ginásio do UTC",
         "phase": "Primeira fase",
         "round": "11ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 0,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""

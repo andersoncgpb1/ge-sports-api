@@ -1,5 +1,5 @@
 {
-  "generated_at": "21-12-2026 16:30:19",
+  "generated_at": "21-12-2026 21:56:03",
   "timezone": "UTC-3",
   "competition": {
     "name": "acreano 2027",
@@ -1308,30 +1308,30 @@
           "position": 1,
           "team": "Adesg",
           "values": {
-            "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
+            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "vitorias": 0
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Atlético-AC",
           "values": {
-            "gols-contra": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
             "empates": 0,
             "gols-pro": 0,
-            "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "jogos": 0
           }
         },
         {
@@ -1339,14 +1339,14 @@
           "team": "Galvez",
           "values": {
             "pontos": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "jogos": 0,
             "aproveitamento": 0,
-            "gols-pro": 0,
-            "jogos": 0
+            "gols-contra": 0,
+            "gols-pro": 0
           }
         },
         {
@@ -1354,29 +1354,29 @@
           "team": "Humaitá",
           "values": {
             "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-contra": 0,
-            "pontos": 0,
-            "empates": 0,
             "gols-pro": 0,
-            "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Independência-AC",
           "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
-            "gols-contra": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
             "pontos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "empates": 0,
+            "gols-contra": 0
           }
         },
         {
@@ -1384,43 +1384,43 @@
           "team": "Plácido de Castro",
           "values": {
             "derrotas": 0,
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "jogos": 0,
             "pontos": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "Rio Branco-AC",
           "values": {
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "gols-contra": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Santa Cruz-AC",
           "values": {
-            "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
+            "pontos": 0,
+            "vitorias": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "aproveitamento": 0,
             "gols-pro": 0,
-            "pontos": 0,
+            "jogos": 0,
             "saldo-de-gols": 0
           }
         }

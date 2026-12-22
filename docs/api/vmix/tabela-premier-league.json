@@ -17,7 +17,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 2,
@@ -37,7 +37,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 3,
@@ -57,7 +57,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 4,
@@ -77,7 +77,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 5,
@@ -97,7 +97,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 6,
@@ -117,10 +117,30 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 7,
+    "time": "Aston Villa",
+    "sigla": "ASV",
+    "escudo": "https://s.sde.globo.com/media/organizations/2025/04/15/aston-villa-75878.svg",
+    "pontos": 25,
+    "jogos": 16,
+    "vitorias": 6,
+    "empates": 7,
+    "derrotas": 3,
+    "gols_pro": 29,
+    "gols_contra": 23,
+    "saldo_gols": 6,
+    "aproveitamento": "52",
+    "grupo": "Geral",
+    "fase": "Classificação",
+    "campeonato": "Premier League 2026",
+    "temporada": "2026",
+    "atualizado_em": "21-12-2026 21:56:03"
+  },
+  {
+    "posicao": 8,
     "time": "Newcastle",
     "sigla": "NEW",
     "escudo": "https://s.sde.globo.com/media/organizations/2023/09/04/Newcastle_United.svg",
@@ -137,10 +157,10 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
-    "posicao": 8,
+    "posicao": 9,
     "time": "Hull City",
     "sigla": "HUL",
     "escudo": "https://s.sde.globo.com/media/organizations/2026/02/03/logo_Hull_City_0v1xj0l.svg",
@@ -157,30 +177,30 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
-    "posicao": 9,
+    "posicao": 10,
     "time": "Chelsea",
     "sigla": "CHE",
     "escudo": "https://s.sde.globo.com/media/teams/2018/03/11/chelsea.svg",
     "pontos": 23,
-    "jogos": 15,
+    "jogos": 16,
     "vitorias": 7,
     "empates": 2,
-    "derrotas": 6,
+    "derrotas": 7,
     "gols_pro": 30,
-    "gols_contra": 27,
-    "saldo_gols": 3,
-    "aproveitamento": "51",
+    "gols_contra": 29,
+    "saldo_gols": 1,
+    "aproveitamento": "47",
     "grupo": "Geral",
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
-    "posicao": 10,
+    "posicao": 11,
     "time": "Bournemouth",
     "sigla": "BOU",
     "escudo": "https://s.sde.globo.com/media/organizations/2024/11/01/AFC_Bournemouth_2013_1.svg",
@@ -197,27 +217,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
-  },
-  {
-    "posicao": 11,
-    "time": "Aston Villa",
-    "sigla": "ASV",
-    "escudo": "https://s.sde.globo.com/media/organizations/2025/04/15/aston-villa-75878.svg",
-    "pontos": 22,
-    "jogos": 15,
-    "vitorias": 5,
-    "empates": 7,
-    "derrotas": 3,
-    "gols_pro": 27,
-    "gols_contra": 23,
-    "saldo_gols": 4,
-    "aproveitamento": "48",
-    "grupo": "Geral",
-    "fase": "Classificação",
-    "campeonato": "Premier League 2026",
-    "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 12,
@@ -237,7 +237,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 13,
@@ -257,7 +257,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 14,
@@ -277,7 +277,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 15,
@@ -297,7 +297,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 16,
@@ -317,7 +317,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 17,
@@ -337,7 +337,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 18,
@@ -357,7 +357,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 19,
@@ -377,7 +377,7 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   },
   {
     "posicao": 20,
@@ -397,6 +397,6 @@
     "fase": "Classificação",
     "campeonato": "Premier League 2026",
     "temporada": "2026",
-    "atualizado_em": "21-12-2026 16:44:23"
+    "atualizado_em": "21-12-2026 21:56:03"
   }
 ]

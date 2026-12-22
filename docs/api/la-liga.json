@@ -1,5 +1,5 @@
 {
-  "generated_at": "21-12-2026 16:44:23",
+  "generated_at": "21-12-2026 21:56:03",
   "timezone": "UTC-3",
   "competition": {
     "name": "La Liga 2026",
@@ -571,12 +571,12 @@
       "match": {
         "source_id": "ge-match-353838",
         "date": "21-12-2026 17:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "San Mamés",
         "phase": "",
         "round": "",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 2,
+        "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -684,8 +684,8 @@
           "vitorias": 12
         },
         {
-          "aproveitamento": 64,
-          "derrotas": 3,
+          "aproveitamento": 60,
+          "derrotas": 4,
           "empates": 4,
           "equipe_id": 2939,
           "escudo": "https://s.sde.globo.com/media/organizations/2025/01/15/Real_betis_logo.svg",
@@ -693,20 +693,20 @@
             "cor": "#0000ff"
           },
           "faixa_classificacao_cor": "#0000ff",
-          "gols_contra": 23,
-          "gols_pro": 28,
-          "jogos": 16,
+          "gols_contra": 25,
+          "gols_pro": 29,
+          "jogos": 17,
           "nome_popular": "Betis",
           "ordem": 4,
           "pontos": 31,
-          "saldo_gols": 5,
+          "saldo_gols": 4,
           "sigla": "BET",
           "ultimos_jogos": [
-            "v",
             "e",
             "d",
             "v",
-            "e"
+            "e",
+            "d"
           ],
           "variacao": 0,
           "vitorias": 9
@@ -796,6 +796,34 @@
           "vitorias": 8
         },
         {
+          "aproveitamento": 50,
+          "derrotas": 4,
+          "empates": 6,
+          "equipe_id": 2643,
+          "escudo": "https://s.sde.globo.com/media/organizations/2026/01/14/Athletic_Club_Bilbao.svg",
+          "faixa_classificacao": {
+            "cor": null
+          },
+          "faixa_classificacao_cor": null,
+          "gols_contra": 18,
+          "gols_pro": 23,
+          "jogos": 16,
+          "nome_popular": "Athletic Bilbao",
+          "ordem": 8,
+          "pontos": 24,
+          "saldo_gols": 5,
+          "sigla": "ATH",
+          "ultimos_jogos": [
+            "d",
+            "v",
+            "e",
+            "e",
+            "v"
+          ],
+          "variacao": 0,
+          "vitorias": 6
+        },
+        {
           "aproveitamento": 47,
           "derrotas": 5,
           "empates": 6,
@@ -809,7 +837,7 @@
           "gols_pro": 27,
           "jogos": 17,
           "nome_popular": "Alavés",
-          "ordem": 8,
+          "ordem": 9,
           "pontos": 24,
           "saldo_gols": 3,
           "sigla": "ALV",
@@ -822,34 +850,6 @@
           ],
           "variacao": 0,
           "vitorias": 6
-        },
-        {
-          "aproveitamento": 46,
-          "derrotas": 4,
-          "empates": 6,
-          "equipe_id": 2643,
-          "escudo": "https://s.sde.globo.com/media/organizations/2026/01/14/Athletic_Club_Bilbao.svg",
-          "faixa_classificacao": {
-            "cor": null
-          },
-          "faixa_classificacao_cor": null,
-          "gols_contra": 17,
-          "gols_pro": 21,
-          "jogos": 15,
-          "nome_popular": "Athletic Bilbao",
-          "ordem": 9,
-          "pontos": 21,
-          "saldo_gols": 4,
-          "sigla": "ATH",
-          "ultimos_jogos": [
-            "e",
-            "d",
-            "v",
-            "e",
-            "e"
-          ],
-          "variacao": 0,
-          "vitorias": 5
         },
         {
           "aproveitamento": 41,
