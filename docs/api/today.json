@@ -1,5 +1,5 @@
 {
-  "generated_at": "21-12-2026 21:56:03",
+  "generated_at": "21-12-2026 22:27:57",
   "timezone": "UTC-3",
   "date": "21-12-2026",
   "total": 15,
@@ -270,12 +270,12 @@
       "match": {
         "source_id": "ge-match-357942",
         "date": "21-12-2026 19:30",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Sesi - RS",
         "phase": "Primeira fase",
         "round": "19ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 58,
+        "away_score": 86,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -311,12 +311,12 @@
       "match": {
         "source_id": "ge-match-357943",
         "date": "21-12-2026 19:30",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Henrique Villaboim",
         "phase": "Primeira fase",
         "round": "19ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 60,
+        "away_score": 80,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -352,12 +352,12 @@
       "match": {
         "source_id": "ge-match-357944",
         "date": "21-12-2026 20:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Oscar Zelaya",
         "phase": "Primeira fase",
         "round": "19ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 82,
+        "away_score": 87,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -393,12 +393,12 @@
       "match": {
         "source_id": "ge-match-357945",
         "date": "21-12-2026 20:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Arena Niterói",
         "phase": "Primeira fase",
         "round": "19ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 92,
+        "away_score": 75,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -434,12 +434,12 @@
       "match": {
         "source_id": "ge-match-357946",
         "date": "21-12-2026 20:00",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Professor Hugo Ramos",
         "phase": "Primeira fase",
         "round": "19ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 87,
+        "away_score": 100,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -475,12 +475,12 @@
       "match": {
         "source_id": "ge-match-357947",
         "date": "21-12-2026 20:15",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Nilson Nelson",
         "phase": "Primeira fase",
         "round": "19ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 76,
+        "away_score": 80,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""

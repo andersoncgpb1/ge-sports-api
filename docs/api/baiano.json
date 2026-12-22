@@ -1,5 +1,5 @@
 {
-  "generated_at": "21-12-2026 21:56:03",
+  "generated_at": "21-12-2026 22:27:57",
   "timezone": "UTC-3",
   "competition": {
     "name": "baiano 2027",
@@ -2023,150 +2023,150 @@
           "position": 1,
           "team": "Bahia",
           "values": {
+            "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "pontos": 0,
+            "derrotas": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Feira Forte",
           "values": {
+            "gols-contra": 0,
             "jogos": 0,
-            "vitorias": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Fluminense de Feira",
           "values": {
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "empates": 0,
             "derrotas": 0,
-            "gols-contra": 0,
-            "aproveitamento": 0
+            "pontos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Galícia",
           "values": {
-            "jogos": 0,
-            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "pontos": 0,
             "vitorias": 0,
+            "saldo-de-gols": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "aproveitamento": 0
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Jacuipense",
           "values": {
-            "aproveitamento": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
-            "derrotas": 0,
             "empates": 0,
+            "gols-contra": 0,
             "jogos": 0,
-            "saldo-de-gols": 0
+            "pontos": 0,
+            "aproveitamento": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Jequié",
           "values": {
+            "gols-contra": 0,
+            "gols-pro": 0,
             "pontos": 0,
-            "vitorias": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "gols-contra": 0,
             "jogos": 0,
-            "saldo-de-gols": 0
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Juazeirense",
           "values": {
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "pontos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "saldo-de-gols": 0,
-            "jogos": 0
+            "derrotas": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "empates": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Porto-BA",
           "values": {
-            "aproveitamento": 0,
             "derrotas": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
             "empates": 0,
+            "gols-pro": 0,
             "jogos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "SSA",
           "values": {
+            "derrotas": 0,
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "empates": 0,
-            "gols-contra": 0,
-            "pontos": 0,
-            "derrotas": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Vitória",
           "values": {
-            "derrotas": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
+            "aproveitamento": 0,
             "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0,
+            "vitorias": 0,
+            "derrotas": 0,
             "empates": 0,
-            "vitorias": 0
+            "gols-contra": 0,
+            "gols-pro": 0
           }
         }
       ]
