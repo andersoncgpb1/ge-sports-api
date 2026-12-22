@@ -2,12 +2,12 @@ name: Sync GE Sports API
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 concurrency:
   group: sync-ge-api
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -15,9 +15,12 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - name: Setup Python 3.12
         uses: actions/setup-python@v5
@@ -30,6 +33,8 @@ jobs:
 
       - name: Run GE sync + fast live refresh loop
         run: |
+          set -euo pipefail
+          BRANCH="${GITHUB_REF_NAME:-main}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
@@ -37,8 +42,11 @@ jobs:
             git add docs/api/
             if ! git diff --cached --quiet; then
               git commit -m "$1"
-              git pull --rebase origin main || true
-              git push
+              if ! git push origin "HEAD:${BRANCH}"; then
+                git fetch origin "${BRANCH}"
+                git rebase -X ours "origin/${BRANCH}" || git rebase --abort
+                git push origin "HEAD:${BRANCH}"
+              fi
             else
               echo "Sem alterações nos JSONs."
             fi
@@ -48,15 +56,15 @@ jobs:
           python sync.py
           push_if_changed "chore: update all GE sports JSON feeds"
 
-          # 2. Se houver jogos em tempo real ou acontecendo hoje, mantém atualização rápida a cada 3 min (até 4 ciclos)
-          for i in 1 2 3 4; do
+          # 2. Se houver jogos em tempo real, faz até 2 ciclos rápidos (a cada 2 min)
+          for i in 1 2; do
             LIVE_CNT=$(python -c 'import json; d=json.load(open("docs/api/live.json")); print(d.get("total", 0))' 2>/dev/null || echo 0)
             if [ "$LIVE_CNT" -eq 0 ]; then
               echo "Nenhum jogo em tempo real no momento. Encerrando ciclo rápido."
               break
             fi
-            echo "Ciclo rápido $i/4 ($LIVE_CNT jogo(s) em tempo real) — aguardando 180s..."
-            sleep 180
+            echo "Ciclo rápido $i/2 ($LIVE_CNT jogo(s) em tempo real) — aguardando 120s..."
+            sleep 120
             python sync.py --live-only
-            push_if_changed "chore: live scores update ($i/4)"
+            push_if_changed "chore: live scores update ($i/2)"
           done
