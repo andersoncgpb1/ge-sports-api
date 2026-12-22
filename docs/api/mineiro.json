@@ -1,5 +1,5 @@
 {
-  "generated_at": "22-12-2026 12:13:25",
+  "generated_at": "22-12-2026 17:53:23",
   "timezone": "UTC-3",
   "competition": {
     "name": "Mineiro 2027",
@@ -75,6 +75,22 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/21/democrata-sl-svg-81233.svg"
     },
     {
+      "source_id": "ge-team-282",
+      "slug": "atletico-mg-282",
+      "name": "Atlético-MG",
+      "short_name": "CAM",
+      "abbreviation": "CAM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg"
+    },
+    {
+      "source_id": "ge-team-10053",
+      "slug": "minas-do-sul-10053",
+      "name": "Minas do Sul",
+      "short_name": "MDS",
+      "abbreviation": "MDS",
+      "crest_url": "https://s.sde.globo.com/media/teams/2026/12/10/minas-do-sul-83015_UCnV7ss.svg"
+    },
+    {
       "source_id": "ge-team-4865",
       "slug": "betim-4865",
       "name": "Betim",
@@ -105,22 +121,6 @@
       "short_name": "CRU",
       "abbreviation": "CRU",
       "crest_url": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
-    },
-    {
-      "source_id": "ge-team-282",
-      "slug": "atletico-mg-282",
-      "name": "Atlético-MG",
-      "short_name": "CAM",
-      "abbreviation": "CAM",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg"
-    },
-    {
-      "source_id": "ge-team-10053",
-      "slug": "minas-do-sul-10053",
-      "name": "Minas do Sul",
-      "short_name": "MDS",
-      "abbreviation": "MDS",
-      "crest_url": "https://s.sde.globo.com/media/teams/2026/12/10/minas-do-sul-83015_UCnV7ss.svg"
     }
   ],
   "matches": [
@@ -249,6 +249,47 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-282",
+        "slug": "atletico-mg-282",
+        "name": "Atlético-MG",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-10053",
+        "slug": "minas-do-sul-10053",
+        "name": "Minas do Sul",
+        "short_name": "MDS",
+        "abbreviation": "MDS",
+        "crest_url": "https://s.sde.globo.com/media/teams/2026/12/10/minas-do-sul-83015_UCnV7ss.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359810",
+        "date": "06-01-2027 19:00",
+        "status": "scheduled",
+        "venue": "Arena MRV",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mineiro 2027",
+        "slug": "mineiro-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-mineiro-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-4865",
         "slug": "betim-4865",
         "name": "Betim",
@@ -307,7 +348,7 @@
       },
       "match": {
         "source_id": "ge-match-359218",
-        "date": "06-01-2027 19:30",
+        "date": "06-01-2027 21:30",
         "status": "scheduled",
         "venue": "Castor Cifuentes",
         "phase": "Primeira fase",
@@ -331,6 +372,14 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-330",
+        "slug": "uberlandia-330",
+        "name": "Uberlândia",
+        "short_name": "UBE",
+        "abbreviation": "UBE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/06/uberlandia-2026-svg-82729.svg"
+      },
+      "away_team": {
         "source_id": "ge-team-282",
         "slug": "atletico-mg-282",
         "name": "Atlético-MG",
@@ -338,21 +387,13 @@
         "abbreviation": "CAM",
         "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg"
       },
-      "away_team": {
-        "source_id": "ge-team-10053",
-        "slug": "minas-do-sul-10053",
-        "name": "Minas do Sul",
-        "short_name": "MDS",
-        "abbreviation": "MDS",
-        "crest_url": "https://s.sde.globo.com/media/teams/2026/12/10/minas-do-sul-83015_UCnV7ss.svg"
-      },
       "match": {
-        "source_id": "ge-match-359810",
-        "date": "06-01-2027 20:00",
+        "source_id": "ge-match-359223",
+        "date": "09-01-2027 16:30",
         "status": "scheduled",
-        "venue": "Arena MRV",
+        "venue": "Parque do Sabiá",
         "phase": "Primeira fase",
-        "round": "1ª rodada",
+        "round": "2ª rodada",
         "home_score": null,
         "away_score": null,
         "home_penalties": null,
@@ -389,7 +430,7 @@
       },
       "match": {
         "source_id": "ge-match-359220",
-        "date": "09-01-2027 16:00",
+        "date": "09-01-2027 19:00",
         "status": "scheduled",
         "venue": "Independência",
         "phase": "Primeira fase",
@@ -430,91 +471,9 @@
       },
       "match": {
         "source_id": "ge-match-359221",
-        "date": "09-01-2027 16:00",
+        "date": "10-01-2027 16:00",
         "status": "scheduled",
         "venue": "Arena do Jacaré",
-        "phase": "Primeira fase",
-        "round": "2ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Mineiro 2027",
-        "slug": "mineiro-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-mineiro-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-330",
-        "slug": "uberlandia-330",
-        "name": "Uberlândia",
-        "short_name": "UBE",
-        "abbreviation": "UBE",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/06/uberlandia-2026-svg-82729.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-282",
-        "slug": "atletico-mg-282",
-        "name": "Atlético-MG",
-        "short_name": "CAM",
-        "abbreviation": "CAM",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359223",
-        "date": "09-01-2027 18:00",
-        "status": "scheduled",
-        "venue": "Parque do Sabiá",
-        "phase": "Primeira fase",
-        "round": "2ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Mineiro 2027",
-        "slug": "mineiro-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-mineiro-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-1339",
-        "slug": "urt-1339",
-        "name": "URT",
-        "short_name": "URT",
-        "abbreviation": "URT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/URT.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-3339",
-        "slug": "tombense-3339",
-        "name": "Tombense",
-        "short_name": "TOM",
-        "abbreviation": "TOM",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/21/Tombense.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359224",
-        "date": "09-01-2027 19:30",
-        "status": "scheduled",
-        "venue": "Zama Maciel",
         "phase": "Primeira fase",
         "round": "2ª rodada",
         "home_score": null,
@@ -594,9 +553,50 @@
       },
       "match": {
         "source_id": "ge-match-359225",
-        "date": "10-01-2027 17:00",
+        "date": "10-01-2027 18:00",
         "status": "scheduled",
         "venue": "Mineirão",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mineiro 2027",
+        "slug": "mineiro-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-mineiro-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-1339",
+        "slug": "urt-1339",
+        "name": "URT",
+        "short_name": "URT",
+        "abbreviation": "URT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/URT.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3339",
+        "slug": "tombense-3339",
+        "name": "Tombense",
+        "short_name": "TOM",
+        "abbreviation": "TOM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/21/Tombense.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359224",
+        "date": "10-01-2027 18:30",
+        "status": "scheduled",
+        "venue": "Zama Maciel",
         "phase": "Primeira fase",
         "round": "2ª rodada",
         "home_score": null,
@@ -679,6 +679,47 @@
         "date": "13-01-2027 19:00",
         "status": "scheduled",
         "venue": "Tombos",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mineiro 2027",
+        "slug": "mineiro-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-mineiro-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-5667",
+        "slug": "north-5667",
+        "name": "North",
+        "short_name": "NEC",
+        "abbreviation": "NEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/06/North_EC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-283",
+        "slug": "cruzeiro-283",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359231",
+        "date": "13-01-2027 19:00",
+        "status": "scheduled",
+        "venue": "Arena Credinor",
         "phase": "Primeira fase",
         "round": "3ª rodada",
         "home_score": null,
@@ -799,134 +840,11 @@
       },
       "match": {
         "source_id": "ge-match-359230",
-        "date": "13-01-2027 20:00",
+        "date": "13-01-2027 21:30",
         "status": "scheduled",
         "venue": "Arena MRV",
         "phase": "Primeira fase",
         "round": "3ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Mineiro 2027",
-        "slug": "mineiro-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-mineiro-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-5667",
-        "slug": "north-5667",
-        "name": "North",
-        "short_name": "NEC",
-        "abbreviation": "NEC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/06/North_EC.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-283",
-        "slug": "cruzeiro-283",
-        "name": "Cruzeiro",
-        "short_name": "CRU",
-        "abbreviation": "CRU",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359231",
-        "date": "13-01-2027 20:00",
-        "status": "scheduled",
-        "venue": "Arena Credinor",
-        "phase": "Primeira fase",
-        "round": "3ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Mineiro 2027",
-        "slug": "mineiro-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-mineiro-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-327",
-        "slug": "america-mg-327",
-        "name": "América-MG",
-        "short_name": "AME",
-        "abbreviation": "AME",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/07/America-MG-branco.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-3339",
-        "slug": "tombense-3339",
-        "name": "Tombense",
-        "short_name": "TOM",
-        "abbreviation": "TOM",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/21/Tombense.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359232",
-        "date": "16-01-2027 16:00",
-        "status": "scheduled",
-        "venue": "Independência",
-        "phase": "Primeira fase",
-        "round": "4ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Mineiro 2027",
-        "slug": "mineiro-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-mineiro-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3598",
-        "slug": "democrata-sl-3598",
-        "name": "Democrata SL",
-        "short_name": "DSL",
-        "abbreviation": "DSL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/21/democrata-sl-svg-81233.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-5667",
-        "slug": "north-5667",
-        "name": "North",
-        "short_name": "NEC",
-        "abbreviation": "NEC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/06/North_EC.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359233",
-        "date": "16-01-2027 16:00",
-        "status": "scheduled",
-        "venue": "Arena do Jacaré",
-        "phase": "Primeira fase",
-        "round": "4ª rodada",
         "home_score": null,
         "away_score": null,
         "home_penalties": null,
@@ -966,6 +884,47 @@
         "date": "16-01-2027 16:00",
         "status": "scheduled",
         "venue": "Municipal de Varginha",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mineiro 2027",
+        "slug": "mineiro-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-mineiro-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-327",
+        "slug": "america-mg-327",
+        "name": "América-MG",
+        "short_name": "AME",
+        "abbreviation": "AME",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/07/America-MG-branco.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3339",
+        "slug": "tombense-3339",
+        "name": "Tombense",
+        "short_name": "TOM",
+        "abbreviation": "TOM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/21/Tombense.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359232",
+        "date": "16-01-2027 16:30",
+        "status": "scheduled",
+        "venue": "Independência",
         "phase": "Primeira fase",
         "round": "4ª rodada",
         "home_score": null,
@@ -1069,6 +1028,47 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-3598",
+        "slug": "democrata-sl-3598",
+        "name": "Democrata SL",
+        "short_name": "DSL",
+        "abbreviation": "DSL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/05/21/democrata-sl-svg-81233.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-5667",
+        "slug": "north-5667",
+        "name": "North",
+        "short_name": "NEC",
+        "abbreviation": "NEC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/06/North_EC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359233",
+        "date": "17-01-2027 16:00",
+        "status": "scheduled",
+        "venue": "Arena do Jacaré",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mineiro 2027",
+        "slug": "mineiro-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-mineiro-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-283",
         "slug": "cruzeiro-283",
         "name": "Cruzeiro",
@@ -1086,7 +1086,7 @@
       },
       "match": {
         "source_id": "ge-match-359237",
-        "date": "17-01-2027 17:00",
+        "date": "17-01-2027 18:00",
         "status": "scheduled",
         "venue": "Mineirão",
         "phase": "Primeira fase",
@@ -1274,47 +1274,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-282",
-        "slug": "atletico-mg-282",
-        "name": "Atlético-MG",
-        "short_name": "CAM",
-        "abbreviation": "CAM",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-327",
-        "slug": "america-mg-327",
-        "name": "América-MG",
-        "short_name": "AME",
-        "abbreviation": "AME",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/07/America-MG-branco.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359242",
-        "date": "20-01-2027 20:00",
-        "status": "scheduled",
-        "venue": "Arena MRV",
-        "phase": "Primeira fase",
-        "round": "5ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Mineiro 2027",
-        "slug": "mineiro-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-mineiro-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-5667",
         "slug": "north-5667",
         "name": "North",
@@ -1356,6 +1315,47 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-282",
+        "slug": "atletico-mg-282",
+        "name": "Atlético-MG",
+        "short_name": "CAM",
+        "abbreviation": "CAM",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-327",
+        "slug": "america-mg-327",
+        "name": "América-MG",
+        "short_name": "AME",
+        "abbreviation": "AME",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/07/America-MG-branco.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359242",
+        "date": "20-01-2027 21:30",
+        "status": "scheduled",
+        "venue": "Arena MRV",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Mineiro 2027",
+        "slug": "mineiro-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-mineiro-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/mg/futebol/campeonato-mineiro/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-327",
         "slug": "america-mg-327",
         "name": "América-MG",
@@ -1373,7 +1373,7 @@
       },
       "match": {
         "source_id": "ge-match-359244",
-        "date": "23-01-2027 16:00",
+        "date": "23-01-2027 16:30",
         "status": "scheduled",
         "venue": "Independência",
         "phase": "Primeira fase",
@@ -1414,7 +1414,7 @@
       },
       "match": {
         "source_id": "ge-match-359245",
-        "date": "23-01-2027 16:00",
+        "date": "23-01-2027 16:30",
         "status": "scheduled",
         "venue": "Mineirão",
         "phase": "Primeira fase",
@@ -1455,7 +1455,7 @@
       },
       "match": {
         "source_id": "ge-match-359246",
-        "date": "23-01-2027 16:00",
+        "date": "23-01-2027 16:30",
         "status": "scheduled",
         "venue": "Arena do Jacaré",
         "phase": "Primeira fase",
@@ -1496,7 +1496,7 @@
       },
       "match": {
         "source_id": "ge-match-359248",
-        "date": "23-01-2027 16:00",
+        "date": "23-01-2027 16:30",
         "status": "scheduled",
         "venue": "Zama Maciel",
         "phase": "Primeira fase",
@@ -1537,7 +1537,7 @@
       },
       "match": {
         "source_id": "ge-match-359249",
-        "date": "23-01-2027 16:00",
+        "date": "23-01-2027 16:30",
         "status": "scheduled",
         "venue": "Parque do Sabiá",
         "phase": "Primeira fase",
@@ -1578,7 +1578,7 @@
       },
       "match": {
         "source_id": "ge-match-359816",
-        "date": "23-01-2027 16:00",
+        "date": "23-01-2027 16:30",
         "status": "scheduled",
         "venue": "Municipal de Varginha",
         "phase": "Primeira fase",
@@ -1667,44 +1667,44 @@
           "position": 1,
           "team": "Atlético-MG",
           "values": {
-            "derrotas": 0,
-            "gols-contra": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
             "gols-pro": 0,
-            "jogos": 0
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Betim",
           "values": {
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0,
-            "jogos": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "gols-contra": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "jogos": 0,
             "pontos": 0,
-            "aproveitamento": 0,
-            "empates": 0
+            "vitorias": 0,
+            "aproveitamento": 0
           }
         },
         {
           "position": 1,
           "team": "North",
           "values": {
+            "empates": 0,
+            "gols-pro": 0,
             "jogos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
             "derrotas": 0,
-            "gols-pro": 0,
+            "gols-contra": 0,
             "pontos": 0
           }
         },
@@ -1712,45 +1712,45 @@
           "position": 1,
           "team": "Pouso Alegre",
           "values": {
-            "aproveitamento": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
+            "jogos": 0,
+            "pontos": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "Tombense",
           "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "vitorias": 0,
             "derrotas": 0,
-            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
-            "jogos": 0
+            "empates": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Villa Nova-MG",
           "values": {
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
             "pontos": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "derrotas": 0
           }
         }
       ]
@@ -1820,75 +1820,75 @@
           "position": 1,
           "team": "América-MG",
           "values": {
-            "empates": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "saldo-de-gols": 0,
             "gols-pro": 0,
-            "pontos": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Cruzeiro",
           "values": {
-            "gols-contra": 0,
-            "jogos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "empates": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0
+            "jogos": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Democrata SL",
           "values": {
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "empates": 0,
+            "gols-contra": 0,
+            "pontos": 0,
+            "derrotas": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Minas do Sul",
           "values": {
-            "empates": 0,
-            "gols-contra": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "URT",
           "values": {
+            "jogos": 0,
             "pontos": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
+            "saldo-de-gols": 0,
+            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "empates": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0
           }
         },
         {
@@ -1896,13 +1896,13 @@
           "team": "Uberlândia",
           "values": {
             "derrotas": 0,
+            "gols-contra": 0,
             "jogos": 0,
+            "pontos": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
             "saldo-de-gols": 0
           }
         }

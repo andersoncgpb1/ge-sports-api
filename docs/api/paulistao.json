@@ -1,5 +1,5 @@
 {
-  "generated_at": "22-12-2026 12:13:25",
+  "generated_at": "22-12-2026 17:53:23",
   "timezone": "UTC-3",
   "competition": {
     "name": "Paulistão 2027",
@@ -29,38 +29,6 @@
   ],
   "teams": [
     {
-      "source_id": "ge-team-301",
-      "slug": "juventus-sp-301",
-      "name": "Juventus-SP",
-      "short_name": "JUV",
-      "abbreviation": "JUV",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
-    },
-    {
-      "source_id": "ge-team-2880",
-      "slug": "sao-bernardo-2880",
-      "name": "São Bernardo",
-      "short_name": "SBD",
-      "abbreviation": "SBD",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2022/01/20/Sao_Bernardo.svg"
-    },
-    {
-      "source_id": "ge-team-3316",
-      "slug": "capivariano-3316",
-      "name": "Capivariano",
-      "short_name": "CPV",
-      "abbreviation": "CPV",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/capivariano-66502.svg"
-    },
-    {
-      "source_id": "ge-team-275",
-      "slug": "palmeiras-275",
-      "name": "Palmeiras",
-      "short_name": "PAL",
-      "abbreviation": "PAL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
-    },
-    {
       "source_id": "ge-team-264",
       "slug": "corinthians-264",
       "name": "Corinthians",
@@ -75,22 +43,6 @@
       "short_name": "NOV",
       "abbreviation": "NOV",
       "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Novohorizontino.svg"
-    },
-    {
-      "source_id": "ge-team-3418",
-      "slug": "primavera-sp-3418",
-      "name": "Primavera-SP",
-      "short_name": "PRI",
-      "abbreviation": "PRI",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/24/primavera-indaiatuba.svg"
-    },
-    {
-      "source_id": "ge-team-296",
-      "slug": "botafogo-sp-296",
-      "name": "Botafogo-SP",
-      "short_name": "BSP",
-      "abbreviation": "BSP",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/15/BFC.svg"
     },
     {
       "source_id": "ge-team-298",
@@ -125,6 +77,38 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/12/noroeste_bauru.svg"
     },
     {
+      "source_id": "ge-team-3316",
+      "slug": "capivariano-3316",
+      "name": "Capivariano",
+      "short_name": "CPV",
+      "abbreviation": "CPV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/capivariano-66502.svg"
+    },
+    {
+      "source_id": "ge-team-275",
+      "slug": "palmeiras-275",
+      "name": "Palmeiras",
+      "short_name": "PAL",
+      "abbreviation": "PAL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
+    },
+    {
+      "source_id": "ge-team-301",
+      "slug": "juventus-sp-301",
+      "name": "Juventus-SP",
+      "short_name": "JUV",
+      "abbreviation": "JUV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
+    },
+    {
+      "source_id": "ge-team-2880",
+      "slug": "sao-bernardo-2880",
+      "name": "São Bernardo",
+      "short_name": "SBD",
+      "abbreviation": "SBD",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2022/01/20/Sao_Bernardo.svg"
+    },
+    {
       "source_id": "ge-team-277",
       "slug": "santos-277",
       "name": "Santos",
@@ -139,6 +123,22 @@
       "short_name": "GUA",
       "abbreviation": "GUA",
       "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/guarani.svg"
+    },
+    {
+      "source_id": "ge-team-3418",
+      "slug": "primavera-sp-3418",
+      "name": "Primavera-SP",
+      "short_name": "PRI",
+      "abbreviation": "PRI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/24/primavera-indaiatuba.svg"
+    },
+    {
+      "source_id": "ge-team-296",
+      "slug": "botafogo-sp-296",
+      "name": "Botafogo-SP",
+      "short_name": "BSP",
+      "abbreviation": "BSP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/15/BFC.svg"
     },
     {
       "source_id": "ge-team-276",
@@ -160,88 +160,6 @@
   "matches": [
     {
       "home_team": {
-        "source_id": "ge-team-301",
-        "slug": "juventus-sp-301",
-        "name": "Juventus-SP",
-        "short_name": "JUV",
-        "abbreviation": "JUV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2880",
-        "slug": "sao-bernardo-2880",
-        "name": "São Bernardo",
-        "short_name": "SBD",
-        "abbreviation": "SBD",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2022/01/20/Sao_Bernardo.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359005",
-        "date": "10-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "1ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3316",
-        "slug": "capivariano-3316",
-        "name": "Capivariano",
-        "short_name": "CPV",
-        "abbreviation": "CPV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/capivariano-66502.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-275",
-        "slug": "palmeiras-275",
-        "name": "Palmeiras",
-        "short_name": "PAL",
-        "abbreviation": "PAL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359006",
-        "date": "10-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "1ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-264",
         "slug": "corinthians-264",
         "name": "Corinthians",
@@ -259,48 +177,7 @@
       },
       "match": {
         "source_id": "ge-match-359007",
-        "date": "10-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "1ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3418",
-        "slug": "primavera-sp-3418",
-        "name": "Primavera-SP",
-        "short_name": "PRI",
-        "abbreviation": "PRI",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/24/primavera-indaiatuba.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-296",
-        "slug": "botafogo-sp-296",
-        "name": "Botafogo-SP",
-        "short_name": "BSP",
-        "abbreviation": "BSP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/15/BFC.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359008",
-        "date": "10-01-2027",
+        "date": "09-01-2027 16:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -341,7 +218,7 @@
       },
       "match": {
         "source_id": "ge-match-359009",
-        "date": "10-01-2027",
+        "date": "09-01-2027 17:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -382,7 +259,89 @@
       },
       "match": {
         "source_id": "ge-match-359010",
-        "date": "10-01-2027",
+        "date": "09-01-2027 18:45",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3316",
+        "slug": "capivariano-3316",
+        "name": "Capivariano",
+        "short_name": "CPV",
+        "abbreviation": "CPV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/capivariano-66502.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-275",
+        "slug": "palmeiras-275",
+        "name": "Palmeiras",
+        "short_name": "PAL",
+        "abbreviation": "PAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359006",
+        "date": "09-01-2027 20:30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-301",
+        "slug": "juventus-sp-301",
+        "name": "Juventus-SP",
+        "short_name": "JUV",
+        "abbreviation": "JUV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2880",
+        "slug": "sao-bernardo-2880",
+        "name": "São Bernardo",
+        "short_name": "SBD",
+        "abbreviation": "SBD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/01/20/Sao_Bernardo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359005",
+        "date": "10-01-2027 15:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -423,7 +382,48 @@
       },
       "match": {
         "source_id": "ge-match-359011",
-        "date": "10-01-2027",
+        "date": "10-01-2027 16:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "1ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3418",
+        "slug": "primavera-sp-3418",
+        "name": "Primavera-SP",
+        "short_name": "PRI",
+        "abbreviation": "PRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/24/primavera-indaiatuba.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-296",
+        "slug": "botafogo-sp-296",
+        "name": "Botafogo-SP",
+        "short_name": "BSP",
+        "abbreviation": "BSP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/15/BFC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359008",
+        "date": "10-01-2027 17:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -464,7 +464,7 @@
       },
       "match": {
         "source_id": "ge-match-359012",
-        "date": "10-01-2027",
+        "date": "10-01-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -488,65 +488,24 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-296",
-        "slug": "botafogo-sp-296",
-        "name": "Botafogo-SP",
-        "short_name": "BSP",
-        "abbreviation": "BSP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/15/BFC.svg"
+        "source_id": "ge-team-2191",
+        "slug": "novorizontino-2191",
+        "name": "Novorizontino",
+        "short_name": "NOV",
+        "abbreviation": "NOV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Novohorizontino.svg"
       },
       "away_team": {
-        "source_id": "ge-team-301",
-        "slug": "juventus-sp-301",
-        "name": "Juventus-SP",
-        "short_name": "JUV",
-        "abbreviation": "JUV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
+        "source_id": "ge-team-3316",
+        "slug": "capivariano-3316",
+        "name": "Capivariano",
+        "short_name": "CPV",
+        "abbreviation": "CPV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/capivariano-66502.svg"
       },
       "match": {
-        "source_id": "ge-match-359013",
-        "date": "13-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "2ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-302",
-        "slug": "noroeste-302",
-        "name": "Noroeste",
-        "short_name": "NOR",
-        "abbreviation": "NOR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/12/noroeste_bauru.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-264",
-        "slug": "corinthians-264",
-        "name": "Corinthians",
-        "short_name": "COR",
-        "abbreviation": "COR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359014",
-        "date": "13-01-2027",
+        "source_id": "ge-match-359017",
+        "date": "12-01-2027 19:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -587,89 +546,7 @@
       },
       "match": {
         "source_id": "ge-match-359015",
-        "date": "13-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "2ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2305",
-        "slug": "mirassol-2305",
-        "name": "Mirassol",
-        "short_name": "MIR",
-        "abbreviation": "MIR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/17/MIrassol.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-298",
-        "slug": "ferroviaria-298",
-        "name": "Ferroviária",
-        "short_name": "AFE",
-        "abbreviation": "AFE",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Ferroviaria_Araraquara.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359016",
-        "date": "13-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "2ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2191",
-        "slug": "novorizontino-2191",
-        "name": "Novorizontino",
-        "short_name": "NOV",
-        "abbreviation": "NOV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Novohorizontino.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-3316",
-        "slug": "capivariano-3316",
-        "name": "Capivariano",
-        "short_name": "CPV",
-        "abbreviation": "CPV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/capivariano-66502.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359017",
-        "date": "13-01-2027",
+        "date": "13-01-2027 19:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -710,7 +587,7 @@
       },
       "match": {
         "source_id": "ge-match-359018",
-        "date": "13-01-2027",
+        "date": "13-01-2027 19:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -734,24 +611,24 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-278",
-        "slug": "portuguesa-278",
-        "name": "Portuguesa",
-        "short_name": "POR",
-        "abbreviation": "POR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/portuguesa-66509.svg"
+        "source_id": "ge-team-296",
+        "slug": "botafogo-sp-296",
+        "name": "Botafogo-SP",
+        "short_name": "BSP",
+        "abbreviation": "BSP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/15/BFC.svg"
       },
       "away_team": {
-        "source_id": "ge-team-276",
-        "slug": "sao-paulo-276",
-        "name": "São Paulo",
-        "short_name": "SAO",
-        "abbreviation": "SAO",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sao-paulo.svg"
+        "source_id": "ge-team-301",
+        "slug": "juventus-sp-301",
+        "name": "Juventus-SP",
+        "short_name": "JUV",
+        "abbreviation": "JUV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
       },
       "match": {
-        "source_id": "ge-match-359019",
-        "date": "13-01-2027",
+        "source_id": "ge-match-359013",
+        "date": "13-01-2027 20:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -792,7 +669,7 @@
       },
       "match": {
         "source_id": "ge-match-359020",
-        "date": "13-01-2027",
+        "date": "13-01-2027 21:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -816,129 +693,14 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-296",
-        "slug": "botafogo-sp-296",
-        "name": "Botafogo-SP",
-        "short_name": "BSP",
-        "abbreviation": "BSP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/15/BFC.svg"
+        "source_id": "ge-team-2305",
+        "slug": "mirassol-2305",
+        "name": "Mirassol",
+        "short_name": "MIR",
+        "abbreviation": "MIR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/17/MIrassol.svg"
       },
       "away_team": {
-        "source_id": "ge-team-279",
-        "slug": "guarani-279",
-        "name": "Guarani",
-        "short_name": "GUA",
-        "abbreviation": "GUA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/guarani.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359021",
-        "date": "17-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "3ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3316",
-        "slug": "capivariano-3316",
-        "name": "Capivariano",
-        "short_name": "CPV",
-        "abbreviation": "CPV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/capivariano-66502.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2880",
-        "slug": "sao-bernardo-2880",
-        "name": "São Bernardo",
-        "short_name": "SBD",
-        "abbreviation": "SBD",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2022/01/20/Sao_Bernardo.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359022",
-        "date": "17-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "3ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3418",
-        "slug": "primavera-sp-3418",
-        "name": "Primavera-SP",
-        "short_name": "PRI",
-        "abbreviation": "PRI",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/24/primavera-indaiatuba.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-275",
-        "slug": "palmeiras-275",
-        "name": "Palmeiras",
-        "short_name": "PAL",
-        "abbreviation": "PAL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359023",
-        "date": "17-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "3ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-298",
         "slug": "ferroviaria-298",
         "name": "Ferroviária",
@@ -946,7 +708,32 @@
         "abbreviation": "AFE",
         "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Ferroviaria_Araraquara.svg"
       },
-      "away_team": {
+      "match": {
+        "source_id": "ge-match-359016",
+        "date": "14-01-2027 19:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-302",
         "slug": "noroeste-302",
         "name": "Noroeste",
@@ -954,9 +741,99 @@
         "abbreviation": "NOR",
         "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/12/noroeste_bauru.svg"
       },
+      "away_team": {
+        "source_id": "ge-team-264",
+        "slug": "corinthians-264",
+        "name": "Corinthians",
+        "short_name": "COR",
+        "abbreviation": "COR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
+      },
       "match": {
-        "source_id": "ge-match-359024",
-        "date": "17-01-2027",
+        "source_id": "ge-match-359014",
+        "date": "14-01-2027 19:30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-278",
+        "slug": "portuguesa-278",
+        "name": "Portuguesa",
+        "short_name": "POR",
+        "abbreviation": "POR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/portuguesa-66509.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-276",
+        "slug": "sao-paulo-276",
+        "name": "São Paulo",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sao-paulo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359019",
+        "date": "14-01-2027 21:30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-277",
+        "slug": "santos-277",
+        "name": "Santos",
+        "short_name": "SAN",
+        "abbreviation": "SAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-301",
+        "slug": "juventus-sp-301",
+        "name": "Juventus-SP",
+        "short_name": "JUV",
+        "abbreviation": "JUV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359027",
+        "date": "16-01-2027 16:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -997,7 +874,89 @@
       },
       "match": {
         "source_id": "ge-match-359025",
-        "date": "17-01-2027",
+        "date": "16-01-2027 17:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3316",
+        "slug": "capivariano-3316",
+        "name": "Capivariano",
+        "short_name": "CPV",
+        "abbreviation": "CPV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/capivariano-66502.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2880",
+        "slug": "sao-bernardo-2880",
+        "name": "São Bernardo",
+        "short_name": "SBD",
+        "abbreviation": "SBD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/01/20/Sao_Bernardo.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359022",
+        "date": "16-01-2027 18:30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3418",
+        "slug": "primavera-sp-3418",
+        "name": "Primavera-SP",
+        "short_name": "PRI",
+        "abbreviation": "PRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/24/primavera-indaiatuba.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-275",
+        "slug": "palmeiras-275",
+        "name": "Palmeiras",
+        "short_name": "PAL",
+        "abbreviation": "PAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359023",
+        "date": "16-01-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -1038,7 +997,7 @@
       },
       "match": {
         "source_id": "ge-match-359026",
-        "date": "17-01-2027",
+        "date": "17-01-2027 15:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -1062,24 +1021,65 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-277",
-        "slug": "santos-277",
-        "name": "Santos",
-        "short_name": "SAN",
-        "abbreviation": "SAN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
+        "source_id": "ge-team-298",
+        "slug": "ferroviaria-298",
+        "name": "Ferroviária",
+        "short_name": "AFE",
+        "abbreviation": "AFE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Ferroviaria_Araraquara.svg"
       },
       "away_team": {
-        "source_id": "ge-team-301",
-        "slug": "juventus-sp-301",
-        "name": "Juventus-SP",
-        "short_name": "JUV",
-        "abbreviation": "JUV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
+        "source_id": "ge-team-302",
+        "slug": "noroeste-302",
+        "name": "Noroeste",
+        "short_name": "NOR",
+        "abbreviation": "NOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/12/noroeste_bauru.svg"
       },
       "match": {
-        "source_id": "ge-match-359027",
-        "date": "17-01-2027",
+        "source_id": "ge-match-359024",
+        "date": "17-01-2027 17:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-296",
+        "slug": "botafogo-sp-296",
+        "name": "Botafogo-SP",
+        "short_name": "BSP",
+        "abbreviation": "BSP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/15/BFC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-279",
+        "slug": "guarani-279",
+        "name": "Guarani",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/guarani.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359021",
+        "date": "17-01-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -1120,7 +1120,7 @@
       },
       "match": {
         "source_id": "ge-match-359028",
-        "date": "17-01-2027",
+        "date": "17-01-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -1144,229 +1144,24 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-301",
-        "slug": "juventus-sp-301",
-        "name": "Juventus-SP",
-        "short_name": "JUV",
-        "abbreviation": "JUV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
+        "source_id": "ge-team-2880",
+        "slug": "sao-bernardo-2880",
+        "name": "São Bernardo",
+        "short_name": "SBD",
+        "abbreviation": "SBD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/01/20/Sao_Bernardo.svg"
       },
       "away_team": {
-        "source_id": "ge-team-298",
-        "slug": "ferroviaria-298",
-        "name": "Ferroviária",
-        "short_name": "AFE",
-        "abbreviation": "AFE",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Ferroviaria_Araraquara.svg"
+        "source_id": "ge-team-2191",
+        "slug": "novorizontino-2191",
+        "name": "Novorizontino",
+        "short_name": "NOV",
+        "abbreviation": "NOV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Novohorizontino.svg"
       },
       "match": {
-        "source_id": "ge-match-359029",
-        "date": "20-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "4ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-264",
-        "slug": "corinthians-264",
-        "name": "Corinthians",
-        "short_name": "COR",
-        "abbreviation": "COR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-3316",
-        "slug": "capivariano-3316",
-        "name": "Capivariano",
-        "short_name": "CPV",
-        "abbreviation": "CPV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/capivariano-66502.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359030",
-        "date": "20-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "4ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-302",
-        "slug": "noroeste-302",
-        "name": "Noroeste",
-        "short_name": "NOR",
-        "abbreviation": "NOR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/12/noroeste_bauru.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-3418",
-        "slug": "primavera-sp-3418",
-        "name": "Primavera-SP",
-        "short_name": "PRI",
-        "abbreviation": "PRI",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/24/primavera-indaiatuba.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359031",
-        "date": "20-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "4ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-279",
-        "slug": "guarani-279",
-        "name": "Guarani",
-        "short_name": "GUA",
-        "abbreviation": "GUA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/guarani.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-275",
-        "slug": "palmeiras-275",
-        "name": "Palmeiras",
-        "short_name": "PAL",
-        "abbreviation": "PAL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359032",
-        "date": "20-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "4ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2305",
-        "slug": "mirassol-2305",
-        "name": "Mirassol",
-        "short_name": "MIR",
-        "abbreviation": "MIR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/17/MIrassol.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-296",
-        "slug": "botafogo-sp-296",
-        "name": "Botafogo-SP",
-        "short_name": "BSP",
-        "abbreviation": "BSP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/15/BFC.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359033",
-        "date": "20-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "4ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-280",
-        "slug": "bragantino-280",
-        "name": "Bragantino",
-        "short_name": "RBB",
-        "abbreviation": "RBB",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/28/bragantino.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-278",
-        "slug": "portuguesa-278",
-        "name": "Portuguesa",
-        "short_name": "POR",
-        "abbreviation": "POR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/portuguesa-66509.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359034",
-        "date": "20-01-2027",
+        "source_id": "ge-match-359036",
+        "date": "20-01-2027 19:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -1407,7 +1202,7 @@
       },
       "match": {
         "source_id": "ge-match-359035",
-        "date": "20-01-2027",
+        "date": "20-01-2027 19:45",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -1431,24 +1226,229 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-2880",
-        "slug": "sao-bernardo-2880",
-        "name": "São Bernardo",
-        "short_name": "SBD",
-        "abbreviation": "SBD",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2022/01/20/Sao_Bernardo.svg"
+        "source_id": "ge-team-302",
+        "slug": "noroeste-302",
+        "name": "Noroeste",
+        "short_name": "NOR",
+        "abbreviation": "NOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/12/noroeste_bauru.svg"
       },
       "away_team": {
-        "source_id": "ge-team-2191",
-        "slug": "novorizontino-2191",
-        "name": "Novorizontino",
-        "short_name": "NOV",
-        "abbreviation": "NOV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Novohorizontino.svg"
+        "source_id": "ge-team-3418",
+        "slug": "primavera-sp-3418",
+        "name": "Primavera-SP",
+        "short_name": "PRI",
+        "abbreviation": "PRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/24/primavera-indaiatuba.svg"
       },
       "match": {
-        "source_id": "ge-match-359036",
-        "date": "20-01-2027",
+        "source_id": "ge-match-359031",
+        "date": "20-01-2027 20:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2305",
+        "slug": "mirassol-2305",
+        "name": "Mirassol",
+        "short_name": "MIR",
+        "abbreviation": "MIR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/17/MIrassol.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-296",
+        "slug": "botafogo-sp-296",
+        "name": "Botafogo-SP",
+        "short_name": "BSP",
+        "abbreviation": "BSP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/05/15/BFC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359033",
+        "date": "20-01-2027 21:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-280",
+        "slug": "bragantino-280",
+        "name": "Bragantino",
+        "short_name": "RBB",
+        "abbreviation": "RBB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/28/bragantino.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-278",
+        "slug": "portuguesa-278",
+        "name": "Portuguesa",
+        "short_name": "POR",
+        "abbreviation": "POR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/portuguesa-66509.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359034",
+        "date": "21-01-2027 19:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-279",
+        "slug": "guarani-279",
+        "name": "Guarani",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/guarani.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-275",
+        "slug": "palmeiras-275",
+        "name": "Palmeiras",
+        "short_name": "PAL",
+        "abbreviation": "PAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359032",
+        "date": "21-01-2027 19:30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-301",
+        "slug": "juventus-sp-301",
+        "name": "Juventus-SP",
+        "short_name": "JUV",
+        "abbreviation": "JUV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-298",
+        "slug": "ferroviaria-298",
+        "name": "Ferroviária",
+        "short_name": "AFE",
+        "abbreviation": "AFE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Ferroviaria_Araraquara.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359029",
+        "date": "21-01-2027 20:30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "4ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-264",
+        "slug": "corinthians-264",
+        "name": "Corinthians",
+        "short_name": "COR",
+        "abbreviation": "COR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3316",
+        "slug": "capivariano-3316",
+        "name": "Capivariano",
+        "short_name": "CPV",
+        "abbreviation": "CPV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/capivariano-66502.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359030",
+        "date": "21-01-2027 21:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -1489,7 +1489,7 @@
       },
       "match": {
         "source_id": "ge-match-359037",
-        "date": "24-01-2027",
+        "date": "23-01-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -1513,24 +1513,24 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-3316",
-        "slug": "capivariano-3316",
-        "name": "Capivariano",
-        "short_name": "CPV",
-        "abbreviation": "CPV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/capivariano-66502.svg"
+        "source_id": "ge-team-2880",
+        "slug": "sao-bernardo-2880",
+        "name": "São Bernardo",
+        "short_name": "SBD",
+        "abbreviation": "SBD",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2022/01/20/Sao_Bernardo.svg"
       },
       "away_team": {
-        "source_id": "ge-team-280",
-        "slug": "bragantino-280",
-        "name": "Bragantino",
-        "short_name": "RBB",
-        "abbreviation": "RBB",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/28/bragantino.svg"
+        "source_id": "ge-team-276",
+        "slug": "sao-paulo-276",
+        "name": "São Paulo",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sao-paulo.svg"
       },
       "match": {
-        "source_id": "ge-match-359038",
-        "date": "24-01-2027",
+        "source_id": "ge-match-359044",
+        "date": "23-01-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -1554,65 +1554,24 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-264",
-        "slug": "corinthians-264",
-        "name": "Corinthians",
-        "short_name": "COR",
-        "abbreviation": "COR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
+        "source_id": "ge-team-278",
+        "slug": "portuguesa-278",
+        "name": "Portuguesa",
+        "short_name": "POR",
+        "abbreviation": "POR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/portuguesa-66509.svg"
       },
       "away_team": {
-        "source_id": "ge-team-277",
-        "slug": "santos-277",
-        "name": "Santos",
-        "short_name": "SAN",
-        "abbreviation": "SAN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
+        "source_id": "ge-team-301",
+        "slug": "juventus-sp-301",
+        "name": "Juventus-SP",
+        "short_name": "JUV",
+        "abbreviation": "JUV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
       },
       "match": {
-        "source_id": "ge-match-359039",
-        "date": "24-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "5ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-279",
-        "slug": "guarani-279",
-        "name": "Guarani",
-        "short_name": "GUA",
-        "abbreviation": "GUA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/guarani.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-302",
-        "slug": "noroeste-302",
-        "name": "Noroeste",
-        "short_name": "NOR",
-        "abbreviation": "NOR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/12/noroeste_bauru.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359040",
-        "date": "24-01-2027",
+        "source_id": "ge-match-359043",
+        "date": "24-01-2027 11:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -1653,7 +1612,130 @@
       },
       "match": {
         "source_id": "ge-match-359041",
-        "date": "24-01-2027",
+        "date": "24-01-2027 16:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-279",
+        "slug": "guarani-279",
+        "name": "Guarani",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/guarani.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-302",
+        "slug": "noroeste-302",
+        "name": "Noroeste",
+        "short_name": "NOR",
+        "abbreviation": "NOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/12/noroeste_bauru.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359040",
+        "date": "24-01-2027 17:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3316",
+        "slug": "capivariano-3316",
+        "name": "Capivariano",
+        "short_name": "CPV",
+        "abbreviation": "CPV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/capivariano-66502.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-280",
+        "slug": "bragantino-280",
+        "name": "Bragantino",
+        "short_name": "RBB",
+        "abbreviation": "RBB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/28/bragantino.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359038",
+        "date": "24-01-2027 18:30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-264",
+        "slug": "corinthians-264",
+        "name": "Corinthians",
+        "short_name": "COR",
+        "abbreviation": "COR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-277",
+        "slug": "santos-277",
+        "name": "Santos",
+        "short_name": "SAN",
+        "abbreviation": "SAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359039",
+        "date": "24-01-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -1718,6 +1800,14 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-2191",
+        "slug": "novorizontino-2191",
+        "name": "Novorizontino",
+        "short_name": "NOV",
+        "abbreviation": "NOV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Novohorizontino.svg"
+      },
+      "away_team": {
         "source_id": "ge-team-278",
         "slug": "portuguesa-278",
         "name": "Portuguesa",
@@ -1725,99 +1815,9 @@
         "abbreviation": "POR",
         "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/portuguesa-66509.svg"
       },
-      "away_team": {
-        "source_id": "ge-team-301",
-        "slug": "juventus-sp-301",
-        "name": "Juventus-SP",
-        "short_name": "JUV",
-        "abbreviation": "JUV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
-      },
       "match": {
-        "source_id": "ge-match-359043",
-        "date": "24-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "5ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2880",
-        "slug": "sao-bernardo-2880",
-        "name": "São Bernardo",
-        "short_name": "SBD",
-        "abbreviation": "SBD",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2022/01/20/Sao_Bernardo.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-276",
-        "slug": "sao-paulo-276",
-        "name": "São Paulo",
-        "short_name": "SAO",
-        "abbreviation": "SAO",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sao-paulo.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359044",
-        "date": "24-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "5ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-301",
-        "slug": "juventus-sp-301",
-        "name": "Juventus-SP",
-        "short_name": "JUV",
-        "abbreviation": "JUV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2305",
-        "slug": "mirassol-2305",
-        "name": "Mirassol",
-        "short_name": "MIR",
-        "abbreviation": "MIR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/17/MIrassol.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359045",
-        "date": "31-01-2027",
+        "source_id": "ge-match-359049",
+        "date": "30-01-2027 16:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -1858,7 +1858,7 @@
       },
       "match": {
         "source_id": "ge-match-359046",
-        "date": "31-01-2027",
+        "date": "30-01-2027 17:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -1899,171 +1899,7 @@
       },
       "match": {
         "source_id": "ge-match-359047",
-        "date": "31-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "6ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-298",
-        "slug": "ferroviaria-298",
-        "name": "Ferroviária",
-        "short_name": "AFE",
-        "abbreviation": "AFE",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Ferroviaria_Araraquara.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-279",
-        "slug": "guarani-279",
-        "name": "Guarani",
-        "short_name": "GUA",
-        "abbreviation": "GUA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/guarani.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359048",
-        "date": "31-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "6ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2191",
-        "slug": "novorizontino-2191",
-        "name": "Novorizontino",
-        "short_name": "NOV",
-        "abbreviation": "NOV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Novohorizontino.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-278",
-        "slug": "portuguesa-278",
-        "name": "Portuguesa",
-        "short_name": "POR",
-        "abbreviation": "POR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/portuguesa-66509.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359049",
-        "date": "31-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "6ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-275",
-        "slug": "palmeiras-275",
-        "name": "Palmeiras",
-        "short_name": "PAL",
-        "abbreviation": "PAL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-264",
-        "slug": "corinthians-264",
-        "name": "Corinthians",
-        "short_name": "COR",
-        "abbreviation": "COR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359050",
-        "date": "31-01-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "6ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-280",
-        "slug": "bragantino-280",
-        "name": "Bragantino",
-        "short_name": "RBB",
-        "abbreviation": "RBB",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/28/bragantino.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-277",
-        "slug": "santos-277",
-        "name": "Santos",
-        "short_name": "SAN",
-        "abbreviation": "SAN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359051",
-        "date": "31-01-2027",
+        "date": "30-01-2027 18:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2104,7 +1940,89 @@
       },
       "match": {
         "source_id": "ge-match-359052",
-        "date": "31-01-2027",
+        "date": "30-01-2027 20:30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-298",
+        "slug": "ferroviaria-298",
+        "name": "Ferroviária",
+        "short_name": "AFE",
+        "abbreviation": "AFE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Ferroviaria_Araraquara.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-279",
+        "slug": "guarani-279",
+        "name": "Guarani",
+        "short_name": "GUA",
+        "abbreviation": "GUA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/guarani.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359048",
+        "date": "31-01-2027 15:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-275",
+        "slug": "palmeiras-275",
+        "name": "Palmeiras",
+        "short_name": "PAL",
+        "abbreviation": "PAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-264",
+        "slug": "corinthians-264",
+        "name": "Corinthians",
+        "short_name": "COR",
+        "abbreviation": "COR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359050",
+        "date": "31-01-2027 16:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2136,16 +2054,98 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
       },
       "away_team": {
-        "source_id": "ge-team-2191",
-        "slug": "novorizontino-2191",
-        "name": "Novorizontino",
-        "short_name": "NOV",
-        "abbreviation": "NOV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Novohorizontino.svg"
+        "source_id": "ge-team-2305",
+        "slug": "mirassol-2305",
+        "name": "Mirassol",
+        "short_name": "MIR",
+        "abbreviation": "MIR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/17/MIrassol.svg"
       },
       "match": {
-        "source_id": "ge-match-359053",
-        "date": "06-02-2027",
+        "source_id": "ge-match-359045",
+        "date": "31-01-2027 17:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-280",
+        "slug": "bragantino-280",
+        "name": "Bragantino",
+        "short_name": "RBB",
+        "abbreviation": "RBB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/28/bragantino.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-277",
+        "slug": "santos-277",
+        "name": "Santos",
+        "short_name": "SAN",
+        "abbreviation": "SAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359051",
+        "date": "31-01-2027 20:30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-276",
+        "slug": "sao-paulo-276",
+        "name": "São Paulo",
+        "short_name": "SAO",
+        "abbreviation": "SAO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sao-paulo.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-275",
+        "slug": "palmeiras-275",
+        "name": "Palmeiras",
+        "short_name": "PAL",
+        "abbreviation": "PAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359060",
+        "date": "06-02-2027 16:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2186,48 +2186,7 @@
       },
       "match": {
         "source_id": "ge-match-359054",
-        "date": "06-02-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "7ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-264",
-        "slug": "corinthians-264",
-        "name": "Corinthians",
-        "short_name": "COR",
-        "abbreviation": "COR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-3418",
-        "slug": "primavera-sp-3418",
-        "name": "Primavera-SP",
-        "short_name": "PRI",
-        "abbreviation": "PRI",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/24/primavera-indaiatuba.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359055",
-        "date": "06-02-2027",
+        "date": "06-02-2027 17:00",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2268,89 +2227,7 @@
       },
       "match": {
         "source_id": "ge-match-359056",
-        "date": "06-02-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "7ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-280",
-        "slug": "bragantino-280",
-        "name": "Bragantino",
-        "short_name": "RBB",
-        "abbreviation": "RBB",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/28/bragantino.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-298",
-        "slug": "ferroviaria-298",
-        "name": "Ferroviária",
-        "short_name": "AFE",
-        "abbreviation": "AFE",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Ferroviaria_Araraquara.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359057",
-        "date": "06-02-2027",
-        "status": "scheduled",
-        "venue": "",
-        "phase": "Primeira fase",
-        "round": "7ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "Paulistão 2027",
-        "slug": "paulistao-2027",
-        "season": "2027",
-        "group": "Campeonatos encerrados",
-        "sport": "football",
-        "source_id": "ge-api-paulistao-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-277",
-        "slug": "santos-277",
-        "name": "Santos",
-        "short_name": "SAN",
-        "abbreviation": "SAN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-278",
-        "slug": "portuguesa-278",
-        "name": "Portuguesa",
-        "short_name": "POR",
-        "abbreviation": "POR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/portuguesa-66509.svg"
-      },
-      "match": {
-        "source_id": "ge-match-359058",
-        "date": "06-02-2027",
+        "date": "06-02-2027 19:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2391,7 +2268,7 @@
       },
       "match": {
         "source_id": "ge-match-359059",
-        "date": "06-02-2027",
+        "date": "06-02-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2415,24 +2292,147 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-276",
-        "slug": "sao-paulo-276",
-        "name": "São Paulo",
-        "short_name": "SAO",
-        "abbreviation": "SAO",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sao-paulo.svg"
+        "source_id": "ge-team-301",
+        "slug": "juventus-sp-301",
+        "name": "Juventus-SP",
+        "short_name": "JUV",
+        "abbreviation": "JUV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/02/20/Juventus_SVG.svg"
       },
       "away_team": {
-        "source_id": "ge-team-275",
-        "slug": "palmeiras-275",
-        "name": "Palmeiras",
-        "short_name": "PAL",
-        "abbreviation": "PAL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg"
+        "source_id": "ge-team-2191",
+        "slug": "novorizontino-2191",
+        "name": "Novorizontino",
+        "short_name": "NOV",
+        "abbreviation": "NOV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Novohorizontino.svg"
       },
       "match": {
-        "source_id": "ge-match-359060",
-        "date": "06-02-2027",
+        "source_id": "ge-match-359053",
+        "date": "07-02-2027 15:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-277",
+        "slug": "santos-277",
+        "name": "Santos",
+        "short_name": "SAN",
+        "abbreviation": "SAN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-278",
+        "slug": "portuguesa-278",
+        "name": "Portuguesa",
+        "short_name": "POR",
+        "abbreviation": "POR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/12/portuguesa-66509.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359058",
+        "date": "07-02-2027 16:00",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-280",
+        "slug": "bragantino-280",
+        "name": "Bragantino",
+        "short_name": "RBB",
+        "abbreviation": "RBB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/06/28/bragantino.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-298",
+        "slug": "ferroviaria-298",
+        "name": "Ferroviária",
+        "short_name": "AFE",
+        "abbreviation": "AFE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/01/08/Ferroviaria_Araraquara.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359057",
+        "date": "07-02-2027 18:30",
+        "status": "scheduled",
+        "venue": "",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "Paulistão 2027",
+        "slug": "paulistao-2027",
+        "season": "2027",
+        "group": "Campeonatos encerrados",
+        "sport": "football",
+        "source_id": "ge-api-paulistao-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/sp/futebol/campeonato-paulista/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-264",
+        "slug": "corinthians-264",
+        "name": "Corinthians",
+        "short_name": "COR",
+        "abbreviation": "COR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3418",
+        "slug": "primavera-sp-3418",
+        "name": "Primavera-SP",
+        "short_name": "PRI",
+        "abbreviation": "PRI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/01/24/primavera-indaiatuba.svg"
+      },
+      "match": {
+        "source_id": "ge-match-359055",
+        "date": "07-02-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2473,7 +2473,7 @@
       },
       "match": {
         "source_id": "ge-match-359061",
-        "date": "14-02-2027",
+        "date": "14-02-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2514,7 +2514,7 @@
       },
       "match": {
         "source_id": "ge-match-359062",
-        "date": "14-02-2027",
+        "date": "14-02-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2555,7 +2555,7 @@
       },
       "match": {
         "source_id": "ge-match-359063",
-        "date": "14-02-2027",
+        "date": "14-02-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2596,7 +2596,7 @@
       },
       "match": {
         "source_id": "ge-match-359064",
-        "date": "14-02-2027",
+        "date": "14-02-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2637,7 +2637,7 @@
       },
       "match": {
         "source_id": "ge-match-359065",
-        "date": "14-02-2027",
+        "date": "14-02-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2678,7 +2678,7 @@
       },
       "match": {
         "source_id": "ge-match-359066",
-        "date": "14-02-2027",
+        "date": "14-02-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2719,7 +2719,7 @@
       },
       "match": {
         "source_id": "ge-match-359067",
-        "date": "14-02-2027",
+        "date": "14-02-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2760,7 +2760,7 @@
       },
       "match": {
         "source_id": "ge-match-359068",
-        "date": "14-02-2027",
+        "date": "14-02-2027 20:30",
         "status": "scheduled",
         "venue": "",
         "phase": "Primeira fase",
@@ -2849,14 +2849,14 @@
           "position": 1,
           "team": "Botafogo-SP",
           "values": {
-            "derrotas": 0,
+            "saldo-de-gols": 0,
             "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "gols-contra": 0,
+            "derrotas": 0,
             "vitorias": 0
           }
         },
@@ -2864,14 +2864,14 @@
           "position": 1,
           "team": "Bragantino",
           "values": {
-            "empates": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
             "aproveitamento": 0,
             "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
+            "jogos": 0,
             "vitorias": 0
           }
         },
@@ -2879,127 +2879,51 @@
           "position": 1,
           "team": "Capivariano",
           "values": {
+            "aproveitamento": 0,
+            "pontos": 0,
+            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "gols-contra": 0,
-            "jogos": 0
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Corinthians",
           "values": {
-            "vitorias": 0,
-            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0,
+            "empates": 0,
             "derrotas": 0,
-            "gols-contra": 0
+            "gols-contra": 0,
+            "vitorias": 0,
+            "aproveitamento": 0
           }
         },
         {
           "position": 1,
           "team": "Ferroviária",
           "values": {
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
-            "empates": 0,
-            "gols-contra": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Guarani",
-          "values": {
-            "gols-contra": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
-            "empates": 0,
-            "gols-pro": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Juventus-SP",
-          "values": {
-            "aproveitamento": 0,
-            "empates": 0,
-            "jogos": 0,
-            "derrotas": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Mirassol",
-          "values": {
-            "aproveitamento": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Noroeste",
-          "values": {
-            "saldo-de-gols": 0,
-            "empates": 0,
-            "pontos": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Novorizontino",
-          "values": {
-            "aproveitamento": 0,
-            "jogos": 0,
-            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "jogos": 0,
             "pontos": 0,
             "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
-          "team": "Palmeiras",
+          "team": "Guarani",
           "values": {
-            "vitorias": 0,
             "derrotas": 0,
             "gols-pro": 0,
             "jogos": 0,
@@ -3007,52 +2931,128 @@
             "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
+            "pontos": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Juventus-SP",
+          "values": {
+            "gols-contra": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
             "pontos": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Mirassol",
+          "values": {
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "vitorias": 0,
+            "empates": 0,
+            "gols-contra": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Noroeste",
+          "values": {
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Novorizontino",
+          "values": {
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "pontos": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Palmeiras",
+          "values": {
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Portuguesa",
           "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
+            "vitorias": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "vitorias": 0
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Primavera-SP",
           "values": {
+            "vitorias": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "Santos",
           "values": {
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "derrotas": 0,
             "jogos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0
           }
         },
         {
@@ -3061,28 +3061,28 @@
           "values": {
             "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
             "vitorias": 0,
+            "saldo-de-gols": 0,
+            "empates": 0,
+            "gols-contra": 0,
             "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "São Paulo",
           "values": {
-            "derrotas": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "jogos": 0,
+            "pontos": 0
           }
         }
       ]

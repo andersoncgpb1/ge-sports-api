@@ -1,5 +1,5 @@
 {
-  "generated_at": "22-12-2026 12:13:25",
+  "generated_at": "22-12-2026 17:53:23",
   "timezone": "UTC-3",
   "competition": {
     "name": "NFL 2026/27",
@@ -24,7 +24,7 @@
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nfl-2026-2027%22%2C%22championshipSlug%22%3A%22nfl%22%2C%22championshipEditionSlug%22%3A%22nfl-2026-2027%22%2C%22sportSlug%22%3A%22futebol-americano%22%2C%22modalitySlug%22%3A%22futebol-americano-de-campo%22%2C%22categorySlug%22%3A%22futebol-americano-masculino%22%2C%22round%22%3A12%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nfl-2026-2027%22%2C%22championshipSlug%22%3A%22nfl%22%2C%22championshipEditionSlug%22%3A%22nfl-2026-2027%22%2C%22sportSlug%22%3A%22futebol-americano%22%2C%22modalitySlug%22%3A%22futebol-americano-de-campo%22%2C%22categorySlug%22%3A%22futebol-americano-masculino%22%2C%22round%22%3A13%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nfl-2026-2027%22%2C%22championshipSlug%22%3A%22nfl%22%2C%22championshipEditionSlug%22%3A%22nfl-2026-2027%22%2C%22sportSlug%22%3A%22futebol-americano%22%2C%22modalitySlug%22%3A%22futebol-americano-de-campo%22%2C%22categorySlug%22%3A%22futebol-americano-masculino%22%2C%22round%22%3A14%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
-    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nfl-2026-2027%22%2C%22championshipSlug%22%3A%22nfl%22%2C%22championshipEditionSlug%22%3A%22nfl-2026-2027%22%2C%22sportSlug%22%3A%22futebol-americano%22%2C%22modalitySlug%22%3A%22futebol-americano-de-campo%22%2C%22categorySlug%22%3A%22futebol-americano-masculino%22%2C%22round%22%3A16%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nfl-2026-2027%22%2C%22championshipSlug%22%3A%22nfl%22%2C%22championshipEditionSlug%22%3A%22nfl-2026-2027%22%2C%22sportSlug%22%3A%22futebol-americano%22%2C%22modalitySlug%22%3A%22futebol-americano-de-campo%22%2C%22categorySlug%22%3A%22futebol-americano-masculino%22%2C%22round%22%3A15%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nfl-2026-2027%22%2C%22championshipSlug%22%3A%22nfl%22%2C%22championshipEditionSlug%22%3A%22nfl-2026-2027%22%2C%22sportSlug%22%3A%22futebol-americano%22%2C%22modalitySlug%22%3A%22futebol-americano-de-campo%22%2C%22categorySlug%22%3A%22futebol-americano-masculino%22%2C%22round%22%3A17%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nfl-2026-2027%22%2C%22championshipSlug%22%3A%22nfl%22%2C%22championshipEditionSlug%22%3A%22nfl-2026-2027%22%2C%22sportSlug%22%3A%22futebol-americano%22%2C%22modalitySlug%22%3A%22futebol-americano-de-campo%22%2C%22categorySlug%22%3A%22futebol-americano-masculino%22%2C%22round%22%3A18%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nfl-2026-2027%22%2C%22championshipSlug%22%3A%22nfl%22%2C%22championshipEditionSlug%22%3A%22nfl-2026-2027%22%2C%22sportSlug%22%3A%22futebol-americano%22%2C%22modalitySlug%22%3A%22futebol-americano-de-campo%22%2C%22categorySlug%22%3A%22futebol-americano-masculino%22%2C%22round%22%3A2%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
@@ -32,132 +32,12 @@
   ],
   "teams": [
     {
-      "source_id": "ge-team-6929",
-      "slug": "los-angeles-chargers-6929",
-      "name": "Los Angeles Chargers",
-      "short_name": "LAC",
-      "abbreviation": "LAC",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LAC.svg"
-    },
-    {
-      "source_id": "ge-team-6915",
-      "slug": "san-francisco-49ers-6915",
-      "name": "San Francisco 49ers",
-      "short_name": "SF4",
-      "abbreviation": "SF4",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/SF.svg"
-    },
-    {
       "source_id": "ge-team-6914",
       "slug": "philadelphia-eagles-6914",
       "name": "Philadelphia Eagles",
       "short_name": "PHI",
       "abbreviation": "PHI",
       "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/PHI.svg"
-    },
-    {
-      "source_id": "ge-team-6916",
-      "slug": "seattle-seahawks-6916",
-      "name": "Seattle Seahawks",
-      "short_name": "SEA",
-      "abbreviation": "SEA",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/SEA.svg"
-    },
-    {
-      "source_id": "ge-team-6920",
-      "slug": "buffalo-bills-6920",
-      "name": "Buffalo Bills",
-      "short_name": "BUF",
-      "abbreviation": "BUF",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/BUF.svg"
-    },
-    {
-      "source_id": "ge-team-6906",
-      "slug": "chicago-bears-6906",
-      "name": "Chicago Bears",
-      "short_name": "CHI",
-      "abbreviation": "CHI",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CHI.svg"
-    },
-    {
-      "source_id": "ge-team-6917",
-      "slug": "tampa-bay-buccaneers-6917",
-      "name": "Tampa Bay Buccaneers",
-      "short_name": "TBB",
-      "abbreviation": "TBB",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/TB.svg"
-    },
-    {
-      "source_id": "ge-team-6912",
-      "slug": "new-orleans-saints-6912",
-      "name": "New Orleans Saints",
-      "short_name": "NOS",
-      "abbreviation": "NOS",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NO.svg"
-    },
-    {
-      "source_id": "ge-team-6934",
-      "slug": "tennessee-titans-6934",
-      "name": "Tennessee Titans",
-      "short_name": "TEN",
-      "abbreviation": "TEN",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/12/Titans.svg"
-    },
-    {
-      "source_id": "ge-team-6925",
-      "slug": "indianapolis-colts-6925",
-      "name": "Indianapolis Colts",
-      "short_name": "IND",
-      "abbreviation": "IND",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/IND.svg"
-    },
-    {
-      "source_id": "ge-team-6918",
-      "slug": "washington-commanders-6918",
-      "name": "Washington Commanders",
-      "short_name": "WAS",
-      "abbreviation": "WAS",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/WAS.svg"
-    },
-    {
-      "source_id": "ge-team-6904",
-      "slug": "atlanta-falcons-6904",
-      "name": "Atlanta Falcons",
-      "short_name": "ATL",
-      "abbreviation": "ATL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/ATL.svg"
-    },
-    {
-      "source_id": "ge-team-6905",
-      "slug": "carolina-panthers-6905",
-      "name": "Carolina Panthers",
-      "short_name": "CAR",
-      "abbreviation": "CAR",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CAR.svg"
-    },
-    {
-      "source_id": "ge-team-6921",
-      "slug": "cincinnati-bengals-6921",
-      "name": "Cincinnati Bengals",
-      "short_name": "CIN",
-      "abbreviation": "CIN",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CIN.svg"
-    },
-    {
-      "source_id": "ge-team-6909",
-      "slug": "green-bay-packers-6909",
-      "name": "Green Bay Packers",
-      "short_name": "GBP",
-      "abbreviation": "GBP",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/GB.svg"
-    },
-    {
-      "source_id": "ge-team-6930",
-      "slug": "miami-dolphins-6930",
-      "name": "Miami Dolphins",
-      "short_name": "MIA",
-      "abbreviation": "MIA",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/MIA.svg"
     },
     {
       "source_id": "ge-team-6924",
@@ -168,84 +48,20 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/HOU.svg"
     },
     {
-      "source_id": "ge-team-6926",
-      "slug": "jacksonville-jaguars-6926",
-      "name": "Jacksonville Jaguars",
-      "short_name": "JAX",
-      "abbreviation": "JAX",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/JAX.svg"
+      "source_id": "ge-team-6906",
+      "slug": "chicago-bears-6906",
+      "name": "Chicago Bears",
+      "short_name": "CHI",
+      "abbreviation": "CHI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CHI.svg"
     },
     {
-      "source_id": "ge-team-6933",
-      "slug": "pittsburgh-steelers-6933",
-      "name": "Pittsburgh Steelers",
-      "short_name": "PIT",
-      "abbreviation": "PIT",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/PIT.svg"
-    },
-    {
-      "source_id": "ge-team-6919",
-      "slug": "baltimore-ravens-6919",
-      "name": "Baltimore Ravens",
-      "short_name": "BAL",
-      "abbreviation": "BAL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/Baltimore-Ravens.svg"
-    },
-    {
-      "source_id": "ge-team-6913",
-      "slug": "new-york-giants-6913",
-      "name": "New York Giants",
-      "short_name": "NYG",
-      "abbreviation": "NYG",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NYG.svg"
-    },
-    {
-      "source_id": "ge-team-6922",
-      "slug": "cleveland-browns-6922",
-      "name": "Cleveland Browns",
-      "short_name": "CLE",
-      "abbreviation": "CLE",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CLE.svg"
-    },
-    {
-      "source_id": "ge-team-6903",
-      "slug": "arizona-cardinals-6903",
-      "name": "Arizona Cardinals",
-      "short_name": "ARI",
-      "abbreviation": "ARI",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/ARI.svg"
-    },
-    {
-      "source_id": "ge-team-6932",
-      "slug": "new-york-jets-6932",
-      "name": "New York Jets",
-      "short_name": "NYJ",
-      "abbreviation": "NYJ",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NYJ.svg"
-    },
-    {
-      "source_id": "ge-team-6910",
-      "slug": "los-angeles-rams-6910",
-      "name": "Los Angeles Rams",
-      "short_name": "LAR",
-      "abbreviation": "LAR",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LA.svg"
-    },
-    {
-      "source_id": "ge-team-6907",
-      "slug": "dallas-cowboys-6907",
-      "name": "Dallas Cowboys",
-      "short_name": "DAL",
-      "abbreviation": "DAL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DAL.svg"
-    },
-    {
-      "source_id": "ge-team-6928",
-      "slug": "las-vegas-raiders-6928",
-      "name": "Las Vegas Raiders",
-      "short_name": "LVR",
-      "abbreviation": "LVR",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LV.svg"
+      "source_id": "ge-team-6909",
+      "slug": "green-bay-packers-6909",
+      "name": "Green Bay Packers",
+      "short_name": "GBP",
+      "abbreviation": "GBP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/GB.svg"
     },
     {
       "source_id": "ge-team-6923",
@@ -256,6 +72,46 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DEN.svg"
     },
     {
+      "source_id": "ge-team-6920",
+      "slug": "buffalo-bills-6920",
+      "name": "Buffalo Bills",
+      "short_name": "BUF",
+      "abbreviation": "BUF",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/BUF.svg"
+    },
+    {
+      "source_id": "ge-team-6916",
+      "slug": "seattle-seahawks-6916",
+      "name": "Seattle Seahawks",
+      "short_name": "SEA",
+      "abbreviation": "SEA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/SEA.svg"
+    },
+    {
+      "source_id": "ge-team-6910",
+      "slug": "los-angeles-rams-6910",
+      "name": "Los Angeles Rams",
+      "short_name": "LAR",
+      "abbreviation": "LAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LA.svg"
+    },
+    {
+      "source_id": "ge-team-6925",
+      "slug": "indianapolis-colts-6925",
+      "name": "Indianapolis Colts",
+      "short_name": "IND",
+      "abbreviation": "IND",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/IND.svg"
+    },
+    {
+      "source_id": "ge-team-6921",
+      "slug": "cincinnati-bengals-6921",
+      "name": "Cincinnati Bengals",
+      "short_name": "CIN",
+      "abbreviation": "CIN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CIN.svg"
+    },
+    {
       "source_id": "ge-team-6911",
       "slug": "minnesota-vikings-6911",
       "name": "Minnesota Vikings",
@@ -264,12 +120,124 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/MIN.svg"
     },
     {
-      "source_id": "ge-team-6908",
-      "slug": "detroit-lions-6908",
-      "name": "Detroit Lions",
-      "short_name": "DET",
-      "abbreviation": "DET",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DET.svg"
+      "source_id": "ge-team-6918",
+      "slug": "washington-commanders-6918",
+      "name": "Washington Commanders",
+      "short_name": "WAS",
+      "abbreviation": "WAS",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/WAS.svg"
+    },
+    {
+      "source_id": "ge-team-6930",
+      "slug": "miami-dolphins-6930",
+      "name": "Miami Dolphins",
+      "short_name": "MIA",
+      "abbreviation": "MIA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/MIA.svg"
+    },
+    {
+      "source_id": "ge-team-6929",
+      "slug": "los-angeles-chargers-6929",
+      "name": "Los Angeles Chargers",
+      "short_name": "LAC",
+      "abbreviation": "LAC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LAC.svg"
+    },
+    {
+      "source_id": "ge-team-6933",
+      "slug": "pittsburgh-steelers-6933",
+      "name": "Pittsburgh Steelers",
+      "short_name": "PIT",
+      "abbreviation": "PIT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/PIT.svg"
+    },
+    {
+      "source_id": "ge-team-6905",
+      "slug": "carolina-panthers-6905",
+      "name": "Carolina Panthers",
+      "short_name": "CAR",
+      "abbreviation": "CAR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CAR.svg"
+    },
+    {
+      "source_id": "ge-team-6904",
+      "slug": "atlanta-falcons-6904",
+      "name": "Atlanta Falcons",
+      "short_name": "ATL",
+      "abbreviation": "ATL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/ATL.svg"
+    },
+    {
+      "source_id": "ge-team-6917",
+      "slug": "tampa-bay-buccaneers-6917",
+      "name": "Tampa Bay Buccaneers",
+      "short_name": "TBB",
+      "abbreviation": "TBB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/TB.svg"
+    },
+    {
+      "source_id": "ge-team-6932",
+      "slug": "new-york-jets-6932",
+      "name": "New York Jets",
+      "short_name": "NYJ",
+      "abbreviation": "NYJ",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NYJ.svg"
+    },
+    {
+      "source_id": "ge-team-6931",
+      "slug": "new-england-patriots-6931",
+      "name": "New England Patriots",
+      "short_name": "NEP",
+      "abbreviation": "NEP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NE.svg"
+    },
+    {
+      "source_id": "ge-team-6912",
+      "slug": "new-orleans-saints-6912",
+      "name": "New Orleans Saints",
+      "short_name": "NOS",
+      "abbreviation": "NOS",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NO.svg"
+    },
+    {
+      "source_id": "ge-team-6903",
+      "slug": "arizona-cardinals-6903",
+      "name": "Arizona Cardinals",
+      "short_name": "ARI",
+      "abbreviation": "ARI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/ARI.svg"
+    },
+    {
+      "source_id": "ge-team-6919",
+      "slug": "baltimore-ravens-6919",
+      "name": "Baltimore Ravens",
+      "short_name": "BAL",
+      "abbreviation": "BAL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/Baltimore-Ravens.svg"
+    },
+    {
+      "source_id": "ge-team-6922",
+      "slug": "cleveland-browns-6922",
+      "name": "Cleveland Browns",
+      "short_name": "CLE",
+      "abbreviation": "CLE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CLE.svg"
+    },
+    {
+      "source_id": "ge-team-6928",
+      "slug": "las-vegas-raiders-6928",
+      "name": "Las Vegas Raiders",
+      "short_name": "LVR",
+      "abbreviation": "LVR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LV.svg"
+    },
+    {
+      "source_id": "ge-team-6934",
+      "slug": "tennessee-titans-6934",
+      "name": "Tennessee Titans",
+      "short_name": "TEN",
+      "abbreviation": "TEN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/12/Titans.svg"
     },
     {
       "source_id": "ge-team-6927",
@@ -280,56 +248,47 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/KC.svg"
     },
     {
-      "source_id": "ge-team-6931",
-      "slug": "new-england-patriots-6931",
-      "name": "New England Patriots",
-      "short_name": "NEP",
-      "abbreviation": "NEP",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NE.svg"
+      "source_id": "ge-team-6915",
+      "slug": "san-francisco-49ers-6915",
+      "name": "San Francisco 49ers",
+      "short_name": "SF4",
+      "abbreviation": "SF4",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/SF.svg"
+    },
+    {
+      "source_id": "ge-team-6907",
+      "slug": "dallas-cowboys-6907",
+      "name": "Dallas Cowboys",
+      "short_name": "DAL",
+      "abbreviation": "DAL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DAL.svg"
+    },
+    {
+      "source_id": "ge-team-6926",
+      "slug": "jacksonville-jaguars-6926",
+      "name": "Jacksonville Jaguars",
+      "short_name": "JAX",
+      "abbreviation": "JAX",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/JAX.svg"
+    },
+    {
+      "source_id": "ge-team-6908",
+      "slug": "detroit-lions-6908",
+      "name": "Detroit Lions",
+      "short_name": "DET",
+      "abbreviation": "DET",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DET.svg"
+    },
+    {
+      "source_id": "ge-team-6913",
+      "slug": "new-york-giants-6913",
+      "name": "New York Giants",
+      "short_name": "NYG",
+      "abbreviation": "NYG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NYG.svg"
     }
   ],
   "matches": [
-    {
-      "home_team": {
-        "source_id": "ge-team-6929",
-        "slug": "los-angeles-chargers-6929",
-        "name": "Los Angeles Chargers",
-        "short_name": "LAC",
-        "abbreviation": "LAC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LAC.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6915",
-        "slug": "san-francisco-49ers-6915",
-        "name": "San Francisco 49ers",
-        "short_name": "SF4",
-        "abbreviation": "SF4",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/SF.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355904",
-        "date": "17-12-2026 22:15",
-        "status": "finished",
-        "venue": "Los Angeles",
-        "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 21,
-        "away_score": 31,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
     {
       "home_team": {
         "source_id": "ge-team-6914",
@@ -340,22 +299,22 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/PHI.svg"
       },
       "away_team": {
-        "source_id": "ge-team-6916",
-        "slug": "seattle-seahawks-6916",
-        "name": "Seattle Seahawks",
-        "short_name": "SEA",
-        "abbreviation": "SEA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/SEA.svg"
+        "source_id": "ge-team-6924",
+        "slug": "houston-texans-6924",
+        "name": "Houston Texans",
+        "short_name": "HOU",
+        "abbreviation": "HOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/HOU.svg"
       },
       "match": {
-        "source_id": "ge-match-355929",
-        "date": "19-12-2026 19:00",
-        "status": "finished",
+        "source_id": "ge-match-356125",
+        "date": "24-12-2026 22:15",
+        "status": "scheduled",
         "venue": "Filadélfia",
         "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 17,
-        "away_score": 25,
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -373,14 +332,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-6920",
-        "slug": "buffalo-bills-6920",
-        "name": "Buffalo Bills",
-        "short_name": "BUF",
-        "abbreviation": "BUF",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/BUF.svg"
-      },
-      "away_team": {
         "source_id": "ge-team-6906",
         "slug": "chicago-bears-6906",
         "name": "Chicago Bears",
@@ -388,15 +339,23 @@
         "abbreviation": "CHI",
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CHI.svg"
       },
+      "away_team": {
+        "source_id": "ge-team-6909",
+        "slug": "green-bay-packers-6909",
+        "name": "Green Bay Packers",
+        "short_name": "GBP",
+        "abbreviation": "GBP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/GB.svg"
+      },
       "match": {
-        "source_id": "ge-match-355930",
-        "date": "19-12-2026 22:20",
-        "status": "finished",
-        "venue": "The Ralph",
+        "source_id": "ge-match-356126",
+        "date": "25-12-2026 15:00",
+        "status": "scheduled",
+        "venue": "Soldier Field",
         "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 34,
-        "away_score": 28,
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -414,30 +373,30 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-6917",
-        "slug": "tampa-bay-buccaneers-6917",
-        "name": "Tampa Bay Buccaneers",
-        "short_name": "TBB",
-        "abbreviation": "TBB",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/TB.svg"
+        "source_id": "ge-team-6923",
+        "slug": "denver-broncos-6923",
+        "name": "Denver Broncos",
+        "short_name": "DEN",
+        "abbreviation": "DEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DEN.svg"
       },
       "away_team": {
-        "source_id": "ge-team-6912",
-        "slug": "new-orleans-saints-6912",
-        "name": "New Orleans Saints",
-        "short_name": "NOS",
-        "abbreviation": "NOS",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NO.svg"
+        "source_id": "ge-team-6920",
+        "slug": "buffalo-bills-6920",
+        "name": "Buffalo Bills",
+        "short_name": "BUF",
+        "abbreviation": "BUF",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/BUF.svg"
       },
       "match": {
-        "source_id": "ge-match-356109",
-        "date": "20-12-2026 15:00",
-        "status": "finished",
-        "venue": "Raymond James Stadium",
+        "source_id": "ge-match-356137",
+        "date": "25-12-2026 18:30",
+        "status": "scheduled",
+        "venue": "Empower Field at Mile High",
         "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 20,
-        "away_score": 32,
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -455,94 +414,53 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-6934",
-        "slug": "tennessee-titans-6934",
-        "name": "Tennessee Titans",
-        "short_name": "TEN",
-        "abbreviation": "TEN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/12/Titans.svg"
+        "source_id": "ge-team-6916",
+        "slug": "seattle-seahawks-6916",
+        "name": "Seattle Seahawks",
+        "short_name": "SEA",
+        "abbreviation": "SEA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/SEA.svg"
       },
       "away_team": {
+        "source_id": "ge-team-6910",
+        "slug": "los-angeles-rams-6910",
+        "name": "Los Angeles Rams",
+        "short_name": "LAR",
+        "abbreviation": "LAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LA.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356138",
+        "date": "25-12-2026 22:15",
+        "status": "scheduled",
+        "venue": "Seattle Field",
+        "phase": "Temporada regular",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-6925",
         "slug": "indianapolis-colts-6925",
         "name": "Indianapolis Colts",
         "short_name": "IND",
         "abbreviation": "IND",
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/IND.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356110",
-        "date": "20-12-2026 15:00",
-        "status": "finished",
-        "venue": "Nissan Stadium (EUA)",
-        "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 20,
-        "away_score": 14,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6918",
-        "slug": "washington-commanders-6918",
-        "name": "Washington Commanders",
-        "short_name": "WAS",
-        "abbreviation": "WAS",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/WAS.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6904",
-        "slug": "atlanta-falcons-6904",
-        "name": "Atlanta Falcons",
-        "short_name": "ATL",
-        "abbreviation": "ATL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/ATL.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356111",
-        "date": "20-12-2026 15:00",
-        "status": "finished",
-        "venue": "Northwest Stadium",
-        "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 21,
-        "away_score": 22,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6905",
-        "slug": "carolina-panthers-6905",
-        "name": "Carolina Panthers",
-        "short_name": "CAR",
-        "abbreviation": "CAR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CAR.svg"
       },
       "away_team": {
         "source_id": "ge-team-6921",
@@ -553,301 +471,14 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CIN.svg"
       },
       "match": {
-        "source_id": "ge-match-355931",
-        "date": "20-12-2026 15:00",
-        "status": "finished",
-        "venue": "Charlotte",
+        "source_id": "ge-match-356151",
+        "date": "26-12-2026 18:30",
+        "status": "scheduled",
+        "venue": "The Luke",
         "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 45,
-        "away_score": 20,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6909",
-        "slug": "green-bay-packers-6909",
-        "name": "Green Bay Packers",
-        "short_name": "GBP",
-        "abbreviation": "GBP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/GB.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6930",
-        "slug": "miami-dolphins-6930",
-        "name": "Miami Dolphins",
-        "short_name": "MIA",
-        "abbreviation": "MIA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/MIA.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355932",
-        "date": "20-12-2026 15:00",
-        "status": "finished",
-        "venue": "Lambeau Field",
-        "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 28,
-        "away_score": 7,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6924",
-        "slug": "houston-texans-6924",
-        "name": "Houston Texans",
-        "short_name": "HOU",
-        "abbreviation": "HOU",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/HOU.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6926",
-        "slug": "jacksonville-jaguars-6926",
-        "name": "Jacksonville Jaguars",
-        "short_name": "JAX",
-        "abbreviation": "JAX",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/JAX.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355940",
-        "date": "20-12-2026 15:00",
-        "status": "finished",
-        "venue": "Houston",
-        "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 10,
-        "away_score": 16,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6933",
-        "slug": "pittsburgh-steelers-6933",
-        "name": "Pittsburgh Steelers",
-        "short_name": "PIT",
-        "abbreviation": "PIT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/PIT.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6919",
-        "slug": "baltimore-ravens-6919",
-        "name": "Baltimore Ravens",
-        "short_name": "BAL",
-        "abbreviation": "BAL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/Baltimore-Ravens.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355949",
-        "date": "20-12-2026 15:00",
-        "status": "finished",
-        "venue": "Acrisure Stadium",
-        "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 13,
-        "away_score": 13,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6913",
-        "slug": "new-york-giants-6913",
-        "name": "New York Giants",
-        "short_name": "NYG",
-        "abbreviation": "NYG",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NYG.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6922",
-        "slug": "cleveland-browns-6922",
-        "name": "Cleveland Browns",
-        "short_name": "CLE",
-        "abbreviation": "CLE",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CLE.svg"
-      },
-      "match": {
-        "source_id": "ge-match-355948",
-        "date": "20-12-2026 15:00",
-        "status": "finished",
-        "venue": "Nova Jersey",
-        "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 21,
-        "away_score": 13,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6903",
-        "slug": "arizona-cardinals-6903",
-        "name": "Arizona Cardinals",
-        "short_name": "ARI",
-        "abbreviation": "ARI",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/ARI.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6932",
-        "slug": "new-york-jets-6932",
-        "name": "New York Jets",
-        "short_name": "NYJ",
-        "abbreviation": "NYJ",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NYJ.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356112",
-        "date": "20-12-2026 18:05",
-        "status": "finished",
-        "venue": "Glendale",
-        "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 14,
-        "away_score": 35,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6910",
-        "slug": "los-angeles-rams-6910",
-        "name": "Los Angeles Rams",
-        "short_name": "LAR",
-        "abbreviation": "LAR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LA.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6907",
-        "slug": "dallas-cowboys-6907",
-        "name": "Dallas Cowboys",
-        "short_name": "DAL",
-        "abbreviation": "DAL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DAL.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356113",
-        "date": "20-12-2026 18:25",
-        "status": "finished",
-        "venue": "Los Angeles",
-        "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 30,
-        "away_score": 23,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6928",
-        "slug": "las-vegas-raiders-6928",
-        "name": "Las Vegas Raiders",
-        "short_name": "LVR",
-        "abbreviation": "LVR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LV.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6923",
-        "slug": "denver-broncos-6923",
-        "name": "Denver Broncos",
-        "short_name": "DEN",
-        "abbreviation": "DEN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DEN.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356118",
-        "date": "20-12-2026 18:25",
-        "status": "finished",
-        "venue": "Las Vegas",
-        "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 30,
-        "away_score": 31,
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -873,22 +504,309 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/MIN.svg"
       },
       "away_team": {
-        "source_id": "ge-team-6908",
-        "slug": "detroit-lions-6908",
-        "name": "Detroit Lions",
-        "short_name": "DET",
-        "abbreviation": "DET",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DET.svg"
+        "source_id": "ge-team-6918",
+        "slug": "washington-commanders-6918",
+        "name": "Washington Commanders",
+        "short_name": "WAS",
+        "abbreviation": "WAS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/WAS.svg"
       },
       "match": {
-        "source_id": "ge-match-356119",
-        "date": "20-12-2026 22:20",
-        "status": "finished",
+        "source_id": "ge-match-356152",
+        "date": "26-12-2026 22:00",
+        "status": "scheduled",
         "venue": "US Bank Stadium",
         "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 24,
-        "away_score": 27,
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6930",
+        "slug": "miami-dolphins-6930",
+        "name": "Miami Dolphins",
+        "short_name": "MIA",
+        "abbreviation": "MIA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/MIA.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6929",
+        "slug": "los-angeles-chargers-6929",
+        "name": "Los Angeles Chargers",
+        "short_name": "LAC",
+        "abbreviation": "LAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LAC.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356140",
+        "date": "27-12-2026 15:00",
+        "status": "scheduled",
+        "venue": "Miami",
+        "phase": "Temporada regular",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6933",
+        "slug": "pittsburgh-steelers-6933",
+        "name": "Pittsburgh Steelers",
+        "short_name": "PIT",
+        "abbreviation": "PIT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/PIT.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6905",
+        "slug": "carolina-panthers-6905",
+        "name": "Carolina Panthers",
+        "short_name": "CAR",
+        "abbreviation": "CAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CAR.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356153",
+        "date": "27-12-2026 15:00",
+        "status": "scheduled",
+        "venue": "Acrisure Stadium",
+        "phase": "Temporada regular",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6904",
+        "slug": "atlanta-falcons-6904",
+        "name": "Atlanta Falcons",
+        "short_name": "ATL",
+        "abbreviation": "ATL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/ATL.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6917",
+        "slug": "tampa-bay-buccaneers-6917",
+        "name": "Tampa Bay Buccaneers",
+        "short_name": "TBB",
+        "abbreviation": "TBB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/TB.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356150",
+        "date": "27-12-2026 15:00",
+        "status": "scheduled",
+        "venue": "Atlanta",
+        "phase": "Temporada regular",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6932",
+        "slug": "new-york-jets-6932",
+        "name": "New York Jets",
+        "short_name": "NYJ",
+        "abbreviation": "NYJ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NYJ.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6931",
+        "slug": "new-england-patriots-6931",
+        "name": "New England Patriots",
+        "short_name": "NEP",
+        "abbreviation": "NEP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NE.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356143",
+        "date": "27-12-2026 15:00",
+        "status": "scheduled",
+        "venue": "Nova Jersey",
+        "phase": "Temporada regular",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6912",
+        "slug": "new-orleans-saints-6912",
+        "name": "New Orleans Saints",
+        "short_name": "NOS",
+        "abbreviation": "NOS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NO.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6903",
+        "slug": "arizona-cardinals-6903",
+        "name": "Arizona Cardinals",
+        "short_name": "ARI",
+        "abbreviation": "ARI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/ARI.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356142",
+        "date": "27-12-2026 15:00",
+        "status": "scheduled",
+        "venue": "The Superdome",
+        "phase": "Temporada regular",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6919",
+        "slug": "baltimore-ravens-6919",
+        "name": "Baltimore Ravens",
+        "short_name": "BAL",
+        "abbreviation": "BAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/Baltimore-Ravens.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6922",
+        "slug": "cleveland-browns-6922",
+        "name": "Cleveland Browns",
+        "short_name": "CLE",
+        "abbreviation": "CLE",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CLE.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356139",
+        "date": "27-12-2026 15:00",
+        "status": "scheduled",
+        "venue": "The Bank",
+        "phase": "Temporada regular",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6928",
+        "slug": "las-vegas-raiders-6928",
+        "name": "Las Vegas Raiders",
+        "short_name": "LVR",
+        "abbreviation": "LVR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LV.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6934",
+        "slug": "tennessee-titans-6934",
+        "name": "Tennessee Titans",
+        "short_name": "TEN",
+        "abbreviation": "TEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/12/Titans.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356144",
+        "date": "27-12-2026 18:05",
+        "status": "scheduled",
+        "venue": "Las Vegas",
+        "phase": "Temporada regular",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -914,22 +832,104 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/KC.svg"
       },
       "away_team": {
-        "source_id": "ge-team-6931",
-        "slug": "new-england-patriots-6931",
-        "name": "New England Patriots",
-        "short_name": "NEP",
-        "abbreviation": "NEP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NE.svg"
+        "source_id": "ge-team-6915",
+        "slug": "san-francisco-49ers-6915",
+        "name": "San Francisco 49ers",
+        "short_name": "SF4",
+        "abbreviation": "SF4",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/SF.svg"
       },
       "match": {
-        "source_id": "ge-match-356120",
-        "date": "21-12-2026 22:15",
-        "status": "finished",
+        "source_id": "ge-match-356146",
+        "date": "27-12-2026 18:25",
+        "status": "scheduled",
         "venue": "Kansas City",
         "phase": "Temporada regular",
-        "round": "15ª rodada",
-        "home_score": 20,
-        "away_score": 23,
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6907",
+        "slug": "dallas-cowboys-6907",
+        "name": "Dallas Cowboys",
+        "short_name": "DAL",
+        "abbreviation": "DAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DAL.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6926",
+        "slug": "jacksonville-jaguars-6926",
+        "name": "Jacksonville Jaguars",
+        "short_name": "JAX",
+        "abbreviation": "JAX",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/JAX.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356147",
+        "date": "27-12-2026 22:20",
+        "status": "scheduled",
+        "venue": "AT&T Stadium",
+        "phase": "Temporada regular",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6908",
+        "slug": "detroit-lions-6908",
+        "name": "Detroit Lions",
+        "short_name": "DET",
+        "abbreviation": "DET",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DET.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6913",
+        "slug": "new-york-giants-6913",
+        "name": "New York Giants",
+        "short_name": "NYG",
+        "abbreviation": "NYG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NYG.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356149",
+        "date": "28-12-2026 22:15",
+        "status": "scheduled",
+        "venue": "Detroit Field",
+        "phase": "Temporada regular",
+        "round": "16ª rodada",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -8819,6 +8819,47 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-6929",
+        "slug": "los-angeles-chargers-6929",
+        "name": "Los Angeles Chargers",
+        "short_name": "LAC",
+        "abbreviation": "LAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LAC.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6915",
+        "slug": "san-francisco-49ers-6915",
+        "name": "San Francisco 49ers",
+        "short_name": "SF4",
+        "abbreviation": "SF4",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/SF.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355904",
+        "date": "17-12-2026 22:15",
+        "status": "finished",
+        "venue": "Los Angeles",
+        "phase": "Temporada regular",
+        "round": "15ª rodada",
+        "home_score": 21,
+        "away_score": 31,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-6914",
         "slug": "philadelphia-eagles-6914",
         "name": "Philadelphia Eagles",
@@ -8827,121 +8868,6 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/PHI.svg"
       },
       "away_team": {
-        "source_id": "ge-team-6924",
-        "slug": "houston-texans-6924",
-        "name": "Houston Texans",
-        "short_name": "HOU",
-        "abbreviation": "HOU",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/HOU.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356125",
-        "date": "24-12-2026 22:15",
-        "status": "scheduled",
-        "venue": "Filadélfia",
-        "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6906",
-        "slug": "chicago-bears-6906",
-        "name": "Chicago Bears",
-        "short_name": "CHI",
-        "abbreviation": "CHI",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CHI.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6909",
-        "slug": "green-bay-packers-6909",
-        "name": "Green Bay Packers",
-        "short_name": "GBP",
-        "abbreviation": "GBP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/GB.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356126",
-        "date": "25-12-2026 15:00",
-        "status": "scheduled",
-        "venue": "Soldier Field",
-        "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6923",
-        "slug": "denver-broncos-6923",
-        "name": "Denver Broncos",
-        "short_name": "DEN",
-        "abbreviation": "DEN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DEN.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6920",
-        "slug": "buffalo-bills-6920",
-        "name": "Buffalo Bills",
-        "short_name": "BUF",
-        "abbreviation": "BUF",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/BUF.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356137",
-        "date": "25-12-2026 18:30",
-        "status": "scheduled",
-        "venue": "Empower Field at Mile High",
-        "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-6916",
         "slug": "seattle-seahawks-6916",
         "name": "Seattle Seahawks",
@@ -8949,23 +8875,15 @@
         "abbreviation": "SEA",
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/SEA.svg"
       },
-      "away_team": {
-        "source_id": "ge-team-6910",
-        "slug": "los-angeles-rams-6910",
-        "name": "Los Angeles Rams",
-        "short_name": "LAR",
-        "abbreviation": "LAR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LA.svg"
-      },
       "match": {
-        "source_id": "ge-match-356138",
-        "date": "25-12-2026 22:15",
-        "status": "scheduled",
-        "venue": "Seattle Field",
+        "source_id": "ge-match-355929",
+        "date": "19-12-2026 19:00",
+        "status": "finished",
+        "venue": "Filadélfia",
         "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "round": "15ª rodada",
+        "home_score": 17,
+        "away_score": 25,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -8983,12 +8901,176 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-6920",
+        "slug": "buffalo-bills-6920",
+        "name": "Buffalo Bills",
+        "short_name": "BUF",
+        "abbreviation": "BUF",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/BUF.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6906",
+        "slug": "chicago-bears-6906",
+        "name": "Chicago Bears",
+        "short_name": "CHI",
+        "abbreviation": "CHI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CHI.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355930",
+        "date": "19-12-2026 22:20",
+        "status": "finished",
+        "venue": "The Ralph",
+        "phase": "Temporada regular",
+        "round": "15ª rodada",
+        "home_score": 34,
+        "away_score": 28,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6917",
+        "slug": "tampa-bay-buccaneers-6917",
+        "name": "Tampa Bay Buccaneers",
+        "short_name": "TBB",
+        "abbreviation": "TBB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/TB.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6912",
+        "slug": "new-orleans-saints-6912",
+        "name": "New Orleans Saints",
+        "short_name": "NOS",
+        "abbreviation": "NOS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NO.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356109",
+        "date": "20-12-2026 15:00",
+        "status": "finished",
+        "venue": "Raymond James Stadium",
+        "phase": "Temporada regular",
+        "round": "15ª rodada",
+        "home_score": 20,
+        "away_score": 32,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6934",
+        "slug": "tennessee-titans-6934",
+        "name": "Tennessee Titans",
+        "short_name": "TEN",
+        "abbreviation": "TEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/12/Titans.svg"
+      },
+      "away_team": {
         "source_id": "ge-team-6925",
         "slug": "indianapolis-colts-6925",
         "name": "Indianapolis Colts",
         "short_name": "IND",
         "abbreviation": "IND",
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/IND.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356110",
+        "date": "20-12-2026 15:00",
+        "status": "finished",
+        "venue": "Nissan Stadium (EUA)",
+        "phase": "Temporada regular",
+        "round": "15ª rodada",
+        "home_score": 20,
+        "away_score": 14,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6918",
+        "slug": "washington-commanders-6918",
+        "name": "Washington Commanders",
+        "short_name": "WAS",
+        "abbreviation": "WAS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/WAS.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6904",
+        "slug": "atlanta-falcons-6904",
+        "name": "Atlanta Falcons",
+        "short_name": "ATL",
+        "abbreviation": "ATL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/ATL.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356111",
+        "date": "20-12-2026 15:00",
+        "status": "finished",
+        "venue": "Northwest Stadium",
+        "phase": "Temporada regular",
+        "round": "15ª rodada",
+        "home_score": 21,
+        "away_score": 22,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6905",
+        "slug": "carolina-panthers-6905",
+        "name": "Carolina Panthers",
+        "short_name": "CAR",
+        "abbreviation": "CAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CAR.svg"
       },
       "away_team": {
         "source_id": "ge-team-6921",
@@ -8999,14 +9081,14 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CIN.svg"
       },
       "match": {
-        "source_id": "ge-match-356151",
-        "date": "26-12-2026 18:30",
-        "status": "scheduled",
-        "venue": "The Luke",
+        "source_id": "ge-match-355931",
+        "date": "20-12-2026 15:00",
+        "status": "finished",
+        "venue": "Charlotte",
         "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "round": "15ª rodada",
+        "home_score": 45,
+        "away_score": 20,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -9024,47 +9106,14 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-6911",
-        "slug": "minnesota-vikings-6911",
-        "name": "Minnesota Vikings",
-        "short_name": "MIN",
-        "abbreviation": "MIN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/MIN.svg"
+        "source_id": "ge-team-6909",
+        "slug": "green-bay-packers-6909",
+        "name": "Green Bay Packers",
+        "short_name": "GBP",
+        "abbreviation": "GBP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/GB.svg"
       },
       "away_team": {
-        "source_id": "ge-team-6918",
-        "slug": "washington-commanders-6918",
-        "name": "Washington Commanders",
-        "short_name": "WAS",
-        "abbreviation": "WAS",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/WAS.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356152",
-        "date": "26-12-2026 22:00",
-        "status": "scheduled",
-        "venue": "US Bank Stadium",
-        "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-6930",
         "slug": "miami-dolphins-6930",
         "name": "Miami Dolphins",
@@ -9072,23 +9121,56 @@
         "abbreviation": "MIA",
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/MIA.svg"
       },
+      "match": {
+        "source_id": "ge-match-355932",
+        "date": "20-12-2026 15:00",
+        "status": "finished",
+        "venue": "Lambeau Field",
+        "phase": "Temporada regular",
+        "round": "15ª rodada",
+        "home_score": 28,
+        "away_score": 7,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6924",
+        "slug": "houston-texans-6924",
+        "name": "Houston Texans",
+        "short_name": "HOU",
+        "abbreviation": "HOU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/HOU.svg"
+      },
       "away_team": {
-        "source_id": "ge-team-6929",
-        "slug": "los-angeles-chargers-6929",
-        "name": "Los Angeles Chargers",
-        "short_name": "LAC",
-        "abbreviation": "LAC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LAC.svg"
+        "source_id": "ge-team-6926",
+        "slug": "jacksonville-jaguars-6926",
+        "name": "Jacksonville Jaguars",
+        "short_name": "JAX",
+        "abbreviation": "JAX",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/JAX.svg"
       },
       "match": {
-        "source_id": "ge-match-356140",
-        "date": "27-12-2026 15:00",
-        "status": "scheduled",
-        "venue": "Miami",
+        "source_id": "ge-match-355940",
+        "date": "20-12-2026 15:00",
+        "status": "finished",
+        "venue": "Houston",
         "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "round": "15ª rodada",
+        "home_score": 10,
+        "away_score": 16,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -9114,168 +9196,45 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/PIT.svg"
       },
       "away_team": {
-        "source_id": "ge-team-6905",
-        "slug": "carolina-panthers-6905",
-        "name": "Carolina Panthers",
-        "short_name": "CAR",
-        "abbreviation": "CAR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CAR.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356153",
-        "date": "27-12-2026 15:00",
-        "status": "scheduled",
-        "venue": "Acrisure Stadium",
-        "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6904",
-        "slug": "atlanta-falcons-6904",
-        "name": "Atlanta Falcons",
-        "short_name": "ATL",
-        "abbreviation": "ATL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/ATL.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6917",
-        "slug": "tampa-bay-buccaneers-6917",
-        "name": "Tampa Bay Buccaneers",
-        "short_name": "TBB",
-        "abbreviation": "TBB",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/TB.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356150",
-        "date": "27-12-2026 15:00",
-        "status": "scheduled",
-        "venue": "Atlanta",
-        "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6932",
-        "slug": "new-york-jets-6932",
-        "name": "New York Jets",
-        "short_name": "NYJ",
-        "abbreviation": "NYJ",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NYJ.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6931",
-        "slug": "new-england-patriots-6931",
-        "name": "New England Patriots",
-        "short_name": "NEP",
-        "abbreviation": "NEP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NE.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356143",
-        "date": "27-12-2026 15:00",
-        "status": "scheduled",
-        "venue": "Nova Jersey",
-        "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6912",
-        "slug": "new-orleans-saints-6912",
-        "name": "New Orleans Saints",
-        "short_name": "NOS",
-        "abbreviation": "NOS",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NO.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6903",
-        "slug": "arizona-cardinals-6903",
-        "name": "Arizona Cardinals",
-        "short_name": "ARI",
-        "abbreviation": "ARI",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/ARI.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356142",
-        "date": "27-12-2026 15:00",
-        "status": "scheduled",
-        "venue": "The Superdome",
-        "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-6919",
         "slug": "baltimore-ravens-6919",
         "name": "Baltimore Ravens",
         "short_name": "BAL",
         "abbreviation": "BAL",
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/Baltimore-Ravens.svg"
+      },
+      "match": {
+        "source_id": "ge-match-355949",
+        "date": "20-12-2026 15:00",
+        "status": "finished",
+        "venue": "Acrisure Stadium",
+        "phase": "Temporada regular",
+        "round": "15ª rodada",
+        "home_score": 13,
+        "away_score": 13,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6913",
+        "slug": "new-york-giants-6913",
+        "name": "New York Giants",
+        "short_name": "NYG",
+        "abbreviation": "NYG",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NYG.svg"
       },
       "away_team": {
         "source_id": "ge-team-6922",
@@ -9286,14 +9245,96 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/CLE.svg"
       },
       "match": {
-        "source_id": "ge-match-356139",
-        "date": "27-12-2026 15:00",
-        "status": "scheduled",
-        "venue": "The Bank",
+        "source_id": "ge-match-355948",
+        "date": "20-12-2026 15:00",
+        "status": "finished",
+        "venue": "Nova Jersey",
         "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "round": "15ª rodada",
+        "home_score": 21,
+        "away_score": 13,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6903",
+        "slug": "arizona-cardinals-6903",
+        "name": "Arizona Cardinals",
+        "short_name": "ARI",
+        "abbreviation": "ARI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/ARI.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6932",
+        "slug": "new-york-jets-6932",
+        "name": "New York Jets",
+        "short_name": "NYJ",
+        "abbreviation": "NYJ",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NYJ.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356112",
+        "date": "20-12-2026 18:05",
+        "status": "finished",
+        "venue": "Glendale",
+        "phase": "Temporada regular",
+        "round": "15ª rodada",
+        "home_score": 14,
+        "away_score": 35,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6910",
+        "slug": "los-angeles-rams-6910",
+        "name": "Los Angeles Rams",
+        "short_name": "LAR",
+        "abbreviation": "LAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LA.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6907",
+        "slug": "dallas-cowboys-6907",
+        "name": "Dallas Cowboys",
+        "short_name": "DAL",
+        "abbreviation": "DAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DAL.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356113",
+        "date": "20-12-2026 18:25",
+        "status": "finished",
+        "venue": "Los Angeles",
+        "phase": "Temporada regular",
+        "round": "15ª rodada",
+        "home_score": 30,
+        "away_score": 23,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -9319,22 +9360,63 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/LV.svg"
       },
       "away_team": {
-        "source_id": "ge-team-6934",
-        "slug": "tennessee-titans-6934",
-        "name": "Tennessee Titans",
-        "short_name": "TEN",
-        "abbreviation": "TEN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/12/Titans.svg"
+        "source_id": "ge-team-6923",
+        "slug": "denver-broncos-6923",
+        "name": "Denver Broncos",
+        "short_name": "DEN",
+        "abbreviation": "DEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DEN.svg"
       },
       "match": {
-        "source_id": "ge-match-356144",
-        "date": "27-12-2026 18:05",
-        "status": "scheduled",
+        "source_id": "ge-match-356118",
+        "date": "20-12-2026 18:25",
+        "status": "finished",
         "venue": "Las Vegas",
         "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "round": "15ª rodada",
+        "home_score": 30,
+        "away_score": 31,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NFL 2026/27",
+        "slug": "nfl-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "american-football",
+        "source_id": "ge-api-nfl-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-6911",
+        "slug": "minnesota-vikings-6911",
+        "name": "Minnesota Vikings",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/MIN.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-6908",
+        "slug": "detroit-lions-6908",
+        "name": "Detroit Lions",
+        "short_name": "DET",
+        "abbreviation": "DET",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DET.svg"
+      },
+      "match": {
+        "source_id": "ge-match-356119",
+        "date": "20-12-2026 22:20",
+        "status": "finished",
+        "venue": "US Bank Stadium",
+        "phase": "Temporada regular",
+        "round": "15ª rodada",
+        "home_score": 24,
+        "away_score": 27,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -9360,104 +9442,22 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/KC.svg"
       },
       "away_team": {
-        "source_id": "ge-team-6915",
-        "slug": "san-francisco-49ers-6915",
-        "name": "San Francisco 49ers",
-        "short_name": "SF4",
-        "abbreviation": "SF4",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/SF.svg"
+        "source_id": "ge-team-6931",
+        "slug": "new-england-patriots-6931",
+        "name": "New England Patriots",
+        "short_name": "NEP",
+        "abbreviation": "NEP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NE.svg"
       },
       "match": {
-        "source_id": "ge-match-356146",
-        "date": "27-12-2026 18:25",
-        "status": "scheduled",
+        "source_id": "ge-match-356120",
+        "date": "21-12-2026 22:15",
+        "status": "finished",
         "venue": "Kansas City",
         "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6907",
-        "slug": "dallas-cowboys-6907",
-        "name": "Dallas Cowboys",
-        "short_name": "DAL",
-        "abbreviation": "DAL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DAL.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6926",
-        "slug": "jacksonville-jaguars-6926",
-        "name": "Jacksonville Jaguars",
-        "short_name": "JAX",
-        "abbreviation": "JAX",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/JAX.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356147",
-        "date": "27-12-2026 22:20",
-        "status": "scheduled",
-        "venue": "AT&T Stadium",
-        "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NFL 2026/27",
-        "slug": "nfl-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "american-football",
-        "source_id": "ge-api-nfl-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol-americano/nfl/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-6908",
-        "slug": "detroit-lions-6908",
-        "name": "Detroit Lions",
-        "short_name": "DET",
-        "abbreviation": "DET",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/DET.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-6913",
-        "slug": "new-york-giants-6913",
-        "name": "New York Giants",
-        "short_name": "NYG",
-        "abbreviation": "NYG",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/12/24/NYG.svg"
-      },
-      "match": {
-        "source_id": "ge-match-356149",
-        "date": "28-12-2026 22:15",
-        "status": "scheduled",
-        "venue": "Detroit Field",
-        "phase": "Temporada regular",
-        "round": "16ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "round": "15ª rodada",
+        "home_score": 20,
+        "away_score": 23,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -10840,52 +10840,52 @@
           "position": 1,
           "team": "Buffalo Bills",
           "values": {
-            "pontos-a-favor": 424,
-            "pontos-contra": 309,
-            "vitorias": 12,
             "derrotas": 2,
             "diferenca": 115,
             "empates": 0,
-            "jogos": 14
+            "jogos": 14,
+            "pontos-a-favor": 424,
+            "pontos-contra": 309,
+            "vitorias": 12
           }
         },
         {
           "position": 2,
           "team": "New England Patriots",
           "values": {
+            "vitorias": 8,
+            "derrotas": 6,
             "diferenca": 8,
             "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 314,
-            "pontos-contra": 306,
-            "vitorias": 8,
-            "derrotas": 6
+            "pontos-contra": 306
           }
         },
         {
           "position": 3,
           "team": "New York Jets",
           "values": {
+            "pontos-contra": 328,
+            "vitorias": 5,
+            "derrotas": 9,
             "diferenca": -27,
             "empates": 0,
             "jogos": 14,
-            "pontos-a-favor": 301,
-            "pontos-contra": 328,
-            "vitorias": 5,
-            "derrotas": 9
+            "pontos-a-favor": 301
           }
         },
         {
           "position": 4,
           "team": "Miami Dolphins",
           "values": {
+            "pontos-a-favor": 209,
+            "pontos-contra": 371,
+            "vitorias": 1,
             "derrotas": 13,
             "diferenca": -162,
             "empates": 0,
-            "jogos": 14,
-            "pontos-a-favor": 209,
-            "pontos-contra": 371,
-            "vitorias": 1
+            "jogos": 14
           }
         }
       ]
@@ -10943,52 +10943,52 @@
           "position": 1,
           "team": "Denver Broncos",
           "values": {
-            "vitorias": 11,
             "derrotas": 3,
             "diferenca": 38,
             "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 337,
-            "pontos-contra": 299
+            "pontos-contra": 299,
+            "vitorias": 11
           }
         },
         {
           "position": 2,
           "team": "Kansas City Chiefs",
           "values": {
-            "vitorias": 9,
             "derrotas": 5,
             "diferenca": 99,
             "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 338,
-            "pontos-contra": 239
+            "pontos-contra": 239,
+            "vitorias": 9
           }
         },
         {
           "position": 3,
           "team": "Las Vegas Raiders",
           "values": {
+            "pontos-a-favor": 339,
             "pontos-contra": 412,
             "vitorias": 5,
             "derrotas": 9,
             "diferenca": -73,
             "empates": 0,
-            "jogos": 14,
-            "pontos-a-favor": 339
+            "jogos": 14
           }
         },
         {
           "position": 4,
           "team": "Los Angeles Chargers",
           "values": {
-            "derrotas": 12,
-            "diferenca": -118,
-            "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 252,
             "pontos-contra": 370,
-            "vitorias": 2
+            "vitorias": 2,
+            "derrotas": 12,
+            "diferenca": -118,
+            "empates": 0
           }
         }
       ]
@@ -11046,52 +11046,52 @@
           "position": 1,
           "team": "Cincinnati Bengals",
           "values": {
+            "diferenca": 61,
+            "empates": 0,
+            "jogos": 14,
             "pontos-a-favor": 377,
             "pontos-contra": 316,
             "vitorias": 9,
-            "derrotas": 5,
-            "diferenca": 61,
-            "empates": 0,
-            "jogos": 14
+            "derrotas": 5
           }
         },
         {
           "position": 2,
           "team": "Pittsburgh Steelers",
           "values": {
-            "empates": 1,
             "jogos": 14,
             "pontos-a-favor": 276,
             "pontos-contra": 256,
             "vitorias": 8,
             "derrotas": 5,
-            "diferenca": 20
+            "diferenca": 20,
+            "empates": 1
           }
         },
         {
           "position": 3,
           "team": "Cleveland Browns",
           "values": {
+            "diferenca": -12,
+            "empates": 0,
+            "jogos": 14,
             "pontos-a-favor": 268,
             "pontos-contra": 280,
             "vitorias": 8,
-            "derrotas": 6,
-            "diferenca": -12,
-            "empates": 0,
-            "jogos": 14
+            "derrotas": 6
           }
         },
         {
           "position": 4,
           "team": "Baltimore Ravens",
           "values": {
+            "derrotas": 9,
+            "diferenca": -56,
             "empates": 1,
             "jogos": 14,
             "pontos-a-favor": 310,
             "pontos-contra": 366,
-            "vitorias": 4,
-            "derrotas": 9,
-            "diferenca": -56
+            "vitorias": 4
           }
         }
       ]
@@ -11149,13 +11149,13 @@
           "position": 1,
           "team": "Jacksonville Jaguars",
           "values": {
-            "jogos": 14,
             "pontos-a-favor": 376,
             "pontos-contra": 233,
             "vitorias": 10,
             "derrotas": 4,
             "diferenca": 143,
-            "empates": 0
+            "empates": 0,
+            "jogos": 14
           }
         },
         {
@@ -11175,26 +11175,26 @@
           "position": 3,
           "team": "Indianapolis Colts",
           "values": {
-            "pontos-contra": 351,
-            "vitorias": 4,
             "derrotas": 10,
             "diferenca": -69,
             "empates": 0,
             "jogos": 14,
-            "pontos-a-favor": 282
+            "pontos-a-favor": 282,
+            "pontos-contra": 351,
+            "vitorias": 4
           }
         },
         {
           "position": 4,
           "team": "Tennessee Titans",
           "values": {
-            "derrotas": 11,
-            "diferenca": -104,
             "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 288,
             "pontos-contra": 392,
-            "vitorias": 3
+            "vitorias": 3,
+            "derrotas": 11,
+            "diferenca": -104
           }
         }
       ]
@@ -11252,13 +11252,13 @@
           "position": 1,
           "team": "New York Giants",
           "values": {
+            "pontos-a-favor": 314,
+            "pontos-contra": 328,
+            "vitorias": 8,
             "derrotas": 5,
             "diferenca": -14,
             "empates": 1,
-            "jogos": 14,
-            "pontos-a-favor": 314,
-            "pontos-contra": 328,
-            "vitorias": 8
+            "jogos": 14
           }
         },
         {
@@ -11278,26 +11278,26 @@
           "position": 3,
           "team": "Dallas Cowboys",
           "values": {
-            "vitorias": 5,
             "derrotas": 9,
             "diferenca": -9,
             "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 408,
-            "pontos-contra": 417
+            "pontos-contra": 417,
+            "vitorias": 5
           }
         },
         {
           "position": 4,
           "team": "Philadelphia Eagles",
           "values": {
+            "derrotas": 10,
             "diferenca": -105,
             "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 261,
             "pontos-contra": 366,
-            "vitorias": 4,
-            "derrotas": 10
+            "vitorias": 4
           }
         }
       ]
@@ -11355,52 +11355,52 @@
           "position": 1,
           "team": "San Francisco 49ers",
           "values": {
-            "jogos": 14,
-            "pontos-a-favor": 427,
-            "pontos-contra": 279,
             "vitorias": 13,
             "derrotas": 1,
             "diferenca": 148,
-            "empates": 0
+            "empates": 0,
+            "jogos": 14,
+            "pontos-a-favor": 427,
+            "pontos-contra": 279
           }
         },
         {
           "position": 2,
           "team": "Seattle Seahawks",
           "values": {
-            "pontos-contra": 232,
-            "vitorias": 9,
-            "derrotas": 5,
             "diferenca": 107,
             "empates": 0,
             "jogos": 14,
-            "pontos-a-favor": 339
+            "pontos-a-favor": 339,
+            "pontos-contra": 232,
+            "vitorias": 9,
+            "derrotas": 5
           }
         },
         {
           "position": 3,
           "team": "Los Angeles Rams",
           "values": {
+            "empates": 0,
+            "jogos": 14,
             "pontos-a-favor": 326,
             "pontos-contra": 267,
             "vitorias": 8,
             "derrotas": 6,
-            "diferenca": 59,
-            "empates": 0,
-            "jogos": 14
+            "diferenca": 59
           }
         },
         {
           "position": 4,
           "team": "Arizona Cardinals",
           "values": {
-            "vitorias": 4,
-            "derrotas": 10,
             "diferenca": -162,
             "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 261,
-            "pontos-contra": 423
+            "pontos-contra": 423,
+            "vitorias": 4,
+            "derrotas": 10
           }
         }
       ]
@@ -11458,52 +11458,52 @@
           "position": 1,
           "team": "Chicago Bears",
           "values": {
-            "pontos-contra": 298,
             "vitorias": 11,
             "derrotas": 3,
             "diferenca": 87,
             "empates": 0,
             "jogos": 14,
-            "pontos-a-favor": 385
+            "pontos-a-favor": 385,
+            "pontos-contra": 298
           }
         },
         {
           "position": 2,
           "team": "Detroit Lions",
           "values": {
-            "empates": 0,
-            "jogos": 14,
-            "pontos-a-favor": 401,
             "pontos-contra": 319,
             "vitorias": 11,
             "derrotas": 3,
-            "diferenca": 82
+            "diferenca": 82,
+            "empates": 0,
+            "jogos": 14,
+            "pontos-a-favor": 401
           }
         },
         {
           "position": 3,
           "team": "Minnesota Vikings",
           "values": {
-            "pontos-contra": 228,
-            "vitorias": 10,
-            "derrotas": 4,
             "diferenca": 50,
             "empates": 0,
             "jogos": 14,
-            "pontos-a-favor": 278
+            "pontos-a-favor": 278,
+            "pontos-contra": 228,
+            "vitorias": 10,
+            "derrotas": 4
           }
         },
         {
           "position": 4,
           "team": "Green Bay Packers",
           "values": {
+            "derrotas": 6,
+            "diferenca": 23,
             "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 337,
             "pontos-contra": 314,
-            "vitorias": 8,
-            "derrotas": 6,
-            "diferenca": 23
+            "vitorias": 8
           }
         }
       ]
@@ -11561,26 +11561,26 @@
           "position": 1,
           "team": "Carolina Panthers",
           "values": {
+            "vitorias": 8,
+            "derrotas": 6,
+            "diferenca": 32,
             "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 406,
-            "pontos-contra": 374,
-            "vitorias": 8,
-            "derrotas": 6,
-            "diferenca": 32
+            "pontos-contra": 374
           }
         },
         {
           "position": 2,
           "team": "Tampa Bay Buccaneers",
           "values": {
-            "derrotas": 9,
-            "diferenca": -7,
             "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 316,
             "pontos-contra": 323,
-            "vitorias": 5
+            "vitorias": 5,
+            "derrotas": 9,
+            "diferenca": -7
           }
         },
         {
@@ -11600,13 +11600,13 @@
           "position": 4,
           "team": "New Orleans Saints",
           "values": {
-            "derrotas": 10,
             "diferenca": -70,
             "empates": 0,
             "jogos": 14,
             "pontos-a-favor": 311,
             "pontos-contra": 381,
-            "vitorias": 4
+            "vitorias": 4,
+            "derrotas": 10
           }
         }
       ]

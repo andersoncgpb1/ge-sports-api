@@ -1,5 +1,5 @@
 {
-  "generated_at": "22-12-2026 12:13:25",
+  "generated_at": "22-12-2026 17:53:23",
   "timezone": "UTC-3",
   "competition": {
     "name": "acreano 2027",
@@ -153,9 +153,9 @@
       },
       "match": {
         "source_id": "ge-match-360852",
-        "date": "09-01-2027 17:45",
+        "date": "12-01-2027 17:00",
         "status": "scheduled",
-        "venue": "Tonicão (AC)",
+        "venue": "Arena da Floresta",
         "phase": "Primeira fase",
         "round": "1ª rodada",
         "home_score": null,
@@ -194,7 +194,7 @@
       },
       "match": {
         "source_id": "ge-match-360853",
-        "date": "10-01-2027 17:00",
+        "date": "12-01-2027 19:15",
         "status": "scheduled",
         "venue": "Arena da Floresta",
         "phase": "Primeira fase",
@@ -259,47 +259,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-1294",
-        "slug": "independencia-ac-1294",
-        "name": "Independência-AC",
-        "short_name": "IND",
-        "abbreviation": "IND",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/17/independencia-ac-svg.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-1304",
-        "slug": "atletico-ac-1304",
-        "name": "Atlético-AC",
-        "short_name": "AAC",
-        "abbreviation": "AAC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/Atletico_ac.svg"
-      },
-      "match": {
-        "source_id": "ge-match-360855",
-        "date": "14-01-2027 17:00",
-        "status": "scheduled",
-        "venue": "Arena da Floresta",
-        "phase": "Primeira fase",
-        "round": "2ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "acreano 2027",
-        "slug": "acreano-2027",
-        "season": "2027",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-acreano-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/ac/futebol/campeonato-acreano/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-1401",
         "slug": "adesg-1401",
         "name": "Adesg",
@@ -341,6 +300,47 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-1294",
+        "slug": "independencia-ac-1294",
+        "name": "Independência-AC",
+        "short_name": "IND",
+        "abbreviation": "IND",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/17/independencia-ac-svg.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1304",
+        "slug": "atletico-ac-1304",
+        "name": "Atlético-AC",
+        "short_name": "AAC",
+        "abbreviation": "AAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/08/13/Atletico_ac.svg"
+      },
+      "match": {
+        "source_id": "ge-match-360855",
+        "date": "16-01-2027 17:45",
+        "status": "scheduled",
+        "venue": "Tonicão (AC)",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "acreano 2027",
+        "slug": "acreano-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-acreano-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/ac/futebol/campeonato-acreano/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-3597",
         "slug": "galvez-3597",
         "name": "Galvez",
@@ -358,9 +358,9 @@
       },
       "match": {
         "source_id": "ge-match-360857",
-        "date": "16-01-2027 15:30",
+        "date": "17-01-2027 16:00",
         "status": "scheduled",
-        "venue": "Tonicão (AC)",
+        "venue": "Arena da Floresta",
         "phase": "Primeira fase",
         "round": "2ª rodada",
         "home_score": null,
@@ -399,9 +399,9 @@
       },
       "match": {
         "source_id": "ge-match-360858",
-        "date": "16-01-2027 17:45",
+        "date": "17-01-2027 18:15",
         "status": "scheduled",
-        "venue": "Tonicão (AC)",
+        "venue": "Arena da Floresta",
         "phase": "Primeira fase",
         "round": "2ª rodada",
         "home_score": null,
@@ -1309,29 +1309,29 @@
           "team": "Adesg",
           "values": {
             "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "empates": 0,
+            "gols-pro": 0,
             "gols-contra": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
             "derrotas": 0,
-            "gols-pro": 0
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Atlético-AC",
           "values": {
-            "gols-contra": 0,
             "jogos": 0,
-            "pontos": 0,
             "vitorias": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0
           }
         },
         {
@@ -1341,26 +1341,26 @@
             "aproveitamento": 0,
             "derrotas": 0,
             "gols-contra": 0,
-            "vitorias": 0,
+            "jogos": 0,
             "empates": 0,
             "gols-pro": 0,
-            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Humaitá",
           "values": {
+            "pontos": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "jogos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0
           }
         },
@@ -1368,60 +1368,60 @@
           "position": 1,
           "team": "Independência-AC",
           "values": {
-            "jogos": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "vitorias": 0,
             "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Plácido de Castro",
           "values": {
-            "gols-pro": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "gols-contra": 0,
-            "derrotas": 0,
-            "empates": 0,
             "pontos": 0,
-            "aproveitamento": 0
+            "saldo-de-gols": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Rio Branco-AC",
           "values": {
-            "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
             "pontos": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
-            "jogos": 0
+            "gols-contra": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Santa Cruz-AC",
           "values": {
-            "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
+            "gols-contra": 0,
+            "pontos": 0,
             "empates": 0,
             "gols-pro": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         }
       ]
