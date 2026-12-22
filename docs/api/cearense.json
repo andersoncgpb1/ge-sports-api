@@ -1,5 +1,5 @@
 {
-  "generated_at": "22-12-2026 04:22:06",
+  "generated_at": "22-12-2026 12:13:25",
   "timezone": "UTC-3",
   "competition": {
     "name": "cearense 2027",
@@ -2023,89 +2023,89 @@
           "position": 1,
           "team": "Ceará",
           "values": {
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "gols-contra": 0,
+            "derrotas": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "derrotas": 0,
+            "vitorias": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Ferroviário",
           "values": {
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "empates": 0,
-            "jogos": 0,
-            "pontos": 0,
             "derrotas": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Floresta",
           "values": {
+            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "empates": 0,
             "jogos": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
-            "derrotas": 0
+            "vitorias": 0,
+            "derrotas": 0,
+            "pontos": 0,
+            "aproveitamento": 0
           }
         },
         {
           "position": 1,
           "team": "Fortaleza",
           "values": {
-            "jogos": 0,
-            "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
+            "gols-contra": 0,
+            "vitorias": 0,
             "derrotas": 0,
-            "pontos": 0
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Horizonte",
           "values": {
+            "aproveitamento": 0,
+            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
             "gols-contra": 0,
-            "saldo-de-gols": 0
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Icasa",
           "values": {
+            "pontos": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "vitorias": 0,
+            "jogos": 0,
             "derrotas": 0,
             "empates": 0,
-            "jogos": 0,
             "saldo-de-gols": 0
           }
         },
@@ -2113,30 +2113,30 @@
           "position": 1,
           "team": "Iguatu",
           "values": {
-            "empates": 0,
-            "jogos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
-            "gols-contra": 0,
-            "gols-pro": 0
+            "vitorias": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Itapipoca",
           "values": {
-            "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "aproveitamento": 0,
-            "empates": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
-            "jogos": 0
+            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
@@ -2145,28 +2145,28 @@
           "values": {
             "gols-pro": 0,
             "pontos": 0,
-            "vitorias": 0,
-            "derrotas": 0,
+            "saldo-de-gols": 0,
             "empates": 0,
             "gols-contra": 0,
-            "aproveitamento": 0,
             "jogos": 0,
-            "saldo-de-gols": 0
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Maranguape",
           "values": {
-            "aproveitamento": 0,
             "gols-pro": 0,
-            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
             "gols-contra": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "empates": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0
           }
         }
       ]

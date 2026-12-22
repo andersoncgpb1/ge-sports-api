@@ -1,5 +1,5 @@
 {
-  "generated_at": "22-12-2026 04:22:06",
+  "generated_at": "22-12-2026 12:13:25",
   "timezone": "UTC-3",
   "competition": {
     "name": "La Liga 2026",
@@ -21,92 +21,12 @@
   "captured_endpoints": [],
   "teams": [
     {
-      "source_id": "ge-team-2639",
-      "slug": "sevilla-2639",
-      "name": "Sevilla",
-      "short_name": "SEV",
-      "abbreviation": "SEV",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sevilla.svg"
-    },
-    {
-      "source_id": "ge-team-2651",
-      "slug": "racing-santander-2651",
-      "name": "Racing Santander",
-      "short_name": "RAC",
-      "abbreviation": "RAC",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Racing_de_Santander.svg"
-    },
-    {
-      "source_id": "ge-team-2638",
-      "slug": "valencia-2638",
-      "name": "Valencia",
-      "short_name": "VAL",
-      "abbreviation": "VAL",
-      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/10/valencia.svg"
-    },
-    {
-      "source_id": "ge-team-2646",
-      "slug": "espanyol-2646",
-      "name": "Espanyol",
-      "short_name": "ESP",
-      "abbreviation": "ESP",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/02/RCD_Espanyol_crest.svg"
-    },
-    {
-      "source_id": "ge-team-2647",
-      "slug": "osasuna-2647",
-      "name": "Osasuna",
-      "short_name": "OSA",
-      "abbreviation": "OSA",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/27/Osasuna.svg"
-    },
-    {
-      "source_id": "ge-team-2642",
-      "slug": "villarreal-2642",
-      "name": "Villarreal",
-      "short_name": "VIL",
-      "abbreviation": "VIL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/04/villareal-svg-72629_GRfShqb.svg"
-    },
-    {
-      "source_id": "ge-team-2635",
-      "slug": "barcelona-2635",
-      "name": "Barcelona",
-      "short_name": "BAR",
-      "abbreviation": "BAR",
-      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/barcelona.svg"
-    },
-    {
-      "source_id": "ge-team-2653",
-      "slug": "real-sociedad-2653",
-      "name": "Real Sociedad",
-      "short_name": "RSO",
-      "abbreviation": "RSO",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Real_Sociedad.svg"
-    },
-    {
       "source_id": "ge-team-3139",
       "slug": "rayo-vallecano-3139",
       "name": "Rayo Vallecano",
       "short_name": "RVL",
       "abbreviation": "RVL",
       "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/03/Rayo_Vallecano.svg"
-    },
-    {
-      "source_id": "ge-team-2652",
-      "slug": "malaga-2652",
-      "name": "Málaga",
-      "short_name": "MLG",
-      "abbreviation": "MLG",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/29/malaga-svg-81892.svg"
-    },
-    {
-      "source_id": "ge-team-3516",
-      "slug": "celta-3516",
-      "name": "Celta",
-      "short_name": "CVI",
-      "abbreviation": "CVI",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/18/Celta_de_Vigo.svg"
     },
     {
       "source_id": "ge-team-2615",
@@ -117,30 +37,6 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2025/06/26/Atletico_Madrid_2025.svg"
     },
     {
-      "source_id": "ge-team-4356",
-      "slug": "alaves-4356",
-      "name": "Alavés",
-      "short_name": "ALV",
-      "abbreviation": "ALV",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/12/Alavés_SVG.svg"
-    },
-    {
-      "source_id": "ge-team-3685",
-      "slug": "elche-3685",
-      "name": "Elche",
-      "short_name": "ELC",
-      "abbreviation": "ELC",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/03/Elche_CF.svg"
-    },
-    {
-      "source_id": "ge-team-2641",
-      "slug": "getafe-2641",
-      "name": "Getafe",
-      "short_name": "GET",
-      "abbreviation": "GET",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/24/Getafe.svg"
-    },
-    {
       "source_id": "ge-team-2654",
       "slug": "levante-2654",
       "name": "Levante",
@@ -149,12 +45,60 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/03/Levante.svg"
     },
     {
-      "source_id": "ge-team-2645",
-      "slug": "deportivo-la-coruna-2645",
-      "name": "Deportivo La Coruña",
-      "short_name": "DEP",
-      "abbreviation": "DEP",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Deportivo_La_Coruna_hNscHrp.svg"
+      "source_id": "ge-team-2638",
+      "slug": "valencia-2638",
+      "name": "Valencia",
+      "short_name": "VAL",
+      "abbreviation": "VAL",
+      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/10/valencia.svg"
+    },
+    {
+      "source_id": "ge-team-2653",
+      "slug": "real-sociedad-2653",
+      "name": "Real Sociedad",
+      "short_name": "RSO",
+      "abbreviation": "RSO",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Real_Sociedad.svg"
+    },
+    {
+      "source_id": "ge-team-2647",
+      "slug": "osasuna-2647",
+      "name": "Osasuna",
+      "short_name": "OSA",
+      "abbreviation": "OSA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/27/Osasuna.svg"
+    },
+    {
+      "source_id": "ge-team-2646",
+      "slug": "espanyol-2646",
+      "name": "Espanyol",
+      "short_name": "ESP",
+      "abbreviation": "ESP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/02/RCD_Espanyol_crest.svg"
+    },
+    {
+      "source_id": "ge-team-2635",
+      "slug": "barcelona-2635",
+      "name": "Barcelona",
+      "short_name": "BAR",
+      "abbreviation": "BAR",
+      "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/barcelona.svg"
+    },
+    {
+      "source_id": "ge-team-2642",
+      "slug": "villarreal-2642",
+      "name": "Villarreal",
+      "short_name": "VIL",
+      "abbreviation": "VIL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/04/villareal-svg-72629_GRfShqb.svg"
+    },
+    {
+      "source_id": "ge-team-2639",
+      "slug": "sevilla-2639",
+      "name": "Sevilla",
+      "short_name": "SEV",
+      "abbreviation": "SEV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sevilla.svg"
     },
     {
       "source_id": "ge-team-2637",
@@ -165,6 +109,38 @@
       "crest_url": "https://s.sde.globo.com/media/teams/2018/03/12/real-madrid.svg"
     },
     {
+      "source_id": "ge-team-2641",
+      "slug": "getafe-2641",
+      "name": "Getafe",
+      "short_name": "GET",
+      "abbreviation": "GET",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/24/Getafe.svg"
+    },
+    {
+      "source_id": "ge-team-2652",
+      "slug": "malaga-2652",
+      "name": "Málaga",
+      "short_name": "MLG",
+      "abbreviation": "MLG",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/29/malaga-svg-81892.svg"
+    },
+    {
+      "source_id": "ge-team-3685",
+      "slug": "elche-3685",
+      "name": "Elche",
+      "short_name": "ELC",
+      "abbreviation": "ELC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/03/Elche_CF.svg"
+    },
+    {
+      "source_id": "ge-team-2651",
+      "slug": "racing-santander-2651",
+      "name": "Racing Santander",
+      "short_name": "RAC",
+      "abbreviation": "RAC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Racing_de_Santander.svg"
+    },
+    {
       "source_id": "ge-team-2643",
       "slug": "athletic-bilbao-2643",
       "name": "Athletic Bilbao",
@@ -173,179 +149,39 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Athletic_Club_Bilbao.svg"
     },
     {
+      "source_id": "ge-team-3516",
+      "slug": "celta-3516",
+      "name": "Celta",
+      "short_name": "CVI",
+      "abbreviation": "CVI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/18/Celta_de_Vigo.svg"
+    },
+    {
+      "source_id": "ge-team-2645",
+      "slug": "deportivo-la-coruna-2645",
+      "name": "Deportivo La Coruña",
+      "short_name": "DEP",
+      "abbreviation": "DEP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Deportivo_La_Coruna_hNscHrp.svg"
+    },
+    {
       "source_id": "ge-team-2939",
       "slug": "betis-2939",
       "name": "Betis",
       "short_name": "BET",
       "abbreviation": "BET",
       "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/15/Real_betis_logo.svg"
+    },
+    {
+      "source_id": "ge-team-4356",
+      "slug": "alaves-4356",
+      "name": "Alavés",
+      "short_name": "ALV",
+      "abbreviation": "ALV",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/12/Alavés_SVG.svg"
     }
   ],
   "matches": [
-    {
-      "home_team": {
-        "source_id": "ge-team-2639",
-        "slug": "sevilla-2639",
-        "name": "Sevilla",
-        "short_name": "SEV",
-        "abbreviation": "SEV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sevilla.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2651",
-        "slug": "racing-santander-2651",
-        "name": "Racing Santander",
-        "short_name": "RAC",
-        "abbreviation": "RAC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Racing_de_Santander.svg"
-      },
-      "match": {
-        "source_id": "ge-match-353845",
-        "date": "19-12-2026 10:00",
-        "status": "finished",
-        "venue": "Ramón Sánchez Pizjuán",
-        "phase": "",
-        "round": "",
-        "home_score": 4,
-        "away_score": 0,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "La Liga 2026",
-        "slug": "la-liga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-la-liga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2638",
-        "slug": "valencia-2638",
-        "name": "Valencia",
-        "short_name": "VAL",
-        "abbreviation": "VAL",
-        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/10/valencia.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2646",
-        "slug": "espanyol-2646",
-        "name": "Espanyol",
-        "short_name": "ESP",
-        "abbreviation": "ESP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/02/RCD_Espanyol_crest.svg"
-      },
-      "match": {
-        "source_id": "ge-match-353846",
-        "date": "19-12-2026 12:15",
-        "status": "finished",
-        "venue": "Mestalla",
-        "phase": "",
-        "round": "",
-        "home_score": 0,
-        "away_score": 2,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "La Liga 2026",
-        "slug": "la-liga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-la-liga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2647",
-        "slug": "osasuna-2647",
-        "name": "Osasuna",
-        "short_name": "OSA",
-        "abbreviation": "OSA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/27/Osasuna.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2642",
-        "slug": "villarreal-2642",
-        "name": "Villarreal",
-        "short_name": "VIL",
-        "abbreviation": "VIL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/04/villareal-svg-72629_GRfShqb.svg"
-      },
-      "match": {
-        "source_id": "ge-match-353843",
-        "date": "19-12-2026 14:30",
-        "status": "finished",
-        "venue": "Reyno de Navarra",
-        "phase": "",
-        "round": "",
-        "home_score": 1,
-        "away_score": 3,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "La Liga 2026",
-        "slug": "la-liga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-la-liga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2635",
-        "slug": "barcelona-2635",
-        "name": "Barcelona",
-        "short_name": "BAR",
-        "abbreviation": "BAR",
-        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/barcelona.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2653",
-        "slug": "real-sociedad-2653",
-        "name": "Real Sociedad",
-        "short_name": "RSO",
-        "abbreviation": "RSO",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Real_Sociedad.svg"
-      },
-      "match": {
-        "source_id": "ge-match-353841",
-        "date": "19-12-2026 17:00",
-        "status": "finished",
-        "venue": "Camp Nou",
-        "phase": "",
-        "round": "",
-        "home_score": 3,
-        "away_score": 0,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/jogo/19-12-2026/barcelona-Realsociedad.ghtml"
-      },
-      "competition": {
-        "name": "La Liga 2026",
-        "slug": "la-liga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-la-liga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
-      }
-    },
     {
       "home_team": {
         "source_id": "ge-team-3139",
@@ -356,6 +192,244 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/03/Rayo_Vallecano.svg"
       },
       "away_team": {
+        "source_id": "ge-team-2615",
+        "slug": "atletico-de-madrid-2615",
+        "name": "Atlético de Madrid",
+        "short_name": "ATL",
+        "abbreviation": "ATL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/06/26/Atletico_Madrid_2025.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353853",
+        "date": "02-01-2027 10:00",
+        "status": "scheduled",
+        "venue": "Vallecas",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "La Liga 2026",
+        "slug": "la-liga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-la-liga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2654",
+        "slug": "levante-2654",
+        "name": "Levante",
+        "short_name": "LEV",
+        "abbreviation": "LEV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/03/Levante.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2638",
+        "slug": "valencia-2638",
+        "name": "Valencia",
+        "short_name": "VAL",
+        "abbreviation": "VAL",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/10/valencia.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353850",
+        "date": "02-01-2027 12:15",
+        "status": "scheduled",
+        "venue": "Ciutat de València",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "La Liga 2026",
+        "slug": "la-liga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-la-liga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2653",
+        "slug": "real-sociedad-2653",
+        "name": "Real Sociedad",
+        "short_name": "RSO",
+        "abbreviation": "RSO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/09/04/Real_Sociedad.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2647",
+        "slug": "osasuna-2647",
+        "name": "Osasuna",
+        "short_name": "OSA",
+        "abbreviation": "OSA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/27/Osasuna.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353855",
+        "date": "02-01-2027 14:30",
+        "status": "scheduled",
+        "venue": "Anoeta",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "La Liga 2026",
+        "slug": "la-liga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-la-liga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2646",
+        "slug": "espanyol-2646",
+        "name": "Espanyol",
+        "short_name": "ESP",
+        "abbreviation": "ESP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/11/02/RCD_Espanyol_crest.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2635",
+        "slug": "barcelona-2635",
+        "name": "Barcelona",
+        "short_name": "BAR",
+        "abbreviation": "BAR",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/11/barcelona.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353849",
+        "date": "02-01-2027 17:00",
+        "status": "scheduled",
+        "venue": "Stage Front Stadium",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "La Liga 2026",
+        "slug": "la-liga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-la-liga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2642",
+        "slug": "villarreal-2642",
+        "name": "Villarreal",
+        "short_name": "VIL",
+        "abbreviation": "VIL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/04/villareal-svg-72629_GRfShqb.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2639",
+        "slug": "sevilla-2639",
+        "name": "Sevilla",
+        "short_name": "SEV",
+        "abbreviation": "SEV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2018/03/11/sevilla.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353856",
+        "date": "03-01-2027 10:00",
+        "status": "scheduled",
+        "venue": "El Madrigal",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "La Liga 2026",
+        "slug": "la-liga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-la-liga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2637",
+        "slug": "real-madrid-2637",
+        "name": "Real Madrid",
+        "short_name": "MAD",
+        "abbreviation": "MAD",
+        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/12/real-madrid.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2641",
+        "slug": "getafe-2641",
+        "name": "Getafe",
+        "short_name": "GET",
+        "abbreviation": "GET",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/24/Getafe.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353854",
+        "date": "03-01-2027 12:15",
+        "status": "scheduled",
+        "venue": "Santiago Bernabéu",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "La Liga 2026",
+        "slug": "la-liga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-la-liga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
+      }
+    },
+    {
+      "home_team": {
         "source_id": "ge-team-2652",
         "slug": "malaga-2652",
         "name": "Málaga",
@@ -363,15 +437,64 @@
         "abbreviation": "MLG",
         "crest_url": "https://s.sde.globo.com/media/organizations/2026/07/29/malaga-svg-81892.svg"
       },
+      "away_team": {
+        "source_id": "ge-team-3685",
+        "slug": "elche-3685",
+        "name": "Elche",
+        "short_name": "ELC",
+        "abbreviation": "ELC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/03/Elche_CF.svg"
+      },
       "match": {
-        "source_id": "ge-match-353844",
-        "date": "20-12-2026 10:00",
-        "status": "finished",
-        "venue": "Vallecas",
+        "source_id": "ge-match-353851",
+        "date": "03-01-2027 14:30",
+        "status": "scheduled",
+        "venue": "La Rosaleda",
         "phase": "",
         "round": "",
-        "home_score": 3,
-        "away_score": 2,
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "La Liga 2026",
+        "slug": "la-liga-2026",
+        "season": "2026",
+        "group": "Campeonatos internacionais 2026/2027",
+        "sport": "football",
+        "source_id": "ge-api-la-liga-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-2651",
+        "slug": "racing-santander-2651",
+        "name": "Racing Santander",
+        "short_name": "RAC",
+        "abbreviation": "RAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Racing_de_Santander.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2643",
+        "slug": "athletic-bilbao-2643",
+        "name": "Athletic Bilbao",
+        "short_name": "ATH",
+        "abbreviation": "ATH",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Athletic_Club_Bilbao.svg"
+      },
+      "match": {
+        "source_id": "ge-match-353852",
+        "date": "03-01-2027 14:30",
+        "status": "scheduled",
+        "venue": "El Sardinero",
+        "phase": "",
+        "round": "",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -397,121 +520,6 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/18/Celta_de_Vigo.svg"
       },
       "away_team": {
-        "source_id": "ge-team-2615",
-        "slug": "atletico-de-madrid-2615",
-        "name": "Atlético de Madrid",
-        "short_name": "ATL",
-        "abbreviation": "ATL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/06/26/Atletico_Madrid_2025.svg"
-      },
-      "match": {
-        "source_id": "ge-match-353839",
-        "date": "20-12-2026 12:15",
-        "status": "finished",
-        "venue": "Balaídos",
-        "phase": "",
-        "round": "",
-        "home_score": 0,
-        "away_score": 2,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "La Liga 2026",
-        "slug": "la-liga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-la-liga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4356",
-        "slug": "alaves-4356",
-        "name": "Alavés",
-        "short_name": "ALV",
-        "abbreviation": "ALV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/12/Alavés_SVG.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-3685",
-        "slug": "elche-3685",
-        "name": "Elche",
-        "short_name": "ELC",
-        "abbreviation": "ELC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/03/Elche_CF.svg"
-      },
-      "match": {
-        "source_id": "ge-match-353837",
-        "date": "20-12-2026 14:30",
-        "status": "finished",
-        "venue": "Mendizorrotza",
-        "phase": "",
-        "round": "",
-        "home_score": 2,
-        "away_score": 0,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "La Liga 2026",
-        "slug": "la-liga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-la-liga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-2641",
-        "slug": "getafe-2641",
-        "name": "Getafe",
-        "short_name": "GET",
-        "abbreviation": "GET",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2024/09/24/Getafe.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2654",
-        "slug": "levante-2654",
-        "name": "Levante",
-        "short_name": "LEV",
-        "abbreviation": "LEV",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/07/03/Levante.svg"
-      },
-      "match": {
-        "source_id": "ge-match-353842",
-        "date": "20-12-2026 14:30",
-        "status": "finished",
-        "venue": "Coliseum Alfonso Pérez",
-        "phase": "",
-        "round": "",
-        "home_score": 1,
-        "away_score": 0,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "La Liga 2026",
-        "slug": "la-liga-2026",
-        "season": "2026",
-        "group": "Campeonatos internacionais 2026/2027",
-        "sport": "football",
-        "source_id": "ge-api-la-liga-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/"
-      }
-    },
-    {
-      "home_team": {
         "source_id": "ge-team-2645",
         "slug": "deportivo-la-coruna-2645",
         "name": "Deportivo La Coruña",
@@ -519,26 +527,18 @@
         "abbreviation": "DEP",
         "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Deportivo_La_Coruna_hNscHrp.svg"
       },
-      "away_team": {
-        "source_id": "ge-team-2637",
-        "slug": "real-madrid-2637",
-        "name": "Real Madrid",
-        "short_name": "MAD",
-        "abbreviation": "MAD",
-        "crest_url": "https://s.sde.globo.com/media/teams/2018/03/12/real-madrid.svg"
-      },
       "match": {
-        "source_id": "ge-match-353840",
-        "date": "20-12-2026 17:00",
-        "status": "finished",
-        "venue": "Riazor",
+        "source_id": "ge-match-353848",
+        "date": "03-01-2027 17:00",
+        "status": "scheduled",
+        "venue": "Balaídos",
         "phase": "",
         "round": "",
-        "home_score": 0,
-        "away_score": 3,
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
-        "ge_match_url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/jogo/20-12-2026/Deportivolacoruna-realmadrid.ghtml"
+        "ge_match_url": ""
       },
       "competition": {
         "name": "La Liga 2026",
@@ -553,14 +553,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-2643",
-        "slug": "athletic-bilbao-2643",
-        "name": "Athletic Bilbao",
-        "short_name": "ATH",
-        "abbreviation": "ATH",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/14/Athletic_Club_Bilbao.svg"
-      },
-      "away_team": {
         "source_id": "ge-team-2939",
         "slug": "betis-2939",
         "name": "Betis",
@@ -568,15 +560,23 @@
         "abbreviation": "BET",
         "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/15/Real_betis_logo.svg"
       },
+      "away_team": {
+        "source_id": "ge-team-4356",
+        "slug": "alaves-4356",
+        "name": "Alavés",
+        "short_name": "ALV",
+        "abbreviation": "ALV",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/04/12/Alavés_SVG.svg"
+      },
       "match": {
-        "source_id": "ge-match-353838",
-        "date": "21-12-2026 17:00",
-        "status": "finished",
-        "venue": "San Mamés",
+        "source_id": "ge-match-353847",
+        "date": "04-01-2027 17:00",
+        "status": "scheduled",
+        "venue": "La Cartuja de Sevilla",
         "phase": "",
         "round": "",
-        "home_score": 2,
-        "away_score": 1,
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""

@@ -1,9 +1,91 @@
 {
-  "generated_at": "22-12-2026 04:22:06",
+  "generated_at": "22-12-2026 12:13:25",
   "timezone": "UTC-3",
   "date": "22-12-2026",
-  "total": 3,
+  "total": 5,
   "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-4669",
+        "slug": "los-angeles-lakers-4669",
+        "name": "Los Angeles Lakers",
+        "short_name": "LAL",
+        "abbreviation": "LAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/los-angeles-lakers-78133.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4667",
+        "slug": "indiana-pacers-4667",
+        "name": "Indiana Pacers",
+        "short_name": "IND",
+        "abbreviation": "IND",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/indiana-pacers-78131.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358412",
+        "date": "22-12-2026 00:00",
+        "status": "finished",
+        "venue": "The Crypt",
+        "phase": "Temporada regular",
+        "round": "59ª rodada",
+        "home_score": 109,
+        "away_score": 108,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4668",
+        "slug": "los-angeles-clippers-4668",
+        "name": "Los Angeles Clippers",
+        "short_name": "LAC",
+        "abbreviation": "LAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/los-angeles-clippers-78132.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4665",
+        "slug": "denver-nuggets-4665",
+        "name": "Denver Nuggets",
+        "short_name": "DEN",
+        "abbreviation": "DEN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/20/denver-nuggets-78297.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358413",
+        "date": "22-12-2026 00:30",
+        "status": "finished",
+        "venue": "Intuit Dome",
+        "phase": "Temporada regular",
+        "round": "59ª rodada",
+        "home_score": 88,
+        "away_score": 126,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
     {
       "home_team": {
         "source_id": "ge-team-9104",
