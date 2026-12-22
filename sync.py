@@ -287,7 +287,7 @@ def main() -> None:
         futures = {pool.submit(sync_one, comp, now_iso, today_ymd): comp["key"] for comp in all_comps}
         for fut in as_completed(futures):
             try:
-                result = fut.result(timeout=45)
+                result = fut.result(timeout=90)
             except Exception as exc:
                 print(f"[sync] TIMEOUT/ERRO em {futures.get(fut)}: {exc}")
                 result = None

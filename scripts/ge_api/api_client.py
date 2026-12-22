@@ -546,6 +546,8 @@ class GeSportsApiClient:
         phase = ""
         season = str(comp.get("season") or "2026")
 
+        modern_phase_slug = ""
+        modern_tabela_id = ""
         # 1. Página moderna (<script id="tabela-context">) + GEQL Persisted Query
         m_ctx = re.search(r'<script\b[^>]*\bid=["\']tabela-context["\'][^>]*>(.*?)</script\s*>', html, re.I | re.S)
         if m_ctx:
@@ -558,6 +560,11 @@ class GeSportsApiClient:
                 if m_yr:
                     season = m_yr.group(1)
                 phase = str((ed.get("currentPhase") or {}).get("name") or "")
+                modern_phase_slug = str((ed.get("currentPhase") or {}).get("slug") or "")
+                for cand_id in (ed.get("id"), st.get("id"), ctx.get("tabelaId"), ctx.get("tabela_id")):
+                    if isinstance(cand_id, str) and re.match(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$", cand_id, re.I):
+                        modern_tabela_id = cand_id
+                        break
                 self._collect_modern_standings(st, standings, season)
                 self._collect_matches_recursive(ctx, found, teams, phase=phase)
                 self._collect_rounds_via_geql(ctx, st, ed, found, teams, captured_endpoints, phase)
@@ -565,7 +572,8 @@ class GeSportsApiClient:
                 print(f"[ge-modern] Erro em {comp['key']}: {exc}")
 
         # 2. Página clássica (<script> com listaJogos / classificacao / fase) + API REST clássica
-        if not m_ctx or len(found) == 0:
+        # Também roda como fallback se o modo moderno trouxe apenas 1 rodada (<= 15 jogos)
+        if not m_ctx or len(found) <= 15:
             scripts_blob = "\n".join(re.findall(r"<script\b[^>]*>(.*?)</script\s*>", html, re.I | re.S))
             fase_obj = self._extract_embedded_json(scripts_blob, "fase")
             cls_obj = self._extract_embedded_json(scripts_blob, "classificacao")
@@ -603,10 +611,14 @@ class GeSportsApiClient:
                 )
                 if m_uuid:
                     tabela_id = m_uuid.group(1)
+                elif modern_tabela_id:
+                    tabela_id = modern_tabela_id
                 if isinstance(fase_obj, dict) and fase_obj.get("slug"):
                     fase_slug = str(fase_obj["slug"])
                 elif isinstance(cls_obj, dict) and isinstance(cls_obj.get("fase"), dict) and cls_obj["fase"].get("slug"):
                     fase_slug = str(cls_obj["fase"]["slug"])
+                elif modern_phase_slug:
+                    fase_slug = modern_phase_slug
 
             if tabela_id and fase_slug:
                 bulk_url = f"https://api.globoesporte.globo.com/tabela/{tabela_id}/fase/{fase_slug}/jogos/"
@@ -661,12 +673,16 @@ class GeSportsApiClient:
         captured_endpoints: List[str],
         phase: str,
     ) -> None:
-        ml_m0 = (ctx.get("getMatchListData", {}).get("body", {}).get("matches") or [{}])[0]
-        ed_slug = str(ed.get("slug") or "").strip()
-        champ_slug = str((ed.get("championship") or {}).get("slug") or "").strip()
-        sport_slug = str((st.get("sport") or {}).get("slug") or "futebol").strip()
-        mod_slug = str((st.get("modality") or {}).get("slug") or ("futebol_de_campo" if sport_slug == "futebol" else sport_slug)).strip()
-        cat_slug = str((st.get("category") or {}).get("slug") or "profissional").strip()
+        ml_block = ctx.get("getMatchListData") or {}
+        ml_vars = (ml_block.get("variables") or {}).get("multisportMatchesByPhaseFilter") or ml_block.get("variables") or {}
+        st_vars = (ctx.get("getStandingData") or {}).get("variables") or {}
+        ml_matches = (ml_block.get("body") or {}).get("matches") or []
+        ml_m0 = ml_matches[0] if ml_matches and isinstance(ml_matches[0], dict) else {}
+        ed_slug = str(ed.get("slug") or ml_vars.get("championshipEditionSlug") or st_vars.get("championshipEditionSlug") or "").strip()
+        champ_slug = str((ed.get("championship") or {}).get("slug") or ml_vars.get("championshipSlug") or st_vars.get("championshipSlug") or "").strip()
+        sport_slug = str((st.get("sport") or {}).get("slug") or ml_vars.get("sportSlug") or "futebol").strip()
+        mod_slug = str((st.get("modality") or {}).get("slug") or ml_vars.get("modalitySlug") or ("futebol_de_campo" if sport_slug == "futebol" else sport_slug)).strip()
+        cat_slug = str((st.get("category") or {}).get("slug") or ml_vars.get("categorySlug") or "profissional").strip()
 
         phase_slugs: List[str] = []
         for cand in [ml_m0.get("phaseSlug"), (ed.get("currentPhase") or {}).get("slug")] + [
@@ -725,7 +741,10 @@ class GeSportsApiClient:
                         break
                     continue
                 try:
-                    data = r_res.json().get("data")
+                    jbody = r_res.json()
+                    data = jbody.get("data")
+                    if not data and r == 2 and jbody.get("errors"):
+                        print(f"[geql] {ed_slug} r={r} errors={str(jbody.get('errors'))[:160]}")
                 except Exception:
                     data = None
                 before = len(found)

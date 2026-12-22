@@ -3,66 +3,871 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GE Sports API — Em Tempo Real e Competições</title>
+  <title>GE Sports API — Central em Tempo Real</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
+    :root {
+      --navy-950: #071242;
+      --navy-900: #0D1D61;
+      --blue-600: #0000DC;
+      --blue-700: #0000B0;
+      --red-600: #FA1414;
+      --green-600: #008037;
+      --bg: #F8FAFD;
+      --surface: #FFFFFF;
+      --border: #E2E8F0;
+      --border-strong: #CBD5E1;
+      --text: #0F172A;
+      --muted: #64748B;
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-sm: 0 1px 2px rgba(7, 18, 66, 0.05);
+      --shadow-md: 0 8px 24px rgba(7, 18, 66, 0.08);
+    }
+
     * { box-sizing: border-box; }
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 1080px; margin: 28px auto; padding: 0 18px; color: #0f172a; background: #fff; }
-    h1 { font-size: 1.65rem; margin: 0 0 0.25rem; color: #071242; }
-    h2 { font-size: 1.1rem; margin: 1.5rem 0 0.75rem; color: #071242; display: flex; align-items: center; gap: 8px; }
-    .meta { color: #64748b; font-size: 0.9rem; margin-bottom: 1rem; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-    .meta a { color: #0000DC; text-decoration: none; font-weight: 600; }
-    .dot { width: 9px; height: 9px; border-radius: 50%; background: #FA1414; display: inline-block; animation: pulse 1.4s infinite; }
-    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    .live-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; margin-bottom: 1.5rem; }
-    .match-card { border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 14px; background: #fff; }
-    .match-card.is-live { border-color: #FA1414; background: #fff8f8; }
-    .match-head { display: flex; justify-content: space-between; align-items: center; font-size: 0.76rem; color: #64748b; margin-bottom: 8px; gap: 8px; }
-    .pill { padding: 2px 8px; border-radius: 999px; font-weight: 700; font-size: 0.7rem; text-transform: uppercase; }
-    .pill-live { background: #FA1414; color: #fff; }
-    .pill-sched { background: #e2e8f0; color: #334155; }
-    .pill-fin { background: #dcfce7; color: #166534; }
-    .match-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; font-weight: 600; font-size: 0.9rem; }
-    .team { display: flex; align-items: center; gap: 6px; min-width: 0; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 65%, #122984 100%);
+      color: #fff;
+      padding: 28px 20px 64px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 88% 15%, rgba(0, 128, 55, 0.28), transparent 42%),
+                  radial-gradient(circle at 12% 90%, rgba(0, 0, 220, 0.25), transparent 45%);
+      pointer-events: none;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+    }
+    .brand-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #E2E8F0;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(1.45rem, 2.5vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .hero-sub {
+      margin: 6px 0 0;
+      color: rgba(226, 232, 240, 0.88);
+      font-size: 0.92rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .sync-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .sync-status-pill.running {
+      background: rgba(250, 20, 20, 0.22);
+      border-color: rgba(250, 20, 20, 0.55);
+      color: #FECACA;
+    }
+    .sync-status-pill.ok {
+      background: rgba(0, 128, 55, 0.28);
+      border-color: rgba(74, 222, 128, 0.45);
+      color: #DCFCE7;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.65; cursor: not-allowed; }
+    .btn-light {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.24);
+      color: #fff;
+    }
+    .btn-light:hover:not(:disabled) { background: rgba(255, 255, 255, 0.22); }
+    .btn-accent {
+      background: var(--green-600);
+      color: #fff;
+      box-shadow: 0 6px 16px rgba(0, 128, 55, 0.35);
+    }
+    .btn-accent:hover:not(:disabled) { background: #006B2E; }
+    .btn-primary {
+      background: var(--blue-600);
+      color: #fff;
+    }
+    .btn-primary:hover:not(:disabled) { background: var(--blue-700); }
+    .btn-outline {
+      background: #fff;
+      border-color: var(--border-strong);
+      color: var(--navy-950);
+    }
+    .btn-outline:hover:not(:disabled) { background: #F1F5F9; }
+    .btn-sm {
+      padding: 6px 10px;
+      font-size: 0.78rem;
+      border-radius: 8px;
+    }
+    .icon-spin { animation: spin 0.85s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* Main Container */
+    .container {
+      max-width: 1180px;
+      margin: -38px auto 48px;
+      padding: 0 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .kpi-card.kpi-live {
+      border-color: rgba(250, 20, 20, 0.28);
+      background: linear-gradient(180deg, #FFFBFB 0%, #FFFFFF 100%);
+    }
+    .kpi-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .kpi-value {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--navy-950);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .kpi-card.kpi-live .kpi-value { color: var(--red-600); }
+    .kpi-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Endpoints & Meta Bar */
+    .meta-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .meta-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .meta-left strong { color: var(--navy-950); }
+    .endpoints {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .ep-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--blue-600);
+      background: #EEF2FF;
+      border: 1px solid #DBEAFE;
+      padding: 5px 10px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    .ep-chip:hover { background: #E0E7FF; }
+    .ep-copy {
+      border: none;
+      background: transparent;
+      color: var(--navy-950);
+      cursor: pointer;
+      padding: 0 2px;
+      font-size: 0.78rem;
+      opacity: 0.7;
+    }
+    .ep-copy:hover { opacity: 1; }
+
+    /* Section Header */
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin: 28px 0 14px;
+    }
+    .section-title {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy-950);
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      letter-spacing: -0.01em;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--red-600);
+      display: inline-block;
+      box-shadow: 0 0 0 0 rgba(250, 20, 20, 0.55);
+      animation: pulse 1.6s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(250, 20, 20, 0.55); }
+      70% { box-shadow: 0 0 0 8px rgba(250, 20, 20, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(250, 20, 20, 0); }
+    }
+
+    /* Filter Pills */
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .filter-pill {
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .filter-pill:hover { border-color: var(--navy-950); color: var(--navy-950); }
+    .filter-pill.active {
+      background: var(--navy-950);
+      border-color: var(--navy-950);
+      color: #fff;
+    }
+    .filter-pill.active-live {
+      background: var(--red-600);
+      border-color: var(--red-600);
+      color: #fff;
+    }
+
+    /* Live Match Grid */
+    .live-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 12px;
+    }
+    .match-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+    .match-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+    .match-card.is-live {
+      border-color: rgba(250, 20, 20, 0.45);
+      background: linear-gradient(180deg, #FFF7F7 0%, #FFFFFF 55%);
+    }
+    .match-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .match-comp {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .pill {
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.69rem;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .pill-live { background: var(--red-600); color: #fff; }
+    .pill-sched { background: #F1F5F9; color: #334155; }
+    .pill-fin { background: #DCFCE7; color: #166534; }
+    .match-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--navy-950);
+    }
+    .team {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
     .team.away { justify-content: flex-end; text-align: right; }
-    .team img { width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; }
-    .team span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .score { font-size: 1.05rem; font-weight: 800; color: #071242; white-space: nowrap; padding: 2px 8px; background: #f1f5f9; border-radius: 6px; }
-    .empty { color: #64748b; font-size: 0.9rem; padding: 14px; border: 1px dashed #cbd5e1; border-radius: 10px; }
-    input[type="search"] { width: 100%; max-width: 440px; padding: 9px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; margin-bottom: 1rem; }
+    .team img {
+      width: 26px;
+      height: 26px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+    .team-fallback {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #EEF2FF;
+      color: var(--navy-950);
+      font-size: 0.68rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .team span {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .score {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--navy-950);
+      white-space: nowrap;
+      padding: 4px 10px;
+      background: #F1F5F9;
+      border-radius: 8px;
+      min-width: 56px;
+      text-align: center;
+    }
+    .match-card.is-live .score {
+      background: #FEE2E2;
+      color: #B91C1C;
+    }
+    .empty {
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 22px;
+      border: 1px dashed var(--border-strong);
+      border-radius: 14px;
+      text-align: center;
+    }
+
+    /* Catalog Panel */
+    .catalog-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    .catalog-toolbar {
+      padding: 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      background: #FCFDFE;
+    }
+    .search-box {
+      position: relative;
+      flex: 1 1 280px;
+      max-width: 440px;
+    }
+    .search-box svg {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 10px 12px 10px 38px;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--text);
+      background: #fff;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .search-box input:focus {
+      border-color: var(--blue-600);
+      box-shadow: 0 0 0 3px rgba(0, 0, 220, 0.1);
+    }
+
     .table-wrap { overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
-    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #e5e7eb; }
-    th { background: #f8fafc; font-weight: 600; color: #071242; }
-    a { color: #0000DC; text-decoration: none; font-weight: 600; }
-    a:hover { text-decoration: underline; }
-    .badge { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 0.76rem; background: #f1f5f9; color: #334155; }
-    .badge-live { background: #fee2e2; color: #b91c1c; font-weight: 700; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 11px 14px;
+      border-bottom: 1px solid #EEF2F6;
+      white-space: nowrap;
+    }
+    th {
+      background: #F8FAFC;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    tbody tr:hover { background: #F8FAFD; }
+    td.comp-name {
+      font-weight: 700;
+      color: var(--navy-950);
+      white-space: normal;
+      min-width: 200px;
+    }
+    td.num {
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+      color: #334155;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      background: #F1F5F9;
+      color: #334155;
+    }
+    .badge-pb {
+      background: #DCFCE7;
+      color: #166534;
+    }
+    .badge-live {
+      background: #FEE2E2;
+      color: #B91C1C;
+      font-weight: 700;
+    }
+    .ep-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .json-link {
+      color: var(--blue-600);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+    .json-link:hover { text-decoration: underline; }
+    .copy-mini {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      border-radius: 6px;
+      padding: 3px 7px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .copy-mini:hover {
+      border-color: var(--blue-600);
+      color: var(--blue-600);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      background: var(--navy-950);
+      color: #fff;
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: 0 12px 32px rgba(7, 18, 66, 0.28);
+      z-index: 1000;
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      max-width: 360px;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    .toast.toast-ok { background: var(--green-600); }
+    .toast.toast-err { background: #B91C1C; }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 18, 66, 0.55);
+      backdrop-filter: blur(3px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 900;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #fff;
+      border-radius: 18px;
+      max-width: 480px;
+      width: 100%;
+      padding: 22px;
+      box-shadow: 0 24px 48px rgba(7, 18, 66, 0.25);
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .modal-head h3 {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--navy-950);
+    }
+    .modal-close {
+      border: none;
+      background: #F1F5F9;
+      color: var(--navy-950);
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .modal p {
+      margin: 0 0 14px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .modal-box {
+      background: #F8FAFD;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+    .modal-box label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy-950);
+      margin-bottom: 6px;
+    }
+    .modal-box input {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      margin-bottom: 10px;
+    }
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: flex-end;
+    }
+
+    @media (max-width: 900px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .hero { padding: 22px 14px 56px; }
+      .container { padding: 0 14px; }
+      .kpi-grid { gap: 10px; }
+      .kpi-card { padding: 13px 14px; }
+      .kpi-value { font-size: 1.45rem; }
+      .live-grid { grid-template-columns: 1fr; }
+      .hero-actions { width: 100%; }
+      .hero-actions .btn { flex: 1 1 auto; }
+    }
   </style>
 </head>
 <body>
-  <h1>GE Sports API</h1>
-  <div class="meta">
-    <span id="updated">Carregando catálogo completo...</span>
-    <a href="./api/live.json">api/live.json</a> ·
-    <a href="./api/today.json">api/today.json</a> ·
-    <a href="./api/index.json">api/index.json</a>
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="brand-kicker">
+          <span class="dot" style="width:7px;height:7px;"></span>
+          GE Sports API · Blog Anderson Souza
+        </div>
+        <h1>Central de Dados Esportivos</h1>
+        <div class="hero-sub">
+          <span id="updated-hero">Carregando catálogo completo...</span>
+          <span id="wf-status" class="sync-status-pill" title="Status do workflow no GitHub Actions">Actions: verificando...</span>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <button type="button" id="btn-reload" class="btn btn-light" title="Recarregar JSONs publicados sem cache">
+          <svg id="icon-reload" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+          <span>Recarregar dados</span>
+        </button>
+        <button type="button" id="btn-force-sync" class="btn btn-accent" title="Disparar nova coleta no GE via GitHub Actions">
+          <svg id="icon-sync" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span>Forçar busca no GE</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="kpi-grid" aria-label="Resumo da API">
+      <div class="kpi-card">
+        <span class="kpi-label">Competições</span>
+        <span class="kpi-value" id="kpi-comps">—</span>
+        <span class="kpi-sub">Catálogo ativo no feed</span>
+      </div>
+      <div class="kpi-card kpi-live">
+        <span class="kpi-label"><span class="dot" style="width:8px;height:8px;"></span> Em tempo real</span>
+        <span class="kpi-value" id="kpi-live">—</span>
+        <span class="kpi-sub">Partidas em andamento</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Jogos hoje</span>
+        <span class="kpi-value" id="kpi-today">—</span>
+        <span class="kpi-sub">Programação do dia (UTC-3)</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Total de jogos</span>
+        <span class="kpi-value" id="kpi-total">—</span>
+        <span class="kpi-sub">Rodadas e tabelas indexadas</span>
+      </div>
+    </section>
+
+    <section class="meta-bar" aria-label="Endpoints principais">
+      <div class="meta-left">
+        <span>Atualizado (UTC-3): <strong id="updated-time">—</strong></span>
+        <span>·</span>
+        <span id="auto-refresh-label">Auto-reload em 60s</span>
+      </div>
+      <div class="endpoints">
+        <span class="ep-chip"><a href="./api/live.json" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">api/live.json</a><button type="button" class="ep-copy" data-copy="./api/live.json" title="Copiar URL">⧉</button></span>
+        <span class="ep-chip"><a href="./api/today.json" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">api/today.json</a><button type="button" class="ep-copy" data-copy="./api/today.json" title="Copiar URL">⧉</button></span>
+        <span class="ep-chip"><a href="./api/index.json" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">api/index.json</a><button type="button" class="ep-copy" data-copy="./api/index.json" title="Copiar URL">⧉</button></span>
+        <span class="ep-chip"><a href="./api/vmix/index.json" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">api/vmix/index.json</a><button type="button" class="ep-copy" data-copy="./api/vmix/index.json" title="Copiar URL">⧉</button></span>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <h2 class="section-title"><span class="dot"></span> Jogos em tempo real e de hoje</h2>
+      <div class="pills" id="match-filters">
+        <button type="button" class="filter-pill active" data-mf="all">Todos (<span id="cnt-m-all">0</span>)</button>
+        <button type="button" class="filter-pill" data-mf="live">Em tempo real (<span id="cnt-m-live">0</span>)</button>
+        <button type="button" class="filter-pill" data-mf="scheduled">Agendados (<span id="cnt-m-sched">0</span>)</button>
+        <button type="button" class="filter-pill" data-mf="finished">Encerrados (<span id="cnt-m-fin">0</span>)</button>
+      </div>
+    </div>
+    <div id="live-box" class="empty">Carregando jogos em tempo real...</div>
+
+    <div class="section-head">
+      <h2 class="section-title">Todas as competições</h2>
+      <div class="pills" id="comp-filters">
+        <button type="button" class="filter-pill active" data-cf="all">Todas</button>
+        <button type="button" class="filter-pill" data-cf="paraiba">Paraíba</button>
+        <button type="button" class="filter-pill" data-cf="live">Com jogo agora</button>
+        <button type="button" class="filter-pill" data-cf="principais">Principais</button>
+        <button type="button" class="filter-pill" data-cf="estaduais">Estaduais</button>
+      </div>
+    </div>
+
+    <section class="catalog-card">
+      <div class="catalog-toolbar">
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="search" id="q" placeholder="Filtrar campeonato ou grupo (ex.: Paraibano, Brasileirão, Copa do Brasil)...">
+        </div>
+        <span id="table-count" style="font-size:0.82rem;font-weight:700;color:var(--muted);">0 competições exibidas</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Campeonato</th>
+              <th>Grupo</th>
+              <th>Em tempo real</th>
+              <th>Jogos</th>
+              <th>Times</th>
+              <th>Tabelas</th>
+              <th>Endpoint JSON</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="sync-modal" role="dialog" aria-modal="true" aria-labelledby="sync-modal-title">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="sync-modal-title">Forçar busca no GE (GitHub Actions)</h3>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Fechar">×</button>
+      </div>
+      <p>Como esta página roda no GitHub Pages, você pode disparar uma nova coleta agora mesmo abrindo o GitHub Actions em 1 clique ou configurando um token local do GitHub para acionar direto daqui.</p>
+
+      <div class="modal-box">
+        <a class="btn btn-primary" style="width:100%;" href="https://github.com/andersoncgpb1/ge-sports-api/actions/workflows/sync-ge.yml" target="_blank" rel="noopener">
+          Abrir GitHub Actions → Run workflow
+        </a>
+      </div>
+
+      <div class="modal-box">
+        <label for="gh-token-input">Disparo direto com 1 clique (opcional — salvo apenas neste navegador)</label>
+        <input type="password" id="gh-token-input" placeholder="Cole seu GitHub Token (permissão Actions: Read and write)">
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="btn-clear-token">Remover token</button>
+          <button type="button" class="btn btn-accent btn-sm" id="btn-save-and-run">Salvar e forçar busca agora</button>
+        </div>
+      </div>
+    </div>
   </div>
 
-  <h2><span class="dot"></span> Jogos em tempo real e de hoje</h2>
-  <div id="live-box" class="empty">Carregando jogos em tempo real...</div>
-
-  <h2>Todas as competições</h2>
-  <input type="search" id="q" placeholder="Filtrar campeonato ou grupo (ex.: Paraibano, Copa do Brasil, Premier League)...">
-  <div class="table-wrap">
-    <table>
-      <thead><tr><th>Campeonato</th><th>Grupo</th><th>Em tempo real</th><th>Jogos</th><th>Times</th><th>Tabelas</th><th>Endpoint JSON</th></tr></thead>
-      <tbody id="rows"></tbody>
-    </table>
-  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
+    const GH_OWNER = 'andersoncgpb1';
+    const GH_REPO = 'ge-sports-api';
+    const GH_WORKFLOW = 'sync-ge.yml';
+    const GH_TOKEN_KEY = 'ge_sports_api_gh_token_v1';
+
     let allRows = [];
-    function esc(s) { return String(s || '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+    let allMatches = [];
+    let activeMatchFilter = 'all';
+    let activeCompFilter = 'all';
+    let refreshSeconds = 60;
+    let pollTimer = null;
+
+    function esc(s) {
+      return String(s || '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    }
+
+    function showToast(msg, type) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.className = 'toast show' + (type === 'ok' ? ' toast-ok' : (type === 'err' ? ' toast-err' : ''));
+      clearTimeout(el._t);
+      el._t = setTimeout(() => { el.className = 'toast'; }, 3600);
+    }
+
     function fmtBrDateTime(raw) {
       const s = String(raw || '').trim();
       if (!s) return '—';
@@ -78,6 +883,7 @@
       }
       return s;
     }
+
     function fmtMatchTime(raw) {
       const s = String(raw || '').trim();
       if (!s) return 'Agendado';
@@ -87,15 +893,50 @@
       if (mIso) return `${mIso[3]}-${mIso[2]}-${mIso[1]} ${mIso[4]}`;
       return s;
     }
-    function renderMatches(items) {
+
+    function initials(name) {
+      return String(name || '?').trim().slice(0, 2).toUpperCase();
+    }
+
+    function teamLogoHtml(team) {
+      if (team && team.crest) {
+        return `<img src="${esc(team.crest)}" alt="" loading="lazy" onerror="this.style.display='none'">`;
+      }
+      return `<span class="team-fallback">${esc(initials(team && team.name))}</span>`;
+    }
+
+    function renderMatches() {
       const box = document.getElementById('live-box');
-      if (!items || !items.length) {
+      const liveItems = allMatches.filter(r => {
+        const st = String((r.match || {}).status || '').toLowerCase();
+        return st === 'live' || st === 'halftime';
+      });
+      const schedItems = allMatches.filter(r => {
+        const st = String((r.match || {}).status || 'scheduled').toLowerCase();
+        return st !== 'live' && st !== 'halftime' && st !== 'finished';
+      });
+      const finItems = allMatches.filter(r => String((r.match || {}).status || '').toLowerCase() === 'finished');
+
+      document.getElementById('cnt-m-all').textContent = allMatches.length;
+      document.getElementById('cnt-m-live').textContent = liveItems.length;
+      document.getElementById('cnt-m-sched').textContent = schedItems.length;
+      document.getElementById('cnt-m-fin').textContent = finItems.length;
+
+      let list = allMatches;
+      if (activeMatchFilter === 'live') list = liveItems;
+      else if (activeMatchFilter === 'scheduled') list = schedItems;
+      else if (activeMatchFilter === 'finished') list = finItems;
+
+      if (!list.length) {
         box.className = 'empty';
-        box.textContent = 'Nenhum jogo em tempo real ou programado para hoje no momento.';
+        box.textContent = activeMatchFilter === 'live'
+          ? 'Nenhum jogo em tempo real neste momento.'
+          : 'Nenhum jogo encontrado para este filtro hoje.';
         return;
       }
+
       box.className = 'live-grid';
-      box.innerHTML = items.slice(0, 36).map(row => {
+      box.innerHTML = list.slice(0, 48).map(row => {
         const m = row.match || {};
         const ht = row.home_team || {};
         const at = row.away_team || {};
@@ -107,38 +948,259 @@
         const score = (m.home_score !== null && m.home_score !== undefined && m.away_score !== null && m.away_score !== undefined)
           ? `${m.home_score} × ${m.away_score}` : '×';
         return `<article class="match-card ${isLive ? 'is-live' : ''}">
-          <div class="match-head"><span>${esc(c.name || '')}</span><span class="pill ${pillCls}">${esc(pillTxt)}</span></div>
+          <div class="match-head">
+            <span class="match-comp">${esc(c.name || '')}</span>
+            <span class="pill ${pillCls}">${esc(pillTxt)}</span>
+          </div>
           <div class="match-row">
-            <div class="team">${ht.crest ? `<img src="${esc(ht.crest)}" alt="">` : ''}<span>${esc(ht.name || '')}</span></div>
+            <div class="team">${teamLogoHtml(ht)}<span>${esc(ht.name || '')}</span></div>
             <div class="score">${esc(score)}</div>
-            <div class="team away"><span>${esc(at.name || '')}</span>${at.crest ? `<img src="${esc(at.crest)}" alt="">` : ''}</div>
+            <div class="team away"><span>${esc(at.name || '')}</span>${teamLogoHtml(at)}</div>
           </div>
         </article>`;
       }).join('');
     }
-    function renderTable(filter) {
-      const f = (filter || '').toLowerCase().trim();
-      const list = f ? allRows.filter(c => (c.name + ' ' + (c.group || '') + ' ' + c.key).toLowerCase().includes(f)) : allRows;
-      document.getElementById('rows').innerHTML = list.map(c =>
-        `<tr><td>${esc(c.name)}</td><td><span class="badge">${esc(c.group || 'GE')}</span></td><td>${c.live ? `<span class="badge badge-live">${c.live} em tempo real</span>` : '0'}</td><td>${c.matches}</td><td>${c.teams}</td><td>${c.standings || 0}</td><td><a href="./api/${esc(c.key)}.json">api/${esc(c.key)}.json</a></td></tr>`
-      ).join('') || '<tr><td colspan="7">Nenhum campeonato encontrado.</td></tr>';
+
+    function renderTable() {
+      const f = (document.getElementById('q').value || '').toLowerCase().trim();
+      let list = allRows.slice();
+
+      if (activeCompFilter === 'paraiba') {
+        list = list.filter(c => (c.name + ' ' + (c.group || '') + ' ' + c.key).toLowerCase().includes('paraib'));
+      } else if (activeCompFilter === 'live') {
+        list = list.filter(c => Number(c.live || 0) > 0);
+      } else if (activeCompFilter === 'principais') {
+        list = list.filter(c => (c.group || '').toLowerCase().includes('principais'));
+      } else if (activeCompFilter === 'estaduais') {
+        list = list.filter(c => (c.group || '').toLowerCase().includes('estadua'));
+      }
+
+      if (f) {
+        list = list.filter(c => (c.name + ' ' + (c.group || '') + ' ' + c.key).toLowerCase().includes(f));
+      }
+
+      document.getElementById('table-count').textContent = `${list.length} de ${allRows.length} competições`;
+      document.getElementById('rows').innerHTML = list.map(c => {
+        const isPb = (c.name + ' ' + (c.group || '') + ' ' + c.key).toLowerCase().includes('paraib');
+        const epPath = `./api/${esc(c.key)}.json`;
+        return `<tr>
+          <td class="comp-name">${esc(c.name)}</td>
+          <td><span class="badge ${isPb ? 'badge-pb' : ''}">${esc(c.group || 'GE')}</span></td>
+          <td>${c.live ? `<span class="badge badge-live">${c.live} em tempo real</span>` : '<span style="color:#94A3B8;">0</span>'}</td>
+          <td class="num">${c.matches || 0}</td>
+          <td class="num">${c.teams || 0}</td>
+          <td class="num">${c.standings || 0}</td>
+          <td>
+            <div class="ep-actions">
+              <a class="json-link" href="${epPath}" target="_blank" rel="noopener">api/${esc(c.key)}.json</a>
+              <button type="button" class="copy-mini" data-copy="${epPath}" title="Copiar URL completa">Copiar</button>
+            </div>
+          </td>
+        </tr>`;
+      }).join('') || '<tr><td colspan="7" style="text-align:center;color:var(--muted);padding:24px;">Nenhum campeonato encontrado para esse filtro.</td></tr>';
     }
-    document.getElementById('q').addEventListener('input', e => renderTable(e.target.value));
-    function loadAll() {
-      const bust = '?_t=' + Math.floor(Date.now() / 60000);
-      fetch('./api/index.json' + bust).then(r => r.json()).then(data => {
+
+    async function fetchWorkflowStatus() {
+      const pill = document.getElementById('wf-status');
+      try {
+        const token = localStorage.getItem(GH_TOKEN_KEY) || '';
+        const headers = { 'Accept': 'application/vnd.github+json' };
+        if (token) headers['Authorization'] = `Bearer ${token}`;
+        const res = await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/runs?per_page=1&_t=${Date.now()}`, { headers, cache: 'no-store' });
+        if (!res.ok) throw new Error('status');
+        const data = await res.json();
+        const run = (data.workflow_runs || [])[0];
+        if (!run) {
+          pill.textContent = 'Actions: sem execuções';
+          pill.className = 'sync-status-pill';
+          return null;
+        }
+        if (run.status === 'in_progress' || run.status === 'queued') {
+          pill.textContent = run.status === 'queued' ? 'Actions: na fila...' : 'Actions: sincronizando no GE...';
+          pill.className = 'sync-status-pill running';
+        } else if (run.conclusion === 'success') {
+          pill.textContent = `Actions: OK (${fmtBrDateTime(run.updated_at).slice(11, 16)})`;
+          pill.className = 'sync-status-pill ok';
+        } else {
+          pill.textContent = `Actions: ${run.conclusion || run.status}`;
+          pill.className = 'sync-status-pill';
+        }
+        return run;
+      } catch {
+        pill.textContent = 'Actions: online';
+        pill.className = 'sync-status-pill';
+        return null;
+      }
+    }
+
+    async function loadAll(manual) {
+      const btn = document.getElementById('btn-reload');
+      const icon = document.getElementById('icon-reload');
+      if (manual) {
+        btn.disabled = true;
+        icon.classList.add('icon-spin');
+      }
+      const bust = '?_t=' + Date.now();
+      try {
+        const [idxRes, todayRes] = await Promise.all([
+          fetch('./api/index.json' + bust, { cache: 'no-store' }),
+          fetch('./api/today.json' + bust, { cache: 'no-store' }).catch(() => null)
+        ]);
+        if (!idxRes.ok) throw new Error('index');
+        const data = await idxRes.json();
         allRows = data.competitions || [];
-        document.getElementById('updated').textContent =
-          `${data.total_competitions || allRows.length} competições · ${data.live_matches || 0} em tempo real · ${data.today_matches || 0} hoje · ${data.total_matches || 0} jogos · Atualizado (UTC-3): ${fmtBrDateTime(data.generated_at)}`;
-        renderTable(document.getElementById('q').value);
-      }).catch(() => { document.getElementById('updated').textContent = 'Execute o workflow Sync GE Sports API no GitHub Actions para gerar os JSONs.'; });
-      fetch('./api/today.json' + bust).then(r => r.ok ? r.json() : null).then(data => {
-        if (data && Array.isArray(data.matches)) renderMatches(data.matches);
-        else renderMatches([]);
-      }).catch(() => renderMatches([]));
+        const updatedFmt = fmtBrDateTime(data.generated_at);
+
+        document.getElementById('kpi-comps').textContent = data.total_competitions || allRows.length;
+        document.getElementById('kpi-live').textContent = data.live_matches || 0;
+        document.getElementById('kpi-today').textContent = data.today_matches || 0;
+        document.getElementById('kpi-total').textContent = data.total_matches || 0;
+        document.getElementById('updated-time').textContent = updatedFmt;
+        document.getElementById('updated-hero').textContent = `Última coleta (UTC-3): ${updatedFmt}`;
+        renderTable();
+
+        if (todayRes && todayRes.ok) {
+          const tData = await todayRes.json();
+          allMatches = Array.isArray(tData.matches) ? tData.matches : [];
+        } else {
+          allMatches = [];
+        }
+        renderMatches();
+        refreshSeconds = 60;
+        if (manual) showToast('Dados recarregados sem cache (UTC-3).', 'ok');
+      } catch {
+        document.getElementById('updated-hero').textContent = 'Execute o workflow Sync GE Sports API no GitHub Actions para gerar os JSONs.';
+        if (manual) showToast('Não foi possível carregar os JSONs agora.', 'err');
+      } finally {
+        if (manual) {
+          btn.disabled = false;
+          icon.classList.remove('icon-spin');
+        }
+      }
+      fetchWorkflowStatus();
     }
-    loadAll();
-    setInterval(loadAll, 60000);
+
+    async function triggerWorkflowDispatch(token) {
+      const btn = document.getElementById('btn-force-sync');
+      const icon = document.getElementById('icon-sync');
+      btn.disabled = true;
+      icon.classList.add('icon-spin');
+      try {
+        const res = await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/dispatches`, {
+          method: 'POST',
+          headers: {
+            'Accept': 'application/vnd.github+json',
+            'Authorization': `Bearer ${token}`,
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({ ref: 'main' })
+        });
+        if (res.status === 204 || res.ok) {
+          showToast('Coleta disparada no GE! Aguardando atualização...', 'ok');
+          closeModal();
+          clearInterval(pollTimer);
+          let tries = 0;
+          pollTimer = setInterval(async () => {
+            tries++;
+            const run = await fetchWorkflowStatus();
+            if (run && run.status === 'completed') {
+              clearInterval(pollTimer);
+              await loadAll(false);
+              showToast('Nova coleta finalizada e dados atualizados!', 'ok');
+            } else if (tries >= 24) {
+              clearInterval(pollTimer);
+            }
+          }, 10000);
+        } else if (res.status === 401 || res.status === 403) {
+          showToast('Token inválido ou sem permissão Actions (Read & Write).', 'err');
+          openModal();
+        } else {
+          showToast(`Erro ao disparar workflow (${res.status}).`, 'err');
+        }
+      } catch {
+        showToast('Falha de rede ao acionar o GitHub Actions.', 'err');
+      } finally {
+        btn.disabled = false;
+        icon.classList.remove('icon-spin');
+      }
+    }
+
+    function openModal() {
+      const saved = localStorage.getItem(GH_TOKEN_KEY) || '';
+      document.getElementById('gh-token-input').value = saved;
+      document.getElementById('sync-modal').classList.add('open');
+    }
+    function closeModal() {
+      document.getElementById('sync-modal').classList.remove('open');
+    }
+
+    document.getElementById('btn-reload').addEventListener('click', () => loadAll(true));
+    document.getElementById('btn-force-sync').addEventListener('click', () => {
+      const token = (localStorage.getItem(GH_TOKEN_KEY) || '').trim();
+      if (token) triggerWorkflowDispatch(token);
+      else openModal();
+    });
+    document.getElementById('modal-close').addEventListener('click', closeModal);
+    document.getElementById('sync-modal').addEventListener('click', e => {
+      if (e.target.id === 'sync-modal') closeModal();
+    });
+    document.getElementById('btn-clear-token').addEventListener('click', () => {
+      localStorage.removeItem(GH_TOKEN_KEY);
+      document.getElementById('gh-token-input').value = '';
+      showToast('Token removido deste navegador.', 'ok');
+    });
+    document.getElementById('btn-save-and-run').addEventListener('click', () => {
+      const tok = document.getElementById('gh-token-input').value.trim();
+      if (!tok) {
+        showToast('Cole um GitHub Token ou use o botão Abrir GitHub Actions.', 'err');
+        return;
+      }
+      localStorage.setItem(GH_TOKEN_KEY, tok);
+      triggerWorkflowDispatch(tok);
+    });
+
+    document.getElementById('q').addEventListener('input', renderTable);
+
+    document.getElementById('match-filters').addEventListener('click', e => {
+      const b = e.target.closest('[data-mf]');
+      if (!b) return;
+      activeMatchFilter = b.dataset.mf;
+      document.querySelectorAll('#match-filters .filter-pill').forEach(p => {
+        p.classList.remove('active', 'active-live');
+      });
+      b.classList.add(activeMatchFilter === 'live' ? 'active-live' : 'active');
+      renderMatches();
+    });
+
+    document.getElementById('comp-filters').addEventListener('click', e => {
+      const b = e.target.closest('[data-cf]');
+      if (!b) return;
+      activeCompFilter = b.dataset.cf;
+      document.querySelectorAll('#comp-filters .filter-pill').forEach(p => p.classList.remove('active'));
+      b.classList.add('active');
+      renderTable();
+    });
+
+    document.addEventListener('click', e => {
+      const btn = e.target.closest('[data-copy]');
+      if (!btn) return;
+      const absUrl = new URL(btn.dataset.copy, window.location.href).href;
+      navigator.clipboard.writeText(absUrl).then(() => {
+        showToast('URL copiada: ' + btn.dataset.copy.replace('./', ''), 'ok');
+      }).catch(() => {
+        showToast('Não foi possível copiar automaticamente.', 'err');
+      });
+    });
+
+    loadAll(false);
+    setInterval(() => {
+      refreshSeconds--;
+      if (refreshSeconds <= 0) {
+        loadAll(false);
+        refreshSeconds = 60;
+      }
+      document.getElementById('auto-refresh-label').textContent = `Auto-reload em ${refreshSeconds}s`;
+    }, 1000);
   </script>
 </body>
 </html>
