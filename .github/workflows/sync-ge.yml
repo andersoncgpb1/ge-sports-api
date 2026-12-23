@@ -106,3 +106,4 @@ jobs:
             python sync.py --live-only
             push_if_changed "chore: live scores update ($i/6)"
           done
+
