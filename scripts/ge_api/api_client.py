@@ -312,13 +312,7 @@ class GeSportsApiClient:
                         venue = vv.strip()
                         break
 
-                raw_url = ""
-                if isinstance(node.get("transmissao"), dict):
-                    raw_url = str(node["transmissao"].get("url") or "")
-                elif isinstance(node.get("transmission"), dict):
-                    raw_url = str(node["transmission"].get("url") or "")
-                if raw_url.startswith("/"):
-                    raw_url = "https://ge.globo.com" + raw_url
+                raw_url = self._extract_match_url_from_node(node)
 
                 key = (
                     f"ge-match-{mid}"
@@ -498,6 +492,182 @@ class GeSportsApiClient:
 
         return "finished" if has_score else "scheduled"
 
+
+    @staticmethod
+    def _extract_match_url_from_node(node: Dict[str, Any]) -> str:
+        candidates: List[str] = []
+        for k in ("transmissao", "transmission", "broadcast"):
+            obj = node.get(k)
+            if isinstance(obj, dict):
+                for sk in ("url", "permalink", "canonicalUrl", "matchUrl"):
+                    v = obj.get(sk)
+                    if isinstance(v, str) and v.strip():
+                        candidates.append(v.strip())
+                sub = obj.get("broadcast")
+                if isinstance(sub, dict) and isinstance(sub.get("url"), str):
+                    candidates.append(sub["url"].strip())
+            elif isinstance(obj, str) and obj.strip():
+                candidates.append(obj.strip())
+        for k in ("url_transmissao", "matchUrl", "permalink", "canonicalUrl", "editorialUrl", "url"):
+            v = node.get(k)
+            if isinstance(v, str) and v.strip():
+                candidates.append(v.strip())
+        for u in candidates:
+            if u.startswith("//"):
+                u = "https:" + u
+            elif u.startswith("/"):
+                u = "https://ge.globo.com" + u
+            u = re.sub(r"^https?://globoesporte\.globo\.com/", "https://ge.globo.com/", u, flags=re.I)
+            if re.match(r"^https://ge\.globo\.com/.+/jogo/\d{2}-\d{2}-\d{4}/[a-z0-9_-]+\.ghtml$", u, re.I):
+                return u
+        return ""
+
+    @classmethod
+    def _extract_html_match_urls(cls, html: str) -> List[tuple]:
+        out: List[tuple] = []
+        seen = set()
+        for m in re.finditer(
+            r'(?:https?:)?//(?:ge|globoesporte)\.globo\.com/([a-z0-9/_-]+/jogo/(\d{2}-\d{2}-\d{4})/([a-z0-9_-]+)\.ghtml)',
+            html.replace("\\/", "/"),
+            re.I,
+        ):
+            full = "https://ge.globo.com/" + m.group(1).lstrip("/")
+            if full in seen:
+                continue
+            seen.add(full)
+            out.append((m.group(2), m.group(3).lower(), full))
+        return out
+
+    @classmethod
+    def _match_url_score(cls, slug_part: str, home_name: str, away_name: str) -> int:
+        hs = cls._slugify(home_name)
+        as_ = cls._slugify(away_name)
+        if not hs or not as_:
+            return 0
+        # Exact pair match
+        if slug_part == f"{hs}-{as_}" or slug_part == f"{as_}-{hs}":
+            return 100
+        # Token overlap
+        h_toks = [t for t in hs.split("-") if len(t) >= 3 and t not in ("fc", "ec", "sc", "ac", "esporte", "clube", "futebol", "atletico")]
+        a_toks = [t for t in as_.split("-") if len(t) >= 3 and t not in ("fc", "ec", "sc", "ac", "esporte", "clube", "futebol", "atletico")]
+        if not h_toks:
+            h_toks = [hs]
+        if not a_toks:
+            a_toks = [as_]
+        h_hit = any(t in slug_part for t in h_toks)
+        a_hit = any(t in slug_part for t in a_toks)
+        if h_hit and a_hit:
+            return 80
+        return 0
+
+    def _probe_canonical_match_url(self, comp_url: str, date_dmy: str, home_name: str, away_name: str) -> str:
+        hs = self._slugify(home_name)
+        as_ = self._slugify(away_name)
+        if not hs or not as_ or not date_dmy:
+            return ""
+        base = comp_url.rstrip("/")
+        # Candidate paths: <comp_base>/jogo/DD-MM-YYYY/home-away.ghtml and /futebol/jogo/...
+        m_sport = re.match(r"^(https://ge\.globo\.com/(?:[a-z]{2}/)?(?:futebol|basquete|volei|futebol-americano))(?:/|$)", base)
+        bases = [base]
+        if m_sport and m_sport.group(1) not in bases:
+            bases.append(m_sport.group(1))
+        for b in bases:
+            cand = f"{b}/jogo/{date_dmy}/{hs}-{as_}.ghtml"
+            try:
+                r = self.session.head(cand, timeout=4, allow_redirects=True)
+                if r.status_code == 200 and "/jogo/" in str(r.url):
+                    return str(r.url)
+            except Exception:
+                continue
+        return ""
+
+    def _enrich_live_match_from_page(self, item: Dict[str, Any], comp_url: str) -> None:
+        m = item.get("match") or {}
+        ht = item.get("home_team") or {}
+        at = item.get("away_team") or {}
+        date_str = str(m.get("date") or "")
+        parsed_dt = self._parse_br_datetime(date_str)
+        st = str(m.get("status") or "").lower()
+        now_br = dt.datetime.now(self.BR_TZ)
+
+        in_live_window = st in ("live", "halftime")
+        if not in_live_window and parsed_dt is not None and st not in ("finished", "cancelled", "postponed"):
+            diff_min = (now_br - parsed_dt).total_seconds() / 60.0
+            if -15 <= diff_min <= 155:
+                in_live_window = True
+        if not in_live_window:
+            return
+
+        match_url = str(m.get("ge_match_url") or "").strip()
+        if not match_url and parsed_dt is not None:
+            match_url = self._probe_canonical_match_url(
+                comp_url,
+                parsed_dt.strftime("%d-%m-%Y"),
+                str(ht.get("name") or ""),
+                str(at.get("name") or ""),
+            )
+            if match_url:
+                m["ge_match_url"] = match_url
+        if not match_url:
+            return
+
+        try:
+            resp = self.session.get(match_url, timeout=7)
+            if resp.status_code != 200:
+                return
+            mhtml = resp.text
+        except Exception:
+            return
+
+        # Extrair objeto de transmissão do GE (const transmissao / var transmissao / "transmission" / "scoreboard")
+        tr = None
+        for var_nm in ("transmissao", "transmission", "tr"):
+            obj = self._extract_embedded_json(mhtml, var_nm)
+            if isinstance(obj, dict) and (obj.get("match") or obj.get("period") or obj.get("scoreboard") or obj.get("broadcast_status")):
+                tr = obj
+                break
+        if not isinstance(tr, dict):
+            return
+
+        tr_match = tr.get("match") if isinstance(tr.get("match"), dict) else {}
+        sb = tr_match.get("scoreboard") if isinstance(tr_match.get("scoreboard"), dict) else (tr.get("scoreboard") if isinstance(tr.get("scoreboard"), dict) else {})
+        hs = sb.get("home") if "home" in sb else sb.get("firstContestant")
+        as_ = sb.get("away") if "away" in sb else sb.get("secondContestant")
+        if isinstance(hs, dict):
+            hs = hs.get("total", hs.get("value"))
+        if isinstance(as_, dict):
+            as_ = as_.get("total", as_.get("value"))
+
+        if hs is not None and as_ is not None and str(hs).isdigit() and str(as_).isdigit():
+            m["home_score"] = int(hs)
+            m["away_score"] = int(as_)
+
+        pen = sb.get("penalties") if isinstance(sb.get("penalties"), dict) else {}
+        hp = pen.get("home") if "home" in pen else sb.get("homePenalties")
+        ap = pen.get("away") if "away" in pen else sb.get("awayPenalties")
+        if hp is not None and str(hp).isdigit():
+            m["home_penalties"] = int(hp)
+        if ap is not None and str(ap).isdigit():
+            m["away_penalties"] = int(ap)
+
+        period = tr.get("period")
+        period_id = str(period.get("id") if isinstance(period, dict) else (period or "")).upper()
+        period_label = str(period.get("label") if isinstance(period, dict) else "").strip()
+        bstatus = tr.get("broadcast_status") or tr.get("status")
+        b_id = str(bstatus.get("id") if isinstance(bstatus, dict) else (bstatus or "")).upper()
+
+        if any(k in period_id or k in b_id for k in ("ENCERRAD", "POS_JOGO", "FIM", "FINALIZ", "FINISHED", "AFTER")):
+            m["status"] = "finished"
+        elif any(k in period_id or k in b_id for k in ("INTERVALO", "HALF_TIME", "HALFTIME")):
+            m["status"] = "halftime"
+        elif any(k in period_id or k in b_id for k in ("PRIMEIRO_TEMPO", "SEGUNDO_TEMPO", "PRORROG", "PENALTI", "EM_ANDAMENTO", "AO_VIVO", "LIVE", "IN_PROGRESS", "QUARTO", "SET")):
+            m["status"] = "live"
+        elif m.get("home_score") is not None and m.get("away_score") is not None and period_id not in ("PRE_JOGO", "AGENDADO"):
+            m["status"] = "live"
+
+        if period_label:
+            m["period_label"] = period_label
+
     def _collect_modern_standings(self, st: Dict[str, Any], standings_out: List[Dict[str, Any]], season: str) -> None:
         cols = [
             {
@@ -672,6 +842,47 @@ class GeSportsApiClient:
                                     self._collect_matches_recursive(data, found, teams, phase=phase, round_label=f"{r_num}ª rodada")
                             if hits == 0 and batch_start > 1:
                                 break
+
+        # 3. Vincula URLs /jogo/DD-MM-YYYY/*.ghtml já presentes no HTML da competição (0 requisições extras)
+        html_urls = self._extract_html_match_urls(html)
+        if html_urls and found:
+            for item in found.values():
+                m = item.get("match") or {}
+                if m.get("ge_match_url"):
+                    continue
+                d_only = str(m.get("date") or "")[:10]
+                ht_name = str((item.get("home_team") or {}).get("name") or "")
+                at_name = str((item.get("away_team") or {}).get("name") or "")
+                best_u = ""
+                best_sc = 0
+                for u_date, u_slug, u_full in html_urls:
+                    if d_only and u_date != d_only:
+                        continue
+                    sc = self._match_url_score(u_slug, ht_name, at_name)
+                    if sc > best_sc:
+                        best_sc = sc
+                        best_u = u_full
+                if best_u:
+                    m["ge_match_url"] = best_u
+
+        # 4. Para jogos na janela ativa de tempo real (-15m..+155m), consulta a página do jogo no GE
+        # para obter placar, status real (live/halftime/finished), período e ge_match_url automático!
+        if found:
+            now_br = dt.datetime.now(self.BR_TZ)
+            live_candidates = []
+            for item in found.values():
+                m = item.get("match") or {}
+                st_cur = str(m.get("status") or "").lower()
+                pdt = self._parse_br_datetime(str(m.get("date") or ""))
+                if st_cur in ("live", "halftime"):
+                    live_candidates.append(item)
+                elif pdt is not None and st_cur not in ("finished", "cancelled", "postponed"):
+                    diff_min = (now_br - pdt).total_seconds() / 60.0
+                    if -15 <= diff_min <= 155:
+                        live_candidates.append(item)
+            if live_candidates:
+                with ThreadPoolExecutor(max_workers=4) as lpool:
+                    list(lpool.map(lambda it: self._enrich_live_match_from_page(it, url), live_candidates[:12]))
 
         return GeCompetitionResult(
             key=comp["key"],
