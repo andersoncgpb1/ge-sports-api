@@ -1,5 +1,5 @@
 {
-  "generated_at": "23-12-2026 04:15:09",
+  "generated_at": "23-12-2026 11:58:11",
   "timezone": "UTC-3",
   "competition": {
     "name": "cearense 2027",
@@ -78,22 +78,6 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/10/ceara.svg"
     },
     {
-      "source_id": "ge-team-356",
-      "slug": "fortaleza-356",
-      "name": "Fortaleza",
-      "short_name": "FOR",
-      "abbreviation": "FOR",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2021/09/19/Fortaleza_2021_1.svg"
-    },
-    {
-      "source_id": "ge-team-2603",
-      "slug": "itapipoca-2603",
-      "name": "Itapipoca",
-      "short_name": "ITP",
-      "abbreviation": "ITP",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/19/itapipoca.svg"
-    },
-    {
       "source_id": "ge-team-3578",
       "slug": "maracana-3578",
       "name": "Maracanã",
@@ -108,6 +92,22 @@
       "short_name": "IGU",
       "abbreviation": "IGU",
       "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Iguatu.svg"
+    },
+    {
+      "source_id": "ge-team-356",
+      "slug": "fortaleza-356",
+      "name": "Fortaleza",
+      "short_name": "FOR",
+      "abbreviation": "FOR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2021/09/19/Fortaleza_2021_1.svg"
+    },
+    {
+      "source_id": "ge-team-2603",
+      "slug": "itapipoca-2603",
+      "name": "Itapipoca",
+      "short_name": "ITP",
+      "abbreviation": "ITP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/19/itapipoca.svg"
     }
   ],
   "matches": [
@@ -130,7 +130,7 @@
       },
       "match": {
         "source_id": "ge-match-358681",
-        "date": "03-01-2027",
+        "date": "03-01-2027 17:00",
         "status": "scheduled",
         "venue": "Romeirão",
         "phase": "Primeira fase",
@@ -171,7 +171,7 @@
       },
       "match": {
         "source_id": "ge-match-358677",
-        "date": "05-01-2027",
+        "date": "05-01-2027 19:30",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
@@ -212,50 +212,9 @@
       },
       "match": {
         "source_id": "ge-match-358678",
-        "date": "05-01-2027",
+        "date": "05-01-2027 21:00",
         "status": "scheduled",
         "venue": "Domingão",
-        "phase": "Primeira fase",
-        "round": "1ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "cearense 2027",
-        "slug": "cearense-2027",
-        "season": "2027",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-cearense-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-356",
-        "slug": "fortaleza-356",
-        "name": "Fortaleza",
-        "short_name": "FOR",
-        "abbreviation": "FOR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2021/09/19/Fortaleza_2021_1.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2603",
-        "slug": "itapipoca-2603",
-        "name": "Itapipoca",
-        "short_name": "ITP",
-        "abbreviation": "ITP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/19/itapipoca.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358679",
-        "date": "06-01-2027",
-        "status": "scheduled",
-        "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
         "round": "1ª rodada",
         "home_score": null,
@@ -294,7 +253,7 @@
       },
       "match": {
         "source_id": "ge-match-358680",
-        "date": "06-01-2027",
+        "date": "06-01-2027 19:30",
         "status": "scheduled",
         "venue": "Prefeitão",
         "phase": "Primeira fase",
@@ -318,14 +277,6 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-4288",
-        "slug": "floresta-4288",
-        "name": "Floresta",
-        "short_name": "FLO",
-        "abbreviation": "FLO",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Floresta_Esporte_Clube.svg"
-      },
-      "away_team": {
         "source_id": "ge-team-356",
         "slug": "fortaleza-356",
         "name": "Fortaleza",
@@ -333,13 +284,21 @@
         "abbreviation": "FOR",
         "crest_url": "https://s.sde.globo.com/media/organizations/2021/09/19/Fortaleza_2021_1.svg"
       },
+      "away_team": {
+        "source_id": "ge-team-2603",
+        "slug": "itapipoca-2603",
+        "name": "Itapipoca",
+        "short_name": "ITP",
+        "abbreviation": "ITP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/19/itapipoca.svg"
+      },
       "match": {
-        "source_id": "ge-match-358683",
-        "date": "09-01-2027",
+        "source_id": "ge-match-358679",
+        "date": "06-01-2027 21:30",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
-        "round": "2ª rodada",
+        "round": "1ª rodada",
         "home_score": null,
         "away_score": null,
         "home_penalties": null,
@@ -376,7 +335,7 @@
       },
       "match": {
         "source_id": "ge-match-358684",
-        "date": "09-01-2027",
+        "date": "09-01-2027 16:00",
         "status": "scheduled",
         "venue": "Moraisão",
         "phase": "Primeira fase",
@@ -400,67 +359,26 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-354",
-        "slug": "ceara-354",
-        "name": "Ceará",
-        "short_name": "CEA",
-        "abbreviation": "CEA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/10/ceara.svg"
+        "source_id": "ge-team-4288",
+        "slug": "floresta-4288",
+        "name": "Floresta",
+        "short_name": "FLO",
+        "abbreviation": "FLO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Floresta_Esporte_Clube.svg"
       },
       "away_team": {
-        "source_id": "ge-team-3578",
-        "slug": "maracana-3578",
-        "name": "Maracanã",
-        "short_name": "MCN",
-        "abbreviation": "MCN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Marcana_ec.svg"
+        "source_id": "ge-team-356",
+        "slug": "fortaleza-356",
+        "name": "Fortaleza",
+        "short_name": "FOR",
+        "abbreviation": "FOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/09/19/Fortaleza_2021_1.svg"
       },
       "match": {
-        "source_id": "ge-match-358685",
-        "date": "10-01-2027",
+        "source_id": "ge-match-358683",
+        "date": "09-01-2027 16:30",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
-        "phase": "Primeira fase",
-        "round": "2ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "cearense 2027",
-        "slug": "cearense-2027",
-        "season": "2027",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-cearense-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3613",
-        "slug": "iguatu-3613",
-        "name": "Iguatu",
-        "short_name": "IGU",
-        "abbreviation": "IGU",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Iguatu.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-1390",
-        "slug": "icasa-1390",
-        "name": "Icasa",
-        "short_name": "ICA",
-        "abbreviation": "ICA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/19/icasa.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358686",
-        "date": "10-01-2027",
-        "status": "scheduled",
-        "venue": "Morenão (CE)",
         "phase": "Primeira fase",
         "round": "2ª rodada",
         "home_score": null,
@@ -499,9 +417,91 @@
       },
       "match": {
         "source_id": "ge-match-358687",
-        "date": "10-01-2027",
+        "date": "09-01-2027 19:00",
         "status": "scheduled",
         "venue": "Perilão",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "cearense 2027",
+        "slug": "cearense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-cearense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3613",
+        "slug": "iguatu-3613",
+        "name": "Iguatu",
+        "short_name": "IGU",
+        "abbreviation": "IGU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Iguatu.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-1390",
+        "slug": "icasa-1390",
+        "name": "Icasa",
+        "short_name": "ICA",
+        "abbreviation": "ICA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/19/icasa.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358686",
+        "date": "10-01-2027 16:00",
+        "status": "scheduled",
+        "venue": "Morenão (CE)",
+        "phase": "Primeira fase",
+        "round": "2ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "cearense 2027",
+        "slug": "cearense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-cearense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-354",
+        "slug": "ceara-354",
+        "name": "Ceará",
+        "short_name": "CEA",
+        "abbreviation": "CEA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/10/ceara.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-3578",
+        "slug": "maracana-3578",
+        "name": "Maracanã",
+        "short_name": "MCN",
+        "abbreviation": "MCN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Marcana_ec.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358685",
+        "date": "10-01-2027 18:00",
+        "status": "scheduled",
+        "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
         "round": "2ª rodada",
         "home_score": null,
@@ -540,9 +540,50 @@
       },
       "match": {
         "source_id": "ge-match-358688",
-        "date": "12-01-2027",
+        "date": "12-01-2027 20:00",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
+        "phase": "Primeira fase",
+        "round": "3ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "cearense 2027",
+        "slug": "cearense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-cearense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3578",
+        "slug": "maracana-3578",
+        "name": "Maracanã",
+        "short_name": "MCN",
+        "abbreviation": "MCN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Marcana_ec.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2603",
+        "slug": "itapipoca-2603",
+        "name": "Itapipoca",
+        "short_name": "ITP",
+        "abbreviation": "ITP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/19/itapipoca.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358691",
+        "date": "13-01-2027 19:00",
+        "status": "scheduled",
+        "venue": "Prefeitão",
         "phase": "Primeira fase",
         "round": "3ª rodada",
         "home_score": null,
@@ -581,7 +622,7 @@
       },
       "match": {
         "source_id": "ge-match-358689",
-        "date": "13-01-2027",
+        "date": "13-01-2027 19:30",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
@@ -622,50 +663,9 @@
       },
       "match": {
         "source_id": "ge-match-358690",
-        "date": "13-01-2027",
+        "date": "13-01-2027 21:30",
         "status": "scheduled",
         "venue": "Morenão (CE)",
-        "phase": "Primeira fase",
-        "round": "3ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "cearense 2027",
-        "slug": "cearense-2027",
-        "season": "2027",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-cearense-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3578",
-        "slug": "maracana-3578",
-        "name": "Maracanã",
-        "short_name": "MCN",
-        "abbreviation": "MCN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Marcana_ec.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2603",
-        "slug": "itapipoca-2603",
-        "name": "Itapipoca",
-        "short_name": "ITP",
-        "abbreviation": "ITP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/19/itapipoca.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358691",
-        "date": "13-01-2027",
-        "status": "scheduled",
-        "venue": "Prefeitão",
         "phase": "Primeira fase",
         "round": "3ª rodada",
         "home_score": null,
@@ -704,7 +704,7 @@
       },
       "match": {
         "source_id": "ge-match-358692",
-        "date": "14-01-2027",
+        "date": "14-01-2027 19:30",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
@@ -745,7 +745,7 @@
       },
       "match": {
         "source_id": "ge-match-358693",
-        "date": "16-01-2027",
+        "date": "16-01-2027 16:30",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
@@ -786,7 +786,7 @@
       },
       "match": {
         "source_id": "ge-match-358694",
-        "date": "16-01-2027",
+        "date": "16-01-2027 19:00",
         "status": "scheduled",
         "venue": "Moraisão",
         "phase": "Primeira fase",
@@ -827,7 +827,7 @@
       },
       "match": {
         "source_id": "ge-match-358695",
-        "date": "17-01-2027",
+        "date": "17-01-2027 16:00",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
@@ -868,7 +868,7 @@
       },
       "match": {
         "source_id": "ge-match-358696",
-        "date": "17-01-2027",
+        "date": "17-01-2027 16:00",
         "status": "scheduled",
         "venue": "Domingão",
         "phase": "Primeira fase",
@@ -909,52 +909,11 @@
       },
       "match": {
         "source_id": "ge-match-358697",
-        "date": "17-01-2027",
+        "date": "17-01-2027 18:00",
         "status": "scheduled",
         "venue": "Romeirão",
         "phase": "Primeira fase",
         "round": "4ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "cearense 2027",
-        "slug": "cearense-2027",
-        "season": "2027",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-cearense-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-354",
-        "slug": "ceara-354",
-        "name": "Ceará",
-        "short_name": "CEA",
-        "abbreviation": "CEA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/10/ceara.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2599",
-        "slug": "maranguape-2599",
-        "name": "Maranguape",
-        "short_name": "MAR",
-        "abbreviation": "MAR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/06/Maranguape.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358698",
-        "date": "20-01-2027",
-        "status": "scheduled",
-        "venue": "Presidente Vargas (CE)",
-        "phase": "Primeira fase",
-        "round": "5ª rodada",
         "home_score": null,
         "away_score": null,
         "home_penalties": null,
@@ -991,7 +950,7 @@
       },
       "match": {
         "source_id": "ge-match-358699",
-        "date": "20-01-2027",
+        "date": "20-01-2027 19:30",
         "status": "scheduled",
         "venue": "Prefeitão",
         "phase": "Primeira fase",
@@ -1032,7 +991,7 @@
       },
       "match": {
         "source_id": "ge-match-358700",
-        "date": "20-01-2027",
+        "date": "20-01-2027 19:30",
         "status": "scheduled",
         "venue": "Perilão",
         "phase": "Primeira fase",
@@ -1073,9 +1032,50 @@
       },
       "match": {
         "source_id": "ge-match-358701",
-        "date": "20-01-2027",
+        "date": "20-01-2027 19:30",
         "status": "scheduled",
         "venue": "Romeirão",
+        "phase": "Primeira fase",
+        "round": "5ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "cearense 2027",
+        "slug": "cearense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-cearense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-354",
+        "slug": "ceara-354",
+        "name": "Ceará",
+        "short_name": "CEA",
+        "abbreviation": "CEA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/10/ceara.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2599",
+        "slug": "maranguape-2599",
+        "name": "Maranguape",
+        "short_name": "MAR",
+        "abbreviation": "MAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/06/Maranguape.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358698",
+        "date": "20-01-2027 21:30",
+        "status": "scheduled",
+        "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
         "round": "5ª rodada",
         "home_score": null,
@@ -1114,7 +1114,7 @@
       },
       "match": {
         "source_id": "ge-match-358702",
-        "date": "21-01-2027",
+        "date": "21-01-2027 20:00",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
@@ -1155,7 +1155,7 @@
       },
       "match": {
         "source_id": "ge-match-358703",
-        "date": "23-01-2027",
+        "date": "23-01-2027 16:30",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
@@ -1196,91 +1196,9 @@
       },
       "match": {
         "source_id": "ge-match-358704",
-        "date": "23-01-2027",
+        "date": "23-01-2027 19:00",
         "status": "scheduled",
         "venue": "Moraisão",
-        "phase": "Primeira fase",
-        "round": "6ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "cearense 2027",
-        "slug": "cearense-2027",
-        "season": "2027",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-cearense-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-355",
-        "slug": "ferroviario-355",
-        "name": "Ferroviário",
-        "short_name": "FAC",
-        "abbreviation": "FAC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Ferroviário.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-356",
-        "slug": "fortaleza-356",
-        "name": "Fortaleza",
-        "short_name": "FOR",
-        "abbreviation": "FOR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2021/09/19/Fortaleza_2021_1.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358705",
-        "date": "24-01-2027",
-        "status": "scheduled",
-        "venue": "Presidente Vargas (CE)",
-        "phase": "Primeira fase",
-        "round": "6ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "cearense 2027",
-        "slug": "cearense-2027",
-        "season": "2027",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-cearense-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-3613",
-        "slug": "iguatu-3613",
-        "name": "Iguatu",
-        "short_name": "IGU",
-        "abbreviation": "IGU",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Iguatu.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-2603",
-        "slug": "itapipoca-2603",
-        "name": "Itapipoca",
-        "short_name": "ITP",
-        "abbreviation": "ITP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/19/itapipoca.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358706",
-        "date": "24-01-2027",
-        "status": "scheduled",
-        "venue": "Morenão (CE)",
         "phase": "Primeira fase",
         "round": "6ª rodada",
         "home_score": null,
@@ -1319,9 +1237,50 @@
       },
       "match": {
         "source_id": "ge-match-358707",
-        "date": "24-01-2027",
+        "date": "24-01-2027 16:30",
         "status": "scheduled",
         "venue": "Domingão",
+        "phase": "Primeira fase",
+        "round": "6ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "cearense 2027",
+        "slug": "cearense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-cearense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-3613",
+        "slug": "iguatu-3613",
+        "name": "Iguatu",
+        "short_name": "IGU",
+        "abbreviation": "IGU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Iguatu.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-2603",
+        "slug": "itapipoca-2603",
+        "name": "Itapipoca",
+        "short_name": "ITP",
+        "abbreviation": "ITP",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/11/19/itapipoca.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358706",
+        "date": "24-01-2027 17:00",
+        "status": "scheduled",
+        "venue": "Morenão (CE)",
         "phase": "Primeira fase",
         "round": "6ª rodada",
         "home_score": null,
@@ -1351,20 +1310,20 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Ferroviário.svg"
       },
       "away_team": {
-        "source_id": "ge-team-2599",
-        "slug": "maranguape-2599",
-        "name": "Maranguape",
-        "short_name": "MAR",
-        "abbreviation": "MAR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/06/Maranguape.svg"
+        "source_id": "ge-team-356",
+        "slug": "fortaleza-356",
+        "name": "Fortaleza",
+        "short_name": "FOR",
+        "abbreviation": "FOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/09/19/Fortaleza_2021_1.svg"
       },
       "match": {
-        "source_id": "ge-match-358708",
-        "date": "30-01-2027",
+        "source_id": "ge-match-358705",
+        "date": "24-01-2027 18:00",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
-        "round": "7ª rodada",
+        "round": "6ª rodada",
         "home_score": null,
         "away_score": null,
         "home_penalties": null,
@@ -1401,7 +1360,7 @@
       },
       "match": {
         "source_id": "ge-match-358709",
-        "date": "30-01-2027",
+        "date": "30-01-2027 16:00",
         "status": "scheduled",
         "venue": "Prefeitão",
         "phase": "Primeira fase",
@@ -1425,26 +1384,26 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-356",
-        "slug": "fortaleza-356",
-        "name": "Fortaleza",
-        "short_name": "FOR",
-        "abbreviation": "FOR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2021/09/19/Fortaleza_2021_1.svg"
+        "source_id": "ge-team-355",
+        "slug": "ferroviario-355",
+        "name": "Ferroviário",
+        "short_name": "FAC",
+        "abbreviation": "FAC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Ferroviário.svg"
       },
       "away_team": {
-        "source_id": "ge-team-354",
-        "slug": "ceara-354",
-        "name": "Ceará",
-        "short_name": "CEA",
-        "abbreviation": "CEA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/10/ceara.svg"
+        "source_id": "ge-team-2599",
+        "slug": "maranguape-2599",
+        "name": "Maranguape",
+        "short_name": "MAR",
+        "abbreviation": "MAR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2026/01/06/Maranguape.svg"
       },
       "match": {
-        "source_id": "ge-match-358710",
-        "date": "31-01-2027",
+        "source_id": "ge-match-358708",
+        "date": "30-01-2027 17:00",
         "status": "scheduled",
-        "venue": "Castelão (CE)",
+        "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
         "round": "7ª rodada",
         "home_score": null,
@@ -1483,7 +1442,7 @@
       },
       "match": {
         "source_id": "ge-match-358711",
-        "date": "31-01-2027",
+        "date": "31-01-2027 16:00",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
@@ -1524,7 +1483,7 @@
       },
       "match": {
         "source_id": "ge-match-358712",
-        "date": "31-01-2027",
+        "date": "31-01-2027 16:00",
         "status": "scheduled",
         "venue": "Perilão",
         "phase": "Primeira fase",
@@ -1548,6 +1507,14 @@
     },
     {
       "home_team": {
+        "source_id": "ge-team-356",
+        "slug": "fortaleza-356",
+        "name": "Fortaleza",
+        "short_name": "FOR",
+        "abbreviation": "FOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/09/19/Fortaleza_2021_1.svg"
+      },
+      "away_team": {
         "source_id": "ge-team-354",
         "slug": "ceara-354",
         "name": "Ceará",
@@ -1555,17 +1522,50 @@
         "abbreviation": "CEA",
         "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/10/ceara.svg"
       },
+      "match": {
+        "source_id": "ge-match-358710",
+        "date": "31-01-2027 18:00",
+        "status": "scheduled",
+        "venue": "Castelão (CE)",
+        "phase": "Primeira fase",
+        "round": "7ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "cearense 2027",
+        "slug": "cearense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-cearense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-356",
+        "slug": "fortaleza-356",
+        "name": "Fortaleza",
+        "short_name": "FOR",
+        "abbreviation": "FOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/09/19/Fortaleza_2021_1.svg"
+      },
       "away_team": {
-        "source_id": "ge-team-4288",
-        "slug": "floresta-4288",
-        "name": "Floresta",
-        "short_name": "FLO",
-        "abbreviation": "FLO",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Floresta_Esporte_Clube.svg"
+        "source_id": "ge-team-3578",
+        "slug": "maracana-3578",
+        "name": "Maracanã",
+        "short_name": "MCN",
+        "abbreviation": "MCN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Marcana_ec.svg"
       },
       "match": {
-        "source_id": "ge-match-358713",
-        "date": "06-02-2027",
+        "source_id": "ge-match-358715",
+        "date": "06-02-2027 16:30",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
@@ -1606,50 +1606,9 @@
       },
       "match": {
         "source_id": "ge-match-358714",
-        "date": "06-02-2027",
+        "date": "06-02-2027 19:00",
         "status": "scheduled",
         "venue": "Romeirão",
-        "phase": "Primeira fase",
-        "round": "8ª rodada",
-        "home_score": null,
-        "away_score": null,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "cearense 2027",
-        "slug": "cearense-2027",
-        "season": "2027",
-        "group": "Regionais e estaduais",
-        "sport": "football",
-        "source_id": "ge-api-cearense-2027",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-356",
-        "slug": "fortaleza-356",
-        "name": "Fortaleza",
-        "short_name": "FOR",
-        "abbreviation": "FOR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2021/09/19/Fortaleza_2021_1.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-3578",
-        "slug": "maracana-3578",
-        "name": "Maracanã",
-        "short_name": "MCN",
-        "abbreviation": "MCN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/01/04/Marcana_ec.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358715",
-        "date": "07-02-2027",
-        "status": "scheduled",
-        "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
         "round": "8ª rodada",
         "home_score": null,
@@ -1688,9 +1647,50 @@
       },
       "match": {
         "source_id": "ge-match-358716",
-        "date": "07-02-2027",
+        "date": "07-02-2027 16:00",
         "status": "scheduled",
         "venue": "Moraisão",
+        "phase": "Primeira fase",
+        "round": "8ª rodada",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "cearense 2027",
+        "slug": "cearense-2027",
+        "season": "2027",
+        "group": "Regionais e estaduais",
+        "sport": "football",
+        "source_id": "ge-api-cearense-2027",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/ce/futebol/campeonato-cearense/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-354",
+        "slug": "ceara-354",
+        "name": "Ceará",
+        "short_name": "CEA",
+        "abbreviation": "CEA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/10/ceara.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4288",
+        "slug": "floresta-4288",
+        "name": "Floresta",
+        "short_name": "FLO",
+        "abbreviation": "FLO",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2023/05/01/Floresta_Esporte_Clube.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358713",
+        "date": "07-02-2027 18:00",
+        "status": "scheduled",
+        "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
         "round": "8ª rodada",
         "home_score": null,
@@ -1729,7 +1729,7 @@
       },
       "match": {
         "source_id": "ge-match-358717",
-        "date": "08-02-2027",
+        "date": "08-02-2027 19:30",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
@@ -1770,7 +1770,7 @@
       },
       "match": {
         "source_id": "ge-match-358718",
-        "date": "14-02-2027",
+        "date": "14-02-2027 18:00",
         "status": "scheduled",
         "venue": "Presidente Vargas (CE)",
         "phase": "Primeira fase",
@@ -1811,7 +1811,7 @@
       },
       "match": {
         "source_id": "ge-match-358719",
-        "date": "14-02-2027",
+        "date": "14-02-2027 18:00",
         "status": "scheduled",
         "venue": "Morenão (CE)",
         "phase": "Primeira fase",
@@ -1852,7 +1852,7 @@
       },
       "match": {
         "source_id": "ge-match-358720",
-        "date": "14-02-2027",
+        "date": "14-02-2027 18:00",
         "status": "scheduled",
         "venue": "Domingão",
         "phase": "Primeira fase",
@@ -1893,7 +1893,7 @@
       },
       "match": {
         "source_id": "ge-match-358721",
-        "date": "14-02-2027",
+        "date": "14-02-2027 18:00",
         "status": "scheduled",
         "venue": "Prefeitão",
         "phase": "Primeira fase",
@@ -1934,7 +1934,7 @@
       },
       "match": {
         "source_id": "ge-match-358722",
-        "date": "14-02-2027",
+        "date": "14-02-2027 18:00",
         "status": "scheduled",
         "venue": "Perilão",
         "phase": "Primeira fase",
@@ -2023,14 +2023,14 @@
           "position": 1,
           "team": "Ceará",
           "values": {
-            "derrotas": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
             "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-pro": 0,
+            "jogos": 0,
             "vitorias": 0
           }
         },
@@ -2038,30 +2038,30 @@
           "position": 1,
           "team": "Ferroviário",
           "values": {
+            "derrotas": 0,
+            "gols-pro": 0,
+            "jogos": 0,
             "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "derrotas": 0,
-            "gols-pro": 0,
-            "vitorias": 0
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Floresta",
           "values": {
+            "aproveitamento": 0,
             "derrotas": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "empates": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0
+            "pontos": 0
           }
         },
         {
@@ -2069,44 +2069,44 @@
           "team": "Fortaleza",
           "values": {
             "aproveitamento": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "derrotas": 0,
             "empates": 0,
-            "jogos": 0,
+            "gols-pro": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Horizonte",
           "values": {
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "derrotas": 0
+            "pontos": 0,
+            "vitorias": 0,
+            "gols-contra": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0
           }
         },
         {
           "position": 1,
           "team": "Icasa",
           "values": {
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
             "vitorias": 0,
-            "derrotas": 0
+            "gols-contra": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "empates": 0
           }
         },
         {
@@ -2114,41 +2114,11 @@
           "team": "Iguatu",
           "values": {
             "aproveitamento": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "saldo-de-gols": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Itapipoca",
-          "values": {
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
             "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Maracanã",
-          "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-pro": 0,
-            "jogos": 0,
             "vitorias": 0,
-            "empates": 0,
+            "derrotas": 0,
             "gols-contra": 0,
             "pontos": 0,
             "saldo-de-gols": 0
@@ -2156,17 +2126,47 @@
         },
         {
           "position": 1,
-          "team": "Maranguape",
+          "team": "Itapipoca",
+          "values": {
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Maracanã",
           "values": {
             "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
+            "gols-pro": 0,
+            "pontos": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0
+            "saldo-de-gols": 0,
+            "gols-contra": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Maranguape",
+          "values": {
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "vitorias": 0
           }
         }
       ]

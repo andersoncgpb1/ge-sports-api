@@ -1,5 +1,5 @@
 {
-  "generated_at": "23-12-2026 04:15:09",
+  "generated_at": "23-12-2026 11:58:11",
   "timezone": "UTC-3",
   "competition": {
     "name": "Mineiro 2027",
@@ -1667,90 +1667,90 @@
           "position": 1,
           "team": "Atlético-MG",
           "values": {
-            "pontos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
             "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Betim",
           "values": {
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
-            "vitorias": 0,
             "empates": 0,
-            "jogos": 0
+            "jogos": 0,
+            "pontos": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "North",
           "values": {
-            "aproveitamento": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
+            "gols-pro": 0,
             "vitorias": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0
+            "jogos": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Pouso Alegre",
           "values": {
+            "empates": 0,
             "jogos": 0,
-            "vitorias": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0
+            "vitorias": 0,
+            "aproveitamento": 0
           }
         },
         {
           "position": 1,
           "team": "Tombense",
           "values": {
-            "gols-pro": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "empates": 0,
-            "jogos": 0,
-            "derrotas": 0,
-            "gols-contra": 0
+            "gols-pro": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Villa Nova-MG",
           "values": {
-            "aproveitamento": 0,
-            "empates": 0,
+            "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0
+            "gols-pro": 0
           }
         }
       ]
@@ -1820,74 +1820,74 @@
           "position": 1,
           "team": "América-MG",
           "values": {
-            "empates": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
+            "jogos": 0,
             "vitorias": 0,
             "aproveitamento": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
             "derrotas": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Cruzeiro",
           "values": {
+            "aproveitamento": 0,
+            "empates": 0,
             "pontos": 0,
-            "derrotas": 0,
-            "jogos": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
-            "empates": 0
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Democrata SL",
           "values": {
-            "saldo-de-gols": 0,
-            "derrotas": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
+            "jogos": 0,
+            "derrotas": 0,
+            "empates": 0,
             "pontos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "empates": 0,
-            "jogos": 0
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "Minas do Sul",
           "values": {
-            "vitorias": 0,
             "aproveitamento": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
+            "gols-pro": 0,
             "saldo-de-gols": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0
+            "gols-contra": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "URT",
           "values": {
-            "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
             "gols-contra": 0,
+            "saldo-de-gols": 0,
+            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "aproveitamento": 0,
-            "empates": 0,
             "vitorias": 0
           }
         },
@@ -1896,14 +1896,14 @@
           "team": "Uberlândia",
           "values": {
             "empates": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "aproveitamento": 0
+            "saldo-de-gols": 0
           }
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "23-12-2026 04:15:09",
+  "generated_at": "23-12-2026 11:58:11",
   "timezone": "UTC-3",
   "competition": {
     "name": "catarinense 2027",
@@ -2023,15 +2023,15 @@
           "position": 1,
           "team": "Avaí",
           "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
+            "gols-contra": 0,
             "pontos": 0,
             "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0
           }
         },
         {
@@ -2039,14 +2039,14 @@
           "team": "Barra-SC",
           "values": {
             "aproveitamento": 0,
-            "derrotas": 0,
-            "jogos": 0,
-            "pontos": 0,
+            "gols-pro": 0,
             "vitorias": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0
+            "jogos": 0,
+            "pontos": 0
           }
         },
         {
@@ -2054,28 +2054,28 @@
           "team": "Brusque",
           "values": {
             "aproveitamento": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
+            "vitorias": 0,
             "gols-pro": 0,
-            "pontos": 0,
-            "derrotas": 0,
             "jogos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "pontos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Camboriú",
           "values": {
+            "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
+            "jogos": 0,
             "pontos": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "jogos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "empates": 0,
             "gols-pro": 0
           }
         },
@@ -2083,14 +2083,14 @@
           "position": 1,
           "team": "Chapecoense",
           "values": {
-            "aproveitamento": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
             "pontos": 0,
-            "derrotas": 0,
-            "jogos": 0,
             "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0,
             "vitorias": 0
           }
         },
@@ -2098,75 +2098,75 @@
           "position": 1,
           "team": "Concórdia",
           "values": {
-            "empates": 0,
-            "jogos": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "gols-contra": 0,
-            "gols-pro": 0
+            "pontos": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Criciúma",
           "values": {
-            "pontos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
+            "jogos": 0,
             "saldo-de-gols": 0,
+            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
-            "jogos": 0
+            "gols-contra": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Hercílio Luz",
           "values": {
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "saldo-de-gols": 0,
-            "jogos": 0
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Marcílio Dias",
           "values": {
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
+            "jogos": 0,
+            "vitorias": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
+            "gols-pro": 0,
             "pontos": 0,
-            "aproveitamento": 0
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Santa Catarina",
           "values": {
-            "derrotas": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
+            "saldo-de-gols": 0,
             "vitorias": 0,
-            "empates": 0
+            "derrotas": 0,
+            "empates": 0,
+            "jogos": 0,
+            "pontos": 0
           }
         }
       ]

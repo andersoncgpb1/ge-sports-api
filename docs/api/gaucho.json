@@ -1,5 +1,5 @@
 {
-  "generated_at": "23-12-2026 04:15:09",
+  "generated_at": "23-12-2026 11:58:11",
   "timezone": "UTC-3",
   "competition": {
     "name": "Gaúcho 2027",
@@ -1667,90 +1667,90 @@
           "position": 1,
           "team": "Caxias",
           "values": {
-            "gols-contra": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
             "empates": 0,
-            "derrotas": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0
+            "aproveitamento": 0,
+            "jogos": 0,
+            "vitorias": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Grêmio",
           "values": {
+            "aproveitamento": 0,
+            "derrotas": 0,
             "gols-pro": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
+            "vitorias": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "vitorias": 0
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Guarany de Bagé",
           "values": {
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "pontos": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "vitorias": 0,
+            "gols-contra": 0,
             "jogos": 0,
-            "saldo-de-gols": 0
+            "pontos": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Monsoon",
           "values": {
+            "gols-pro": 0,
             "jogos": 0,
-            "vitorias": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0
+            "vitorias": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Passo Fundo",
           "values": {
-            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
-            "saldo-de-gols": 0
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "gols-contra": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "São José-RS",
           "values": {
-            "pontos": 0,
-            "vitorias": 0,
-            "saldo-de-gols": 0,
             "aproveitamento": 0,
+            "gols-contra": 0,
+            "pontos": 0,
             "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         }
       ]
@@ -1820,44 +1820,44 @@
           "position": 1,
           "team": "Brasil de Pelotas",
           "values": {
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "gols-contra": 0,
-            "derrotas": 0,
+            "aproveitamento": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0,
+            "pontos": 0,
             "vitorias": 0,
-            "aproveitamento": 0
+            "saldo-de-gols": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Internacional",
           "values": {
-            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "pontos": 0,
-            "aproveitamento": 0,
-            "jogos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0,
+            "empates": 0,
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Juventude",
           "values": {
-            "empates": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
+            "vitorias": 0,
+            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
+            "jogos": 0,
+            "pontos": 0,
             "saldo-de-gols": 0
           }
         },
@@ -1865,15 +1865,15 @@
           "position": 1,
           "team": "Novo Hamburgo",
           "values": {
-            "derrotas": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "empates": 0
+            "derrotas": 0,
+            "gols-pro": 0
           }
         },
         {
@@ -1881,13 +1881,13 @@
           "team": "São Luiz",
           "values": {
             "pontos": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "gols-contra": 0,
-            "jogos": 0,
             "saldo-de-gols": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "aproveitamento": 0,
+            "empates": 0,
             "vitorias": 0
           }
         },
@@ -1895,15 +1895,15 @@
           "position": 1,
           "team": "Ypiranga-RS",
           "values": {
+            "aproveitamento": 0,
+            "empates": 0,
             "gols-pro": 0,
+            "pontos": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
             "jogos": 0,
             "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "pontos": 0
+            "vitorias": 0
           }
         }
       ]
