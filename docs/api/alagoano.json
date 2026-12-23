@@ -1,5 +1,5 @@
 {
-  "generated_at": "23-12-2026 11:58:11",
+  "generated_at": "23-12-2026 15:22:53",
   "timezone": "UTC-3",
   "competition": {
     "name": "alagoano 2027",
@@ -61,8 +61,8 @@
     },
     {
       "source_id": "ge-team-9525",
-      "slug": "murici-9525",
-      "name": "Murici",
+      "slug": "murici-sc-9525",
+      "name": "Murici SC",
       "short_name": "MUR",
       "abbreviation": "MUR",
       "crest_url": "https://s.sde.globo.com/media/teams/2025/12/22/Murici.svg"
@@ -178,8 +178,8 @@
     {
       "home_team": {
         "source_id": "ge-team-9525",
-        "slug": "murici-9525",
-        "name": "Murici",
+        "slug": "murici-sc-9525",
+        "name": "Murici SC",
         "short_name": "MUR",
         "abbreviation": "MUR",
         "crest_url": "https://s.sde.globo.com/media/teams/2025/12/22/Murici.svg"
@@ -342,8 +342,8 @@
     {
       "home_team": {
         "source_id": "ge-team-9525",
-        "slug": "murici-9525",
-        "name": "Murici",
+        "slug": "murici-sc-9525",
+        "name": "Murici SC",
         "short_name": "MUR",
         "abbreviation": "MUR",
         "crest_url": "https://s.sde.globo.com/media/teams/2025/12/22/Murici.svg"
@@ -473,8 +473,8 @@
       },
       "away_team": {
         "source_id": "ge-team-9525",
-        "slug": "murici-9525",
-        "name": "Murici",
+        "slug": "murici-sc-9525",
+        "name": "Murici SC",
         "short_name": "MUR",
         "abbreviation": "MUR",
         "crest_url": "https://s.sde.globo.com/media/teams/2025/12/22/Murici.svg"
@@ -637,8 +637,8 @@
       },
       "away_team": {
         "source_id": "ge-team-9525",
-        "slug": "murici-9525",
-        "name": "Murici",
+        "slug": "murici-sc-9525",
+        "name": "Murici SC",
         "short_name": "MUR",
         "abbreviation": "MUR",
         "crest_url": "https://s.sde.globo.com/media/teams/2025/12/22/Murici.svg"
@@ -793,8 +793,8 @@
     {
       "home_team": {
         "source_id": "ge-team-9525",
-        "slug": "murici-9525",
-        "name": "Murici",
+        "slug": "murici-sc-9525",
+        "name": "Murici SC",
         "short_name": "MUR",
         "abbreviation": "MUR",
         "crest_url": "https://s.sde.globo.com/media/teams/2025/12/22/Murici.svg"
@@ -1006,8 +1006,8 @@
       },
       "away_team": {
         "source_id": "ge-team-9525",
-        "slug": "murici-9525",
-        "name": "Murici",
+        "slug": "murici-sc-9525",
+        "name": "Murici SC",
         "short_name": "MUR",
         "abbreviation": "MUR",
         "crest_url": "https://s.sde.globo.com/media/teams/2025/12/22/Murici.svg"
@@ -1121,8 +1121,8 @@
     {
       "home_team": {
         "source_id": "ge-team-9525",
-        "slug": "murici-9525",
-        "name": "Murici",
+        "slug": "murici-sc-9525",
+        "name": "Murici SC",
         "short_name": "MUR",
         "abbreviation": "MUR",
         "crest_url": "https://s.sde.globo.com/media/teams/2025/12/22/Murici.svg"
@@ -1308,56 +1308,41 @@
           "position": 1,
           "team": "ASA",
           "values": {
-            "jogos": 0,
-            "derrotas": 0,
             "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
+            "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
-            "aproveitamento": 0
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "CRB",
           "values": {
-            "derrotas": 0,
+            "empates": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "empates": 0,
-            "jogos": 0,
             "pontos": 0,
-            "vitorias": 0
+            "aproveitamento": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "CSA",
           "values": {
-            "vitorias": 0,
+            "jogos": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Coruripe",
-          "values": {
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "jogos": 0,
-            "aproveitamento": 0,
             "gols-pro": 0,
             "pontos": 0,
             "saldo-de-gols": 0,
@@ -1366,32 +1351,47 @@
         },
         {
           "position": 1,
-          "team": "Cruzeiro-AL",
+          "team": "Coruripe",
           "values": {
-            "empates": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
             "aproveitamento": 0,
-            "derrotas": 0,
-            "gols-contra": 0,
-            "gols-pro": 0
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
-          "team": "Murici",
+          "team": "Cruzeiro-AL",
           "values": {
-            "empates": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "vitorias": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
             "derrotas": 0,
+            "empates": 0,
+            "gols-pro": 0,
             "gols-contra": 0,
-            "pontos": 0
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Murici SC",
+          "values": {
+            "aproveitamento": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "jogos": 0,
+            "vitorias": 0,
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0
           }
         },
         {
@@ -1399,29 +1399,29 @@
           "team": "Penedense",
           "values": {
             "jogos": 0,
-            "pontos": 0,
+            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0
+            "derrotas": 0,
+            "gols-pro": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Sporting-AL",
           "values": {
-            "derrotas": 0,
-            "empates": 0,
-            "gols-pro": 0,
-            "jogos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
+            "derrotas": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "empates": 0,
             "gols-contra": 0,
+            "gols-pro": 0,
             "pontos": 0,
-            "saldo-de-gols": 0
+            "vitorias": 0
           }
         }
       ]

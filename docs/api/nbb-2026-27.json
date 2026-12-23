@@ -1,5 +1,5 @@
 {
-  "generated_at": "23-12-2026 11:58:11",
+  "generated_at": "23-12-2026 15:22:53",
   "timezone": "UTC-3",
   "competition": {
     "name": "NBB 2026/27",
@@ -28,16 +28,16 @@
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-nbb-2026-2027%22%2C%22championshipSlug%22%3A%22nbb%22%2C%22championshipEditionSlug%22%3A%22nbb-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A16%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-nbb-2026-2027%22%2C%22championshipSlug%22%3A%22nbb%22%2C%22championshipEditionSlug%22%3A%22nbb-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A17%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-nbb-2026-2027%22%2C%22championshipSlug%22%3A%22nbb%22%2C%22championshipEditionSlug%22%3A%22nbb-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A18%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
-    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-nbb-2026-2027%22%2C%22championshipSlug%22%3A%22nbb%22%2C%22championshipEditionSlug%22%3A%22nbb-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A2%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22primeira-fase-nbb-2026-2027%22%2C%22championshipSlug%22%3A%22nbb%22%2C%22championshipEditionSlug%22%3A%22nbb-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A19%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
   ],
   "teams": [
     {
-      "source_id": "ge-team-4286",
-      "slug": "caxias-do-sul-4286",
-      "name": "Caxias do Sul",
-      "short_name": "CAX",
-      "abbreviation": "CAX",
-      "crest_url": "https://s.sde.globo.com/media/teams/2024/09/22/Caxias-Sul-basket.svg"
+      "source_id": "ge-team-5495",
+      "slug": "uniao-corinthians-5495",
+      "name": "União Corinthians",
+      "short_name": "UCB",
+      "abbreviation": "UCB",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/uniao-corinthians-78280.svg"
     },
     {
       "source_id": "ge-team-4151",
@@ -56,12 +56,12 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/paulistano-club-athletico-paulistano-78276.svg"
     },
     {
-      "source_id": "ge-team-4152",
-      "slug": "minas-4152",
-      "name": "Minas",
-      "short_name": "MIN",
-      "abbreviation": "MIN",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/minas-minas-tenis-clube-78273.svg"
+      "source_id": "ge-team-9403",
+      "slug": "cruzeiro-9403",
+      "name": "Cruzeiro",
+      "short_name": "CRU",
+      "abbreviation": "CRU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
     },
     {
       "source_id": "ge-team-4525",
@@ -72,12 +72,12 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2019/02/04/botafogo-svg.svg"
     },
     {
-      "source_id": "ge-team-4154",
-      "slug": "pinheiros-4154",
-      "name": "Pinheiros",
-      "short_name": "PIN",
-      "abbreviation": "PIN",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/esporte-clube-pinheiros-78272.svg"
+      "source_id": "ge-team-9404",
+      "slug": "osasco-9404",
+      "name": "Osasco",
+      "short_name": "OSA",
+      "abbreviation": "OSA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/09/osasco-basket-77552.svg"
     },
     {
       "source_id": "ge-team-4143",
@@ -88,12 +88,12 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2018/04/10/Flamengo-2018.svg"
     },
     {
-      "source_id": "ge-team-9404",
-      "slug": "osasco-9404",
-      "name": "Osasco",
-      "short_name": "OSA",
-      "abbreviation": "OSA",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/09/osasco-basket-77552.svg"
+      "source_id": "ge-team-4154",
+      "slug": "pinheiros-4154",
+      "name": "Pinheiros",
+      "short_name": "PIN",
+      "abbreviation": "PIN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/esporte-clube-pinheiros-78272.svg"
     },
     {
       "source_id": "ge-team-4653",
@@ -104,12 +104,12 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
     },
     {
-      "source_id": "ge-team-9403",
-      "slug": "cruzeiro-9403",
-      "name": "Cruzeiro",
-      "short_name": "CRU",
-      "abbreviation": "CRU",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
+      "source_id": "ge-team-4152",
+      "slug": "minas-4152",
+      "name": "Minas",
+      "short_name": "MIN",
+      "abbreviation": "MIN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/minas-minas-tenis-clube-78273.svg"
     },
     {
       "source_id": "ge-team-4157",
@@ -120,28 +120,20 @@
       "crest_url": "https://s.sde.globo.com/media/teams/2026/05/22/brasilia.svg"
     },
     {
-      "source_id": "ge-team-4149",
-      "slug": "bauru-4149",
-      "name": "Bauru",
-      "short_name": "BAU",
-      "abbreviation": "BAU",
-      "crest_url": "https://s.sde.globo.com/media/teams/2025/10/18/bauru-basket-78281.svg"
+      "source_id": "ge-team-4145",
+      "slug": "franca-4145",
+      "name": "Franca",
+      "short_name": "FRA",
+      "abbreviation": "FRA",
+      "crest_url": "https://s.sde.globo.com/media/teams/2024/09/22/SESI-FRANCA-Basket.svg"
     },
     {
-      "source_id": "ge-team-4969",
-      "slug": "unifacisa-4969",
-      "name": "Unifacisa",
-      "short_name": "UNI",
-      "abbreviation": "UNI",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/08/unifacisa-svg-20422.svg"
-    },
-    {
-      "source_id": "ge-team-4970",
-      "slug": "pato-basquete-4970",
-      "name": "Pato Basquete",
-      "short_name": "PAT",
-      "abbreviation": "PAT",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/pato-basquete-78275.svg"
+      "source_id": "ge-team-4286",
+      "slug": "caxias-do-sul-4286",
+      "name": "Caxias do Sul",
+      "short_name": "CAX",
+      "abbreviation": "CAX",
+      "crest_url": "https://s.sde.globo.com/media/teams/2024/09/22/Caxias-Sul-basket.svg"
     },
     {
       "source_id": "ge-team-4146",
@@ -152,6 +144,14 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2026/10/13/basquete-cearense-svg-82555.svg"
     },
     {
+      "source_id": "ge-team-4149",
+      "slug": "bauru-4149",
+      "name": "Bauru",
+      "short_name": "BAU",
+      "abbreviation": "BAU",
+      "crest_url": "https://s.sde.globo.com/media/teams/2025/10/18/bauru-basket-78281.svg"
+    },
+    {
       "source_id": "ge-team-4153",
       "slug": "sao-jose-4153",
       "name": "São José",
@@ -160,31 +160,31 @@
       "crest_url": "https://s.sde.globo.com/media/teams/2024/09/22/Sao_Jose-_basket.svg"
     },
     {
-      "source_id": "ge-team-4145",
-      "slug": "franca-4145",
-      "name": "Franca",
-      "short_name": "FRA",
-      "abbreviation": "FRA",
-      "crest_url": "https://s.sde.globo.com/media/teams/2024/09/22/SESI-FRANCA-Basket.svg"
+      "source_id": "ge-team-4970",
+      "slug": "pato-basquete-4970",
+      "name": "Pato Basquete",
+      "short_name": "PAT",
+      "abbreviation": "PAT",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/pato-basquete-78275.svg"
     },
     {
-      "source_id": "ge-team-5495",
-      "slug": "uniao-corinthians-5495",
-      "name": "União Corinthians",
-      "short_name": "UCB",
-      "abbreviation": "UCB",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/uniao-corinthians-78280.svg"
+      "source_id": "ge-team-4969",
+      "slug": "unifacisa-4969",
+      "name": "Unifacisa",
+      "short_name": "UNI",
+      "abbreviation": "UNI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/08/unifacisa-svg-20422.svg"
     }
   ],
   "matches": [
     {
       "home_team": {
-        "source_id": "ge-team-4286",
-        "slug": "caxias-do-sul-4286",
-        "name": "Caxias do Sul",
-        "short_name": "CAX",
-        "abbreviation": "CAX",
-        "crest_url": "https://s.sde.globo.com/media/teams/2024/09/22/Caxias-Sul-basket.svg"
+        "source_id": "ge-team-5495",
+        "slug": "uniao-corinthians-5495",
+        "name": "União Corinthians",
+        "short_name": "UCB",
+        "abbreviation": "UCB",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/uniao-corinthians-78280.svg"
       },
       "away_team": {
         "source_id": "ge-team-4151",
@@ -195,14 +195,14 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/mogi-das-cruzes-78274.svg"
       },
       "match": {
-        "source_id": "ge-match-357942",
-        "date": "21-12-2026 19:30",
-        "status": "finished",
-        "venue": "Sesi - RS",
+        "source_id": "ge-match-357949",
+        "date": "23-12-2026 19:30",
+        "status": "scheduled",
+        "venue": "Ginásio Poliesportivo Arnão",
         "phase": "Primeira fase",
-        "round": "19ª rodada",
-        "home_score": 58,
-        "away_score": 86,
+        "round": "20ª rodada",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -228,22 +228,22 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/paulistano-club-athletico-paulistano-78276.svg"
       },
       "away_team": {
-        "source_id": "ge-team-4152",
-        "slug": "minas-4152",
-        "name": "Minas",
-        "short_name": "MIN",
-        "abbreviation": "MIN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/minas-minas-tenis-clube-78273.svg"
+        "source_id": "ge-team-9403",
+        "slug": "cruzeiro-9403",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
       },
       "match": {
-        "source_id": "ge-match-357943",
-        "date": "21-12-2026 19:30",
-        "status": "finished",
-        "venue": "Henrique Villaboim",
+        "source_id": "ge-match-357950",
+        "date": "23-12-2026 19:30",
+        "status": "scheduled",
+        "venue": "SESI Leopoldina",
         "phase": "Primeira fase",
-        "round": "19ª rodada",
-        "home_score": 60,
-        "away_score": 80,
+        "round": "20ª rodada",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -269,22 +269,22 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2019/02/04/botafogo-svg.svg"
       },
       "away_team": {
-        "source_id": "ge-team-4154",
-        "slug": "pinheiros-4154",
-        "name": "Pinheiros",
-        "short_name": "PIN",
-        "abbreviation": "PIN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/esporte-clube-pinheiros-78272.svg"
+        "source_id": "ge-team-9404",
+        "slug": "osasco-9404",
+        "name": "Osasco",
+        "short_name": "OSA",
+        "abbreviation": "OSA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/09/osasco-basket-77552.svg"
       },
       "match": {
-        "source_id": "ge-match-357944",
-        "date": "21-12-2026 20:00",
-        "status": "finished",
+        "source_id": "ge-match-357951",
+        "date": "23-12-2026 20:00",
+        "status": "scheduled",
         "venue": "Oscar Zelaya",
         "phase": "Primeira fase",
-        "round": "19ª rodada",
-        "home_score": 82,
-        "away_score": 87,
+        "round": "20ª rodada",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -310,22 +310,22 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2018/04/10/Flamengo-2018.svg"
       },
       "away_team": {
-        "source_id": "ge-team-9404",
-        "slug": "osasco-9404",
-        "name": "Osasco",
-        "short_name": "OSA",
-        "abbreviation": "OSA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/09/osasco-basket-77552.svg"
+        "source_id": "ge-team-4154",
+        "slug": "pinheiros-4154",
+        "name": "Pinheiros",
+        "short_name": "PIN",
+        "abbreviation": "PIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/esporte-clube-pinheiros-78272.svg"
       },
       "match": {
-        "source_id": "ge-match-357945",
-        "date": "21-12-2026 20:00",
-        "status": "finished",
+        "source_id": "ge-match-357952",
+        "date": "23-12-2026 20:00",
+        "status": "scheduled",
         "venue": "Arena Niterói",
         "phase": "Primeira fase",
-        "round": "19ª rodada",
-        "home_score": 92,
-        "away_score": 75,
+        "round": "20ª rodada",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -351,22 +351,22 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
       },
       "away_team": {
-        "source_id": "ge-team-9403",
-        "slug": "cruzeiro-9403",
-        "name": "Cruzeiro",
-        "short_name": "CRU",
-        "abbreviation": "CRU",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
+        "source_id": "ge-team-4152",
+        "slug": "minas-4152",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/minas-minas-tenis-clube-78273.svg"
       },
       "match": {
-        "source_id": "ge-match-357946",
-        "date": "21-12-2026 20:00",
-        "status": "finished",
-        "venue": "Professor Hugo Ramos",
+        "source_id": "ge-match-357953",
+        "date": "23-12-2026 20:00",
+        "status": "scheduled",
+        "venue": "Henrique Villaboim",
         "phase": "Primeira fase",
-        "round": "19ª rodada",
-        "home_score": 87,
-        "away_score": 100,
+        "round": "20ª rodada",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -392,63 +392,22 @@
         "crest_url": "https://s.sde.globo.com/media/teams/2026/05/22/brasilia.svg"
       },
       "away_team": {
-        "source_id": "ge-team-4149",
-        "slug": "bauru-4149",
-        "name": "Bauru",
-        "short_name": "BAU",
-        "abbreviation": "BAU",
-        "crest_url": "https://s.sde.globo.com/media/teams/2025/10/18/bauru-basket-78281.svg"
+        "source_id": "ge-team-4145",
+        "slug": "franca-4145",
+        "name": "Franca",
+        "short_name": "FRA",
+        "abbreviation": "FRA",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/09/22/SESI-FRANCA-Basket.svg"
       },
       "match": {
-        "source_id": "ge-match-357947",
-        "date": "21-12-2026 20:15",
-        "status": "finished",
+        "source_id": "ge-match-357954",
+        "date": "23-12-2026 21:00",
+        "status": "scheduled",
         "venue": "Nilson Nelson",
         "phase": "Primeira fase",
-        "round": "19ª rodada",
-        "home_score": 76,
-        "away_score": 80,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NBB 2026/27",
-        "slug": "nbb-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "basketball",
-        "source_id": "ge-api-nbb-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/basquete/nbb/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4969",
-        "slug": "unifacisa-4969",
-        "name": "Unifacisa",
-        "short_name": "UNI",
-        "abbreviation": "UNI",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/08/unifacisa-svg-20422.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4970",
-        "slug": "pato-basquete-4970",
-        "name": "Pato Basquete",
-        "short_name": "PAT",
-        "abbreviation": "PAT",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/pato-basquete-78275.svg"
-      },
-      "match": {
-        "source_id": "ge-match-357948",
-        "date": "22-12-2026 19:30",
-        "status": "finished",
-        "venue": "Arena Unifacisa",
-        "phase": "Primeira fase",
-        "round": "19ª rodada",
-        "home_score": 99,
-        "away_score": 82,
+        "round": "20ª rodada",
+        "home_score": null,
+        "away_score": null,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -5222,12 +5181,12 @@
     },
     {
       "home_team": {
-        "source_id": "ge-team-5495",
-        "slug": "uniao-corinthians-5495",
-        "name": "União Corinthians",
-        "short_name": "UCB",
-        "abbreviation": "UCB",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/uniao-corinthians-78280.svg"
+        "source_id": "ge-team-4286",
+        "slug": "caxias-do-sul-4286",
+        "name": "Caxias do Sul",
+        "short_name": "CAX",
+        "abbreviation": "CAX",
+        "crest_url": "https://s.sde.globo.com/media/teams/2024/09/22/Caxias-Sul-basket.svg"
       },
       "away_team": {
         "source_id": "ge-team-4151",
@@ -5238,14 +5197,14 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/mogi-das-cruzes-78274.svg"
       },
       "match": {
-        "source_id": "ge-match-357949",
-        "date": "23-12-2026 19:30",
-        "status": "scheduled",
-        "venue": "Ginásio Poliesportivo Arnão",
+        "source_id": "ge-match-357942",
+        "date": "21-12-2026 19:30",
+        "status": "finished",
+        "venue": "Sesi - RS",
         "phase": "Primeira fase",
-        "round": "20ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "round": "19ª rodada",
+        "home_score": 58,
+        "away_score": 86,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -5271,22 +5230,22 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/paulistano-club-athletico-paulistano-78276.svg"
       },
       "away_team": {
-        "source_id": "ge-team-9403",
-        "slug": "cruzeiro-9403",
-        "name": "Cruzeiro",
-        "short_name": "CRU",
-        "abbreviation": "CRU",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
+        "source_id": "ge-team-4152",
+        "slug": "minas-4152",
+        "name": "Minas",
+        "short_name": "MIN",
+        "abbreviation": "MIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/minas-minas-tenis-clube-78273.svg"
       },
       "match": {
-        "source_id": "ge-match-357950",
-        "date": "23-12-2026 19:30",
-        "status": "scheduled",
-        "venue": "SESI Leopoldina",
+        "source_id": "ge-match-357943",
+        "date": "21-12-2026 19:30",
+        "status": "finished",
+        "venue": "Henrique Villaboim",
         "phase": "Primeira fase",
-        "round": "20ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "round": "19ª rodada",
+        "home_score": 60,
+        "away_score": 80,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -5312,22 +5271,22 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2019/02/04/botafogo-svg.svg"
       },
       "away_team": {
-        "source_id": "ge-team-9404",
-        "slug": "osasco-9404",
-        "name": "Osasco",
-        "short_name": "OSA",
-        "abbreviation": "OSA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/09/osasco-basket-77552.svg"
+        "source_id": "ge-team-4154",
+        "slug": "pinheiros-4154",
+        "name": "Pinheiros",
+        "short_name": "PIN",
+        "abbreviation": "PIN",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/esporte-clube-pinheiros-78272.svg"
       },
       "match": {
-        "source_id": "ge-match-357951",
-        "date": "23-12-2026 20:00",
-        "status": "scheduled",
+        "source_id": "ge-match-357944",
+        "date": "21-12-2026 20:00",
+        "status": "finished",
         "venue": "Oscar Zelaya",
         "phase": "Primeira fase",
-        "round": "20ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "round": "19ª rodada",
+        "home_score": 82,
+        "away_score": 87,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -5353,22 +5312,22 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2018/04/10/Flamengo-2018.svg"
       },
       "away_team": {
-        "source_id": "ge-team-4154",
-        "slug": "pinheiros-4154",
-        "name": "Pinheiros",
-        "short_name": "PIN",
-        "abbreviation": "PIN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/esporte-clube-pinheiros-78272.svg"
+        "source_id": "ge-team-9404",
+        "slug": "osasco-9404",
+        "name": "Osasco",
+        "short_name": "OSA",
+        "abbreviation": "OSA",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/09/09/osasco-basket-77552.svg"
       },
       "match": {
-        "source_id": "ge-match-357952",
-        "date": "23-12-2026 20:00",
-        "status": "scheduled",
+        "source_id": "ge-match-357945",
+        "date": "21-12-2026 20:00",
+        "status": "finished",
         "venue": "Arena Niterói",
         "phase": "Primeira fase",
-        "round": "20ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "round": "19ª rodada",
+        "home_score": 92,
+        "away_score": 75,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -5394,22 +5353,22 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg"
       },
       "away_team": {
-        "source_id": "ge-team-4152",
-        "slug": "minas-4152",
-        "name": "Minas",
-        "short_name": "MIN",
-        "abbreviation": "MIN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/minas-minas-tenis-clube-78273.svg"
+        "source_id": "ge-team-9403",
+        "slug": "cruzeiro-9403",
+        "name": "Cruzeiro",
+        "short_name": "CRU",
+        "abbreviation": "CRU",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg"
       },
       "match": {
-        "source_id": "ge-match-357953",
-        "date": "23-12-2026 20:00",
-        "status": "scheduled",
-        "venue": "Henrique Villaboim",
+        "source_id": "ge-match-357946",
+        "date": "21-12-2026 20:00",
+        "status": "finished",
+        "venue": "Professor Hugo Ramos",
         "phase": "Primeira fase",
-        "round": "20ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "round": "19ª rodada",
+        "home_score": 87,
+        "away_score": 100,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -5435,22 +5394,63 @@
         "crest_url": "https://s.sde.globo.com/media/teams/2026/05/22/brasilia.svg"
       },
       "away_team": {
-        "source_id": "ge-team-4145",
-        "slug": "franca-4145",
-        "name": "Franca",
-        "short_name": "FRA",
-        "abbreviation": "FRA",
-        "crest_url": "https://s.sde.globo.com/media/teams/2024/09/22/SESI-FRANCA-Basket.svg"
+        "source_id": "ge-team-4149",
+        "slug": "bauru-4149",
+        "name": "Bauru",
+        "short_name": "BAU",
+        "abbreviation": "BAU",
+        "crest_url": "https://s.sde.globo.com/media/teams/2025/10/18/bauru-basket-78281.svg"
       },
       "match": {
-        "source_id": "ge-match-357954",
-        "date": "23-12-2026 21:00",
-        "status": "scheduled",
+        "source_id": "ge-match-357947",
+        "date": "21-12-2026 20:15",
+        "status": "finished",
         "venue": "Nilson Nelson",
         "phase": "Primeira fase",
-        "round": "20ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "round": "19ª rodada",
+        "home_score": 76,
+        "away_score": 80,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBB 2026/27",
+        "slug": "nbb-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nbb-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nbb/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4969",
+        "slug": "unifacisa-4969",
+        "name": "Unifacisa",
+        "short_name": "UNI",
+        "abbreviation": "UNI",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2019/10/08/unifacisa-svg-20422.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4970",
+        "slug": "pato-basquete-4970",
+        "name": "Pato Basquete",
+        "short_name": "PAT",
+        "abbreviation": "PAT",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/18/pato-basquete-78275.svg"
+      },
+      "match": {
+        "source_id": "ge-match-357948",
+        "date": "22-12-2026 19:30",
+        "status": "finished",
+        "venue": "Arena Unifacisa",
+        "phase": "Primeira fase",
+        "round": "19ª rodada",
+        "home_score": 99,
+        "away_score": 82,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -10488,140 +10488,140 @@
           "position": 1,
           "team": "Minas",
           "values": {
-            "vitorias": 13,
-            "aproveitamento": 96.43,
-            "cestas-contra": 929,
             "cestas-pro": 1187,
             "derrotas": 1,
             "jogos": 14,
             "pontos": 27,
-            "saldo-cestas": 258
+            "saldo-cestas": 258,
+            "vitorias": 13,
+            "aproveitamento": 96.43,
+            "cestas-contra": 929
           }
         },
         {
           "position": 2,
           "team": "Mogi das Cruzes",
           "values": {
-            "cestas-pro": 1216,
-            "derrotas": 2,
             "jogos": 14,
             "pontos": 26,
             "saldo-cestas": 180,
             "vitorias": 12,
             "aproveitamento": 92.86,
-            "cestas-contra": 1036
+            "cestas-contra": 1036,
+            "cestas-pro": 1216,
+            "derrotas": 2
           }
         },
         {
           "position": 3,
           "team": "Unifacisa",
           "values": {
+            "pontos": 29,
+            "saldo-cestas": 130,
             "vitorias": 13,
             "aproveitamento": 90.62,
             "cestas-contra": 1207,
             "cestas-pro": 1337,
             "derrotas": 3,
-            "jogos": 16,
-            "pontos": 29,
-            "saldo-cestas": 130
+            "jogos": 16
           }
         },
         {
           "position": 4,
           "team": "Franca",
           "values": {
+            "saldo-cestas": 186,
+            "vitorias": 11,
+            "aproveitamento": 89.29,
             "cestas-contra": 950,
             "cestas-pro": 1136,
             "derrotas": 3,
             "jogos": 14,
-            "pontos": 25,
-            "saldo-cestas": 186,
-            "vitorias": 11,
-            "aproveitamento": 89.29
+            "pontos": 25
           }
         },
         {
           "position": 5,
           "team": "Pinheiros",
           "values": {
+            "pontos": 25,
+            "saldo-cestas": 102,
+            "vitorias": 11,
             "aproveitamento": 89.29,
             "cestas-contra": 1062,
             "cestas-pro": 1164,
             "derrotas": 3,
-            "jogos": 14,
-            "pontos": 25,
-            "saldo-cestas": 102,
-            "vitorias": 11
+            "jogos": 14
           }
         },
         {
           "position": 6,
           "team": "Corinthians",
           "values": {
-            "aproveitamento": 82.14,
-            "cestas-contra": 1099,
             "cestas-pro": 1138,
             "derrotas": 5,
             "jogos": 14,
             "pontos": 23,
             "saldo-cestas": 39,
-            "vitorias": 9
+            "vitorias": 9,
+            "aproveitamento": 82.14,
+            "cestas-contra": 1099
           }
         },
         {
           "position": 7,
           "team": "Flamengo",
           "values": {
+            "vitorias": 9,
+            "aproveitamento": 82.14,
+            "cestas-contra": 1074,
             "cestas-pro": 1173,
             "derrotas": 5,
             "jogos": 14,
             "pontos": 23,
-            "saldo-cestas": 99,
-            "vitorias": 9,
-            "aproveitamento": 82.14,
-            "cestas-contra": 1074
+            "saldo-cestas": 99
           }
         },
         {
           "position": 8,
           "team": "União Corinthians",
           "values": {
-            "aproveitamento": 75,
             "cestas-contra": 1037,
             "cestas-pro": 1033,
             "derrotas": 7,
             "jogos": 14,
             "pontos": 21,
             "saldo-cestas": -4,
-            "vitorias": 7
+            "vitorias": 7,
+            "aproveitamento": 75
           }
         },
         {
           "position": 9,
           "team": "Brasília",
           "values": {
-            "pontos": 21,
             "saldo-cestas": 24,
             "vitorias": 7,
             "aproveitamento": 75,
             "cestas-contra": 1081,
             "cestas-pro": 1105,
             "derrotas": 7,
-            "jogos": 14
+            "jogos": 14,
+            "pontos": 21
           }
         },
         {
           "position": 10,
           "team": "Cruzeiro",
           "values": {
-            "saldo-cestas": -15,
-            "vitorias": 6,
-            "aproveitamento": 71.43,
-            "cestas-contra": 1120,
             "cestas-pro": 1105,
             "derrotas": 8,
             "jogos": 14,
-            "pontos": 20
+            "pontos": 20,
+            "saldo-cestas": -15,
+            "vitorias": 6,
+            "aproveitamento": 71.43,
+            "cestas-contra": 1120
           }
         },
         {
@@ -10642,84 +10642,84 @@
           "position": 12,
           "team": "Botafogo",
           "values": {
+            "vitorias": 5,
+            "aproveitamento": 67.86,
+            "cestas-contra": 1200,
             "cestas-pro": 1111,
             "derrotas": 9,
             "jogos": 14,
             "pontos": 19,
-            "saldo-cestas": -89,
-            "vitorias": 5,
-            "aproveitamento": 67.86,
-            "cestas-contra": 1200
+            "saldo-cestas": -89
           }
         },
         {
           "position": 13,
           "team": "Paulistano",
           "values": {
+            "vitorias": 4,
+            "aproveitamento": 64.29,
             "cestas-contra": 1078,
             "cestas-pro": 1000,
             "derrotas": 10,
             "jogos": 14,
             "pontos": 18,
-            "saldo-cestas": -78,
-            "vitorias": 4,
-            "aproveitamento": 64.29
+            "saldo-cestas": -78
           }
         },
         {
           "position": 14,
           "team": "Pato Basquete",
           "values": {
+            "jogos": 15,
+            "pontos": 19,
+            "saldo-cestas": -121,
             "vitorias": 4,
             "aproveitamento": 63.33,
             "cestas-contra": 1220,
             "cestas-pro": 1099,
-            "derrotas": 11,
-            "jogos": 15,
-            "pontos": 19,
-            "saldo-cestas": -121
+            "derrotas": 11
           }
         },
         {
           "position": 15,
           "team": "Caxias do Sul",
           "values": {
-            "aproveitamento": 63.33,
             "cestas-contra": 1150,
             "cestas-pro": 1009,
             "derrotas": 11,
             "jogos": 15,
             "pontos": 19,
             "saldo-cestas": -141,
-            "vitorias": 4
+            "vitorias": 4,
+            "aproveitamento": 63.33
           }
         },
         {
           "position": 16,
           "team": "São José",
           "values": {
-            "pontos": 19,
-            "saldo-cestas": -122,
-            "vitorias": 4,
             "aproveitamento": 63.33,
             "cestas-contra": 1277,
             "cestas-pro": 1155,
             "derrotas": 11,
-            "jogos": 15
+            "jogos": 15,
+            "pontos": 19,
+            "saldo-cestas": -122,
+            "vitorias": 4
           }
         },
         {
           "position": 17,
           "team": "Osasco",
           "values": {
-            "vitorias": 3,
-            "aproveitamento": 60.71,
-            "cestas-contra": 1159,
-            "cestas-pro": 1014,
             "derrotas": 11,
             "jogos": 14,
             "pontos": 17,
-            "saldo-cestas": -145
+            "saldo-cestas": -145,
+            "vitorias": 3,
+            "aproveitamento": 60.71,
+            "cestas-contra": 1159,
+            "cestas-pro": 1014
           }
         },
         {

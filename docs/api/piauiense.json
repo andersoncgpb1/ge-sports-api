@@ -1,5 +1,5 @@
 {
-  "generated_at": "23-12-2026 11:58:11",
+  "generated_at": "23-12-2026 15:22:53",
   "timezone": "UTC-3",
   "competition": {
     "name": "piauiense 2027",
@@ -1308,60 +1308,60 @@
           "position": 1,
           "team": "Altos",
           "values": {
-            "pontos": 0,
             "vitorias": 0,
             "derrotas": 0,
-            "jogos": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
+            "pontos": 0,
+            "jogos": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
-            "empates": 0
+            "empates": 0,
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "Atlético-PI",
           "values": {
-            "gols-pro": 0,
-            "jogos": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
-            "empates": 0,
             "gols-contra": 0,
-            "vitorias": 0
+            "jogos": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Flamengo-PI",
           "values": {
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "pontos": 0,
             "aproveitamento": 0,
             "derrotas": 0,
+            "jogos": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0
+            "gols-pro": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Fluminense-PI",
           "values": {
-            "derrotas": 0,
-            "gols-contra": 0,
-            "pontos": 0,
+            "empates": 0,
+            "jogos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0
+            "pontos": 0,
+            "derrotas": 0
           }
         },
         {
@@ -1369,59 +1369,59 @@
           "team": "Oeirense",
           "values": {
             "pontos": 0,
-            "vitorias": 0,
+            "saldo-de-gols": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "saldo-de-gols": 0,
+            "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0
+            "derrotas": 0,
+            "empates": 0,
+            "gols-contra": 0
           }
         },
         {
           "position": 1,
           "team": "Piauí",
           "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
             "empates": 0,
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "gols-contra": 0,
             "jogos": 0,
             "pontos": 0,
-            "vitorias": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "gols-contra": 0,
+            "gols-pro": 0
           }
         },
         {
           "position": 1,
           "team": "River-PI",
           "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "jogos": 0,
+            "gols-contra": 0,
             "pontos": 0,
             "vitorias": 0,
+            "aproveitamento": 0,
             "empates": 0,
-            "gols-contra": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "derrotas": 0
           }
         },
         {
           "position": 1,
           "team": "Teresina",
           "values": {
-            "derrotas": 0,
+            "pontos": 0,
             "empates": 0,
             "jogos": 0,
-            "aproveitamento": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
-            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "gols-contra": 0
+            "aproveitamento": 0,
+            "derrotas": 0
           }
         }
       ]

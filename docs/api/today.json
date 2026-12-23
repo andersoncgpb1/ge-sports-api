@@ -1,9 +1,50 @@
 {
-  "generated_at": "23-12-2026 11:58:11",
+  "generated_at": "23-12-2026 15:22:53",
   "timezone": "UTC-3",
   "date": "23-12-2026",
-  "total": 9,
+  "total": 10,
   "matches": [
+    {
+      "home_team": {
+        "source_id": "ge-team-4606",
+        "slug": "golden-state-warriors-4606",
+        "name": "Golden State Warriors",
+        "short_name": "GSW",
+        "abbreviation": "GSW",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/golden-state-warriors-78129.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4664",
+        "slug": "dallas-mavericks-4664",
+        "name": "Dallas Mavericks",
+        "short_name": "DAL",
+        "abbreviation": "DAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/dallas-mavericks-78156.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358416",
+        "date": "23-12-2026 00:30",
+        "status": "finished",
+        "venue": "Chase Center",
+        "phase": "Temporada regular",
+        "round": "60ª rodada",
+        "home_score": 118,
+        "away_score": 128,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
     {
       "home_team": {
         "source_id": "ge-team-4459",

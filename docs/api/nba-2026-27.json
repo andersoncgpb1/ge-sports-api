@@ -1,5 +1,5 @@
 {
-  "generated_at": "23-12-2026 11:58:11",
+  "generated_at": "23-12-2026 15:22:53",
   "timezone": "UTC-3",
   "competition": {
     "name": "NBA 2026/27",
@@ -14,11 +14,12 @@
   "phase": "Temporada regular",
   "counts": {
     "teams": 30,
-    "matches": 293,
+    "matches": 289,
     "standings": 2,
     "live": 0
   },
   "captured_endpoints": [
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nba-2026-2027%22%2C%22championshipSlug%22%3A%22nba%22%2C%22championshipEditionSlug%22%3A%22nba-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A1%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nba-2026-2027%22%2C%22championshipSlug%22%3A%22nba%22%2C%22championshipEditionSlug%22%3A%22nba-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A10%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nba-2026-2027%22%2C%22championshipSlug%22%3A%22nba%22%2C%22championshipEditionSlug%22%3A%22nba-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A11%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nba-2026-2027%22%2C%22championshipSlug%22%3A%22nba%22%2C%22championshipEditionSlug%22%3A%22nba-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A12%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
@@ -27,178 +28,9 @@
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nba-2026-2027%22%2C%22championshipSlug%22%3A%22nba%22%2C%22championshipEditionSlug%22%3A%22nba-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A15%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nba-2026-2027%22%2C%22championshipSlug%22%3A%22nba%22%2C%22championshipEditionSlug%22%3A%22nba-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A16%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
     "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nba-2026-2027%22%2C%22championshipSlug%22%3A%22nba%22%2C%22championshipEditionSlug%22%3A%22nba-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A17%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
-    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nba-2026-2027%22%2C%22championshipSlug%22%3A%22nba%22%2C%22championshipEditionSlug%22%3A%22nba-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A18%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D",
-    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nba-2026-2027%22%2C%22championshipSlug%22%3A%22nba%22%2C%22championshipEditionSlug%22%3A%22nba-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A19%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
+    "https://geql.globo.com/graphql?operationName=GetMultisportMatchesByPhase&variables=%7B%22multisportMatchesByPhaseFilter%22%3A%7B%22phaseSlug%22%3A%22temporada-regular-nba-2026-2027%22%2C%22championshipSlug%22%3A%22nba%22%2C%22championshipEditionSlug%22%3A%22nba-2026-2027%22%2C%22sportSlug%22%3A%22basquete%22%2C%22modalitySlug%22%3A%22basquete-de-quadra%22%2C%22categorySlug%22%3A%22basquete-masculino%22%2C%22round%22%3A18%7D%7D&extensions=%7B%22clientLibrary%22%3A%7B%22name%22%3A%22%40apollo%2Fclient%22%2C%22version%22%3A%224.3.6%22%7D%2C%22persistedQuery%22%3A%7B%22version%22%3A1%2C%22sha256Hash%22%3A%229a107fa3e8c94f0c9c71256ddd18ed6cd8c8060c9fb42667269d7c5333ce0cea%22%7D%7D"
   ],
   "teams": [
-    {
-      "source_id": "ge-team-4662",
-      "slug": "charlotte-hornets-4662",
-      "name": "Charlotte Hornets",
-      "short_name": "CHA",
-      "abbreviation": "CHA",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/charlotte-hornets-78153.svg"
-    },
-    {
-      "source_id": "ge-team-4683",
-      "slug": "philadelphia-76ers-4683",
-      "name": "Philadelphia 76ers",
-      "short_name": "PHI",
-      "abbreviation": "PHI",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/philadelphia-76ers-78142.svg"
-    },
-    {
-      "source_id": "ge-team-4603",
-      "slug": "cleveland-cavaliers-4603",
-      "name": "Cleveland Cavaliers",
-      "short_name": "CLE",
-      "abbreviation": "CLE",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/cleveland-cavaliers-78155.svg"
-    },
-    {
-      "source_id": "ge-team-4680",
-      "slug": "new-york-knicks-4680",
-      "name": "New York Knicks",
-      "short_name": "NYK",
-      "abbreviation": "NYK",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/new-york-nicks-78139.svg"
-    },
-    {
-      "source_id": "ge-team-4682",
-      "slug": "orlando-magic-4682",
-      "name": "Orlando Magic",
-      "short_name": "ORL",
-      "abbreviation": "ORL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/orlando-magic-78141.svg"
-    },
-    {
-      "source_id": "ge-team-4686",
-      "slug": "sacramento-kings-4686",
-      "name": "Sacramento Kings",
-      "short_name": "SAC",
-      "abbreviation": "SAC",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/sacramento-kings-78145.svg"
-    },
-    {
-      "source_id": "ge-team-4661",
-      "slug": "brooklyn-nets-4661",
-      "name": "Brooklyn Nets",
-      "short_name": "BKN",
-      "abbreviation": "BKN",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/brooklyn-nets-78152.svg"
-    },
-    {
-      "source_id": "ge-team-4685",
-      "slug": "portland-trail-blazers-4685",
-      "name": "Portland Trail Blazers",
-      "short_name": "POR",
-      "abbreviation": "POR",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/portland-trail-blazers-78144.svg"
-    },
-    {
-      "source_id": "ge-team-4672",
-      "slug": "miami-heat-4672",
-      "name": "Miami Heat",
-      "short_name": "MIA",
-      "abbreviation": "MIA",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/miami-heat-78135.svg"
-    },
-    {
-      "source_id": "ge-team-4663",
-      "slug": "chicago-bulls-4663",
-      "name": "Chicago Bulls",
-      "short_name": "CHI",
-      "abbreviation": "CHI",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/chicago-bulls-78154.svg"
-    },
-    {
-      "source_id": "ge-team-4678",
-      "slug": "minnesota-timberwolves-4678",
-      "name": "Minnesota Timberwolves",
-      "short_name": "MIN",
-      "abbreviation": "MIN",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/10/15/minnesota-timberwolves-svg-82616.svg"
-    },
-    {
-      "source_id": "ge-team-4684",
-      "slug": "phoenix-suns-4684",
-      "name": "Phoenix Suns",
-      "short_name": "PHX",
-      "abbreviation": "PHX",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/phoenix-suns-78143.svg"
-    },
-    {
-      "source_id": "ge-team-4679",
-      "slug": "new-orleans-pelicans-4679",
-      "name": "New Orleans Pelicans",
-      "short_name": "NOP",
-      "abbreviation": "NOP",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/new-orleans-pelicans-78138.svg"
-    },
-    {
-      "source_id": "ge-team-4671",
-      "slug": "memphis-grizzlies-4671",
-      "name": "Memphis Grizzlies",
-      "short_name": "MEM",
-      "abbreviation": "MEM",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/menphins-grizzlies-78134.svg"
-    },
-    {
-      "source_id": "ge-team-4687",
-      "slug": "san-antonio-spurs-4687",
-      "name": "San Antonio Spurs",
-      "short_name": "SAS",
-      "abbreviation": "SAS",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/sacramento-kings-78146.svg"
-    },
-    {
-      "source_id": "ge-team-4673",
-      "slug": "milwaukee-bucks-4673",
-      "name": "Milwaukee Bucks",
-      "short_name": "MIL",
-      "abbreviation": "MIL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/milwaukee-bucks-78136.svg"
-    },
-    {
-      "source_id": "ge-team-4669",
-      "slug": "los-angeles-lakers-4669",
-      "name": "Los Angeles Lakers",
-      "short_name": "LAL",
-      "abbreviation": "LAL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/los-angeles-lakers-78133.svg"
-    },
-    {
-      "source_id": "ge-team-4667",
-      "slug": "indiana-pacers-4667",
-      "name": "Indiana Pacers",
-      "short_name": "IND",
-      "abbreviation": "IND",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/indiana-pacers-78131.svg"
-    },
-    {
-      "source_id": "ge-team-4668",
-      "slug": "los-angeles-clippers-4668",
-      "name": "Los Angeles Clippers",
-      "short_name": "LAC",
-      "abbreviation": "LAC",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/los-angeles-clippers-78132.svg"
-    },
-    {
-      "source_id": "ge-team-4665",
-      "slug": "denver-nuggets-4665",
-      "name": "Denver Nuggets",
-      "short_name": "DEN",
-      "abbreviation": "DEN",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/20/denver-nuggets-78297.svg"
-    },
-    {
-      "source_id": "ge-team-4660",
-      "slug": "atlanta-hawks-4660",
-      "name": "Atlanta Hawks",
-      "short_name": "ATL",
-      "abbreviation": "ATL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/atlanta-hawks-78150.svg"
-    },
     {
       "source_id": "ge-team-4691",
       "slug": "washington-wizards-4691",
@@ -216,28 +48,20 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/toronto-raptors-78147.svg"
     },
     {
-      "source_id": "ge-team-4690",
-      "slug": "utah-jazz-4690",
-      "name": "Utah Jazz",
-      "short_name": "UTA",
-      "abbreviation": "UTA",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/utah-jazz-78148.svg"
+      "source_id": "ge-team-4681",
+      "slug": "oklahoma-city-thunder-4681",
+      "name": "Oklahoma City Thunder",
+      "short_name": "OKC",
+      "abbreviation": "OKC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/oklahoma-city-thunder-78140.svg"
     },
     {
-      "source_id": "ge-team-4605",
-      "slug": "houston-rockets-4605",
-      "name": "Houston Rockets",
-      "short_name": "HOU",
-      "abbreviation": "HOU",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2026/10/15/houston-rockets-svg-82620.svg"
-    },
-    {
-      "source_id": "ge-team-4664",
-      "slug": "dallas-mavericks-4664",
-      "name": "Dallas Mavericks",
-      "short_name": "DAL",
-      "abbreviation": "DAL",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/dallas-mavericks-78156.svg"
+      "source_id": "ge-team-4666",
+      "slug": "detroit-pistons-4666",
+      "name": "Detroit Pistons",
+      "short_name": "DET",
+      "abbreviation": "DET",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/detroit-pistons-78128.svg"
     },
     {
       "source_id": "ge-team-4606",
@@ -248,12 +72,12 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/golden-state-warriors-78129.svg"
     },
     {
-      "source_id": "ge-team-4681",
-      "slug": "oklahoma-city-thunder-4681",
-      "name": "Oklahoma City Thunder",
-      "short_name": "OKC",
-      "abbreviation": "OKC",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/oklahoma-city-thunder-78140.svg"
+      "source_id": "ge-team-4664",
+      "slug": "dallas-mavericks-4664",
+      "name": "Dallas Mavericks",
+      "short_name": "DAL",
+      "abbreviation": "DAL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/dallas-mavericks-78156.svg"
     },
     {
       "source_id": "ge-team-4604",
@@ -264,23 +88,363 @@
       "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/boston-celtics-78151.svg"
     },
     {
-      "source_id": "ge-team-4666",
-      "slug": "detroit-pistons-4666",
-      "name": "Detroit Pistons",
-      "short_name": "DET",
-      "abbreviation": "DET",
-      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/detroit-pistons-78128.svg"
+      "source_id": "ge-team-4680",
+      "slug": "new-york-knicks-4680",
+      "name": "New York Knicks",
+      "short_name": "NYK",
+      "abbreviation": "NYK",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/new-york-nicks-78139.svg"
+    },
+    {
+      "source_id": "ge-team-4683",
+      "slug": "philadelphia-76ers-4683",
+      "name": "Philadelphia 76ers",
+      "short_name": "PHI",
+      "abbreviation": "PHI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/philadelphia-76ers-78142.svg"
+    },
+    {
+      "source_id": "ge-team-4687",
+      "slug": "san-antonio-spurs-4687",
+      "name": "San Antonio Spurs",
+      "short_name": "SAS",
+      "abbreviation": "SAS",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/sacramento-kings-78146.svg"
+    },
+    {
+      "source_id": "ge-team-4682",
+      "slug": "orlando-magic-4682",
+      "name": "Orlando Magic",
+      "short_name": "ORL",
+      "abbreviation": "ORL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/orlando-magic-78141.svg"
+    },
+    {
+      "source_id": "ge-team-4660",
+      "slug": "atlanta-hawks-4660",
+      "name": "Atlanta Hawks",
+      "short_name": "ATL",
+      "abbreviation": "ATL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/atlanta-hawks-78150.svg"
+    },
+    {
+      "source_id": "ge-team-4673",
+      "slug": "milwaukee-bucks-4673",
+      "name": "Milwaukee Bucks",
+      "short_name": "MIL",
+      "abbreviation": "MIL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/milwaukee-bucks-78136.svg"
+    },
+    {
+      "source_id": "ge-team-4672",
+      "slug": "miami-heat-4672",
+      "name": "Miami Heat",
+      "short_name": "MIA",
+      "abbreviation": "MIA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/miami-heat-78135.svg"
+    },
+    {
+      "source_id": "ge-team-4678",
+      "slug": "minnesota-timberwolves-4678",
+      "name": "Minnesota Timberwolves",
+      "short_name": "MIN",
+      "abbreviation": "MIN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/10/15/minnesota-timberwolves-svg-82616.svg"
+    },
+    {
+      "source_id": "ge-team-4661",
+      "slug": "brooklyn-nets-4661",
+      "name": "Brooklyn Nets",
+      "short_name": "BKN",
+      "abbreviation": "BKN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/brooklyn-nets-78152.svg"
+    },
+    {
+      "source_id": "ge-team-4662",
+      "slug": "charlotte-hornets-4662",
+      "name": "Charlotte Hornets",
+      "short_name": "CHA",
+      "abbreviation": "CHA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/charlotte-hornets-78153.svg"
+    },
+    {
+      "source_id": "ge-team-4663",
+      "slug": "chicago-bulls-4663",
+      "name": "Chicago Bulls",
+      "short_name": "CHI",
+      "abbreviation": "CHI",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/chicago-bulls-78154.svg"
+    },
+    {
+      "source_id": "ge-team-4671",
+      "slug": "memphis-grizzlies-4671",
+      "name": "Memphis Grizzlies",
+      "short_name": "MEM",
+      "abbreviation": "MEM",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/menphins-grizzlies-78134.svg"
+    },
+    {
+      "source_id": "ge-team-4690",
+      "slug": "utah-jazz-4690",
+      "name": "Utah Jazz",
+      "short_name": "UTA",
+      "abbreviation": "UTA",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/utah-jazz-78148.svg"
+    },
+    {
+      "source_id": "ge-team-4679",
+      "slug": "new-orleans-pelicans-4679",
+      "name": "New Orleans Pelicans",
+      "short_name": "NOP",
+      "abbreviation": "NOP",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/new-orleans-pelicans-78138.svg"
+    },
+    {
+      "source_id": "ge-team-4667",
+      "slug": "indiana-pacers-4667",
+      "name": "Indiana Pacers",
+      "short_name": "IND",
+      "abbreviation": "IND",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/indiana-pacers-78131.svg"
+    },
+    {
+      "source_id": "ge-team-4605",
+      "slug": "houston-rockets-4605",
+      "name": "Houston Rockets",
+      "short_name": "HOU",
+      "abbreviation": "HOU",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2026/10/15/houston-rockets-svg-82620.svg"
+    },
+    {
+      "source_id": "ge-team-4669",
+      "slug": "los-angeles-lakers-4669",
+      "name": "Los Angeles Lakers",
+      "short_name": "LAL",
+      "abbreviation": "LAL",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/los-angeles-lakers-78133.svg"
+    },
+    {
+      "source_id": "ge-team-4685",
+      "slug": "portland-trail-blazers-4685",
+      "name": "Portland Trail Blazers",
+      "short_name": "POR",
+      "abbreviation": "POR",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/portland-trail-blazers-78144.svg"
+    },
+    {
+      "source_id": "ge-team-4684",
+      "slug": "phoenix-suns-4684",
+      "name": "Phoenix Suns",
+      "short_name": "PHX",
+      "abbreviation": "PHX",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/phoenix-suns-78143.svg"
+    },
+    {
+      "source_id": "ge-team-4668",
+      "slug": "los-angeles-clippers-4668",
+      "name": "Los Angeles Clippers",
+      "short_name": "LAC",
+      "abbreviation": "LAC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/los-angeles-clippers-78132.svg"
+    },
+    {
+      "source_id": "ge-team-4686",
+      "slug": "sacramento-kings-4686",
+      "name": "Sacramento Kings",
+      "short_name": "SAC",
+      "abbreviation": "SAC",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/sacramento-kings-78145.svg"
+    },
+    {
+      "source_id": "ge-team-4603",
+      "slug": "cleveland-cavaliers-4603",
+      "name": "Cleveland Cavaliers",
+      "short_name": "CLE",
+      "abbreviation": "CLE",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/cleveland-cavaliers-78155.svg"
+    },
+    {
+      "source_id": "ge-team-4665",
+      "slug": "denver-nuggets-4665",
+      "name": "Denver Nuggets",
+      "short_name": "DEN",
+      "abbreviation": "DEN",
+      "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/20/denver-nuggets-78297.svg"
     }
   ],
   "matches": [
     {
       "home_team": {
-        "source_id": "ge-team-4662",
-        "slug": "charlotte-hornets-4662",
-        "name": "Charlotte Hornets",
-        "short_name": "CHA",
-        "abbreviation": "CHA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/charlotte-hornets-78153.svg"
+        "source_id": "ge-team-4691",
+        "slug": "washington-wizards-4691",
+        "name": "Washington Wizards",
+        "short_name": "WAS",
+        "abbreviation": "WAS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/washigton-wizards-78149.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4689",
+        "slug": "toronto-raptors-4689",
+        "name": "Toronto Raptors",
+        "short_name": "TOR",
+        "abbreviation": "TOR",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/toronto-raptors-78147.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358414",
+        "date": "22-12-2026 21:00",
+        "status": "finished",
+        "venue": "Capital One Arena",
+        "phase": "Temporada regular",
+        "round": "60ª rodada",
+        "home_score": 109,
+        "away_score": 102,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4681",
+        "slug": "oklahoma-city-thunder-4681",
+        "name": "Oklahoma City Thunder",
+        "short_name": "OKC",
+        "abbreviation": "OKC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/oklahoma-city-thunder-78140.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4666",
+        "slug": "detroit-pistons-4666",
+        "name": "Detroit Pistons",
+        "short_name": "DET",
+        "abbreviation": "DET",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/detroit-pistons-78128.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358415",
+        "date": "22-12-2026 22:00",
+        "status": "finished",
+        "venue": "The ThunderDome",
+        "phase": "Temporada regular",
+        "round": "60ª rodada",
+        "home_score": 117,
+        "away_score": 127,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4606",
+        "slug": "golden-state-warriors-4606",
+        "name": "Golden State Warriors",
+        "short_name": "GSW",
+        "abbreviation": "GSW",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/golden-state-warriors-78129.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4664",
+        "slug": "dallas-mavericks-4664",
+        "name": "Dallas Mavericks",
+        "short_name": "DAL",
+        "abbreviation": "DAL",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/dallas-mavericks-78156.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358416",
+        "date": "23-12-2026 00:30",
+        "status": "finished",
+        "venue": "Chase Center",
+        "phase": "Temporada regular",
+        "round": "60ª rodada",
+        "home_score": 118,
+        "away_score": 128,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4666",
+        "slug": "detroit-pistons-4666",
+        "name": "Detroit Pistons",
+        "short_name": "DET",
+        "abbreviation": "DET",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/detroit-pistons-78128.svg"
+      },
+      "away_team": {
+        "source_id": "ge-team-4604",
+        "slug": "boston-celtics-4604",
+        "name": "Boston Celtics",
+        "short_name": "BOS",
+        "abbreviation": "BOS",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/boston-celtics-78151.svg"
+      },
+      "match": {
+        "source_id": "ge-match-358008",
+        "date": "20-10-2026 16:00",
+        "status": "finished",
+        "venue": "Little Caesars Arena",
+        "phase": "Temporada regular",
+        "round": "1ª rodada",
+        "home_score": 121,
+        "away_score": 113,
+        "home_penalties": null,
+        "away_penalties": null,
+        "ge_match_url": ""
+      },
+      "competition": {
+        "name": "NBA 2026/27",
+        "slug": "nba-2026-27-2026",
+        "season": "2026",
+        "group": "Outros esportes",
+        "sport": "basketball",
+        "source_id": "ge-api-nba-2026-27-2026",
+        "provider": "ge-github-api",
+        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
+      }
+    },
+    {
+      "home_team": {
+        "source_id": "ge-team-4680",
+        "slug": "new-york-knicks-4680",
+        "name": "New York Knicks",
+        "short_name": "NYK",
+        "abbreviation": "NYK",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/new-york-nicks-78139.svg"
       },
       "away_team": {
         "source_id": "ge-team-4683",
@@ -291,260 +455,14 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/philadelphia-76ers-78142.svg"
       },
       "match": {
-        "source_id": "ge-match-358404",
-        "date": "21-12-2026 21:00",
+        "source_id": "ge-match-358009",
+        "date": "20-10-2026 20:00",
         "status": "finished",
-        "venue": "Spectrum Center",
+        "venue": "Madison Square Garden",
         "phase": "Temporada regular",
-        "round": "59ª rodada",
-        "home_score": 107,
-        "away_score": 96,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NBA 2026/27",
-        "slug": "nba-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "basketball",
-        "source_id": "ge-api-nba-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4603",
-        "slug": "cleveland-cavaliers-4603",
-        "name": "Cleveland Cavaliers",
-        "short_name": "CLE",
-        "abbreviation": "CLE",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/cleveland-cavaliers-78155.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4680",
-        "slug": "new-york-knicks-4680",
-        "name": "New York Knicks",
-        "short_name": "NYK",
-        "abbreviation": "NYK",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/new-york-nicks-78139.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358405",
-        "date": "21-12-2026 21:00",
-        "status": "finished",
-        "venue": "Rocket Arena",
-        "phase": "Temporada regular",
-        "round": "59ª rodada",
-        "home_score": 107,
-        "away_score": 100,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NBA 2026/27",
-        "slug": "nba-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "basketball",
-        "source_id": "ge-api-nba-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4682",
-        "slug": "orlando-magic-4682",
-        "name": "Orlando Magic",
-        "short_name": "ORL",
-        "abbreviation": "ORL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/orlando-magic-78141.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4686",
-        "slug": "sacramento-kings-4686",
-        "name": "Sacramento Kings",
-        "short_name": "SAC",
-        "abbreviation": "SAC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/sacramento-kings-78145.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358406",
-        "date": "21-12-2026 21:00",
-        "status": "finished",
-        "venue": "Kia Center",
-        "phase": "Temporada regular",
-        "round": "59ª rodada",
-        "home_score": 136,
-        "away_score": 103,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NBA 2026/27",
-        "slug": "nba-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "basketball",
-        "source_id": "ge-api-nba-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4661",
-        "slug": "brooklyn-nets-4661",
-        "name": "Brooklyn Nets",
-        "short_name": "BKN",
-        "abbreviation": "BKN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/brooklyn-nets-78152.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4685",
-        "slug": "portland-trail-blazers-4685",
-        "name": "Portland Trail Blazers",
-        "short_name": "POR",
-        "abbreviation": "POR",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/portland-trail-blazers-78144.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358407",
-        "date": "21-12-2026 21:30",
-        "status": "finished",
-        "venue": "Barclays Center",
-        "phase": "Temporada regular",
-        "round": "59ª rodada",
-        "home_score": 112,
-        "away_score": 95,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NBA 2026/27",
-        "slug": "nba-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "basketball",
-        "source_id": "ge-api-nba-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4672",
-        "slug": "miami-heat-4672",
-        "name": "Miami Heat",
-        "short_name": "MIA",
-        "abbreviation": "MIA",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/miami-heat-78135.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4663",
-        "slug": "chicago-bulls-4663",
-        "name": "Chicago Bulls",
-        "short_name": "CHI",
-        "abbreviation": "CHI",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/chicago-bulls-78154.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358408",
-        "date": "21-12-2026 21:30",
-        "status": "finished",
-        "venue": "Kaseya Center",
-        "phase": "Temporada regular",
-        "round": "59ª rodada",
-        "home_score": 128,
-        "away_score": 122,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NBA 2026/27",
-        "slug": "nba-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "basketball",
-        "source_id": "ge-api-nba-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4678",
-        "slug": "minnesota-timberwolves-4678",
-        "name": "Minnesota Timberwolves",
-        "short_name": "MIN",
-        "abbreviation": "MIN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2026/10/15/minnesota-timberwolves-svg-82616.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4684",
-        "slug": "phoenix-suns-4684",
-        "name": "Phoenix Suns",
-        "short_name": "PHX",
-        "abbreviation": "PHX",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/phoenix-suns-78143.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358409",
-        "date": "21-12-2026 22:00",
-        "status": "finished",
-        "venue": "Target Center",
-        "phase": "Temporada regular",
-        "round": "59ª rodada",
-        "home_score": 113,
-        "away_score": 119,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NBA 2026/27",
-        "slug": "nba-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "basketball",
-        "source_id": "ge-api-nba-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4679",
-        "slug": "new-orleans-pelicans-4679",
-        "name": "New Orleans Pelicans",
-        "short_name": "NOP",
-        "abbreviation": "NOP",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/new-orleans-pelicans-78138.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4671",
-        "slug": "memphis-grizzlies-4671",
-        "name": "Memphis Grizzlies",
-        "short_name": "MEM",
-        "abbreviation": "MEM",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/menphins-grizzlies-78134.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358410",
-        "date": "21-12-2026 22:00",
-        "status": "finished",
-        "venue": "The Blender",
-        "phase": "Temporada regular",
-        "round": "59ª rodada",
-        "home_score": 90,
-        "away_score": 102,
+        "round": "1ª rodada",
+        "home_score": 100,
+        "away_score": 106,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -570,104 +488,22 @@
         "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/sacramento-kings-78146.svg"
       },
       "away_team": {
-        "source_id": "ge-team-4673",
-        "slug": "milwaukee-bucks-4673",
-        "name": "Milwaukee Bucks",
-        "short_name": "MIL",
-        "abbreviation": "MIL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/milwaukee-bucks-78136.svg"
+        "source_id": "ge-team-4681",
+        "slug": "oklahoma-city-thunder-4681",
+        "name": "Oklahoma City Thunder",
+        "short_name": "OKC",
+        "abbreviation": "OKC",
+        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/oklahoma-city-thunder-78140.svg"
       },
       "match": {
-        "source_id": "ge-match-358411",
-        "date": "21-12-2026 22:00",
+        "source_id": "ge-match-358010",
+        "date": "20-10-2026 22:30",
         "status": "finished",
         "venue": "Frost Bank Center",
         "phase": "Temporada regular",
-        "round": "59ª rodada",
-        "home_score": 118,
-        "away_score": 103,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NBA 2026/27",
-        "slug": "nba-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "basketball",
-        "source_id": "ge-api-nba-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4669",
-        "slug": "los-angeles-lakers-4669",
-        "name": "Los Angeles Lakers",
-        "short_name": "LAL",
-        "abbreviation": "LAL",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/los-angeles-lakers-78133.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4667",
-        "slug": "indiana-pacers-4667",
-        "name": "Indiana Pacers",
-        "short_name": "IND",
-        "abbreviation": "IND",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/indiana-pacers-78131.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358412",
-        "date": "22-12-2026 00:00",
-        "status": "finished",
-        "venue": "The Crypt",
-        "phase": "Temporada regular",
-        "round": "59ª rodada",
-        "home_score": 109,
-        "away_score": 108,
-        "home_penalties": null,
-        "away_penalties": null,
-        "ge_match_url": ""
-      },
-      "competition": {
-        "name": "NBA 2026/27",
-        "slug": "nba-2026-27-2026",
-        "season": "2026",
-        "group": "Outros esportes",
-        "sport": "basketball",
-        "source_id": "ge-api-nba-2026-27-2026",
-        "provider": "ge-github-api",
-        "source_url": "https://ge.globo.com/basquete/nba/classificacao/"
-      }
-    },
-    {
-      "home_team": {
-        "source_id": "ge-team-4668",
-        "slug": "los-angeles-clippers-4668",
-        "name": "Los Angeles Clippers",
-        "short_name": "LAC",
-        "abbreviation": "LAC",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/14/los-angeles-clippers-78132.svg"
-      },
-      "away_team": {
-        "source_id": "ge-team-4665",
-        "slug": "denver-nuggets-4665",
-        "name": "Denver Nuggets",
-        "short_name": "DEN",
-        "abbreviation": "DEN",
-        "crest_url": "https://s.sde.globo.com/media/organizations/2025/10/20/denver-nuggets-78297.svg"
-      },
-      "match": {
-        "source_id": "ge-match-358413",
-        "date": "22-12-2026 00:30",
-        "status": "finished",
-        "venue": "Intuit Dome",
-        "phase": "Temporada regular",
-        "round": "59ª rodada",
-        "home_score": 88,
-        "away_score": 126,
+        "round": "1ª rodada",
+        "home_score": 104,
+        "away_score": 116,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -12347,126 +12183,126 @@
           "position": 1,
           "team": "Boston Celtics",
           "values": {
+            "cestas-pro": 3301,
+            "derrotas": 8,
+            "jogos": 29,
             "pontos": 21,
             "saldo-cestas": 270,
             "vitorias": 21,
             "aproveitamento": 72.41,
-            "cestas-contra": 3031,
-            "cestas-pro": 3301,
-            "derrotas": 8,
-            "jogos": 29
+            "cestas-contra": 3031
           }
         },
         {
           "position": 2,
           "team": "Miami Heat",
           "values": {
-            "pontos": 20,
-            "saldo-cestas": 95,
             "vitorias": 20,
             "aproveitamento": 68.97,
             "cestas-contra": 3350,
             "cestas-pro": 3445,
             "derrotas": 9,
-            "jogos": 29
+            "jogos": 29,
+            "pontos": 20,
+            "saldo-cestas": 95
           }
         },
         {
           "position": 3,
           "team": "Philadelphia 76ers",
           "values": {
-            "pontos": 19,
-            "saldo-cestas": -36,
-            "vitorias": 19,
-            "aproveitamento": 65.52,
             "cestas-contra": 3247,
             "cestas-pro": 3211,
             "derrotas": 10,
-            "jogos": 29
+            "jogos": 29,
+            "pontos": 19,
+            "saldo-cestas": -36,
+            "vitorias": 19,
+            "aproveitamento": 65.52
           }
         },
         {
           "position": 4,
           "team": "Atlanta Hawks",
           "values": {
+            "jogos": 28,
             "pontos": 17,
             "saldo-cestas": 54,
             "vitorias": 17,
             "aproveitamento": 60.71,
             "cestas-contra": 3130,
             "cestas-pro": 3184,
-            "derrotas": 11,
-            "jogos": 28
+            "derrotas": 11
           }
         },
         {
           "position": 5,
           "team": "Detroit Pistons",
           "values": {
-            "cestas-contra": 3121,
-            "cestas-pro": 3236,
-            "derrotas": 12,
-            "jogos": 29,
             "pontos": 17,
             "saldo-cestas": 115,
             "vitorias": 17,
-            "aproveitamento": 58.62
+            "aproveitamento": 58.62,
+            "cestas-contra": 3121,
+            "cestas-pro": 3236,
+            "derrotas": 12,
+            "jogos": 29
           }
         },
         {
           "position": 6,
           "team": "Orlando Magic",
           "values": {
+            "pontos": 15,
             "saldo-cestas": 25,
             "vitorias": 15,
             "aproveitamento": 53.57,
             "cestas-contra": 3039,
             "cestas-pro": 3064,
             "derrotas": 13,
-            "jogos": 28,
-            "pontos": 15
+            "jogos": 28
           }
         },
         {
           "position": 7,
           "team": "New York Knicks",
           "values": {
-            "vitorias": 15,
-            "aproveitamento": 51.72,
             "cestas-contra": 3091,
             "cestas-pro": 3162,
             "derrotas": 14,
             "jogos": 29,
             "pontos": 15,
-            "saldo-cestas": 71
+            "saldo-cestas": 71,
+            "vitorias": 15,
+            "aproveitamento": 51.72
           }
         },
         {
           "position": 8,
           "team": "Cleveland Cavaliers",
           "values": {
+            "derrotas": 17,
             "jogos": 30,
             "pontos": 13,
             "saldo-cestas": -60,
             "vitorias": 13,
             "aproveitamento": 43.33,
             "cestas-contra": 3510,
-            "cestas-pro": 3450,
-            "derrotas": 17
+            "cestas-pro": 3450
           }
         },
         {
           "position": 9,
           "team": "Toronto Raptors",
           "values": {
+            "derrotas": 17,
+            "jogos": 29,
+            "pontos": 12,
             "saldo-cestas": 4,
             "vitorias": 12,
             "aproveitamento": 41.38,
             "cestas-contra": 3231,
-            "cestas-pro": 3235,
-            "derrotas": 17,
-            "jogos": 29,
-            "pontos": 12
+            "cestas-pro": 3235
           }
         },
         {
@@ -12487,70 +12323,70 @@
           "position": 11,
           "team": "Indiana Pacers",
           "values": {
+            "saldo-cestas": 3,
+            "vitorias": 12,
+            "aproveitamento": 41.38,
             "cestas-contra": 3299,
             "cestas-pro": 3302,
             "derrotas": 17,
             "jogos": 29,
-            "pontos": 12,
-            "saldo-cestas": 3,
-            "vitorias": 12,
-            "aproveitamento": 41.38
+            "pontos": 12
           }
         },
         {
           "position": 12,
           "team": "Brooklyn Nets",
           "values": {
-            "aproveitamento": 37.93,
-            "cestas-contra": 3331,
-            "cestas-pro": 3205,
-            "derrotas": 18,
             "jogos": 29,
             "pontos": 11,
             "saldo-cestas": -126,
-            "vitorias": 11
+            "vitorias": 11,
+            "aproveitamento": 37.93,
+            "cestas-contra": 3331,
+            "cestas-pro": 3205,
+            "derrotas": 18
           }
         },
         {
           "position": 13,
           "team": "Washington Wizards",
           "values": {
+            "pontos": 11,
+            "saldo-cestas": -178,
             "vitorias": 11,
             "aproveitamento": 36.67,
             "cestas-contra": 3442,
             "cestas-pro": 3264,
             "derrotas": 19,
-            "jogos": 30,
-            "pontos": 11,
-            "saldo-cestas": -178
+            "jogos": 30
           }
         },
         {
           "position": 14,
           "team": "Charlotte Hornets",
           "values": {
-            "derrotas": 18,
-            "jogos": 28,
-            "pontos": 10,
             "saldo-cestas": -127,
             "vitorias": 10,
             "aproveitamento": 35.71,
             "cestas-contra": 3037,
-            "cestas-pro": 2910
+            "cestas-pro": 2910,
+            "derrotas": 18,
+            "jogos": 28,
+            "pontos": 10
           }
         },
         {
           "position": 15,
           "team": "Milwaukee Bucks",
           "values": {
-            "pontos": 5,
             "saldo-cestas": -334,
             "vitorias": 5,
             "aproveitamento": 16.13,
             "cestas-contra": 3732,
             "cestas-pro": 3398,
             "derrotas": 26,
-            "jogos": 31
+            "jogos": 31,
+            "pontos": 5
           }
         }
       ]
@@ -12628,196 +12464,196 @@
           "position": 2,
           "team": "Los Angeles Lakers",
           "values": {
+            "pontos": 23,
+            "saldo-cestas": 154,
             "vitorias": 23,
             "aproveitamento": 79.31,
             "cestas-contra": 3240,
             "cestas-pro": 3394,
             "derrotas": 6,
-            "jogos": 29,
-            "pontos": 23,
-            "saldo-cestas": 154
+            "jogos": 29
           }
         },
         {
           "position": 3,
           "team": "Houston Rockets",
           "values": {
+            "cestas-contra": 3174,
+            "cestas-pro": 3423,
+            "derrotas": 8,
             "jogos": 29,
             "pontos": 21,
             "saldo-cestas": 249,
             "vitorias": 21,
-            "aproveitamento": 72.41,
-            "cestas-contra": 3174,
-            "cestas-pro": 3423,
-            "derrotas": 8
+            "aproveitamento": 72.41
           }
         },
         {
           "position": 4,
           "team": "Minnesota Timberwolves",
           "values": {
+            "pontos": 20,
+            "saldo-cestas": 212,
             "vitorias": 20,
             "aproveitamento": 66.67,
             "cestas-contra": 3266,
             "cestas-pro": 3478,
             "derrotas": 10,
-            "jogos": 30,
-            "pontos": 20,
-            "saldo-cestas": 212
+            "jogos": 30
           }
         },
         {
           "position": 5,
           "team": "Memphis Grizzlies",
           "values": {
+            "saldo-cestas": 179,
+            "vitorias": 20,
+            "aproveitamento": 64.52,
             "cestas-contra": 3376,
             "cestas-pro": 3555,
             "derrotas": 11,
             "jogos": 31,
-            "pontos": 20,
-            "saldo-cestas": 179,
-            "vitorias": 20,
-            "aproveitamento": 64.52
+            "pontos": 20
           }
         },
         {
           "position": 6,
           "team": "Dallas Mavericks",
           "values": {
+            "saldo-cestas": 66,
+            "vitorias": 17,
             "aproveitamento": 60.71,
             "cestas-contra": 3133,
             "cestas-pro": 3199,
             "derrotas": 11,
             "jogos": 28,
-            "pontos": 17,
-            "saldo-cestas": 66,
-            "vitorias": 17
+            "pontos": 17
           }
         },
         {
           "position": 7,
           "team": "Portland Trail Blazers",
           "values": {
+            "pontos": 17,
+            "saldo-cestas": 78,
             "vitorias": 17,
             "aproveitamento": 58.62,
             "cestas-contra": 3204,
             "cestas-pro": 3282,
             "derrotas": 12,
-            "jogos": 29,
-            "pontos": 17,
-            "saldo-cestas": 78
+            "jogos": 29
           }
         },
         {
           "position": 8,
           "team": "Denver Nuggets",
           "values": {
-            "cestas-pro": 3119,
-            "derrotas": 12,
-            "jogos": 27,
-            "pontos": 15,
             "saldo-cestas": 13,
             "vitorias": 15,
             "aproveitamento": 55.56,
-            "cestas-contra": 3106
+            "cestas-contra": 3106,
+            "cestas-pro": 3119,
+            "derrotas": 12,
+            "jogos": 27,
+            "pontos": 15
           }
         },
         {
           "position": 9,
           "team": "Oklahoma City Thunder",
           "values": {
-            "pontos": 15,
-            "saldo-cestas": 62,
-            "vitorias": 15,
-            "aproveitamento": 51.72,
             "cestas-contra": 3227,
             "cestas-pro": 3289,
             "derrotas": 14,
-            "jogos": 29
+            "jogos": 29,
+            "pontos": 15,
+            "saldo-cestas": 62,
+            "vitorias": 15,
+            "aproveitamento": 51.72
           }
         },
         {
           "position": 10,
           "team": "Golden State Warriors",
           "values": {
-            "vitorias": 15,
             "aproveitamento": 51.72,
             "cestas-contra": 3298,
             "cestas-pro": 3288,
             "derrotas": 14,
             "jogos": 29,
             "pontos": 15,
-            "saldo-cestas": -10
+            "saldo-cestas": -10,
+            "vitorias": 15
           }
         },
         {
           "position": 11,
           "team": "Phoenix Suns",
           "values": {
+            "cestas-pro": 3279,
+            "derrotas": 14,
             "jogos": 29,
             "pontos": 15,
             "saldo-cestas": -18,
             "vitorias": 15,
             "aproveitamento": 51.72,
-            "cestas-contra": 3297,
-            "cestas-pro": 3279,
-            "derrotas": 14
+            "cestas-contra": 3297
           }
         },
         {
           "position": 12,
           "team": "New Orleans Pelicans",
           "values": {
-            "saldo-cestas": -191,
-            "vitorias": 8,
-            "aproveitamento": 25.81,
-            "cestas-contra": 3688,
             "cestas-pro": 3497,
             "derrotas": 23,
             "jogos": 31,
-            "pontos": 8
+            "pontos": 8,
+            "saldo-cestas": -191,
+            "vitorias": 8,
+            "aproveitamento": 25.81,
+            "cestas-contra": 3688
           }
         },
         {
           "position": 13,
           "team": "Utah Jazz",
           "values": {
-            "saldo-cestas": -198,
-            "vitorias": 7,
-            "aproveitamento": 23.33,
             "cestas-contra": 3523,
             "cestas-pro": 3325,
             "derrotas": 23,
             "jogos": 30,
-            "pontos": 7
+            "pontos": 7,
+            "saldo-cestas": -198,
+            "vitorias": 7,
+            "aproveitamento": 23.33
           }
         },
         {
           "position": 14,
           "team": "Los Angeles Clippers",
           "values": {
-            "cestas-pro": 3028,
-            "derrotas": 23,
-            "jogos": 28,
             "pontos": 5,
             "saldo-cestas": -222,
             "vitorias": 5,
             "aproveitamento": 17.86,
-            "cestas-contra": 3250
+            "cestas-contra": 3250,
+            "cestas-pro": 3028,
+            "derrotas": 23,
+            "jogos": 28
           }
         },
         {
           "position": 15,
           "team": "Sacramento Kings",
           "values": {
-            "aproveitamento": 14.29,
-            "cestas-contra": 3326,
             "cestas-pro": 2986,
             "derrotas": 24,
             "jogos": 28,
             "pontos": 4,
             "saldo-cestas": -340,
-            "vitorias": 4
+            "vitorias": 4,
+            "aproveitamento": 14.29,
+            "cestas-contra": 3326
           }
         }
       ]
