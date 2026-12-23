@@ -48,23 +48,61 @@ jobs:
                 git push origin "HEAD:${BRANCH}"
               fi
             else
-              echo "Sem alterações nos JSONs."
+              echo "Sem alterações reais nos dados (hash idêntico)."
             fi
           }
 
-          # 1. Coleta completa de todas as competições
-          python sync.py
-          push_if_changed "chore: update all GE sports JSON feeds"
+          has_active_window() {
+            python - << 'PY'
+          import datetime as dt, json, re
+          br = dt.timezone(dt.timedelta(hours=-3))
+          now = dt.datetime.now(br)
+          try:
+              live = json.load(open("docs/api/live.json", encoding="utf-8"))
+              if int(live.get("total") or 0) > 0:
+                  print("1")
+                  raise SystemExit(0)
+          except Exception:
+              pass
+          try:
+              td = json.load(open("docs/api/today.json", encoding="utf-8"))
+              for row in td.get("matches") or []:
+                  m = row.get("match") or {}
+                  st = str(m.get("status") or "").lower()
+                  if st in ("live", "halftime"):
+                      print("1")
+                      raise SystemExit(0)
+                  if st in ("finished", "cancelled", "postponed"):
+                      continue
+                  raw = str(m.get("date") or "").strip()
+                  mt = re.match(r"^(\d{2})-(\d{2})-(\d{4}) (\d{2}):(\d{2})$", raw)
+                  if mt:
+                      d, mo, y, hh, mm = map(int, mt.groups())
+                      ko = dt.datetime(y, mo, d, hh, mm, tzinfo=br)
+                      diff_min = (ko - now).total_seconds() / 60.0
+                      if -135 <= diff_min <= 20:
+                          print("1")
+                          raise SystemExit(0)
+          except Exception:
+              pass
+          print("0")
+          PY
+          }
 
-          # 2. Se houver jogos em tempo real, faz até 2 ciclos rápidos (a cada 2 min)
-          for i in 1 2; do
-            LIVE_CNT=$(python -c 'import json; d=json.load(open("docs/api/live.json")); print(d.get("total", 0))' 2>/dev/null || echo 0)
-            if [ "$LIVE_CNT" -eq 0 ]; then
-              echo "Nenhum jogo em tempo real no momento. Encerrando ciclo rápido."
+          # 1. Coleta completa paralela de todas as competições
+          python sync.py
+          push_if_changed "chore: update changed GE sports JSON feeds"
+
+          # 2. Se houver jogos em tempo real ou começando nos próximos 20 min,
+          # executa até 6 ciclos rápidos (a cada 90s = ~9 min contínuos) só na rodada ativa
+          for i in 1 2 3 4 5 6; do
+            ACTIVE=$(has_active_window)
+            if [ "$ACTIVE" != "1" ]; then
+              echo "Nenhum jogo em tempo real ou prestes a iniciar. Encerrando ciclo rápido."
               break
             fi
-            echo "Ciclo rápido $i/2 ($LIVE_CNT jogo(s) em tempo real) — aguardando 120s..."
-            sleep 120
+            echo "Ciclo rápido $i/6 (janela ativa detectada) — aguardando 90s..."
+            sleep 90
             python sync.py --live-only
-            push_if_changed "chore: live scores update ($i/2)"
+            push_if_changed "chore: live scores update ($i/6)"
           done
