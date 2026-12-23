@@ -1,5 +1,5 @@
 {
-  "generated_at": "22-12-2026 17:53:23",
+  "generated_at": "22-12-2026 22:03:45",
   "timezone": "UTC-3",
   "competition": {
     "name": "copa maria bonita 2026",
@@ -532,14 +532,14 @@
           "position": 1,
           "team": "Sport",
           "values": {
-            "derrotas": 0,
-            "gols-contra": 0,
-            "gols-pro": 10,
-            "pontos": 6,
+            "jogos": 2,
             "vitorias": 2,
             "aproveitamento": 100,
             "empates": 0,
-            "jogos": 2,
+            "gols-contra": 0,
+            "gols-pro": 10,
+            "derrotas": 0,
+            "pontos": 6,
             "saldo-de-gols": 10
           }
         },
@@ -547,30 +547,30 @@
           "position": 2,
           "team": "Mixto-PB",
           "values": {
+            "aproveitamento": 50,
             "derrotas": 1,
             "empates": 0,
-            "gols-pro": 1,
             "jogos": 2,
-            "saldo-de-gols": -3,
-            "aproveitamento": 50,
+            "vitorias": 1,
             "gols-contra": 4,
+            "gols-pro": 1,
             "pontos": 3,
-            "vitorias": 1
+            "saldo-de-gols": -3
           }
         },
         {
           "position": 3,
           "team": "CRB",
           "values": {
-            "aproveitamento": 0,
             "derrotas": 2,
-            "empates": 0,
-            "jogos": 2,
-            "saldo-de-gols": -7,
             "gols-contra": 7,
-            "gols-pro": 0,
             "pontos": 0,
-            "vitorias": 0
+            "saldo-de-gols": -7,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-pro": 0,
+            "jogos": 2
           }
         }
       ]
@@ -640,45 +640,45 @@
           "position": 1,
           "team": "Piripiri",
           "values": {
-            "derrotas": 0,
-            "gols-contra": 1,
-            "gols-pro": 2,
             "jogos": 2,
+            "pontos": 4,
+            "gols-contra": 1,
+            "derrotas": 0,
+            "empates": 1,
+            "gols-pro": 2,
             "saldo-de-gols": 1,
             "vitorias": 1,
-            "aproveitamento": 66.67,
-            "empates": 1,
-            "pontos": 4
+            "aproveitamento": 66.67
           }
         },
         {
           "position": 2,
           "team": "Sampaio Corrêa",
           "values": {
-            "empates": 0,
-            "jogos": 2,
-            "vitorias": 1,
             "aproveitamento": 50,
-            "derrotas": 1,
-            "pontos": 3,
+            "empates": 0,
+            "gols-pro": 7,
+            "jogos": 2,
             "saldo-de-gols": 6,
+            "vitorias": 1,
+            "derrotas": 1,
             "gols-contra": 1,
-            "gols-pro": 7
+            "pontos": 3
           }
         },
         {
           "position": 3,
           "team": "Vitória",
           "values": {
-            "derrotas": 1,
-            "empates": 1,
-            "gols-pro": 1,
-            "jogos": 2,
-            "saldo-de-gols": -7,
             "vitorias": 0,
             "aproveitamento": 16.67,
+            "derrotas": 1,
+            "gols-contra": 8,
+            "jogos": 2,
+            "empates": 1,
+            "gols-pro": 1,
             "pontos": 1,
-            "gols-contra": 8
+            "saldo-de-gols": -7
           }
         }
       ]
@@ -748,15 +748,15 @@
           "position": 1,
           "team": "ABC",
           "values": {
-            "gols-contra": 1,
-            "gols-pro": 2,
-            "vitorias": 1,
             "aproveitamento": 66.67,
-            "empates": 1,
-            "pontos": 4,
+            "gols-contra": 1,
+            "jogos": 2,
             "saldo-de-gols": 1,
             "derrotas": 0,
-            "jogos": 2
+            "empates": 1,
+            "gols-pro": 2,
+            "pontos": 4,
+            "vitorias": 1
           }
         },
         {
@@ -764,13 +764,13 @@
           "team": "Ceará",
           "values": {
             "vitorias": 0,
-            "empates": 2,
-            "gols-contra": 2,
-            "gols-pro": 2,
-            "pontos": 2,
-            "saldo-de-gols": 0,
             "aproveitamento": 33.33,
             "derrotas": 0,
+            "gols-contra": 2,
+            "pontos": 2,
+            "saldo-de-gols": 0,
+            "empates": 2,
+            "gols-pro": 2,
             "jogos": 2
           }
         },
@@ -780,13 +780,13 @@
           "values": {
             "aproveitamento": 16.67,
             "derrotas": 1,
-            "gols-contra": 2,
-            "jogos": 2,
+            "pontos": 1,
+            "vitorias": 0,
             "saldo-de-gols": -1,
             "empates": 1,
+            "gols-contra": 2,
             "gols-pro": 1,
-            "pontos": 1,
-            "vitorias": 0
+            "jogos": 2
           }
         }
       ]

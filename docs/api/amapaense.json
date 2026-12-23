@@ -1,5 +1,5 @@
 {
-  "generated_at": "22-12-2026 17:53:23",
+  "generated_at": "22-12-2026 22:03:45",
   "timezone": "UTC-3",
   "competition": {
     "name": "amapaense 2027",
@@ -1308,30 +1308,30 @@
           "position": 1,
           "team": "Independente-AP",
           "values": {
-            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
             "gols-pro": 0,
-            "pontos": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
             "empates": 0,
             "gols-contra": 0,
-            "jogos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "derrotas": 0
+            "pontos": 0,
+            "vitorias": 0
           }
         },
         {
           "position": 1,
           "team": "Oratório",
           "values": {
-            "derrotas": 0,
-            "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0
+            "vitorias": 0
           }
         },
         {
@@ -1340,27 +1340,27 @@
           "values": {
             "pontos": 0,
             "saldo-de-gols": 0,
-            "empates": 0,
+            "vitorias": 0,
+            "derrotas": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
-            "derrotas": 0
+            "empates": 0
           }
         },
         {
           "position": 1,
           "team": "Rio Norte",
           "values": {
+            "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "jogos": 0,
             "pontos": 0,
+            "gols-pro": 0,
+            "jogos": 0,
             "saldo-de-gols": 0
           }
         },
@@ -1368,43 +1368,43 @@
           "position": 1,
           "team": "Santos-AP",
           "values": {
+            "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
+            "pontos": 0,
             "vitorias": 0,
             "aproveitamento": 0,
-            "empates": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "derrotas": 0
+            "derrotas": 0,
+            "gols-pro": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "São José-AP",
           "values": {
-            "empates": 0,
-            "jogos": 0,
-            "pontos": 0,
             "vitorias": 0,
             "aproveitamento": 0,
             "derrotas": 0,
             "gols-contra": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0
+            "saldo-de-gols": 0,
+            "empates": 0,
+            "jogos": 0,
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Trem",
           "values": {
-            "aproveitamento": 0,
+            "vitorias": 0,
             "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
-            "vitorias": 0,
+            "aproveitamento": 0,
             "derrotas": 0,
-            "gols-contra": 0,
             "pontos": 0,
             "saldo-de-gols": 0
           }
@@ -1413,15 +1413,15 @@
           "position": 1,
           "team": "Ypiranga-AP",
           "values": {
+            "vitorias": 0,
             "aproveitamento": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
+            "saldo-de-gols": 0,
             "jogos": 0,
             "pontos": 0,
             "derrotas": 0,
             "empates": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
+            "gols-pro": 0
           }
         }
       ]

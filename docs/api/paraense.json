@@ -1,5 +1,5 @@
 {
-  "generated_at": "22-12-2026 17:53:23",
+  "generated_at": "22-12-2026 22:03:45",
   "timezone": "UTC-3",
   "competition": {
     "name": "paraense 2027",
@@ -1667,15 +1667,15 @@
           "position": 1,
           "team": "Amazônia Independente",
           "values": {
-            "aproveitamento": 0,
-            "derrotas": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
             "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
             "empates": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "vitorias": 0
+            "derrotas": 0
           }
         },
         {
@@ -1683,13 +1683,13 @@
           "team": "Cametá",
           "values": {
             "derrotas": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "aproveitamento": 0,
-            "saldo-de-gols": 0,
             "vitorias": 0
           }
         },
@@ -1699,28 +1699,28 @@
           "values": {
             "aproveitamento": 0,
             "empates": 0,
+            "gols-pro": 0,
             "saldo-de-gols": 0,
+            "vitorias": 0,
             "derrotas": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
             "jogos": 0,
-            "pontos": 0,
-            "vitorias": 0
+            "pontos": 0
           }
         },
         {
           "position": 1,
           "team": "Castanhal",
           "values": {
-            "aproveitamento": 0,
-            "empates": 0,
             "gols-pro": 0,
             "jogos": 0,
+            "aproveitamento": 0,
+            "derrotas": 0,
+            "pontos": 0,
             "saldo-de-gols": 0,
             "vitorias": 0,
-            "derrotas": 0,
-            "gols-contra": 0,
-            "pontos": 0
+            "empates": 0,
+            "gols-contra": 0
           }
         },
         {
@@ -1728,70 +1728,55 @@
           "team": "Izabelense",
           "values": {
             "derrotas": 0,
-            "gols-contra": 0,
             "pontos": 0,
+            "vitorias": 0,
             "saldo-de-gols": 0,
             "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 0,
             "gols-pro": 0,
-            "jogos": 0,
-            "vitorias": 0,
-            "empates": 0
+            "jogos": 0
           }
         },
         {
           "position": 1,
           "team": "Paysandu",
           "values": {
-            "jogos": 0,
-            "aproveitamento": 0,
-            "derrotas": 0,
-            "empates": 0,
-            "gols-contra": 0,
-            "gols-pro": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Remo",
-          "values": {
-            "pontos": 0,
-            "vitorias": 0,
             "aproveitamento": 0,
             "gols-contra": 0,
-            "gols-pro": 0,
-            "jogos": 0,
             "saldo-de-gols": 0,
-            "derrotas": 0,
-            "empates": 0
-          }
-        },
-        {
-          "position": 1,
-          "team": "Santa Rosa",
-          "values": {
             "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "aproveitamento": 0,
-            "gols-contra": 0,
             "jogos": 0,
             "pontos": 0
           }
         },
         {
           "position": 1,
-          "team": "São Raimundo-PA",
+          "team": "Remo",
           "values": {
             "aproveitamento": 0,
             "derrotas": 0,
             "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "jogos": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0
+          }
+        },
+        {
+          "position": 1,
+          "team": "Santa Rosa",
+          "values": {
+            "derrotas": 0,
+            "empates": 0,
             "pontos": 0,
             "vitorias": 0,
+            "aproveitamento": 0,
             "gols-contra": 0,
             "gols-pro": 0,
             "jogos": 0,
@@ -1800,31 +1785,46 @@
         },
         {
           "position": 1,
+          "team": "São Raimundo-PA",
+          "values": {
+            "derrotas": 0,
+            "jogos": 0,
+            "pontos": 0,
+            "gols-pro": 0,
+            "saldo-de-gols": 0,
+            "vitorias": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 0
+          }
+        },
+        {
+          "position": 1,
           "team": "Tuna Luso",
           "values": {
+            "aproveitamento": 0,
+            "gols-pro": 0,
+            "pontos": 0,
+            "vitorias": 0,
             "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
             "jogos": 0,
-            "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
-            "gols-pro": 0
+            "saldo-de-gols": 0
           }
         },
         {
           "position": 1,
           "team": "Urumajó",
           "values": {
-            "gols-pro": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
-            "aproveitamento": 0,
             "derrotas": 0,
-            "gols-contra": 0,
-            "empates": 0,
             "jogos": 0,
+            "vitorias": 0,
+            "saldo-de-gols": 0,
+            "aproveitamento": 0,
+            "empates": 0,
+            "gols-contra": 0,
+            "gols-pro": 0,
             "pontos": 0
           }
         },
@@ -1833,14 +1833,14 @@
           "team": "Águia de Marabá",
           "values": {
             "aproveitamento": 0,
-            "derrotas": 0,
+            "gols-pro": 0,
             "jogos": 0,
             "pontos": 0,
-            "saldo-de-gols": 0,
-            "vitorias": 0,
+            "derrotas": 0,
             "empates": 0,
             "gols-contra": 0,
-            "gols-pro": 0
+            "saldo-de-gols": 0,
+            "vitorias": 0
           }
         }
       ]

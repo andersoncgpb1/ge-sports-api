@@ -1,5 +1,5 @@
 {
-  "generated_at": "22-12-2026 17:53:23",
+  "generated_at": "22-12-2026 22:03:45",
   "timezone": "UTC-3",
   "date": "22-12-2026",
   "total": 5,
@@ -106,12 +106,12 @@
       "match": {
         "source_id": "ge-match-357547",
         "date": "22-12-2026 18:30",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "SESI Brusque",
         "phase": "Primeira fase",
         "round": "9ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 1,
+        "away_score": 3,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
@@ -147,12 +147,12 @@
       "match": {
         "source_id": "ge-match-357948",
         "date": "22-12-2026 19:30",
-        "status": "scheduled",
+        "status": "finished",
         "venue": "Arena Unifacisa",
         "phase": "Primeira fase",
         "round": "19ª rodada",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 99,
+        "away_score": 82,
         "home_penalties": null,
         "away_penalties": null,
         "ge_match_url": ""
