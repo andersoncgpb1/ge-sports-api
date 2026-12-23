@@ -13,7 +13,10 @@ import unicodedata
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Optional
 
+from concurrent.futures import ThreadPoolExecutor
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 
 @dataclass
@@ -53,6 +56,18 @@ class GeSportsApiClient:
     def __init__(self, timeout: int = 15) -> None:
         self.timeout = timeout
         self.session = requests.Session()
+        retry = Retry(
+            total=2,
+            connect=2,
+            read=2,
+            backoff_factor=0.35,
+            status_forcelist=(429, 500, 502, 503, 504),
+            allowed_methods=frozenset(["GET"]),
+            raise_on_status=False,
+        )
+        adapter = HTTPAdapter(pool_connections=16, pool_maxsize=16, max_retries=retry)
+        self.session.mount("https://", adapter)
+        self.session.mount("http://", adapter)
         self.session.headers.update(self.DEFAULT_HEADERS)
 
     @staticmethod
@@ -533,7 +548,7 @@ class GeSportsApiClient:
 
         walk(st.get("multisportStandings") or [])
 
-    def fetch_competition(self, comp: Dict[str, Any]) -> GeCompetitionResult:
+    def fetch_competition(self, comp: Dict[str, Any], live_only: bool = False) -> GeCompetitionResult:
         url = comp["url"]
         resp = self.session.get(url, timeout=self.timeout)
         resp.raise_for_status()
@@ -567,7 +582,8 @@ class GeSportsApiClient:
                         break
                 self._collect_modern_standings(st, standings, season)
                 self._collect_matches_recursive(ctx, found, teams, phase=phase)
-                self._collect_rounds_via_geql(ctx, st, ed, found, teams, captured_endpoints, phase)
+                if not live_only:
+                    self._collect_rounds_via_geql(ctx, st, ed, found, teams, captured_endpoints, phase)
             except Exception as exc:
                 print(f"[ge-modern] Erro em {comp['key']}: {exc}")
 
@@ -631,23 +647,31 @@ class GeSportsApiClient:
                             self._collect_matches_recursive(b_data, found, teams, phase=phase)
                 except Exception:
                     pass
-                misses = 0
-                for r in range(1, 39):
-                    r_url = f"https://api.globoesporte.globo.com/tabela/{tabela_id}/fase/{fase_slug}/rodada/{r}/jogos/"
-                    try:
-                        r_res = self.session.get(r_url, timeout=8)
-                        if r_res.status_code == 200:
-                            data = r_res.json()
-                            if data:
-                                misses = 0
-                                captured_endpoints.append(r_url)
-                                self._collect_matches_recursive(data, found, teams, phase=phase, round_label=f"{r}ª rodada")
-                                continue
-                    except Exception:
-                        pass
-                    misses += 1
-                    if misses >= 2 and r >= 2:
-                        break
+                if not live_only or not found:
+                    def _fetch_rest_round(r_num: int):
+                        r_url = f"https://api.globoesporte.globo.com/tabela/{tabela_id}/fase/{fase_slug}/rodada/{r_num}/jogos/"
+                        try:
+                            r_res = self.session.get(r_url, timeout=8)
+                            if r_res.status_code == 200:
+                                data = r_res.json()
+                                if data:
+                                    return (r_num, r_url, data)
+                        except Exception:
+                            pass
+                        return (r_num, r_url, None)
+
+                    with ThreadPoolExecutor(max_workers=6) as rpool:
+                        for batch_start in range(1, 39, 6):
+                            batch = list(range(batch_start, min(39, batch_start + 6)))
+                            results = list(rpool.map(_fetch_rest_round, batch))
+                            hits = 0
+                            for r_num, r_url, data in results:
+                                if data:
+                                    hits += 1
+                                    captured_endpoints.append(r_url)
+                                    self._collect_matches_recursive(data, found, teams, phase=phase, round_label=f"{r_num}ª rodada")
+                            if hits == 0 and batch_start > 1:
+                                break
 
         return GeCompetitionResult(
             key=comp["key"],
@@ -701,59 +725,55 @@ class GeSportsApiClient:
             },
             separators=(",", ":"),
         )
-        for p_slug in phase_slugs:
-            misses = 0
-            for r in range(1, 39):
-                if r == 1 and len(found) >= 4:
-                    continue
-                variables = json.dumps(
-                    {
-                        "multisportMatchesByPhaseFilter": {
-                            "phaseSlug": p_slug,
-                            "championshipSlug": champ_slug,
-                            "championshipEditionSlug": ed_slug,
-                            "sportSlug": sport_slug,
-                            "modalitySlug": mod_slug,
-                            "categorySlug": cat_slug,
-                            "round": r,
-                        }
-                    },
-                    separators=(",", ":"),
-                )
-                try:
-                    r_res = self.session.get(
-                        self.GEQL_URL,
-                        params={
-                            "operationName": "GetMultisportMatchesByPhase",
-                            "variables": variables,
-                            "extensions": extensions,
+        with ThreadPoolExecutor(max_workers=6) as gpool:
+            for p_slug in phase_slugs:
+                def _fetch_geql_round(r_num: int):
+                    variables = json.dumps(
+                        {
+                            "multisportMatchesByPhaseFilter": {
+                                "phaseSlug": p_slug,
+                                "championshipSlug": champ_slug,
+                                "championshipEditionSlug": ed_slug,
+                                "sportSlug": sport_slug,
+                                "modalitySlug": mod_slug,
+                                "categorySlug": cat_slug,
+                                "round": r_num,
+                            }
                         },
-                        timeout=8,
+                        separators=(",", ":"),
                     )
-                except Exception:
-                    misses += 1
-                    if misses >= 2:
-                        break
-                    continue
-                if r_res.status_code != 200:
-                    misses += 1
-                    if misses >= 2:
-                        break
-                    continue
-                try:
-                    jbody = r_res.json()
-                    data = jbody.get("data")
-                    if not data and r == 2 and jbody.get("errors"):
-                        print(f"[geql] {ed_slug} r={r} errors={str(jbody.get('errors'))[:160]}")
-                except Exception:
-                    data = None
-                before = len(found)
-                if data:
-                    self._collect_matches_recursive(data, found, teams, phase=phase, round_label=f"{r}ª rodada")
-                if len(found) > before:
-                    misses = 0
-                    captured_endpoints.append(r_res.url)
-                else:
-                    misses += 1
-                    if misses >= 2:
+                    try:
+                        r_res = self.session.get(
+                            self.GEQL_URL,
+                            params={
+                                "operationName": "GetMultisportMatchesByPhase",
+                                "variables": variables,
+                                "extensions": extensions,
+                            },
+                            timeout=8,
+                        )
+                        if r_res.status_code != 200:
+                            return (r_num, "", None, None)
+                        jbody = r_res.json()
+                        return (r_num, r_res.url, jbody.get("data"), jbody.get("errors"))
+                    except Exception:
+                        return (r_num, "", None, None)
+
+                for batch_start in range(1, 39, 6):
+                    batch = [r for r in range(batch_start, min(39, batch_start + 6)) if not (r == 1 and len(found) >= 4)]
+                    if not batch:
+                        continue
+                    results = list(gpool.map(_fetch_geql_round, batch))
+                    batch_added = 0
+                    for r_num, r_url, data, errs in results:
+                        if not data and r_num == 2 and errs:
+                            print(f"[geql] {ed_slug} r={r_num} errors={str(errs)[:160]}")
+                        before = len(found)
+                        if data:
+                            self._collect_matches_recursive(data, found, teams, phase=phase, round_label=f"{r_num}ª rodada")
+                        if len(found) > before:
+                            batch_added += 1
+                            if r_url:
+                                captured_endpoints.append(r_url)
+                    if batch_added == 0 and batch_start > 1:
                         break
